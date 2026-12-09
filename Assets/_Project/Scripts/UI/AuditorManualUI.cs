@@ -35,8 +35,11 @@ namespace TribunalDasAlmas.UI
         private float _tutorialHintRemaining = 5.0f;
         private bool _tutorialHintDismissed;
         private bool _isOpen;
+        private bool _openedFromPause;
+        private Action _onPauseManualClosed;
 
         public static bool IsManualOpen { get; private set; }
+        public static int LastClosedFrame { get; private set; } = -1;
         public bool IsOpen => _isOpen;
 
         public event Action<bool> OnManualToggled;
@@ -45,6 +48,7 @@ namespace TribunalDasAlmas.UI
         private static void ResetStaticState()
         {
             IsManualOpen = false;
+            LastClosedFrame = -1;
         }
 
         private void Awake()
@@ -63,7 +67,35 @@ namespace TribunalDasAlmas.UI
 
         private void Update()
         {
-            if (KaelBriefingController.IsAnyModalOpen || EndOfDayLedgerUI.IsLedgerOpen)
+            bool hideDock = MainMenuUI.IsMenuOrTitleCardOpen ||
+                            GameOverUI.IsGameOverOpen ||
+                            EndingScreenUI.IsEndingOpen;
+
+            if (_dockButtonObj != null)
+            {
+                _dockButtonObj.SetActive(!hideDock);
+            }
+
+            bool blockGameplayManual = hideDock ||
+                                       KaelBriefingController.IsAnyModalOpen ||
+                                       EndOfDayLedgerUI.IsLedgerOpen;
+
+            if (_tutorialHintObj != null && !_tutorialHintDismissed)
+            {
+                bool showHint = !blockGameplayManual && !PauseMenuUI.IsPaused && !_isOpen;
+                _tutorialHintObj.SetActive(showHint);
+
+                if (showHint)
+                {
+                    _tutorialHintRemaining -= Time.unscaledDeltaTime;
+                    if (_tutorialHintRemaining <= 0f)
+                    {
+                        DismissTutorialHint();
+                    }
+                }
+            }
+
+            if (blockGameplayManual)
             {
                 if (_isOpen)
                 {
@@ -72,13 +104,13 @@ namespace TribunalDasAlmas.UI
                 return;
             }
 
-            if (!_tutorialHintDismissed && _tutorialHintObj != null && _tutorialHintObj.activeSelf)
+            if (PauseMenuUI.IsPaused)
             {
-                _tutorialHintRemaining -= Time.unscaledDeltaTime;
-                if (_tutorialHintRemaining <= 0f)
+                if (_openedFromPause && _isOpen && (WasToggleKeyPressed() || WasEscapeKeyPressed()))
                 {
-                    DismissTutorialHint();
+                    SetManualOpen(false);
                 }
+                return;
             }
 
             if (WasToggleKeyPressed())
@@ -92,11 +124,33 @@ namespace TribunalDasAlmas.UI
         }
 
         /// <summary>
+        /// Abre o Manual temporariamente a partir do Menu de Pausa e notifica ao fechar.
+        /// </summary>
+        public void OpenFromPause(Action onClosedCallback)
+        {
+            BuildManualCanvas();
+            _openedFromPause = true;
+            _onPauseManualClosed = onClosedCallback;
+
+            if (_manualCanvas != null)
+            {
+                _manualCanvas.sortingOrder = 145;
+            }
+
+            SetManualOpen(true);
+        }
+
+        /// <summary>
         /// Alterna a abertura do Manual do Setor 7.
         /// </summary>
         public void ToggleManual()
         {
-            if (KaelBriefingController.IsAnyModalOpen || EndOfDayLedgerUI.IsLedgerOpen)
+            if (MainMenuUI.IsMenuOrTitleCardOpen ||
+                GameOverUI.IsGameOverOpen ||
+                EndingScreenUI.IsEndingOpen ||
+                KaelBriefingController.IsAnyModalOpen ||
+                EndOfDayLedgerUI.IsLedgerOpen ||
+                (PauseMenuUI.IsPaused && !_openedFromPause))
             {
                 return;
             }
@@ -109,12 +163,17 @@ namespace TribunalDasAlmas.UI
         /// </summary>
         public void SetManualOpen(bool open)
         {
+            bool wasOpen = _isOpen;
             _isOpen = open;
             IsManualOpen = open;
 
             if (open)
             {
                 DismissTutorialHint();
+            }
+            else if (wasOpen)
+            {
+                LastClosedFrame = Time.frameCount;
             }
 
             if (_manualModalRoot != null)
@@ -128,6 +187,19 @@ namespace TribunalDasAlmas.UI
             }
 
             OnManualToggled?.Invoke(_isOpen);
+
+            if (!open && _openedFromPause)
+            {
+                _openedFromPause = false;
+                if (_manualCanvas != null)
+                {
+                    _manualCanvas.sortingOrder = 75;
+                }
+
+                Action closedCallback = _onPauseManualClosed;
+                _onPauseManualClosed = null;
+                closedCallback?.Invoke();
+            }
         }
 
         private void DismissTutorialHint()

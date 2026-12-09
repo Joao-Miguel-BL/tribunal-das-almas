@@ -1,0 +1,510 @@
+using System;
+using TMPro;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem.UI;
+#endif
+
+namespace TribunalDasAlmas.UI
+{
+    /// <summary>
+    /// Os 3 finais distintos avaliados ao encerramento do Dia 3 do Ato I.
+    /// </summary>
+    public enum Act1EndingType
+    {
+        SaltoLivre = 1,
+        SocioDoAbismo = 2,
+        EngrenagemPerfeita = 3
+    }
+
+    /// <summary>
+    /// Estatísticas finais exibidas na tela de encerramento do Ato I.
+    /// </summary>
+    [Serializable]
+    public struct Act1EndingStats
+    {
+        public Act1EndingType endingType;
+        public int totalSoulsProcessed;
+        public int totalCorrectVerdicts;
+        public int finalCredits;
+        public int lucidityLevel;
+        public int bribesAcceptedCount;
+        public int kaelStrikes;
+    }
+
+    /// <summary>
+    /// Tela de Encerramento com os 3 Finais Distintos do Ato I:
+    /// 1) O Salto Livre (#D4AF37), 2) Sócio do Abismo (#BB8FCE), 3) A Engrenagem Perfeita (#9E2A2B).
+    /// </summary>
+    public class EndingScreenUI : MonoBehaviour
+    {
+        private static readonly Color ColorBackdrop = new Color(0.03f, 0.04f, 0.05f, 0.94f);
+        private static readonly Color ColorVoidBg = new Color32(0x1C, 0x20, 0x26, 0xFF);      // #1C2026
+        private static readonly Color ColorSteel = new Color32(0x34, 0x3C, 0x47, 0xFF);       // #343C47
+        private static readonly Color ColorPaperCream = new Color32(0xDF, 0xD5, 0xC0, 0xFF);  // #DFD5C0
+        private static readonly Color ColorGold = new Color32(0xD4, 0xAF, 0x37, 0xFF);        // #D4AF37
+        private static readonly Color ColorVioletLight = new Color32(0xBB, 0x8F, 0xCE, 0xFF); // #BB8FCE
+        private static readonly Color ColorVioletDark = new Color32(0x6C, 0x34, 0x83, 0xFF);  // #6C3483
+        private static readonly Color ColorCrimson = new Color32(0x9E, 0x2A, 0x2B, 0xFF);     // #9E2A2B
+        private static readonly Color ColorOlive = new Color32(0x4A, 0x54, 0x48, 0xFF);       // #4A5448
+
+        [Header("Referências (Opcional)")]
+        [SerializeField] private TMP_FontAsset customFontAsset;
+
+        private Canvas _canvas;
+        private GameObject _root;
+        private Image _outerBorderImage;
+        private Image _badgeBgImage;
+        private Image _headerDividerImage;
+        private TextMeshProUGUI _badgeText;
+        private TextMeshProUGUI _titleText;
+        private TextMeshProUGUI _subtitleText;
+        private TextMeshProUGUI _epilogueText;
+        private TextMeshProUGUI _statsText;
+
+        private Action _onPlayAgainCallback;
+        private Action _onReturnToMenuCallback;
+
+        public static bool IsEndingOpen { get; private set; }
+        public bool IsOpen => _root != null && _root.activeSelf;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetStaticState()
+        {
+            IsEndingOpen = false;
+        }
+
+        private void Awake()
+        {
+            BuildCanvas();
+            HideEnding();
+        }
+
+        private void OnDisable()
+        {
+            HideEnding();
+        }
+
+        private void OnDestroy()
+        {
+            IsEndingOpen = false;
+        }
+
+        /// <summary>
+        /// Exibe o desfecho correspondente do Ato I com epílogo e estatísticas completas.
+        /// </summary>
+        public void ShowEnding(Act1EndingStats stats, Action onPlayAgain, Action onReturnToMenu)
+        {
+            BuildCanvas();
+            EnsureEventSystem();
+
+            _onPlayAgainCallback = onPlayAgain;
+            _onReturnToMenuCallback = onReturnToMenu;
+
+            ApplyEndingVisuals(stats.endingType);
+
+            int accuracyPct = stats.totalSoulsProcessed > 0
+                ? Mathf.RoundToInt(100f * stats.totalCorrectVerdicts / stats.totalSoulsProcessed)
+                : 0;
+
+            _statsText.text =
+                "<b>RELATÓRIO DA JORNADA — ATO I</b>\n" +
+                "──────────────────────────────\n" +
+                $"• <b>Almas Julgadas:</b> {stats.totalSoulsProcessed}\n" +
+                $"• <b>Taxa de Acerto:</b> {accuracyPct}% ({stats.totalCorrectVerdicts}/{stats.totalSoulsProcessed})\n" +
+                $"• <b>Créditos Finais:</b> {stats.finalCredits} CR\n" +
+                $"• <b>Nível de Lucidez:</b> {stats.lucidityLevel}/2\n" +
+                $"• <b>Acordos Clandestinos:</b> {stats.bribesAcceptedCount}\n" +
+                $"• <b>Advertências de Kael:</b> {stats.kaelStrikes}/3";
+
+            _root.SetActive(true);
+            IsEndingOpen = true;
+        }
+
+        /// <summary>
+        /// Oculta a tela de encerramento.
+        /// </summary>
+        public void HideEnding()
+        {
+            if (_root != null)
+            {
+                _root.SetActive(false);
+            }
+
+            IsEndingOpen = false;
+        }
+
+        private void ApplyEndingVisuals(Act1EndingType endingType)
+        {
+            Color accent;
+            Color badgeBg;
+            Color badgeTextColor;
+            string badgeLabel;
+            string title;
+            string subtitle;
+            string epilogue;
+
+            switch (endingType)
+            {
+                case Act1EndingType.SaltoLivre:
+                    accent = ColorGold;
+                    badgeBg = ColorGold;
+                    badgeTextColor = ColorVoidBg;
+                    badgeLabel = "FINAL 1 DE 3 DESBLOQUEADO";
+                    title = "O SALTO LIVRE";
+                    subtitle = "FINAL CANÔNICO / HUMANISTA";
+                    epilogue =
+                        "Ao revelar o próprio nome (<b>Gabriel Lacerda</b>) nos papéis do incêndio de 1968 " +
+                        "e conceder descanso à jornalista que silenciou em vida, o Auditor 404 estilhaça o vidro " +
+                        "aramado com a Balança do Pesar e salta no trem em movimento rumo à névoa livre, " +
+                        "rompendo a engrenagem do Setor 7.";
+                    break;
+
+                case Act1EndingType.SocioDoAbismo:
+                    accent = ColorVioletLight;
+                    badgeBg = ColorVioletDark;
+                    badgeTextColor = Color.white;
+                    badgeLabel = "FINAL 2 DE 3 DESBLOQUEADO";
+                    title = "SÓCIO DO ABISMO";
+                    subtitle = "FINAL OPORTUNISTA / CORRUPÇÃO";
+                    epilogue =
+                        "A comporta sob a bancada se abre em fumaça violácea. Valter Sombra recolhe os carimbos " +
+                        "adulterados e promove o Auditor 404 a operador clandestino nos dutos inferiores — " +
+                        "rico em créditos, mas definitivamente refém do submundo.";
+                    break;
+
+                default:
+                    accent = ColorCrimson;
+                    badgeBg = ColorCrimson;
+                    badgeTextColor = Color.white;
+                    badgeLabel = "FINAL 3 DE 3 DESBLOQUEADO";
+                    title = "A ENGRENAGEM PERFEITA";
+                    subtitle = "FINAL BUROCRÁTICO / CONFORMIDADE";
+                    epilogue =
+                        "O Inspetor Kael registra 'Conformidade Exemplar' na ficha do guichê. As últimas " +
+                        "lembranças de <b>Gabriel Lacerda</b> se dissolvem sob a luz fluorescente, e o " +
+                        "Auditor 404 permanece eternamente no Setor 7 carimbando nomes sem rosto.";
+                    break;
+            }
+
+            _outerBorderImage.color = accent;
+            _badgeBgImage.color = badgeBg;
+            _badgeText.color = badgeTextColor;
+            _badgeText.text = badgeLabel;
+            _titleText.color = accent;
+            _titleText.text = title;
+            _subtitleText.text = subtitle;
+            _headerDividerImage.color = accent;
+            _epilogueText.text = epilogue;
+        }
+
+        private void OnPlayAgainClicked()
+        {
+            Action callback = _onPlayAgainCallback;
+            HideEnding();
+            callback?.Invoke();
+        }
+
+        private void OnReturnToMenuClicked()
+        {
+            Action callback = _onReturnToMenuCallback;
+            HideEnding();
+            callback?.Invoke();
+        }
+
+        private void BuildCanvas()
+        {
+            if (_canvas != null)
+            {
+                return;
+            }
+
+            EnsureEventSystem();
+
+            GameObject canvasObj = new GameObject("UI_EndingScreenCanvas");
+            canvasObj.transform.SetParent(transform, false);
+
+            _canvas = canvasObj.AddComponent<Canvas>();
+            _canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+            _canvas.sortingOrder = 155;
+
+            CanvasScaler scaler = canvasObj.AddComponent<CanvasScaler>();
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1920f, 1080f);
+            scaler.matchWidthOrHeight = 0.5f;
+
+            canvasObj.AddComponent<GraphicRaycaster>();
+
+            _root = new GameObject("EndingScreen_Root");
+            _root.transform.SetParent(canvasObj.transform, false);
+            RectTransform rootRect = _root.AddComponent<RectTransform>();
+            rootRect.anchorMin = Vector2.zero;
+            rootRect.anchorMax = Vector2.one;
+            rootRect.offsetMin = Vector2.zero;
+            rootRect.offsetMax = Vector2.zero;
+            _root.AddComponent<Image>().color = ColorBackdrop;
+
+            GameObject borderObj = new GameObject("Ending_Border");
+            borderObj.transform.SetParent(_root.transform, false);
+            RectTransform borderRect = borderObj.AddComponent<RectTransform>();
+            borderRect.anchorMin = new Vector2(0.5f, 0.5f);
+            borderRect.anchorMax = new Vector2(0.5f, 0.5f);
+            borderRect.sizeDelta = new Vector2(1260f, 780f);
+            _outerBorderImage = borderObj.AddComponent<Image>();
+            _outerBorderImage.color = ColorGold;
+
+            GameObject panelObj = CreateInset("Ending_Panel", borderObj.transform, 5f, ColorVoidBg);
+
+            // Badge superior "FINAL X DE 3 DESBLOQUEADO"
+            GameObject badgeObj = new GameObject("Ending_Badge");
+            badgeObj.transform.SetParent(panelObj.transform, false);
+            RectTransform badgeRect = badgeObj.AddComponent<RectTransform>();
+            badgeRect.anchorMin = new Vector2(0.28f, 0.89f);
+            badgeRect.anchorMax = new Vector2(0.72f, 0.96f);
+            badgeRect.offsetMin = Vector2.zero;
+            badgeRect.offsetMax = Vector2.zero;
+            _badgeBgImage = badgeObj.AddComponent<Image>();
+            _badgeBgImage.color = ColorGold;
+
+            _badgeText = CreateText(
+                "BadgeLabel",
+                badgeObj.transform,
+                Vector2.zero,
+                Vector2.one,
+                "FINAL 1 DE 3 DESBLOQUEADO",
+                22f,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                ColorVoidBg);
+
+            _titleText = CreateText(
+                "EndingTitle",
+                panelObj.transform,
+                new Vector2(0.06f, 0.77f),
+                new Vector2(0.94f, 0.88f),
+                "O SALTO LIVRE",
+                48f,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                ColorGold);
+
+            _subtitleText = CreateText(
+                "EndingSubtitle",
+                panelObj.transform,
+                new Vector2(0.10f, 0.71f),
+                new Vector2(0.90f, 0.77f),
+                "FINAL CANÔNICO / HUMANISTA",
+                22f,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                ColorPaperCream);
+
+            GameObject divider = new GameObject("HeaderDivider");
+            divider.transform.SetParent(panelObj.transform, false);
+            RectTransform divRect = divider.AddComponent<RectTransform>();
+            divRect.anchorMin = new Vector2(0.08f, 0.695f);
+            divRect.anchorMax = new Vector2(0.92f, 0.703f);
+            divRect.offsetMin = Vector2.zero;
+            divRect.offsetMax = Vector2.zero;
+            _headerDividerImage = divider.AddComponent<Image>();
+            _headerDividerImage.color = ColorGold;
+            _headerDividerImage.raycastTarget = false;
+
+            // Epílogo à esquerda
+            _epilogueText = CreateText(
+                "EpilogueText",
+                panelObj.transform,
+                new Vector2(0.06f, 0.25f),
+                new Vector2(0.57f, 0.66f),
+                string.Empty,
+                24f,
+                FontStyles.Normal,
+                TextAlignmentOptions.TopLeft,
+                ColorPaperCream);
+
+            // Tabela de estatísticas à direita
+            GameObject statsFrame = new GameObject("StatsTable_Frame");
+            statsFrame.transform.SetParent(panelObj.transform, false);
+            RectTransform sfRect = statsFrame.AddComponent<RectTransform>();
+            sfRect.anchorMin = new Vector2(0.60f, 0.26f);
+            sfRect.anchorMax = new Vector2(0.94f, 0.66f);
+            sfRect.offsetMin = Vector2.zero;
+            sfRect.offsetMax = Vector2.zero;
+            statsFrame.AddComponent<Image>().color = ColorSteel;
+
+            GameObject statsBg = CreateInset("StatsTable_Bg", statsFrame.transform, 3f, new Color32(0x16, 0x1A, 0x20, 0xFF));
+            _statsText = CreateText(
+                "StatsText",
+                statsBg.transform,
+                new Vector2(0.06f, 0.06f),
+                new Vector2(0.94f, 0.94f),
+                string.Empty,
+                21f,
+                FontStyles.Normal,
+                TextAlignmentOptions.TopLeft,
+                ColorPaperCream);
+
+            // Rodapé obrigatório
+            CreateText(
+                "ActFooter",
+                panelObj.transform,
+                new Vector2(0.06f, 0.16f),
+                new Vector2(0.94f, 0.23f),
+                "FIM DO ATO I — A HISTÓRIA CONTINUA NO ATO II",
+                22f,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                ColorGold);
+
+            // 2 Botões finais
+            CreateButton(
+                "Btn_JogarNovamente",
+                panelObj.transform,
+                new Vector2(0.08f, 0.04f),
+                new Vector2(0.56f, 0.14f),
+                "JOGAR NOVAMENTE (BUSCAR OUTRO FINAL)",
+                ColorOlive,
+                ColorGold,
+                ColorPaperCream,
+                22f,
+                OnPlayAgainClicked);
+
+            CreateButton(
+                "Btn_MenuPrincipal",
+                panelObj.transform,
+                new Vector2(0.60f, 0.04f),
+                new Vector2(0.92f, 0.14f),
+                "MENU PRINCIPAL",
+                ColorSteel,
+                ColorGold,
+                ColorPaperCream,
+                22f,
+                OnReturnToMenuClicked);
+        }
+
+        private void CreateButton(
+            string name,
+            Transform parent,
+            Vector2 anchorMin,
+            Vector2 anchorMax,
+            string label,
+            Color bgColor,
+            Color borderColor,
+            Color textColor,
+            float fontSize,
+            Action onClick)
+        {
+            GameObject btnObj = new GameObject(name);
+            btnObj.transform.SetParent(parent, false);
+            RectTransform rect = btnObj.AddComponent<RectTransform>();
+            rect.anchorMin = anchorMin;
+            rect.anchorMax = anchorMax;
+            rect.offsetMin = Vector2.zero;
+            rect.offsetMax = Vector2.zero;
+
+            btnObj.AddComponent<Image>().color = borderColor;
+            GameObject innerObj = CreateInset("Inner", btnObj.transform, 2f, bgColor);
+            Image innerImg = innerObj.GetComponent<Image>();
+
+            Button btn = btnObj.AddComponent<Button>();
+            btn.targetGraphic = innerImg;
+            btn.onClick.AddListener(() => onClick?.Invoke());
+
+            CreateText(
+                "Label",
+                innerObj.transform,
+                new Vector2(0.03f, 0f),
+                new Vector2(0.97f, 1f),
+                label,
+                fontSize,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                textColor);
+        }
+
+        private static GameObject CreateInset(string name, Transform parent, float inset, Color color)
+        {
+            GameObject obj = new GameObject(name);
+            obj.transform.SetParent(parent, false);
+            RectTransform rect = obj.AddComponent<RectTransform>();
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.offsetMin = new Vector2(inset, inset);
+            rect.offsetMax = new Vector2(-inset, -inset);
+            obj.AddComponent<Image>().color = color;
+            return obj;
+        }
+
+        private TextMeshProUGUI CreateText(
+            string name,
+            Transform parent,
+            Vector2 anchorMin,
+            Vector2 anchorMax,
+            string content,
+            float fontSize,
+            FontStyles style,
+            TextAlignmentOptions alignment,
+            Color color)
+        {
+            GameObject obj = new GameObject(name);
+            obj.transform.SetParent(parent, false);
+            RectTransform rect = obj.AddComponent<RectTransform>();
+            rect.anchorMin = anchorMin;
+            rect.anchorMax = anchorMax;
+            rect.offsetMin = Vector2.zero;
+            rect.offsetMax = Vector2.zero;
+
+            TextMeshProUGUI tmp = obj.AddComponent<TextMeshProUGUI>();
+            if (customFontAsset != null)
+            {
+                tmp.font = customFontAsset;
+            }
+            else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
+            {
+                tmp.font = TMP_Settings.defaultFontAsset;
+            }
+
+            tmp.text = content;
+            tmp.fontSize = fontSize;
+            tmp.fontStyle = style;
+            tmp.alignment = alignment;
+            tmp.textWrappingMode = TextWrappingModes.Normal;
+            tmp.color = color;
+            tmp.raycastTarget = false;
+            return tmp;
+        }
+
+        private static void EnsureEventSystem()
+        {
+            EventSystem current = EventSystem.current != null
+                ? EventSystem.current
+                : FindFirstObjectByType<EventSystem>();
+
+            if (current == null)
+            {
+                GameObject esObj = new GameObject("EventSystem");
+                current = esObj.AddComponent<EventSystem>();
+            }
+
+#if ENABLE_INPUT_SYSTEM
+            if (current.GetComponent<InputSystemUIInputModule>() == null)
+            {
+                StandaloneInputModule legacy = current.GetComponent<StandaloneInputModule>();
+                if (legacy != null)
+                {
+                    Destroy(legacy);
+                }
+
+                current.gameObject.AddComponent<InputSystemUIInputModule>();
+            }
+#else
+            if (current.GetComponent<StandaloneInputModule>() == null)
+            {
+                current.gameObject.AddComponent<StandaloneInputModule>();
+            }
+#endif
+        }
+    }
+}

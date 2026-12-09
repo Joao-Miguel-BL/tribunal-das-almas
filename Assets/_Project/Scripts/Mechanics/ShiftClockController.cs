@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using TMPro;
 using TribunalDasAlmas.Core;
+using TribunalDasAlmas.UI;
 using UnityEngine;
 
 namespace TribunalDasAlmas.Mechanics
@@ -128,6 +129,14 @@ namespace TribunalDasAlmas.Mechanics
 
         private void Update()
         {
+            if (MainMenuUI.IsMenuOrTitleCardOpen ||
+                PauseMenuUI.IsPaused ||
+                GameOverUI.IsGameOverOpen ||
+                EndingScreenUI.IsEndingOpen)
+            {
+                return;
+            }
+
             bool isInspecting = gameManager == null || gameManager.CurrentState == DeskState.InspectingCase;
 
             if (!_isTimerPaused && isInspecting)

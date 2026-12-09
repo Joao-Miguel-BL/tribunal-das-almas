@@ -219,7 +219,7 @@ namespace TribunalDasAlmas.UI
             }
         }
 
-        private void CloseModal()
+        public void CloseModal()
         {
             _awaitingConfirmation = false;
             SetModalOpen(false);

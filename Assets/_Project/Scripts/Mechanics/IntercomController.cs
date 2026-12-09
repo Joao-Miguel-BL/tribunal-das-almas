@@ -94,7 +94,12 @@ namespace TribunalDasAlmas.Mechanics
 
         private void Update()
         {
-            if (KaelBriefingController.IsAnyModalOpen || EndOfDayLedgerUI.IsLedgerOpen)
+            if (MainMenuUI.IsMenuOrTitleCardOpen ||
+                PauseMenuUI.IsPaused ||
+                GameOverUI.IsGameOverOpen ||
+                EndingScreenUI.IsEndingOpen ||
+                KaelBriefingController.IsAnyModalOpen ||
+                EndOfDayLedgerUI.IsLedgerOpen)
             {
                 if (_isPanelOpen)
                 {

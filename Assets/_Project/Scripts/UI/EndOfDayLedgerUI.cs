@@ -218,9 +218,9 @@ namespace TribunalDasAlmas.UI
 
             if (isFinalDay)
             {
-                _storeTitleText.text = "FECHAMENTO DO ATO I — DOSSIÊ DO AUDITOR 404";
+                _storeTitleText.text = "FECHAMENTO CONTÁBIL — FIM DO ATO I";
                 _epilogueText.text = BuildFinalAct1Assessment(currentBalance, currentStrikes, currentLucidity, _shiftManager.BribesAcceptedCount);
-                _signAndContinueText.text = "ASSINAR FOLHA FINAL E REINICIAR ATO I";
+                _signAndContinueText.text = "ASSINAR FOLHA E VER DESFECHO DO ATO I";
             }
             else
             {
@@ -339,28 +339,14 @@ namespace TribunalDasAlmas.UI
 
         private static string BuildFinalAct1Assessment(int balance, int strikes, int lucidity, int bribes)
         {
-            string alignment;
-            if (bribes > 0)
-            {
-                alignment = "<color=#6C3483><b>ROTA TENDÊNCIA: SÓCIO DO ABISMO</b></color>\nVocê aceitou os créditos clandestinos de Valter Sombra e manipulou vereditos no Setor 7.";
-            }
-            else if (lucidity >= 1)
-            {
-                alignment = "<color=#2B5B84><b>ROTA TENDÊNCIA: DESPERTAR DE 1968</b></color>\nSua Lucidez rompeu o véu burocrático — o nome de Gabriel Lacerda ecoa nos arquivos.";
-            }
-            else
-            {
-                alignment = "<color=#9E2A2B><b>ROTA TENDÊNCIA: ENGRENAGEM DA DIRETORIA</b></color>\nVocê manteve a ordem fria do Setor 7 sem questionar as cinzas de 1968.";
-            }
-
             return
-                "<b>EXPEDIENTE DO ATO I ENCERRADO COM SUCESSO!</b>\n\n" +
-                $"{alignment}\n\n" +
-                $"• <b>Saldo Final Acumulado:</b> {balance} CR\n" +
+                "<b>EXPEDIENTE DO DIA 3 ENCERRADO.</b>\n\n" +
+                "Os livros contábeis do Setor de Triagem 7 foram lacrados para apuração final do Ato I.\n\n" +
+                $"• <b>Saldo Final Apurado:</b> {balance} CR\n" +
                 $"• <b>Autos de Infração:</b> {strikes}/3\n" +
-                $"• <b>Lucidez Final:</b> {lucidity}/2\n" +
-                $"• <b>Subornos Aceitos:</b> {bribes}\n\n" +
-                "<i>Assine a folha final para reiniciar a Demo completa do Ato I.</i>";
+                $"• <b>Lucidez Alcançada:</b> {lucidity}/2\n" +
+                $"• <b>Acordos Clandestinos:</b> {bribes}\n\n" +
+                "<i>Assine a folha final para conferir o desfecho das suas decisões no Setor 7.</i>";
         }
 
         private void OnBuyAmpouleClicked()

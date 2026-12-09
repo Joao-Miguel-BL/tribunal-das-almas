@@ -585,7 +585,11 @@ namespace TribunalDasAlmas.Mechanics
 
         private static bool IsInputBlockedByOverlayOrTool()
         {
-            if (KaelBriefingController.IsAnyModalOpen ||
+            if (MainMenuUI.IsMenuOrTitleCardOpen ||
+                PauseMenuUI.IsPaused ||
+                GameOverUI.IsGameOverOpen ||
+                EndingScreenUI.IsEndingOpen ||
+                KaelBriefingController.IsAnyModalOpen ||
                 AuditorManualUI.IsManualOpen ||
                 IntercomController.IsPanelOpen ||
                 EndOfDayLedgerUI.IsLedgerOpen)

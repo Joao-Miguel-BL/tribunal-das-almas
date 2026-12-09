@@ -1,0 +1,398 @@
+using System;
+using TMPro;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem.UI;
+#endif
+
+namespace TribunalDasAlmas.UI
+{
+    /// <summary>
+    /// Dados exibidos na tela de Demissão Sumária (Game Over) quando kaelStrikes >= 3.
+    /// </summary>
+    [Serializable]
+    public struct GameOverStats
+    {
+        public int dayReached;
+        public int maxDays;
+        public int totalSoulsProcessed;
+        public int totalCorrectVerdicts;
+        public int currentCredits;
+        public int kaelStrikes;
+        public string dismissalReason;
+    }
+
+    /// <summary>
+    /// Tela oficial de Game Over ("DEMISSÃO SUMÁRIA — AUTO DE EXPURGO FUNCIONAL")
+    /// em estilo arquivo selado Carmim (#9E2A2B) sobre #1C2026.
+    /// </summary>
+    public class GameOverUI : MonoBehaviour
+    {
+        private static readonly Color ColorBackdrop = new Color(0.03f, 0.02f, 0.03f, 0.93f);
+        private static readonly Color ColorVoidBg = new Color32(0x1C, 0x20, 0x26, 0xFF);      // #1C2026
+        private static readonly Color ColorCrimson = new Color32(0x9E, 0x2A, 0x2B, 0xFF);     // #9E2A2B
+        private static readonly Color ColorPaperCream = new Color32(0xDF, 0xD5, 0xC0, 0xFF);  // #DFD5C0
+        private static readonly Color ColorGold = new Color32(0xD4, 0xAF, 0x37, 0xFF);        // #D4AF37
+        private static readonly Color ColorOlive = new Color32(0x4A, 0x54, 0x48, 0xFF);       // #4A5448
+        private static readonly Color ColorSteel = new Color32(0x34, 0x3C, 0x47, 0xFF);       // #343C47
+
+        [Header("Referências (Opcional)")]
+        [SerializeField] private TMP_FontAsset customFontAsset;
+
+        private Canvas _canvas;
+        private GameObject _root;
+        private TextMeshProUGUI _narrativeText;
+        private TextMeshProUGUI _statsText;
+
+        private Action _onRestartDayCallback;
+        private Action _onReturnToMenuCallback;
+
+        public static bool IsGameOverOpen { get; private set; }
+        public bool IsOpen => _root != null && _root.activeSelf;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetStaticState()
+        {
+            IsGameOverOpen = false;
+        }
+
+        private void Awake()
+        {
+            BuildCanvas();
+            HideGameOver();
+        }
+
+        private void OnDisable()
+        {
+            HideGameOver();
+        }
+
+        private void OnDestroy()
+        {
+            IsGameOverOpen = false;
+        }
+
+        /// <summary>
+        /// Exibe a tela de Demissão Sumária com estatísticas da tentativa e ações de recuperação.
+        /// </summary>
+        public void ShowGameOver(GameOverStats stats, Action onRestartDay, Action onReturnToMenu)
+        {
+            BuildCanvas();
+            EnsureEventSystem();
+
+            _onRestartDayCallback = onRestartDay;
+            _onReturnToMenuCallback = onReturnToMenu;
+
+            int maxDays = stats.maxDays > 0 ? stats.maxDays : 3;
+            int dayReached = Mathf.Clamp(stats.dayReached, 1, maxDays);
+            string reasonLine = string.IsNullOrWhiteSpace(stats.dismissalReason)
+                ? string.Empty
+                : $"\n\n<color=#FF9E9E><b>Motivo Imediato:</b> {stats.dismissalReason}</color>";
+
+            _narrativeText.text =
+                "<b>PARECER FINAL DO INSPETOR KAEL (CONFORMIDADE 07-K):</b>\n\n" +
+                "\"Auditor 404, você falhou reiteradamente em cumprir as diretrizes de pesagem, " +
+                "revelação documental e disciplina financeira do Setor de Triagem 7. " +
+                "Seu contrato foi revogado com efeito imediato e sua matrícula foi rebaixada à fila comum de almas.\"" +
+                reasonLine;
+
+            _statsText.text =
+                $"<b>REGISTRO DA TENTATIVA</b>\n" +
+                $"──────────────────────────────\n" +
+                $"• <b>Dia Alcançado:</b> Dia {dayReached} de {maxDays}\n" +
+                $"• <b>Almas Julgadas:</b> {stats.totalSoulsProcessed}\n" +
+                $"• <b>Acertos:</b> {stats.totalCorrectVerdicts}\n" +
+                $"• <b>Créditos:</b> {stats.currentCredits} CR\n" +
+                $"• <b>Autos de Infração:</b> {stats.kaelStrikes}/3";
+
+            _root.SetActive(true);
+            IsGameOverOpen = true;
+        }
+
+        /// <summary>
+        /// Oculta a tela de Game Over.
+        /// </summary>
+        public void HideGameOver()
+        {
+            if (_root != null)
+            {
+                _root.SetActive(false);
+            }
+
+            IsGameOverOpen = false;
+        }
+
+        private void OnRestartDayClicked()
+        {
+            Action callback = _onRestartDayCallback;
+            HideGameOver();
+            callback?.Invoke();
+        }
+
+        private void OnReturnToMenuClicked()
+        {
+            Action callback = _onReturnToMenuCallback;
+            HideGameOver();
+            callback?.Invoke();
+        }
+
+        private void BuildCanvas()
+        {
+            if (_canvas != null)
+            {
+                return;
+            }
+
+            EnsureEventSystem();
+
+            GameObject canvasObj = new GameObject("UI_GameOverCanvas");
+            canvasObj.transform.SetParent(transform, false);
+
+            _canvas = canvasObj.AddComponent<Canvas>();
+            _canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+            _canvas.sortingOrder = 150;
+
+            CanvasScaler scaler = canvasObj.AddComponent<CanvasScaler>();
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1920f, 1080f);
+            scaler.matchWidthOrHeight = 0.5f;
+
+            canvasObj.AddComponent<GraphicRaycaster>();
+
+            _root = new GameObject("GameOver_Root");
+            _root.transform.SetParent(canvasObj.transform, false);
+            RectTransform rootRect = _root.AddComponent<RectTransform>();
+            rootRect.anchorMin = Vector2.zero;
+            rootRect.anchorMax = Vector2.one;
+            rootRect.offsetMin = Vector2.zero;
+            rootRect.offsetMax = Vector2.zero;
+            _root.AddComponent<Image>().color = ColorBackdrop;
+
+            GameObject borderObj = new GameObject("GameOver_Border");
+            borderObj.transform.SetParent(_root.transform, false);
+            RectTransform borderRect = borderObj.AddComponent<RectTransform>();
+            borderRect.anchorMin = new Vector2(0.5f, 0.5f);
+            borderRect.anchorMax = new Vector2(0.5f, 0.5f);
+            borderRect.sizeDelta = new Vector2(1060f, 700f);
+            borderObj.AddComponent<Image>().color = ColorCrimson;
+
+            GameObject panelObj = CreateInset("GameOver_Panel", borderObj.transform, 6f, ColorVoidBg);
+
+            // Faixa superior em Carmim (#9E2A2B)
+            GameObject headerBar = new GameObject("HeaderBar");
+            headerBar.transform.SetParent(panelObj.transform, false);
+            RectTransform hRect = headerBar.AddComponent<RectTransform>();
+            hRect.anchorMin = new Vector2(0f, 0.80f);
+            hRect.anchorMax = new Vector2(1f, 1f);
+            hRect.offsetMin = Vector2.zero;
+            hRect.offsetMax = Vector2.zero;
+            headerBar.AddComponent<Image>().color = ColorCrimson;
+
+            CreateText(
+                "StampTag",
+                headerBar.transform,
+                new Vector2(0.04f, 0.62f),
+                new Vector2(0.96f, 0.94f),
+                "ARQUIVO SELADO — INSPETOR KAEL (07-K)",
+                20f,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                ColorPaperCream);
+
+            CreateText(
+                "GameOverTitle",
+                headerBar.transform,
+                new Vector2(0.04f, 0.06f),
+                new Vector2(0.96f, 0.64f),
+                "DEMISSÃO SUMÁRIA — AUTO DE EXPURGO FUNCIONAL",
+                32f,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                Color.white);
+
+            // Coluna esquerda: texto narrativo de Kael
+            _narrativeText = CreateText(
+                "NarrativeText",
+                panelObj.transform,
+                new Vector2(0.05f, 0.22f),
+                new Vector2(0.58f, 0.75f),
+                string.Empty,
+                22f,
+                FontStyles.Normal,
+                TextAlignmentOptions.TopLeft,
+                ColorPaperCream);
+
+            // Coluna direita: caixa de estatísticas
+            GameObject statsFrame = new GameObject("StatsBox_Frame");
+            statsFrame.transform.SetParent(panelObj.transform, false);
+            RectTransform sfRect = statsFrame.AddComponent<RectTransform>();
+            sfRect.anchorMin = new Vector2(0.61f, 0.24f);
+            sfRect.anchorMax = new Vector2(0.95f, 0.75f);
+            sfRect.offsetMin = Vector2.zero;
+            sfRect.offsetMax = Vector2.zero;
+            statsFrame.AddComponent<Image>().color = ColorCrimson;
+
+            GameObject statsBg = CreateInset("StatsBox_Bg", statsFrame.transform, 3f, ColorSteel);
+            _statsText = CreateText(
+                "StatsText",
+                statsBg.transform,
+                new Vector2(0.06f, 0.06f),
+                new Vector2(0.94f, 0.94f),
+                string.Empty,
+                21f,
+                FontStyles.Normal,
+                TextAlignmentOptions.TopLeft,
+                ColorPaperCream);
+
+            // 2 Botões inferiores
+            CreateButton(
+                "Btn_ReiniciarDia",
+                panelObj.transform,
+                new Vector2(0.06f, 0.05f),
+                new Vector2(0.48f, 0.16f),
+                "REINICIAR DIA ATUAL",
+                ColorOlive,
+                ColorGold,
+                ColorPaperCream,
+                23f,
+                OnRestartDayClicked);
+
+            CreateButton(
+                "Btn_VoltarMenu",
+                panelObj.transform,
+                new Vector2(0.52f, 0.05f),
+                new Vector2(0.94f, 0.16f),
+                "VOLTAR AO MENU PRINCIPAL",
+                ColorSteel,
+                ColorCrimson,
+                ColorPaperCream,
+                23f,
+                OnReturnToMenuClicked);
+        }
+
+        private void CreateButton(
+            string name,
+            Transform parent,
+            Vector2 anchorMin,
+            Vector2 anchorMax,
+            string label,
+            Color bgColor,
+            Color borderColor,
+            Color textColor,
+            float fontSize,
+            Action onClick)
+        {
+            GameObject btnObj = new GameObject(name);
+            btnObj.transform.SetParent(parent, false);
+            RectTransform rect = btnObj.AddComponent<RectTransform>();
+            rect.anchorMin = anchorMin;
+            rect.anchorMax = anchorMax;
+            rect.offsetMin = Vector2.zero;
+            rect.offsetMax = Vector2.zero;
+
+            btnObj.AddComponent<Image>().color = borderColor;
+            GameObject innerObj = CreateInset("Inner", btnObj.transform, 2f, bgColor);
+            Image innerImg = innerObj.GetComponent<Image>();
+
+            Button btn = btnObj.AddComponent<Button>();
+            btn.targetGraphic = innerImg;
+            btn.onClick.AddListener(() => onClick?.Invoke());
+
+            CreateText(
+                "Label",
+                innerObj.transform,
+                new Vector2(0.04f, 0f),
+                new Vector2(0.96f, 1f),
+                label,
+                fontSize,
+                FontStyles.Bold,
+                TextAlignmentOptions.Center,
+                textColor);
+        }
+
+        private static GameObject CreateInset(string name, Transform parent, float inset, Color color)
+        {
+            GameObject obj = new GameObject(name);
+            obj.transform.SetParent(parent, false);
+            RectTransform rect = obj.AddComponent<RectTransform>();
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.offsetMin = new Vector2(inset, inset);
+            rect.offsetMax = new Vector2(-inset, -inset);
+            obj.AddComponent<Image>().color = color;
+            return obj;
+        }
+
+        private TextMeshProUGUI CreateText(
+            string name,
+            Transform parent,
+            Vector2 anchorMin,
+            Vector2 anchorMax,
+            string content,
+            float fontSize,
+            FontStyles style,
+            TextAlignmentOptions alignment,
+            Color color)
+        {
+            GameObject obj = new GameObject(name);
+            obj.transform.SetParent(parent, false);
+            RectTransform rect = obj.AddComponent<RectTransform>();
+            rect.anchorMin = anchorMin;
+            rect.anchorMax = anchorMax;
+            rect.offsetMin = Vector2.zero;
+            rect.offsetMax = Vector2.zero;
+
+            TextMeshProUGUI tmp = obj.AddComponent<TextMeshProUGUI>();
+            if (customFontAsset != null)
+            {
+                tmp.font = customFontAsset;
+            }
+            else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
+            {
+                tmp.font = TMP_Settings.defaultFontAsset;
+            }
+
+            tmp.text = content;
+            tmp.fontSize = fontSize;
+            tmp.fontStyle = style;
+            tmp.alignment = alignment;
+            tmp.textWrappingMode = TextWrappingModes.Normal;
+            tmp.color = color;
+            tmp.raycastTarget = false;
+            return tmp;
+        }
+
+        private static void EnsureEventSystem()
+        {
+            EventSystem current = EventSystem.current != null
+                ? EventSystem.current
+                : FindFirstObjectByType<EventSystem>();
+
+            if (current == null)
+            {
+                GameObject esObj = new GameObject("EventSystem");
+                current = esObj.AddComponent<EventSystem>();
+            }
+
+#if ENABLE_INPUT_SYSTEM
+            if (current.GetComponent<InputSystemUIInputModule>() == null)
+            {
+                StandaloneInputModule legacy = current.GetComponent<StandaloneInputModule>();
+                if (legacy != null)
+                {
+                    Destroy(legacy);
+                }
+
+                current.gameObject.AddComponent<InputSystemUIInputModule>();
+            }
+#else
+            if (current.GetComponent<StandaloneInputModule>() == null)
+            {
+                current.gameObject.AddComponent<StandaloneInputModule>();
+            }
+#endif
+        }
+    }
+}

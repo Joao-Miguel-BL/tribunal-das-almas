@@ -143,13 +143,25 @@ namespace TribunalDasAlmas.Core.Editor
                 DialogueSubtitleUI subtitleUI = subtitleObj.AddComponent<DialogueSubtitleUI>();
 
                 GameObject manualObj = new GameObject("UI_AuditorManual");
-                manualObj.AddComponent<AuditorManualUI>();
+                AuditorManualUI auditorManual = manualObj.AddComponent<AuditorManualUI>();
 
                 GameObject kaelObj = new GameObject("UI_KaelBriefing");
                 KaelBriefingController kaelBriefing = kaelObj.AddComponent<KaelBriefingController>();
 
                 GameObject ledgerObj = new GameObject("UI_EndOfDayLedger");
                 EndOfDayLedgerUI endOfDayLedger = ledgerObj.AddComponent<EndOfDayLedgerUI>();
+
+                GameObject mainMenuObj = new GameObject("UI_MainMenu");
+                MainMenuUI mainMenuUI = mainMenuObj.AddComponent<MainMenuUI>();
+
+                GameObject pauseMenuObj = new GameObject("UI_PauseMenu");
+                PauseMenuUI pauseMenuUI = pauseMenuObj.AddComponent<PauseMenuUI>();
+
+                GameObject gameOverObj = new GameObject("UI_GameOver");
+                GameOverUI gameOverUI = gameOverObj.AddComponent<GameOverUI>();
+
+                GameObject endingObj = new GameObject("UI_EndingScreen");
+                EndingScreenUI endingScreenUI = endingObj.AddComponent<EndingScreenUI>();
 
                 // 3. Montagem das Zonas A, B, C, D e E na paleta oficial 70-20-10
                 (TextMeshPro quotaHeaderText, ShiftClockController shiftClock, IntercomController intercomController) =
@@ -164,6 +176,7 @@ namespace TribunalDasAlmas.Core.Editor
                 ConfigureIntercomDependencies(intercomController, weighingScale);
                 ConfigureGenerator(generator, catalog);
                 ConfigureSubtitleUI(subtitleUI, shiftManager, weighingScale);
+                ConfigurePauseMenu(pauseMenuUI, shiftManager, auditorManual);
                 ConfigureAct1ShiftManager(
                     shiftManager,
                     generator,
@@ -175,6 +188,11 @@ namespace TribunalDasAlmas.Core.Editor
                     intercomController,
                     bribeNoteController,
                     endOfDayLedger,
+                    mainMenuUI,
+                    pauseMenuUI,
+                    gameOverUI,
+                    endingScreenUI,
+                    auditorManual,
                     quotaHeaderText,
                     zulmira,
                     valdir,
@@ -183,7 +201,7 @@ namespace TribunalDasAlmas.Core.Editor
                     clara,
                     helena);
 
-                // 5. Salvar Assets/_Project/Scenes/Demo_Act1.unity e adicionar às Build Settings
+                // 5. Salvar Assets/_Project/Scenes/Demo_Act1.unity e adicionar como cena principal (índice 0) das Build Settings
                 EditorSceneManager.MarkSceneDirty(scene);
                 bool saved = EditorSceneManager.SaveScene(scene, DemoScenePath);
                 if (!saved)
@@ -192,7 +210,7 @@ namespace TribunalDasAlmas.Core.Editor
                     return;
                 }
 
-                AddSceneToBuildSettings(DemoScenePath);
+                AddSceneToBuildSettings(DemoScenePath, makePrimaryIndexZero: true);
                 AssetDatabase.SaveAssets();
                 AssetDatabase.Refresh();
 
@@ -1436,6 +1454,24 @@ namespace TribunalDasAlmas.Core.Editor
             EditorUtility.SetDirty(subtitleUI);
         }
 
+        private static void ConfigurePauseMenu(
+            PauseMenuUI pauseMenuUI,
+            Act1ShiftManager shiftManager,
+            AuditorManualUI auditorManual)
+        {
+            if (pauseMenuUI == null)
+            {
+                return;
+            }
+
+            SerializedObject pauseSo = new SerializedObject(pauseMenuUI);
+            pauseSo.Update();
+            pauseSo.FindProperty("shiftManager").objectReferenceValue = shiftManager;
+            pauseSo.FindProperty("auditorManual").objectReferenceValue = auditorManual;
+            pauseSo.ApplyModifiedPropertiesWithoutUndo();
+            EditorUtility.SetDirty(pauseMenuUI);
+        }
+
         private static void ConfigureAct1ShiftManager(
             Act1ShiftManager shiftManager,
             ProceduralSoulGenerator generator,
@@ -1447,6 +1483,11 @@ namespace TribunalDasAlmas.Core.Editor
             IntercomController intercomController,
             BribeNoteController bribeNoteController,
             EndOfDayLedgerUI endOfDayLedger,
+            MainMenuUI mainMenuUI,
+            PauseMenuUI pauseMenuUI,
+            GameOverUI gameOverUI,
+            EndingScreenUI endingScreenUI,
+            AuditorManualUI auditorManual,
             TextMeshPro quotaHeaderText,
             SoulCaseData zulmira,
             SoulCaseData valdir,
@@ -1459,7 +1500,7 @@ namespace TribunalDasAlmas.Core.Editor
             so.Update();
 
             // Propriedades herdadas de VerticalSliceGameManager
-            so.FindProperty("autoStartOnPlay").boolValue = false; // Act1ShiftManager inicia em Start() com StartDay(startingDay)
+            so.FindProperty("autoStartOnPlay").boolValue = false; // Act1ShiftManager inicia em Start() com Menu Principal -> StartDay
             so.FindProperty("autoBuildDeskPlaceholders").boolValue = false;
             so.FindProperty("autoEnsureEndScreen").boolValue = false;
             so.FindProperty("statusHeaderText").objectReferenceValue = quotaHeaderText;
@@ -1491,6 +1532,14 @@ namespace TribunalDasAlmas.Core.Editor
             so.FindProperty("intercomController").objectReferenceValue = intercomController;
             so.FindProperty("bribeNoteController").objectReferenceValue = bribeNoteController;
             so.FindProperty("endOfDayLedger").objectReferenceValue = endOfDayLedger;
+
+            // Telas completas do Bloco 3 (Menu Principal, Pausa, Game Over, 3 Finais)
+            so.FindProperty("startWithMainMenu").boolValue = true;
+            so.FindProperty("mainMenuUI").objectReferenceValue = mainMenuUI;
+            so.FindProperty("pauseMenuUI").objectReferenceValue = pauseMenuUI;
+            so.FindProperty("gameOverUI").objectReferenceValue = gameOverUI;
+            so.FindProperty("endingScreenUI").objectReferenceValue = endingScreenUI;
+            so.FindProperty("auditorManual").objectReferenceValue = auditorManual;
 
             AssignRequiredStoryProperty(so, "day1Case1_Zulmira", zulmira);
             AssignRequiredStoryProperty(so, "day1Case2_Valdir", valdir);
@@ -1745,24 +1794,39 @@ namespace TribunalDasAlmas.Core.Editor
             return tmp;
         }
 
-        private static void AddSceneToBuildSettings(string scenePath)
+        private static void AddSceneToBuildSettings(string scenePath, bool makePrimaryIndexZero = true)
         {
             List<EditorBuildSettingsScene> buildScenes = new List<EditorBuildSettingsScene>(EditorBuildSettings.scenes);
-            bool found = false;
 
-            for (int i = 0; i < buildScenes.Count; i++)
+            if (makePrimaryIndexZero)
             {
-                if (string.Equals(buildScenes[i].path, scenePath, StringComparison.OrdinalIgnoreCase))
+                for (int i = buildScenes.Count - 1; i >= 0; i--)
                 {
-                    buildScenes[i].enabled = true;
-                    found = true;
-                    break;
+                    if (string.Equals(buildScenes[i].path, scenePath, StringComparison.OrdinalIgnoreCase))
+                    {
+                        buildScenes.RemoveAt(i);
+                    }
                 }
-            }
 
-            if (!found)
+                buildScenes.Insert(0, new EditorBuildSettingsScene(scenePath, true));
+            }
+            else
             {
-                buildScenes.Add(new EditorBuildSettingsScene(scenePath, true));
+                bool found = false;
+                for (int i = 0; i < buildScenes.Count; i++)
+                {
+                    if (string.Equals(buildScenes[i].path, scenePath, StringComparison.OrdinalIgnoreCase))
+                    {
+                        buildScenes[i].enabled = true;
+                        found = true;
+                        break;
+                    }
+                }
+
+                if (!found)
+                {
+                    buildScenes.Add(new EditorBuildSettingsScene(scenePath, true));
+                }
             }
 
             EditorBuildSettings.scenes = buildScenes.ToArray();

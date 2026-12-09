@@ -182,6 +182,12 @@ namespace TribunalDasAlmas.UI
 
             while (_dialogueBodyText.maxVisibleCharacters < totalVisibleChars)
             {
+                if (IsSubtitlePlaybackPausedByOverlay())
+                {
+                    yield return null;
+                    continue;
+                }
+
                 if (IsAdvanceInputPressed())
                 {
                     _dialogueBodyText.maxVisibleCharacters = int.MaxValue;
@@ -200,6 +206,12 @@ namespace TribunalDasAlmas.UI
             float elapsed = 0f;
             while (elapsed < waitDuration)
             {
+                if (IsSubtitlePlaybackPausedByOverlay())
+                {
+                    yield return null;
+                    continue;
+                }
+
                 if (IsAdvanceInputPressed())
                 {
                     break;
@@ -256,6 +268,12 @@ namespace TribunalDasAlmas.UI
 
             while (_dialogueBodyText.maxVisibleCharacters < totalVisibleChars)
             {
+                if (IsSubtitlePlaybackPausedByOverlay())
+                {
+                    yield return null;
+                    continue;
+                }
+
                 visibleFloat += Time.unscaledDeltaTime * charsPerSec;
                 _dialogueBodyText.maxVisibleCharacters = Mathf.Min(totalVisibleChars, Mathf.FloorToInt(visibleFloat));
                 yield return null;
@@ -265,11 +283,27 @@ namespace TribunalDasAlmas.UI
 
             if (autoHideSeconds > 0f)
             {
-                yield return new WaitForSecondsRealtime(autoHideSeconds);
+                float hideElapsed = 0f;
+                while (hideElapsed < autoHideSeconds)
+                {
+                    if (!IsSubtitlePlaybackPausedByOverlay())
+                    {
+                        hideElapsed += Time.unscaledDeltaTime;
+                    }
+                    yield return null;
+                }
                 SetVisible(false);
             }
 
             _typingCoroutine = null;
+        }
+
+        private static bool IsSubtitlePlaybackPausedByOverlay()
+        {
+            return PauseMenuUI.IsPaused ||
+                   MainMenuUI.IsMenuOrTitleCardOpen ||
+                   GameOverUI.IsGameOverOpen ||
+                   EndingScreenUI.IsEndingOpen;
         }
 
         private void HandleCaseLoaded(SoulCaseData caseData, int caseIndex)
