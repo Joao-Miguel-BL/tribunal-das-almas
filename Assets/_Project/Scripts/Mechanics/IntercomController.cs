@@ -49,6 +49,9 @@ namespace TribunalDasAlmas.Mechanics
         private Button _question2Button;
         private Image _question2Image;
         private TextMeshProUGUI _question2Text;
+        private Button _lucidityButton;
+        private Image _lucidityImage;
+        private TextMeshProUGUI _lucidityText;
 
         private bool _isPanelOpen;
         private bool _hasInvestigatedCurrentCase;
@@ -91,7 +94,7 @@ namespace TribunalDasAlmas.Mechanics
 
         private void Update()
         {
-            if (KaelBriefingController.IsAnyModalOpen)
+            if (KaelBriefingController.IsAnyModalOpen || EndOfDayLedgerUI.IsLedgerOpen)
             {
                 if (_isPanelOpen)
                 {
@@ -218,9 +221,35 @@ namespace TribunalDasAlmas.Mechanics
                 _question2Text.color = Color.white;
             }
 
+            // Pergunta extra de Lucidez (desbloqueada com Fragmentos de 1968 no Balancete)
+            if (_lucidityButton != null)
+            {
+                bool hasLucidityQ = shiftManager != null &&
+                                    shiftManager.LucidityLevel >= 1 &&
+                                    !string.IsNullOrWhiteSpace(activeCase.lucidityExtraQuestion);
+                _lucidityButton.gameObject.SetActive(hasLucidityQ);
+                if (hasLucidityQ)
+                {
+                    _lucidityImage.color = new Color32(0x6C, 0x34, 0x83, 0xFF);
+                    _lucidityText.text = $"[LUCIDEZ] {activeCase.lucidityExtraQuestion}";
+                    _lucidityText.color = Color.white;
+                }
+            }
+
             _isPanelOpen = true;
             IsPanelOpen = true;
             _panelRoot.SetActive(true);
+        }
+
+        private void OnLucidityQuestionClicked()
+        {
+            SoulCaseData activeCase = shiftManager != null ? shiftManager.CurrentCase : null;
+            ClosePanel();
+
+            if (activeCase != null && subtitleUI != null && !string.IsNullOrWhiteSpace(activeCase.lucidityExtraAnswer))
+            {
+                subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, activeCase.lucidityExtraAnswer);
+            }
         }
 
         private void OnQuestion1Clicked()
@@ -427,24 +456,33 @@ namespace TribunalDasAlmas.Mechanics
             (_question1Button, _question1Image, _question1Text) = CreateTapeButton(
                 "Button_Question1",
                 cardObj.transform,
-                new Vector2(0.06f, 0.50f),
-                new Vector2(0.94f, 0.73f),
+                new Vector2(0.06f, 0.56f),
+                new Vector2(0.94f, 0.76f),
                 OnQuestion1Clicked);
 
             // Botão Pergunta 2
             (_question2Button, _question2Image, _question2Text) = CreateTapeButton(
                 "Button_Question2",
                 cardObj.transform,
-                new Vector2(0.06f, 0.23f),
-                new Vector2(0.94f, 0.46f),
+                new Vector2(0.06f, 0.34f),
+                new Vector2(0.94f, 0.54f),
                 OnQuestion2Clicked);
+
+            // Botão Pergunta Extra de Lucidez (oculto quando não aplicável)
+            (_lucidityButton, _lucidityImage, _lucidityText) = CreateTapeButton(
+                "Button_LucidityQuestion",
+                cardObj.transform,
+                new Vector2(0.06f, 0.17f),
+                new Vector2(0.94f, 0.32f),
+                OnLucidityQuestionClicked);
+            _lucidityButton.gameObject.SetActive(false);
 
             // Botão Fechar
             var (closeBtn, closeImg, closeTxt) = CreateTapeButton(
                 "Button_CloseIntercom",
                 cardObj.transform,
-                new Vector2(0.36f, 0.05f),
-                new Vector2(0.64f, 0.18f),
+                new Vector2(0.36f, 0.03f),
+                new Vector2(0.64f, 0.14f),
                 ClosePanel);
             closeImg.color = ColorBorderMahogany;
             closeTxt.text = "FECHAR";

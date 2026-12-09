@@ -132,6 +132,33 @@ namespace TribunalDasAlmas.UI
         }
 
         /// <summary>
+        /// Exibe Auto de Infração imediato por inadimplência da taxa diária de manutenção (15 CR),
+        /// aguardando clique em "CIENTE".
+        /// </summary>
+        public IEnumerator ShowTaxDefaultInfractionAndWaitRoutine(
+            int currentStrikes,
+            int maxStrikes = 3)
+        {
+            BuildKaelCanvas();
+            EnsureEventSystem();
+
+            ConfigureModalStyle(isInfraction: true);
+            _headerTitleText.text = $"AUTO DE INFRAÇÃO — INADIMPLÊNCIA ({currentStrikes}/{maxStrikes})";
+            _subtitleTagText.text = "ASSINADO: INSPETOR KAEL — CONFORMIDADE 07-K";
+            _bodyText.text =
+                "<b>Motivo:</b> Insuficiência de créditos para quitar a Taxa Obrigatória de Manutenção & Arquivo (15 CR) no expediente anterior.\n\n" +
+                "<b>Parecer da Auditoria:</b> Seu saldo foi zerado e esta advertência foi averbada ao seu prontuário funcional.\n\n" +
+                $"<b>Situação Funcional:</b> {currentStrikes} de {maxStrikes} Autos de Infração registrados. " +
+                (currentStrikes >= maxStrikes
+                    ? "<color=#FF9E9E>Limite atingido. Demissão sumária decretada.</color>"
+                    : "Produza vereditos corretos hoje para evitar o desligamento.");
+            _actionButtonText.text = "CIENTE";
+            _pendingRestartAction = null;
+
+            yield return WaitForButtonConfirmationRoutine();
+        }
+
+        /// <summary>
         /// Exibe a tela final de Demissão Sumária ao atingir 3 advertências de Kael.
         /// </summary>
         public void ShowSummaryDismissal(int currentStrikes, Action onRestartCallback)

@@ -74,5 +74,41 @@ namespace TribunalDasAlmas.Core
         [TextArea(2, 4)]
         public string bribeOfferText;
         public int baseRewardCredits = 10;
+
+        [Header("Documento 2 — Extrato de Ocorrências / Carta Anexa (Bloco 2B)")]
+        public string secondaryDocTitle;
+        [TextArea(3, 8)]
+        public string secondaryDocBody;
+        public string decisiveClause;
+
+        [Header("Reações Específicas ao Veredito (Bloco 2B)")]
+        [TextArea(2, 5)]
+        public string reactionOnRepouso;
+        [TextArea(2, 5)]
+        public string reactionOnReencarnacao;
+        [TextArea(2, 5)]
+        public string reactionOnExpurgo;
+
+        [Header("Lucidez — Confronto Extra (Dia 3)")]
+        public string lucidityExtraQuestion;
+        [TextArea(2, 5)]
+        public string lucidityExtraAnswer;
+
+        /// <summary>
+        /// Retorna a reação específica da alma para o veredito carimbado,
+        /// com fallback automático para verdictReactionDialogue.
+        /// </summary>
+        public string GetVerdictReaction(VerdictType verdict)
+        {
+            string specific = verdict switch
+            {
+                VerdictType.Repouso => reactionOnRepouso,
+                VerdictType.Reencarnacao => reactionOnReencarnacao,
+                VerdictType.Expurgo => reactionOnExpurgo,
+                _ => string.Empty
+            };
+
+            return !string.IsNullOrWhiteSpace(specific) ? specific : verdictReactionDialogue;
+        }
     }
 }

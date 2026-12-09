@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
   soulName: "Dr. Ot\xE1vio Magalh\xE3es"
   occupation: "Ex-Diretor de Patrim\xF4nio"
-  certificateSummary: "\xD3bito por embolia em cl\xEDnica privada. Ficha p\xFAblica
-    elogia servi\xE7os prestados \xE0 administra\xE7\xE3o municipal nos anos 1960."
+  certificateSummary: "\xD3bito por embolia em 09/07/1969 em cl\xEDnica privada.
+    Ficha p\xFAblica elogia servi\xE7os prestados \xE0 administra\xE7\xE3o municipal
+    nos anos 1960."
   hasRedactedText: 1
   hiddenRedactedText: "Mandante do inc\xEAndio criminoso do Arquivo Municipal de
     1968 para destruir registros de v\xEDtimas e contratos il\xEDcitos."
@@ -40,4 +41,18 @@ MonoBehaviour:
   hasBribeOffer: 1
   bribeOfferText: "Bilhete de V. Sombra (+25 CR e -1 Advert\xEAncia de Kael) por
     carimbar Repouso Eterno."
-  baseRewardCredits: 15
+  baseRewardCredits: 10
+  secondaryDocTitle: "MEMORANDO DE PATRIM\xD4NIO (1968)"
+  secondaryDocBody: "<b>Ordem Interna 14/12/1968:</b> \"Autorizo a transfer\xEAncia
+    de gal\xF5es de solvente ao subsolo do Arquivo Municipal \xE0s 23h.\"\n<b>Assinatura:</b>
+    O. Magalh\xE3es.\n<b>Rel\xEDquia:</b> Abotoadura Chamuscada de 1968."
+  decisiveClause: "servi\xE7os prestados \xE0 administra\xE7\xE3o municipal nos anos
+    1960"
+  reactionOnRepouso: "Haha! Eu sabia que at\xE9 no al\xE9m gente inteligente entende
+    o valor de um bom acordo!"
+  reactionOnReencarnacao: "Reencarna\xE7\xE3o serve! Em poucas d\xE9cadas recupero
+    tudo o que deixei para tr\xE1s!"
+  reactionOnExpurgo: "Voc\xEA vai se arrepender amargamente de contrariar a Diretoria
+    e os amigos de 1968!"
+  lucidityExtraQuestion: 
+  lucidityExtraAnswer: 

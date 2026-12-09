@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
   soulName: Valdir Nogueira
   occupation: Maquinista
-  certificateSummary: "Laudo de acidente ferrovi\xE1rio no ramal sul. Permaneceu
-    na cabine acionando manualmente o freio de emerg\xEAncia at\xE9 o impacto, salvando
-    mais de duzentos passageiros."
+  certificateSummary: "Laudo de acidente ferrovi\xE1rio no Ramal Sul em 04/02/1969.
+    Permaneceu na cabine acionando manualmente o freio de emerg\xEAncia at\xE9 o
+    impacto, salvando 214 passageiros."
   hasRedactedText: 0
   hiddenRedactedText: 
   relicName: "Rel\xF3gio de Bolso Derretido"
@@ -38,4 +38,18 @@ MonoBehaviour:
   verdictReactionDialogue: "Descanse o trem no p\xE1tio, finalmente."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 12
+  baseRewardCredits: 10
+  secondaryDocTitle: "RELAT\xD3RIO DA REDE FERROVI\xC1RIA"
+  secondaryDocBody: "<b>Inqu\xE9rito #41-RF:</b> Falha mec\xE2nica na v\xE1lvula
+    mestra \xE0s 06h42.\n<b>Testemunho do Foguista:</b> \"Valdir gritou para eu saltar
+    e ficou segurando o freio auxiliar antes da ponte.\"\n<b>Rel\xEDquia:</b> Rel\xF3gio
+    de Bolso Derretido (parou \xE0s 06h44)."
+  decisiveClause: "acionando manualmente o freio de emerg\xEAncia at\xE9 o impacto"
+  reactionOnRepouso: Obrigado, inspetor... Finalmente posso estacionar a locomotiva
+    e descansar.
+  reactionOnReencarnacao: "De volta \xE0 linha? Tudo bem... se precisar de maquinista
+    de novo, estarei l\xE1."
+  reactionOnExpurgo: "Expurgo?! Eu salvei duzentos passageiros com a minha pr\xF3pria
+    vida!"
+  lucidityExtraQuestion: 
+  lucidityExtraAnswer: 

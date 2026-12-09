@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
   soulName: Helena Vasconcellos
   occupation: Arquivista Chefe
-  certificateSummary: "Falecimento por queda em escadaria da reparti\xE7\xE3o durante
-    auditoria de 1968. Registro oficial classificado sob sigilo absoluto da Diretoria."
+  certificateSummary: "Falecimento por queda em escadaria da reparti\xE7\xE3o em
+    18/12/1968 durante auditoria de 1968. Registro oficial classificado sob sigilo
+    absoluto da Diretoria."
   hasRedactedText: 1
   hiddenRedactedText: "Testemunha-chave do inc\xEAndio de 1968: protegeu at\xE9 a
     morte o dossi\xEA original de Gabriel Lacerda."
@@ -40,4 +41,21 @@ MonoBehaviour:
     404."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 20
+  baseRewardCredits: 10
+  secondaryDocTitle: "ATA SECRETA DO COFRE \u2014 SETOR 7"
+  secondaryDocBody: "<b>Dossi\xEA #000-GL:</b> O inspetor que investigava os desvios
+    de Dr. Ot\xE1vio desapareceu na mesma noite do inc\xEAndio.\n<b>Anota\xE7\xE3o
+    manuscrita:</b> \"Se voc\xEA esqueceu seu pr\xF3prio nome, use a tinta na certid\xE3o.\"\n<b>Rel\xEDquia:</b>
+    Chave do Cofre do Setor 7."
+  decisiveClause: classificado sob sigilo absoluto da Diretoria
+  reactionOnRepouso: "Voc\xEA lembrou, Gabriel... Guarde essa chave. Quando o Ato
+    II come\xE7ar, abra o cofre do Setor 7."
+  reactionOnReencarnacao: "N\xE3o me deixe voltar sem voc\xEA lembrar quem \xE9,
+    Gabriel... procure pelo seu pr\xF3prio nome!"
+  reactionOnExpurgo: "Voc\xEA apagou a \xFAnica testemunha da sua pr\xF3pria hist\xF3ria,
+    Gabriel... o Inspetor Kael venceu."
+  lucidityExtraQuestion: "Como eu \u2014 Gabriel Lacerda \u2014 acabei preso como
+    Auditor 404?"
+  lucidityExtraAnswer: "Voc\xEA descobriu o esquema de 1968 antes de morrer no inc\xEAndio.
+    A Diretoria apagou sua mem\xF3ria e o condenou a julgar almas para sempre...
+    mas a chave est\xE1 com voc\xEA agora."

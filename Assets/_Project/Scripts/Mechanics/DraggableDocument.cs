@@ -587,7 +587,8 @@ namespace TribunalDasAlmas.Mechanics
         {
             if (KaelBriefingController.IsAnyModalOpen ||
                 AuditorManualUI.IsManualOpen ||
-                IntercomController.IsPanelOpen)
+                IntercomController.IsPanelOpen ||
+                EndOfDayLedgerUI.IsLedgerOpen)
             {
                 return true;
             }

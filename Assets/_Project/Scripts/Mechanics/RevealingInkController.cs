@@ -44,12 +44,15 @@ namespace TribunalDasAlmas.Mechanics
         private readonly List<UnityEngine.Object> _generatedResources = new List<UnityEngine.Object>();
 
         private BoxCollider2D _inkwellCollider;
+        private int _maxInkDrops = MaxInkDrops;
         private bool _isEquipped;
         private static int s_lastInkConsumedFrame = -1;
 
         public static RevealingInkController ActiveInstance { get; private set; }
         public static bool IsInkToolEquipped => ActiveInstance != null && !ActiveInstance.isLocked && ActiveInstance._isEquipped && ActiveInstance.inkDrops > 0;
         public static bool WasInkConsumedThisFrame => s_lastInkConsumedFrame == Time.frameCount;
+
+        public int CurrentMaxInkDrops => _maxInkDrops;
 
         /// <summary>
         /// Evento global (DD-011): notifica todas as RedactedAreas quando a Tinta Reveladora
@@ -95,7 +98,8 @@ namespace TribunalDasAlmas.Mechanics
         {
             ActiveInstance = this;
             _inkwellCollider = GetComponent<BoxCollider2D>();
-            inkDrops = Mathf.Clamp(inkDrops, 0, MaxInkDrops);
+            _maxInkDrops = Mathf.Max(MaxInkDrops, _maxInkDrops);
+            inkDrops = Mathf.Clamp(inkDrops, 0, _maxInkDrops);
 
             if (autoCreateVisualPlaceholders && inkwellLiquidRenderer == null)
             {
@@ -182,7 +186,8 @@ namespace TribunalDasAlmas.Mechanics
         {
             if (KaelBriefingController.IsAnyModalOpen ||
                 AuditorManualUI.IsManualOpen ||
-                IntercomController.IsPanelOpen)
+                IntercomController.IsPanelOpen ||
+                EndOfDayLedgerUI.IsLedgerOpen)
             {
                 return true;
             }
@@ -260,9 +265,9 @@ namespace TribunalDasAlmas.Mechanics
             inkDrops = Mathf.Max(0, inkDrops - 1);
             s_lastInkConsumedFrame = Time.frameCount;
             RefreshInkwellVisuals();
-            OnInkDropsChanged?.Invoke(inkDrops, MaxInkDrops);
+            OnInkDropsChanged?.Invoke(inkDrops, _maxInkDrops);
 
-            Debug.Log($"[RevealingInkController] 1 gota de Tinta Reveladora consumida. Restam {inkDrops}/{MaxInkDrops} gotas.");
+            Debug.Log($"[RevealingInkController] 1 gota de Tinta Reveladora consumida. Restam {inkDrops}/{_maxInkDrops} gotas.");
 
             if (inkDrops == 0)
             {
@@ -273,13 +278,32 @@ namespace TribunalDasAlmas.Mechanics
         }
 
         /// <summary>
-        /// Recarrega o estoque máximo de 3 gotas de tinta para um novo turno.
+        /// Atualiza o estoque máximo permanente de gotas por turno (ex.: Ampola Reforçada -> 4 gotas).
+        /// </summary>
+        public void SetMaxInkDrops(int newMax, bool refillNow = true)
+        {
+            _maxInkDrops = Mathf.Max(1, newMax);
+            if (refillNow)
+            {
+                inkDrops = _maxInkDrops;
+            }
+            else
+            {
+                inkDrops = Mathf.Clamp(inkDrops, 0, _maxInkDrops);
+            }
+
+            RefreshInkwellVisuals();
+            OnInkDropsChanged?.Invoke(inkDrops, _maxInkDrops);
+        }
+
+        /// <summary>
+        /// Recarrega o estoque máximo de gotas de tinta para um novo turno.
         /// </summary>
         public void RefillInkForNewShift()
         {
-            inkDrops = MaxInkDrops;
+            inkDrops = _maxInkDrops;
             RefreshInkwellVisuals();
-            OnInkDropsChanged?.Invoke(inkDrops, MaxInkDrops);
+            OnInkDropsChanged?.Invoke(inkDrops, _maxInkDrops);
         }
 
         /// <summary>
@@ -306,7 +330,7 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             Debug.Log(_isEquipped
-                ? $"[RevealingInkController] Tinta Reveladora equipada no cursor ({inkDrops}/{MaxInkDrops} gotas)."
+                ? $"[RevealingInkController] Tinta Reveladora equipada no cursor ({inkDrops}/{_maxInkDrops} gotas)."
                 : "[RevealingInkController] Tinta Reveladora devolvida ao tinteiro.");
 
             OnRevealingInkEquippedChanged?.Invoke(_isEquipped);
@@ -322,7 +346,7 @@ namespace TribunalDasAlmas.Mechanics
                 }
                 else
                 {
-                    float fillRatio = (float)inkDrops / MaxInkDrops;
+                    float fillRatio = (float)inkDrops / Mathf.Max(1, _maxInkDrops);
                     inkwellLiquidRenderer.color = inkDrops > 0
                         ? Color.Lerp(ColorInkEmpty, ColorInkLiquid, Mathf.Lerp(0.45f, 1f, fillRatio))
                         : ColorInkEmpty;
@@ -333,7 +357,7 @@ namespace TribunalDasAlmas.Mechanics
             {
                 dropsCounterText.text = isLocked
                     ? "TINTA\n[BLOQ.]"
-                    : $"TINTA\n{inkDrops}/{MaxInkDrops}";
+                    : $"TINTA\n{inkDrops}/{_maxInkDrops}";
             }
         }
 

@@ -98,6 +98,7 @@ namespace TribunalDasAlmas.Mechanics
             if (KaelBriefingController.IsAnyModalOpen ||
                 AuditorManualUI.IsManualOpen ||
                 IntercomController.IsPanelOpen ||
+                EndOfDayLedgerUI.IsLedgerOpen ||
                 (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()))
             {
                 return;

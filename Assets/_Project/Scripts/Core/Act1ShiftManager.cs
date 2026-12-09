@@ -5,12 +5,7 @@ using TMPro;
 using TribunalDasAlmas.Mechanics;
 using TribunalDasAlmas.UI;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
-#if ENABLE_INPUT_SYSTEM
-using UnityEngine.InputSystem.UI;
-#endif
 
 namespace TribunalDasAlmas.Core
 {
@@ -41,12 +36,13 @@ namespace TribunalDasAlmas.Core
         private const int MaxAct1Days = 3;
         private const string DefaultDemoSceneName = "Demo_Act1";
 
-        // Paleta oficial 70-20-10 para o painel provisório de fim de dia
-        private static readonly Color UiBackdrop = new Color(0.08f, 0.09f, 0.11f, 0.88f);
-        private static readonly Color UiBorderMahogany = new Color32(0x2E, 0x23, 0x1E, 0xFF);
-        private static readonly Color UiPaperCream = new Color32(0xDF, 0xD5, 0xC0, 0xFF);
-        private static readonly Color UiInkDark = new Color32(0x1C, 0x20, 0x26, 0xFF);
-        private static readonly Color UiButtonOlive = new Color32(0x4A, 0x54, 0x48, 0xFF);
+        public const int LegalVerdictRewardCredits = 10;
+        public const int BribeRewardCredits = 25;
+        public const int DailyMaintenanceTax = 15;
+        public const int CostReinforcedAmpoule = 20;
+        public const int CostCalibratedCounterweight = 25;
+        public const int CostHighPressureValve = 20;
+        public const int CostLucidityFragment = 25;
 
         [Header("Configuração do Expediente (Estilo Papers, Please)")]
         [SerializeField, Min(15f)] private float shiftDurationSeconds = 180f;
@@ -62,6 +58,7 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private KaelBriefingController kaelBriefing;
         [SerializeField] private IntercomController intercomController;
         [SerializeField] private BribeNoteController bribeNoteController;
+        [SerializeField] private EndOfDayLedgerUI endOfDayLedger;
 
         [Header("Casos Obrigatórios de História — Dia 1")]
         [SerializeField] private SoulCaseData day1Case1_Zulmira;
@@ -87,24 +84,26 @@ namespace TribunalDasAlmas.Core
         private Coroutine _dayStartCoroutine;
         private Coroutine _dispatchCoroutine;
 
-        // Métricas do dia atual e acumulados
+        // Métricas do dia atual e economia / progressão do Ato I
         private int _soulsProcessed;
         private int _correctVerdicts;
         private int _wrongVerdicts;
         private int _earnedCredits;
-        private int _totalAccumulatedCredits;
+        private int _totalCredits;
+        private int _dayStartingCredits;
+        private int _dayLegalCredits;
+        private int _dayBribeCredits;
+        private bool _pendingTaxDefaultStrike;
         private int _kaelStrikes;
         private int _dayKaelStrikes;
+        private int _bribesAcceptedCount;
+        private int _lucidityLevel;
+        private bool _hasReinforcedInkAmpoule;
+        private bool _hasCalibratedCounterweight;
+        private bool _hasHighPressureValve;
+        private bool _usedAmnesiaTonicToday;
         private bool _hasAcceptedBribe;
         private bool _isIntercomUnlocked;
-
-        // Painel provisório de fim de dia (Canvas Overlay)
-        private Canvas _endOfDayCanvas;
-        private GameObject _endOfDayRoot;
-        private TextMeshProUGUI _endOfDayTitleText;
-        private TextMeshProUGUI _endOfDayMetricsText;
-        private TextMeshProUGUI _endOfDayButtonText;
-        private Button _endOfDayActionButton;
 
         public int CurrentDay => _currentDay;
         public float ShiftDurationSeconds => shiftDurationSeconds;
@@ -114,7 +113,14 @@ namespace TribunalDasAlmas.Core
         public int SoulsProcessed => _soulsProcessed;
         public int WrongVerdicts => _wrongVerdicts;
         public int EarnedCredits => _earnedCredits;
+        public int TotalCredits => _totalCredits;
         public int KaelStrikes => _kaelStrikes;
+        public int BribesAcceptedCount => _bribesAcceptedCount;
+        public int LucidityLevel => _lucidityLevel;
+        public bool HasReinforcedInkAmpoule => _hasReinforcedInkAmpoule;
+        public bool HasCalibratedCounterweight => _hasCalibratedCounterweight;
+        public bool HasHighPressureValve => _hasHighPressureValve;
+        public bool UsedAmnesiaTonicToday => _usedAmnesiaTonicToday;
         public bool HasAcceptedBribe => _hasAcceptedBribe;
         public IReadOnlyList<SoulCaseData> PendingMandatoryStoryCases => _pendingMandatoryStoryCases;
 
@@ -127,8 +133,7 @@ namespace TribunalDasAlmas.Core
         {
             base.Awake();
             ResolveAct1Dependencies();
-            BuildEndOfDaySummaryCanvas();
-            SetEndOfDayPanelVisible(false);
+            EnsureLedgerExists();
         }
 
         private void OnEnable()
@@ -155,9 +160,29 @@ namespace TribunalDasAlmas.Core
                 shiftClock.SetExternalClockControl(true);
             }
 
-            _totalAccumulatedCredits = 0;
-            _kaelStrikes = 0;
+            ResetCampaignProgressionState();
             StartDay(startingDay);
+        }
+
+        private void ResetCampaignProgressionState()
+        {
+            _totalCredits = 0;
+            _dayStartingCredits = 0;
+            _dayLegalCredits = 0;
+            _dayBribeCredits = 0;
+            _pendingTaxDefaultStrike = false;
+            _kaelStrikes = 0;
+            _bribesAcceptedCount = 0;
+            _lucidityLevel = 0;
+            _hasReinforcedInkAmpoule = false;
+            _hasCalibratedCounterweight = false;
+            _hasHighPressureValve = false;
+            _usedAmnesiaTonicToday = false;
+            SetSlideSpeedMultiplier(1.0f);
+            if (revealingInk != null)
+            {
+                revealingInk.SetMaxInkDrops(RevealingInkController.MaxInkDrops, refillNow: true);
+            }
         }
 
         private bool ValidateRequiredReferences()
@@ -263,7 +288,10 @@ namespace TribunalDasAlmas.Core
                 _dispatchCoroutine = null;
             }
 
-            SetEndOfDayPanelVisible(false);
+            if (endOfDayLedger != null)
+            {
+                endOfDayLedger.HideLedger();
+            }
             if (intercomController != null)
             {
                 intercomController.ClosePanel();
@@ -279,13 +307,17 @@ namespace TribunalDasAlmas.Core
             _hasStampApplied = false;
             _hasAcceptedBribe = false;
 
-            // Reinicia métricas do expediente (mantém _kaelStrikes acumulado entre os dias!)
+            // Reinicia métricas do expediente (mantém saldo, upgrades, lucidez e strikes acumulados!)
             _soulsSpawnedToday = 0;
             _soulsProcessed = 0;
             _correctVerdicts = 0;
             _wrongVerdicts = 0;
             _earnedCredits = 0;
+            _dayStartingCredits = _totalCredits;
+            _dayLegalCredits = 0;
+            _dayBribeCredits = 0;
             _dayKaelStrikes = 0;
+            _usedAmnesiaTonicToday = false;
 
             // Reinicia relógio do expediente (08:00 -> 18:00)
             _remainingTime = Mathf.Max(15f, shiftDurationSeconds);
@@ -300,6 +332,7 @@ namespace TribunalDasAlmas.Core
 
             PopulateMandatoryStoryCasesForDay(_currentDay);
             ConfigureDayToolUnlocks(_currentDay, soulNumberInDay: 1);
+            SetSlideSpeedMultiplier(_hasHighPressureValve ? 0.5f : 1.0f);
 
             if (weighingScale != null)
             {
@@ -309,10 +342,7 @@ namespace TribunalDasAlmas.Core
             if (revealingInk != null)
             {
                 revealingInk.UnequipTool();
-                if (_currentDay >= 2)
-                {
-                    revealingInk.RefillInkForNewShift();
-                }
+                revealingInk.SetMaxInkDrops(_hasReinforcedInkAmpoule ? 4 : RevealingInkController.MaxInkDrops, refillNow: _currentDay >= 2);
             }
 
             if (subtitleUI != null)
@@ -337,6 +367,24 @@ namespace TribunalDasAlmas.Core
         private IEnumerator StartDayWithBriefingRoutine()
         {
             SetState(DeskState.LoadingCase);
+
+            if (_pendingTaxDefaultStrike)
+            {
+                _pendingTaxDefaultStrike = false;
+                _kaelStrikes++;
+
+                if (kaelBriefing != null)
+                {
+                    yield return kaelBriefing.ShowTaxDefaultInfractionAndWaitRoutine(_kaelStrikes, 3);
+                    if (_kaelStrikes >= 3)
+                    {
+                        _isShiftActive = false;
+                        _dayStartCoroutine = null;
+                        kaelBriefing.ShowSummaryDismissal(_kaelStrikes, RestartDemoFromDismissal);
+                        yield break;
+                    }
+                }
+            }
 
             if (kaelBriefing != null)
             {
@@ -410,52 +458,94 @@ namespace TribunalDasAlmas.Core
             ClearActiveDocumentsImmediate();
 
             bool isCorrect = submittedVerdict == completedCase.expectedVerdict;
-            bool fulfilledBribe = completedCase.hasBribeOffer && _hasAcceptedBribe && submittedVerdict == VerdictType.Repouso;
+            bool acceptedBribe = completedCase.hasBribeOffer && _hasAcceptedBribe;
+            bool fulfilledBribe = acceptedBribe && submittedVerdict == VerdictType.Repouso;
+            bool betrayedBribe = acceptedBribe && submittedVerdict == VerdictType.Expurgo;
             _hasAcceptedBribe = false;
 
             _soulsProcessed++;
 
             if (fulfilledBribe)
             {
-                // Cumprimento do acordo de V. Sombra: +25 CR e remoção de 1 advertência de Kael
+                // Acordo cumprido: +25 CR, -1 advertência de Kael, sem Auto de Infração, +1 bribe para final Sócio do Abismo
                 _correctVerdicts++;
                 _correctVerdictsCount++;
-                _earnedCredits += 25;
-                _totalAccumulatedCredits += 25;
+                _earnedCredits += BribeRewardCredits;
+                _dayBribeCredits += BribeRewardCredits;
+                _totalCredits += BribeRewardCredits;
                 _kaelStrikes = Mathf.Max(0, _kaelStrikes - 1);
+                _bribesAcceptedCount++;
 
                 Debug.Log(
-                    $"{Act1LogPrefix} [Dia {_currentDay}] Acordo de V. Sombra cumprido para '{completedCase.soulName}': " +
-                    $"+25 CR | Strikes atualizados: {_kaelStrikes}/3.");
+                    $"{Act1LogPrefix} [Dia {_currentDay}] Suborno cumprido para '{completedCase.soulName}': " +
+                    $"+{BribeRewardCredits} CR | Strikes: {_kaelStrikes}/3 | Subornos aceitos: {_bribesAcceptedCount}.");
 
                 InvokeCaseCompleted(completedCase, submittedVerdict, true);
 
                 if (subtitleUI != null)
                 {
+                    string defendantThanks = completedCase.GetVerdictReaction(VerdictType.Repouso);
+                    if (!string.IsNullOrWhiteSpace(defendantThanks))
+                    {
+                        yield return subtitleUI.ShowSubtitleAndWaitRoutine(DialogueSubtitleUI.SpeakerSoul, defendantThanks);
+                    }
+
                     yield return subtitleUI.ShowSubtitleAndWaitRoutine(
                         DialogueSubtitleUI.SpeakerValterSombra,
-                        "Excelente serviço, Auditor 404. +25 créditos já estão na sua folha e o arquivo de Kael foi... ajustado.");
+                        $"Excelente escolha, Auditor 404. +{BribeRewardCredits} CR depositados e 1 advertência apagada da ficha de Kael.");
+                }
+            }
+            else if (betrayedBribe)
+            {
+                // Traiu o suborno aceito (carimbou Expurgo): não ganha +25 CR nem remove strike
+                if (isCorrect)
+                {
+                    _correctVerdicts++;
+                    _correctVerdictsCount++;
+                    int reward = completedCase.baseRewardCredits > 0 ? completedCase.baseRewardCredits : LegalVerdictRewardCredits;
+                    _earnedCredits += reward;
+                    _dayLegalCredits += reward;
+                    _totalCredits += reward;
+                }
+                else
+                {
+                    _wrongVerdicts++;
+                    _kaelStrikes++;
+                    _dayKaelStrikes++;
+                }
+
+                Debug.Log(
+                    $"{Act1LogPrefix} [Dia {_currentDay}] Acordo traído com Expurgo para '{completedCase.soulName}'. " +
+                    "Bônus clandestino cancelado.");
+
+                InvokeCaseCompleted(completedCase, submittedVerdict, isCorrect);
+
+                if (subtitleUI != null)
+                {
+                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(
+                        DialogueSubtitleUI.SpeakerSoul,
+                        "Você aceitou o bilhete de V. Sombra na minha frente e ainda me jogou no Expurgo?! Traidor desgraçado!");
                 }
             }
             else if (isCorrect)
             {
                 _correctVerdicts++;
                 _correctVerdictsCount++;
-                int reward = Mathf.Max(1, completedCase.baseRewardCredits);
+                int reward = completedCase.baseRewardCredits > 0 ? completedCase.baseRewardCredits : LegalVerdictRewardCredits;
                 _earnedCredits += reward;
-                _totalAccumulatedCredits += reward;
+                _dayLegalCredits += reward;
+                _totalCredits += reward;
 
                 Debug.Log(
                     $"{Act1LogPrefix} [Dia {_currentDay}] Alma #{_soulsProcessed} despachada: '{completedCase.soulName}' | " +
-                    $"Veredito: {submittedVerdict} (CORRETO) | Créditos dia: {_earnedCredits} | Strikes: {_kaelStrikes}/3");
+                    $"Veredito: {submittedVerdict} (CORRETO) | Saldo atual: {_totalCredits} CR | Strikes: {_kaelStrikes}/3");
 
                 InvokeCaseCompleted(completedCase, submittedVerdict, true);
 
-                if (subtitleUI != null && !string.IsNullOrWhiteSpace(completedCase.verdictReactionDialogue))
+                string reaction = completedCase.GetVerdictReaction(submittedVerdict);
+                if (subtitleUI != null && !string.IsNullOrWhiteSpace(reaction))
                 {
-                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(
-                        DialogueSubtitleUI.SpeakerSoul,
-                        completedCase.verdictReactionDialogue);
+                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(DialogueSubtitleUI.SpeakerSoul, reaction);
                 }
             }
             else
@@ -487,11 +577,10 @@ namespace TribunalDasAlmas.Core
                     }
                 }
 
-                if (subtitleUI != null && !string.IsNullOrWhiteSpace(completedCase.verdictReactionDialogue))
+                string wrongReaction = completedCase.GetVerdictReaction(submittedVerdict);
+                if (subtitleUI != null && !string.IsNullOrWhiteSpace(wrongReaction))
                 {
-                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(
-                        DialogueSubtitleUI.SpeakerSoul,
-                        completedCase.verdictReactionDialogue);
+                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(DialogueSubtitleUI.SpeakerSoul, wrongReaction);
                 }
             }
 
@@ -513,11 +602,89 @@ namespace TribunalDasAlmas.Core
             }
             else
             {
-                _totalAccumulatedCredits = 0;
-                _kaelStrikes = 0;
+                ResetCampaignProgressionState();
                 StartDay(1);
             }
         }
+
+        #region Compras do Balancete (Créditos de Conformidade & Lucidez)
+
+        public bool TryBuyReinforcedAmpoule()
+        {
+            if (_hasReinforcedInkAmpoule || _totalCredits < CostReinforcedAmpoule)
+            {
+                return false;
+            }
+
+            _totalCredits -= CostReinforcedAmpoule;
+            _hasReinforcedInkAmpoule = true;
+            if (revealingInk != null)
+            {
+                revealingInk.SetMaxInkDrops(4, refillNow: true);
+            }
+            return true;
+        }
+
+        public bool TryBuyCalibratedCounterweight()
+        {
+            if (_hasCalibratedCounterweight || _totalCredits < CostCalibratedCounterweight)
+            {
+                return false;
+            }
+
+            _totalCredits -= CostCalibratedCounterweight;
+            _hasCalibratedCounterweight = true;
+            return true;
+        }
+
+        public bool TryBuyHighPressureValve()
+        {
+            if (_hasHighPressureValve || _totalCredits < CostHighPressureValve)
+            {
+                return false;
+            }
+
+            _totalCredits -= CostHighPressureValve;
+            _hasHighPressureValve = true;
+            SetSlideSpeedMultiplier(0.5f);
+            return true;
+        }
+
+        public bool TryUseDirectorateTonic()
+        {
+            if (_usedAmnesiaTonicToday || _kaelStrikes <= 0)
+            {
+                return false;
+            }
+
+            _usedAmnesiaTonicToday = true;
+            _kaelStrikes = Mathf.Max(0, _kaelStrikes - 1);
+            _lucidityLevel--;
+            return true;
+        }
+
+        public bool TryBuyLucidityFragment(out string recoveredMemoryText)
+        {
+            if (_lucidityLevel >= 2 || _totalCredits < CostLucidityFragment)
+            {
+                recoveredMemoryText = string.Empty;
+                return false;
+            }
+
+            _totalCredits -= CostLucidityFragment;
+            _lucidityLevel = Mathf.Clamp(_lucidityLevel + 1, 1, 2);
+
+            recoveredMemoryText = _lucidityLevel == 1
+                ? "<b>Fragmento I — Dezembro de 1968:</b>\n" +
+                  "\"Você sente o cheiro de querosene e papel queimado. Uma voz feminina grita o nome <b>Gabriel Lacerda</b> " +
+                  "enquanto empurra uma pasta azul para dentro do cofre metálico do Setor 7.\""
+                : "<b>Fragmento II — Ata de Óbito Suprimida:</b>\n" +
+                  "\"O crachá carbonizado encontrado na sala do Arquivo Municipal de 1968 não pertencia a um estranho — " +
+                  "a matrícula original do Auditor 404 trazia o nome <b>Gabriel Lacerda</b> antes da amnésia funcional.\"";
+            return true;
+        }
+
+        #endregion
 
         /// <summary>
         /// Regra crítica estilo Papers, Please:
@@ -850,11 +1017,25 @@ namespace TribunalDasAlmas.Core
             }
 
             SetState(DeskState.ShiftCompleted);
-            UpdateStatusBanner($"DIA {_currentDay}/{MaxAct1Days} ENCERRADO\nALMAS: {_soulsProcessed}  |  CRÉDITOS: {_earnedCredits}");
+            UpdateStatusBanner($"DIA {_currentDay}/{MaxAct1Days} ENCERRADO\nALMAS: {_soulsProcessed}  |  SALDO: {_totalCredits} CR");
 
             if (subtitleUI != null)
             {
                 subtitleUI.ClearSubtitle();
+            }
+
+            // Fechamento contábil com Taxa Obrigatória de Manutenção & Arquivo (-15 CR)
+            int grossBeforeTax = _dayStartingCredits + _dayLegalCredits + _dayBribeCredits;
+            bool taxDefaulted = grossBeforeTax < DailyMaintenanceTax;
+            if (taxDefaulted)
+            {
+                _totalCredits = 0;
+                _pendingTaxDefaultStrike = true;
+            }
+            else
+            {
+                _totalCredits = grossBeforeTax - DailyMaintenanceTax;
+                _pendingTaxDefaultStrike = false;
             }
 
             DayShiftMetrics metrics = new DayShiftMetrics
@@ -870,12 +1051,73 @@ namespace TribunalDasAlmas.Core
             Debug.Log(
                 $"{Act1LogPrefix} === DIA {_currentDay} CONCLUÍDO === " +
                 $"Processadas: {metrics.soulsProcessed} | Corretas: {metrics.correctVerdicts} | " +
-                $"Erradas: {metrics.wrongVerdicts} | Créditos: {metrics.earnedCredits} | Strikes Kael: {metrics.kaelStrikes}");
+                $"Erradas: {metrics.wrongVerdicts} | Saldo pós-taxa: {_totalCredits} CR | Inadimplência: {taxDefaulted} | Strikes: {_kaelStrikes}/3");
 
-            ShowEndOfDayPanel(metrics);
+            EndOfDayLedgerSummary summary = new EndOfDayLedgerSummary
+            {
+                dayNumber = _currentDay,
+                maxDays = MaxAct1Days,
+                previousBalance = _dayStartingCredits,
+                soulsProcessed = _soulsProcessed,
+                correctVerdicts = _correctVerdicts,
+                wrongVerdicts = _wrongVerdicts,
+                legalCreditsEarned = _dayLegalCredits,
+                bribeCreditsEarned = _dayBribeCredits,
+                maintenanceTax = DailyMaintenanceTax,
+                wasTaxDefaulted = taxDefaulted,
+                currentBalance = _totalCredits,
+                kaelStrikes = _kaelStrikes,
+                lucidityLevel = _lucidityLevel,
+                bribesAcceptedCount = _bribesAcceptedCount
+            };
+
+            EnsureLedgerExists();
+            endOfDayLedger.ShowLedger(this, summary, HandleLedgerSigned);
             OnShiftEnded?.Invoke(metrics);
 
             _transitionCoroutine = null;
+        }
+
+        private void HandleLedgerSigned()
+        {
+            if (_currentDay < MaxAct1Days)
+            {
+                StartDay(_currentDay + 1);
+                return;
+            }
+
+            Time.timeScale = 1f;
+            string targetScene = string.IsNullOrWhiteSpace(demoSceneName) ? DefaultDemoSceneName : demoSceneName;
+            if (Application.CanStreamedLevelBeLoaded(targetScene))
+            {
+                SceneManager.LoadScene(targetScene);
+            }
+            else
+            {
+                ResetCampaignProgressionState();
+                StartDay(1);
+            }
+        }
+
+        private void HandleRelicWeighedForCounterweight(KarmicWeightType weight, DraggableDocument relic)
+        {
+            if (_hasCalibratedCounterweight)
+            {
+                HighlightDecisiveClauseOnCurrentCertificate();
+            }
+        }
+
+        private void EnsureLedgerExists()
+        {
+            if (endOfDayLedger == null)
+            {
+                endOfDayLedger = FindFirstObjectByType<EndOfDayLedgerUI>();
+                if (endOfDayLedger == null)
+                {
+                    GameObject ledgerObj = new GameObject("UI_EndOfDayLedger");
+                    endOfDayLedger = ledgerObj.AddComponent<EndOfDayLedgerUI>();
+                }
+            }
         }
 
         private void HandleLockedToolAttempt(string message)
@@ -897,6 +1139,8 @@ namespace TribunalDasAlmas.Core
             {
                 weighingScale.OnLockedInteractionAttempted -= HandleLockedToolAttempt;
                 weighingScale.OnLockedInteractionAttempted += HandleLockedToolAttempt;
+                weighingScale.OnRelicWeighed -= HandleRelicWeighedForCounterweight;
+                weighingScale.OnRelicWeighed += HandleRelicWeighedForCounterweight;
             }
 
             if (revealingInk != null)
@@ -911,6 +1155,7 @@ namespace TribunalDasAlmas.Core
             if (weighingScale != null)
             {
                 weighingScale.OnLockedInteractionAttempted -= HandleLockedToolAttempt;
+                weighingScale.OnRelicWeighed -= HandleRelicWeighedForCounterweight;
             }
 
             if (revealingInk != null)
@@ -964,231 +1209,11 @@ namespace TribunalDasAlmas.Core
             {
                 bribeNoteController = FindFirstObjectByType<BribeNoteController>();
             }
-        }
 
-        #region Painel Provisório de Fim de Dia (Canvas Overlay)
-
-        private void BuildEndOfDaySummaryCanvas()
-        {
-            if (_endOfDayCanvas != null)
+            if (endOfDayLedger == null)
             {
-                return;
-            }
-
-            GameObject canvasObj = new GameObject("Act1_EndOfDayCanvas");
-            canvasObj.transform.SetParent(transform, false);
-
-            _endOfDayCanvas = canvasObj.AddComponent<Canvas>();
-            _endOfDayCanvas.renderMode = RenderMode.ScreenSpaceOverlay;
-            _endOfDayCanvas.sortingOrder = 110;
-
-            CanvasScaler scaler = canvasObj.AddComponent<CanvasScaler>();
-            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-            scaler.referenceResolution = new Vector2(1920f, 1080f);
-            scaler.matchWidthOrHeight = 0.5f;
-
-            canvasObj.AddComponent<GraphicRaycaster>();
-
-            _endOfDayRoot = new GameObject("EndOfDay_Backdrop");
-            _endOfDayRoot.transform.SetParent(canvasObj.transform, false);
-            RectTransform bgRect = _endOfDayRoot.AddComponent<RectTransform>();
-            bgRect.anchorMin = Vector2.zero;
-            bgRect.anchorMax = Vector2.one;
-            bgRect.offsetMin = Vector2.zero;
-            bgRect.offsetMax = Vector2.zero;
-
-            Image bgImg = _endOfDayRoot.AddComponent<Image>();
-            bgImg.color = UiBackdrop;
-
-            GameObject borderObj = new GameObject("EndOfDay_CardBorder");
-            borderObj.transform.SetParent(_endOfDayRoot.transform, false);
-            RectTransform borderRect = borderObj.AddComponent<RectTransform>();
-            borderRect.anchorMin = new Vector2(0.5f, 0.5f);
-            borderRect.anchorMax = new Vector2(0.5f, 0.5f);
-            borderRect.sizeDelta = new Vector2(880f, 540f);
-            Image borderImg = borderObj.AddComponent<Image>();
-            borderImg.color = UiBorderMahogany;
-
-            GameObject cardObj = new GameObject("EndOfDay_Card");
-            cardObj.transform.SetParent(borderObj.transform, false);
-            RectTransform cardRect = cardObj.AddComponent<RectTransform>();
-            cardRect.anchorMin = Vector2.zero;
-            cardRect.anchorMax = Vector2.one;
-            cardRect.offsetMin = new Vector2(10f, 10f);
-            cardRect.offsetMax = new Vector2(-10f, -10f);
-            Image cardImg = cardObj.AddComponent<Image>();
-            cardImg.color = UiPaperCream;
-
-            // Título
-            GameObject titleObj = new GameObject("EndOfDay_Title");
-            titleObj.transform.SetParent(cardObj.transform, false);
-            RectTransform titleRect = titleObj.AddComponent<RectTransform>();
-            titleRect.anchorMin = new Vector2(0.06f, 0.76f);
-            titleRect.anchorMax = new Vector2(0.94f, 0.93f);
-            titleRect.offsetMin = Vector2.zero;
-            titleRect.offsetMax = Vector2.zero;
-            _endOfDayTitleText = titleObj.AddComponent<TextMeshProUGUI>();
-            ConfigureEndOfDayTmp(_endOfDayTitleText, "RELATÓRIO DE EXPEDIENTE", 34f, FontStyles.Bold, TextAlignmentOptions.Center, UiInkDark);
-
-            // Métricas
-            GameObject metricsObj = new GameObject("EndOfDay_Metrics");
-            metricsObj.transform.SetParent(cardObj.transform, false);
-            RectTransform metricsRect = metricsObj.AddComponent<RectTransform>();
-            metricsRect.anchorMin = new Vector2(0.10f, 0.28f);
-            metricsRect.anchorMax = new Vector2(0.90f, 0.74f);
-            metricsRect.offsetMin = Vector2.zero;
-            metricsRect.offsetMax = Vector2.zero;
-            _endOfDayMetricsText = metricsObj.AddComponent<TextMeshProUGUI>();
-            ConfigureEndOfDayTmp(_endOfDayMetricsText, string.Empty, 26f, FontStyles.Normal, TextAlignmentOptions.MidlineLeft, UiInkDark);
-
-            // Botão "Avançar para Próximo Dia" / "Reiniciar Demo Ato I"
-            GameObject btnObj = new GameObject("EndOfDay_ActionButton");
-            btnObj.transform.SetParent(cardObj.transform, false);
-            RectTransform btnRect = btnObj.AddComponent<RectTransform>();
-            btnRect.anchorMin = new Vector2(0.5f, 0.08f);
-            btnRect.anchorMax = new Vector2(0.5f, 0.08f);
-            btnRect.pivot = new Vector2(0.5f, 0f);
-            btnRect.sizeDelta = new Vector2(460f, 76f);
-
-            Image btnImg = btnObj.AddComponent<Image>();
-            btnImg.color = UiButtonOlive;
-
-            _endOfDayActionButton = btnObj.AddComponent<Button>();
-            _endOfDayActionButton.targetGraphic = btnImg;
-            _endOfDayActionButton.onClick.AddListener(HandleEndOfDayActionClicked);
-
-            GameObject btnTextObj = new GameObject("ButtonText");
-            btnTextObj.transform.SetParent(btnObj.transform, false);
-            RectTransform btnTextRect = btnTextObj.AddComponent<RectTransform>();
-            btnTextRect.anchorMin = Vector2.zero;
-            btnTextRect.anchorMax = Vector2.one;
-            btnTextRect.offsetMin = Vector2.zero;
-            btnTextRect.offsetMax = Vector2.zero;
-
-            _endOfDayButtonText = btnTextObj.AddComponent<TextMeshProUGUI>();
-            ConfigureEndOfDayTmp(_endOfDayButtonText, "Iniciar Próximo Dia", 28f, FontStyles.Bold, TextAlignmentOptions.Center, Color.white);
-        }
-
-        private void ShowEndOfDayPanel(DayShiftMetrics metrics)
-        {
-            EnsureEventSystemForEndOfDay();
-
-            bool isFinalDay = metrics.dayNumber >= MaxAct1Days;
-            if (_endOfDayTitleText != null)
-            {
-                _endOfDayTitleText.text = isFinalDay
-                    ? "FIM DO ATO I — O SETOR DE TRIAGEM 7"
-                    : $"RESUMO DO EXPEDIENTE — DIA {metrics.dayNumber} DE {MaxAct1Days}";
-            }
-
-            if (_endOfDayMetricsText != null)
-            {
-                // Sem spoilers sobre o que será desbloqueado nos próximos dias: apenas resumo do dia encerrado.
-                _endOfDayMetricsText.text =
-                    $"<b>Almas Julgadas:</b> {metrics.soulsProcessed}\n" +
-                    $"<b>Acertos:</b> {metrics.correctVerdicts}\n" +
-                    $"<b>Erros:</b> {metrics.wrongVerdicts}\n" +
-                    $"<b>Créditos do Dia:</b> {metrics.earnedCredits} CR\n" +
-                    $"<b>Créditos Acumulados:</b> {_totalAccumulatedCredits} CR\n" +
-                    $"<b>Advertências do Inspetor Kael (Acumuladas):</b> {metrics.kaelStrikes}/3";
-            }
-
-            if (_endOfDayButtonText != null)
-            {
-                _endOfDayButtonText.text = isFinalDay
-                    ? "Reiniciar Demo Ato I"
-                    : "Iniciar Próximo Dia";
-            }
-
-            SetEndOfDayPanelVisible(true);
-        }
-
-        private void HandleEndOfDayActionClicked()
-        {
-            if (_currentDay < MaxAct1Days)
-            {
-                StartDay(_currentDay + 1);
-                return;
-            }
-
-            Time.timeScale = 1f;
-            string targetScene = string.IsNullOrWhiteSpace(demoSceneName) ? DefaultDemoSceneName : demoSceneName;
-            if (Application.CanStreamedLevelBeLoaded(targetScene))
-            {
-                SceneManager.LoadScene(targetScene);
-            }
-            else
-            {
-                _totalAccumulatedCredits = 0;
-                _kaelStrikes = 0;
-                StartDay(1);
+                endOfDayLedger = FindFirstObjectByType<EndOfDayLedgerUI>();
             }
         }
-
-        private void SetEndOfDayPanelVisible(bool visible)
-        {
-            if (_endOfDayRoot != null)
-            {
-                _endOfDayRoot.SetActive(visible);
-            }
-        }
-
-        private void ConfigureEndOfDayTmp(
-            TextMeshProUGUI tmp,
-            string content,
-            float fontSize,
-            FontStyles style,
-            TextAlignmentOptions alignment,
-            Color color)
-        {
-            if (CustomFontAsset != null)
-            {
-                tmp.font = CustomFontAsset;
-            }
-            else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
-            {
-                tmp.font = TMP_Settings.defaultFontAsset;
-            }
-
-            tmp.text = content;
-            tmp.fontSize = fontSize;
-            tmp.fontStyle = style;
-            tmp.alignment = alignment;
-            tmp.textWrappingMode = TextWrappingModes.Normal;
-            tmp.color = color;
-        }
-
-        private static void EnsureEventSystemForEndOfDay()
-        {
-            EventSystem current = EventSystem.current != null
-                ? EventSystem.current
-                : FindFirstObjectByType<EventSystem>();
-
-            if (current == null)
-            {
-                GameObject esObj = new GameObject("EventSystem");
-                current = esObj.AddComponent<EventSystem>();
-            }
-
-#if ENABLE_INPUT_SYSTEM
-            if (current.GetComponent<InputSystemUIInputModule>() == null)
-            {
-                StandaloneInputModule legacy = current.GetComponent<StandaloneInputModule>();
-                if (legacy != null)
-                {
-                    Destroy(legacy);
-                }
-
-                current.gameObject.AddComponent<InputSystemUIInputModule>();
-            }
-#else
-            if (current.GetComponent<StandaloneInputModule>() == null)
-            {
-                current.gameObject.AddComponent<StandaloneInputModule>();
-            }
-#endif
-        }
-
-        #endregion
     }
 }

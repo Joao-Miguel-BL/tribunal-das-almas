@@ -35,13 +35,19 @@ namespace TribunalDasAlmas.Core
         [Range(1, 3)]
         public int minDayRequired = 1;
 
-        [Header("Dados da Certidão")]
+        [Header("Dados da Certidão (Documento 1)")]
         public string occupation;
         [TextArea(3, 6)]
         public string certificateTemplate;
         public bool hasRedactedText;
         [TextArea(2, 5)]
         public string hiddenRedactedTemplate;
+
+        [Header("Documento 2 — Extrato / Carta Anexa (Bloco 2B)")]
+        public string secondaryDocTitle;
+        [TextArea(3, 6)]
+        public string secondaryDocTemplate;
+        public string decisiveClauseTemplate;
 
         [Header("Relíquia e Julgamento")]
         public string relicName;
@@ -64,6 +70,14 @@ namespace TribunalDasAlmas.Core
         public string inspectReaction;
         [TextArea(2, 4)]
         public string verdictReaction;
+
+        [Header("Reações Específicas ao Veredito (Bloco 2B)")]
+        [TextArea(2, 4)]
+        public string reactionOnRepouso;
+        [TextArea(2, 4)]
+        public string reactionOnReencarnacao;
+        [TextArea(2, 4)]
+        public string reactionOnExpurgo;
     }
 
     /// <summary>

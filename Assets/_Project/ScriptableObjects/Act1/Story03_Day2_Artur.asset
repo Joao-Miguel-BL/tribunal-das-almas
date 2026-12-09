@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
   soulName: "Artur Mendon\xE7a"
   occupation: "Oper\xE1rio"
-  certificateSummary: "\xD3bito por descarga el\xE9trica durante furto de cabos de
-    cobre em subesta\xE7\xE3o desativada. Consta ocorr\xEAncia policial por furto
+  certificateSummary: "\xD3bito por descarga el\xE9trica em 18/05/1969 durante furto
+    de cabos de cobre em subesta\xE7\xE3o desativada. Consta B.O. policial por furto
     qualificado."
   hasRedactedText: 1
   hiddenRedactedText: Insulina adquirida ilegalmente para a filha com a venda dos
@@ -39,4 +39,18 @@ MonoBehaviour:
   verdictReactionDialogue: "Obrigado por olhar al\xE9m da tarja, senhor."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 15
+  baseRewardCredits: 10
+  secondaryDocTitle: "RECEITU\xC1RIO & OCORR\xCANCIA POLICIAL"
+  secondaryDocBody: "<b>B.O. #904/69:</b> Apreendidos 4 kg de cobre e alicate.\n<b>Recibo
+    Anexo (Farm\xE1cia Central):</b> Compra urgente de insulina pedi\xE1trica no
+    mesmo dia.\n<b>Aten\xE7\xE3o:</b> Pese a rel\xEDquia e aplique a Tinta Reveladora
+    na tarja!"
+  decisiveClause: Consta B.O. policial por furto qualificado
+  reactionOnRepouso: "Obrigado por olhar al\xE9m da tarja e da culpa, inspetor...
+    minha filha sobreviveu gra\xE7as \xE0quela noite."
+  reactionOnReencarnacao: "Se eu voltar, juro que encontro um jeito honesto de cuidar
+    da minha fam\xEDlia."
+  reactionOnExpurgo: "O senhor nem leu o que estava escondido?! Eu s\xF3 queria salvar
+    minha filha!"
+  lucidityExtraQuestion: 
+  lucidityExtraAnswer: 

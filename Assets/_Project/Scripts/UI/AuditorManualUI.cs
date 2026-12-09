@@ -31,6 +31,9 @@ namespace TribunalDasAlmas.UI
         private GameObject _manualModalRoot;
         private GameObject _dockButtonObj;
         private TextMeshProUGUI _dockButtonText;
+        private GameObject _tutorialHintObj;
+        private float _tutorialHintRemaining = 5.0f;
+        private bool _tutorialHintDismissed;
         private bool _isOpen;
 
         public static bool IsManualOpen { get; private set; }
@@ -60,13 +63,22 @@ namespace TribunalDasAlmas.UI
 
         private void Update()
         {
-            if (KaelBriefingController.IsAnyModalOpen)
+            if (KaelBriefingController.IsAnyModalOpen || EndOfDayLedgerUI.IsLedgerOpen)
             {
                 if (_isOpen)
                 {
                     SetManualOpen(false);
                 }
                 return;
+            }
+
+            if (!_tutorialHintDismissed && _tutorialHintObj != null && _tutorialHintObj.activeSelf)
+            {
+                _tutorialHintRemaining -= Time.unscaledDeltaTime;
+                if (_tutorialHintRemaining <= 0f)
+                {
+                    DismissTutorialHint();
+                }
             }
 
             if (WasToggleKeyPressed())
@@ -84,7 +96,7 @@ namespace TribunalDasAlmas.UI
         /// </summary>
         public void ToggleManual()
         {
-            if (KaelBriefingController.IsAnyModalOpen)
+            if (KaelBriefingController.IsAnyModalOpen || EndOfDayLedgerUI.IsLedgerOpen)
             {
                 return;
             }
@@ -100,6 +112,11 @@ namespace TribunalDasAlmas.UI
             _isOpen = open;
             IsManualOpen = open;
 
+            if (open)
+            {
+                DismissTutorialHint();
+            }
+
             if (_manualModalRoot != null)
             {
                 _manualModalRoot.SetActive(open);
@@ -107,10 +124,19 @@ namespace TribunalDasAlmas.UI
 
             if (_dockButtonText != null)
             {
-                _dockButtonText.text = open ? "FECHAR MANUAL [M]" : "MANUAL DO SETOR 7 [M]";
+                _dockButtonText.text = open ? "FECHAR [M]" : "MANUAL [M]";
             }
 
             OnManualToggled?.Invoke(_isOpen);
+        }
+
+        private void DismissTutorialHint()
+        {
+            _tutorialHintDismissed = true;
+            if (_tutorialHintObj != null)
+            {
+                _tutorialHintObj.SetActive(false);
+            }
         }
 
         private void BuildManualCanvas()
@@ -136,13 +162,13 @@ namespace TribunalDasAlmas.UI
 
             canvasObj.AddComponent<GraphicRaycaster>();
 
-            // 1. Botão diegético na borda inferior da bancada
+            // 1. Botão diegético reposicionado no canto superior esquerdo (longe da Balança / Zona B)
             _dockButtonObj = new GameObject("Button_ManualSetor7");
             _dockButtonObj.transform.SetParent(canvasObj.transform, false);
 
             RectTransform dockRect = _dockButtonObj.AddComponent<RectTransform>();
-            dockRect.anchorMin = new Vector2(0.02f, 0.015f);
-            dockRect.anchorMax = new Vector2(0.24f, 0.072f);
+            dockRect.anchorMin = new Vector2(0.012f, 0.925f);
+            dockRect.anchorMax = new Vector2(0.165f, 0.982f);
             dockRect.offsetMin = Vector2.zero;
             dockRect.offsetMax = Vector2.zero;
 
@@ -173,7 +199,32 @@ namespace TribunalDasAlmas.UI
             dockTxtRect.offsetMax = new Vector2(-8f, -2f);
 
             _dockButtonText = dockTxtObj.AddComponent<TextMeshProUGUI>();
-            ConfigureTmp(_dockButtonText, "MANUAL DO SETOR 7 [M]", 21f, FontStyles.Bold, TextAlignmentOptions.Center, ColorPaperCream);
+            ConfigureTmp(_dockButtonText, "MANUAL [M]", 21f, FontStyles.Bold, TextAlignmentOptions.Center, ColorPaperCream);
+
+            // Aviso tutorial discreto ao lado do botão (some em 5s ou na primeira abertura do Manual)
+            _tutorialHintObj = new GameObject("Manual_TutorialHint");
+            _tutorialHintObj.transform.SetParent(canvasObj.transform, false);
+            RectTransform hintRect = _tutorialHintObj.AddComponent<RectTransform>();
+            hintRect.anchorMin = new Vector2(0.172f, 0.928f);
+            hintRect.anchorMax = new Vector2(0.39f, 0.980f);
+            hintRect.offsetMin = Vector2.zero;
+            hintRect.offsetMax = Vector2.zero;
+
+            Image hintBg = _tutorialHintObj.AddComponent<Image>();
+            hintBg.color = new Color(0.11f, 0.125f, 0.15f, 0.90f);
+            hintBg.raycastTarget = false;
+
+            GameObject hintTxtObj = new GameObject("HintText");
+            hintTxtObj.transform.SetParent(_tutorialHintObj.transform, false);
+            RectTransform hintTxtRect = hintTxtObj.AddComponent<RectTransform>();
+            hintTxtRect.anchorMin = Vector2.zero;
+            hintTxtRect.anchorMax = Vector2.one;
+            hintTxtRect.offsetMin = new Vector2(10f, 2f);
+            hintTxtRect.offsetMax = new Vector2(-10f, -2f);
+
+            TextMeshProUGUI hintTmp = hintTxtObj.AddComponent<TextMeshProUGUI>();
+            ConfigureTmp(hintTmp, "Aperte M para abrir o Manual", 18f, FontStyles.Bold, TextAlignmentOptions.MidlineLeft, ColorGoldAccent);
+            hintTmp.raycastTarget = false;
 
             // 2. Painel central em papel creme (#DFD5C0)
             _manualModalRoot = new GameObject("Manual_ModalBackdrop");

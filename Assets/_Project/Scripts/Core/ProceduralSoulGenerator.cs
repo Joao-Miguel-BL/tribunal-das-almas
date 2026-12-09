@@ -126,6 +126,16 @@ namespace TribunalDasAlmas.Core
             runtimeCase.bribeOfferText = string.Empty;
             runtimeCase.baseRewardCredits = chosenArchetype.baseRewardCredits > 0 ? chosenArchetype.baseRewardCredits : 10;
 
+            runtimeCase.secondaryDocTitle = string.IsNullOrWhiteSpace(chosenArchetype.secondaryDocTitle)
+                ? "EXTRATO DE OCORRÊNCIAS"
+                : chosenArchetype.secondaryDocTitle;
+            runtimeCase.secondaryDocBody = FormatTemplate(chosenArchetype.secondaryDocTemplate, fullName, runtimeCase.occupation);
+            runtimeCase.decisiveClause = FormatTemplate(chosenArchetype.decisiveClauseTemplate, fullName, runtimeCase.occupation);
+
+            runtimeCase.reactionOnRepouso = FormatTemplate(chosenArchetype.reactionOnRepouso, fullName, runtimeCase.occupation);
+            runtimeCase.reactionOnReencarnacao = FormatTemplate(chosenArchetype.reactionOnReencarnacao, fullName, runtimeCase.occupation);
+            runtimeCase.reactionOnExpurgo = FormatTemplate(chosenArchetype.reactionOnExpurgo, fullName, runtimeCase.occupation);
+
             _spawnedRuntimeCases.Add(runtimeCase);
             return runtimeCase;
         }

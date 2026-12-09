@@ -91,11 +91,16 @@ MonoBehaviour:
     weight: 1.6
     minDayRequired: 1
     occupation: Sapateiro
-    certificateTemplate: "\xD3bito por causas naturais aos 76 anos. {name} manteve
-      oficina de bairro por quatro d\xE9cadas sem infra\xE7\xF5es civis ou pend\xEAncias
-      espirituais."
+    certificateTemplate: "\xD3bito natural em 14/05/1969 aos 76 anos. {name} manteve
+      oficina no bairro da Luz por 42 anos, sem registros criminais ou pend\xEAncias
+      civis."
     hasRedactedText: 0
     hiddenRedactedTemplate: 
+    secondaryDocTitle: EXTRATO PAROQUIAL E CIVIL
+    secondaryDocTemplate: "<b>Registro Civil #441-B:</b> Nenhum lit\xEDgio aberto.\n<b>Testemunho
+      Vizinhan\xE7a:</b> \"Consertava botinas fiado para oper\xE1rios sem cobrar
+      juros.\"\n<b>Nota:</b> Sem rel\xEDquia retida; deseja retomar o ciclo."
+    decisiveClauseTemplate: "sem registros criminais ou pend\xEAncias civis"
     relicName: 
     karmicWeight: 0
     expectedVerdict: 1
@@ -109,19 +114,31 @@ MonoBehaviour:
       sem rasura."
     inspectReaction: "Pode conferir tudo com calma, n\xE3o devo nada a ningu\xE9m."
     verdictReaction: "Obrigado pela justi\xE7a, inspetor."
+    reactionOnRepouso: "Repouso? Agrade\xE7o a paz, inspetor... mas eu ainda tinha
+      for\xE7as para outra vida."
+    reactionOnReencarnacao: "Muito obrigado, inspetor! Prometo cuidar bem da pr\xF3xima
+      oficina."
+    reactionOnExpurgo: Expurgo?! Que absurdo! Eu nunca roubei nem uma sola de sapato!
   - archetypeId: AltruisticFirefighter
     weight: 1.2
     minDayRequired: 1
     occupation: "Bombeiro Volunt\xE1rio"
-    certificateTemplate: "\xD3bito por intoxica\xE7\xE3o em inc\xEAndio residencial.
-      {name} retornou ao pr\xE9dio em chamas para retirar duas crian\xE7as antes
-      do desabamento do telhado."
+    certificateTemplate: "\xD3bito por asfixia em 03/08/1969 durante inc\xEAndio
+      no Corti\xE7o S\xE3o Jorge. {name} retornou ao 2\xBA pavimento em chamas para
+      retirar duas crian\xE7as."
     hasRedactedText: 0
     hiddenRedactedTemplate: 
+    secondaryDocTitle: BOLETIM DO CORPO DE BOMBEIROS
+    secondaryDocTemplate: "<b>Ocorr\xEAncia #118/69:</b> Ordem de evacua\xE7\xE3o
+      dada \xE0s 02h14.\n<b>Ato Registrado:</b> {name} entrou novamente \xE0s 02h17;
+      2 menores salvos antes do colapso.\n<b>Item Recolhido:</b> Apito de Lat\xE3o
+      Chamuscado."
+    decisiveClauseTemplate: "retornou ao 2\xBA pavimento em chamas para retirar duas
+      crian\xE7as"
     relicName: "Apito de Lat\xE3o Chamuscado"
     karmicWeight: -1
     expectedVerdict: 0
-    baseRewardCredits: 12
+    baseRewardCredits: 10
     intercomQ1: "Por que retornou ao segundo andar ap\xF3s o aviso de colapso?"
     intercomA1: "Os meninos estavam chorando atr\xE1s da porta. N\xE3o dava para
       sair ouvindo aquilo."
@@ -132,19 +149,30 @@ MonoBehaviour:
     inspectReaction: "A balan\xE7a subiu? Eu s\xF3 fiz o que qualquer vizinho devia
       fazer."
     verdictReaction: Finalmente posso descansar um pouco.
+    reactionOnRepouso: "Obrigado, inspetor... Saber que as crian\xE7as est\xE3o vivas
+      j\xE1 \xE9 o bastante para descansar."
+    reactionOnReencarnacao: "Voltar tudo de novo sem sequer um descanso? Tudo bem...
+      se houver outro inc\xEAndio, entro de novo."
+    reactionOnExpurgo: "Expurgo por salvar duas crian\xE7as?! Que tribunal doente
+      \xE9 esse?!"
   - archetypeId: RuthlessUsurer
     weight: 1.3
     minDayRequired: 1
     occupation: Agiota
-    certificateTemplate: "Falecimento s\xFAbito em escrit\xF3rio particular. {name}
-      acumulou dezenas de notas promiss\xF3rias fraudulentas tomando moradias de
-      fam\xEDlias oper\xE1rias."
+    certificateTemplate: "Falecimento s\xFAbito em 19/09/1969 em escrit\xF3rio particular.
+      {name} executou 34 despejos mediante notas promiss\xF3rias com juros adulterados."
     hasRedactedText: 0
     hiddenRedactedTemplate: 
+    secondaryDocTitle: "AUTO DE APREENS\xC3O COMERCIAL"
+    secondaryDocTemplate: "<b>Dilig\xEAncia #89-C:</b> Encontradas promiss\xF3rias
+      rasuradas de 10% para 140% ao m\xEAs.\n<b>V\xEDtimas:</b> 12 fam\xEDlias oper\xE1rias
+      despejadas no inverno.\n<b>Item Retido:</b> Caderneta de Juros Extorsivos."
+    decisiveClauseTemplate: "executou 34 despejos mediante notas promiss\xF3rias
+      com juros adulterados"
     relicName: Caderneta de Juros Extorsivos
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 12
+    baseRewardCredits: 10
     intercomQ1: "Confirma que adulterava taxas ap\xF3s a assinatura dos clientes?"
     intercomA1: "Neg\xF3cios s\xE3o neg\xF3cios! Ningu\xE9m obrigou aquela gente
       a assinar."
@@ -154,18 +182,30 @@ MonoBehaviour:
     inspectReaction: "Ei! Essa balan\xE7a est\xE1 desregulada! Isso \xE9 s\xF3 uma
       caderneta de papel!"
     verdictReaction: "Voc\xEAs n\xE3o sabem com quem est\xE3o lidando!"
+    reactionOnRepouso: "Haha! Eu sabia que at\xE9 aqui embaixo dinheiro e postura
+      compram paz eterna!"
+    reactionOnReencarnacao: "Reencarna\xE7\xE3o? \xD3timo, volto sabendo exatamente
+      onde enterrei meus cofres!"
+    reactionOnExpurgo: "N\xE3o! Tirem esse carimbo da minha frente! Eu s\xF3 cobrava
+      o que estava no papel!"
   - archetypeId: CommunityMidwife
     weight: 1.1
     minDayRequired: 1
     occupation: Parteira
-    certificateTemplate: "Falecimento aos 79 anos ap\xF3s noite de plant\xE3o volunt\xE1rio
-      em vila rural. {name} realizou centenas de partos gratuitos durante d\xE9cadas."
+    certificateTemplate: "Falecimento em 27/06/1969 aos 79 anos ap\xF3s caminhada
+      noturna de 11 km na chuva para atender parto de emerg\xEAncia na Vila Esperan\xE7a."
     hasRedactedText: 0
     hiddenRedactedTemplate: 
+    secondaryDocTitle: "ATESTADO DA ASSOCIA\xC7\xC3O RURAL"
+    secondaryDocTemplate: "<b>Registro Comunit\xE1rio:</b> 412 nascimentos assistidos
+      entre 1931 e 1969 sem cobran\xE7a de honor\xE1rios.\n<b>Observa\xE7\xE3o M\xE9dica:</b>
+      Recusou interna\xE7\xE3o pr\xF3pria para concluir o \xFAltimo parto.\n<b>Item
+      Retido:</b> Tesoura Cir\xFArgica em Linho."
+    decisiveClauseTemplate: "atender parto de emerg\xEAncia na Vila Esperan\xE7a"
     relicName: "Tesoura Cir\xFArgica Enrolada em Linho"
     karmicWeight: -1
     expectedVerdict: 0
-    baseRewardCredits: 12
+    baseRewardCredits: 10
     intercomQ1: Nunca cobrou pelos atendimentos na vila?
     intercomA1: "Quem podia dava um p\xE3o ou um caf\xE9. Quem n\xE3o podia, ganhava
       um abra\xE7o."
@@ -174,18 +214,30 @@ MonoBehaviour:
     openingLine: "Que sala fria, meu filho... J\xE1 posso saber qual \xE9 o meu destino?"
     inspectReaction: Minha velha tesoura... ela nunca falhou comigo.
     verdictReaction: Deus lhe pague pela bondade.
+    reactionOnRepouso: "Muito obrigada, meu filho... Agora minhas m\xE3os podem finalmente
+      descansar."
+    reactionOnReencarnacao: "Se ainda precisam de algu\xE9m para ajudar crian\xE7as
+      a nascer, eu volto com alegria."
+    reactionOnExpurgo: Expurgo?! Meu Deus... o que foi que eu fiz de errado nesta
+      vida?!
   - archetypeId: RegistryForger
     weight: 1.2
     minDayRequired: 1
     occupation: "Escrevente de Cart\xF3rio"
-    certificateTemplate: "\xD3bito em acidente de tr\xE2nsito. {name} falsificou
-      escrituras de terrenos de idosos para revenda a construtoras locais."
+    certificateTemplate: "\xD3bito em colis\xE3o rodovi\xE1ria em 11/04/1969. {name}
+      falsificou 19 escrituras de s\xEDtios de idosos analfabetos para revenda a
+      construtoras."
     hasRedactedText: 0
     hiddenRedactedTemplate: 
+    secondaryDocTitle: "LAUDO GRAFOT\xC9CNICO DO 4\xBA OF\xCDCIO"
+    secondaryDocTemplate: "<b>Per\xEDcia #302:</b> Carimbo duplicado apreendido no
+      fundo falso da gaveta de {name}.\n<b>Preju\xEDzo:</b> 19 fam\xEDlias perderam
+      terras registradas desde 1920.\n<b>Item Retido:</b> Carimbo Falso de Tabeli\xE3o."
+    decisiveClauseTemplate: "falsificou 19 escrituras de s\xEDtios de idosos analfabetos"
     relicName: "Carimbo Falso de Tabeli\xE3o"
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 12
+    baseRewardCredits: 10
     intercomQ1: As assinaturas nas escrituras eram forjadas?
     intercomA1: "Eu s\xF3 acelerava a burocracia. Papel aceita tudo."
     intercomQ2: Reconhece esse carimbo adulterado?
@@ -195,14 +247,26 @@ MonoBehaviour:
     inspectReaction: "Como \xE9 que essa pe\xE7a pesa tanto?! Deve ter chumbo nessa
       balan\xE7a!"
     verdictReaction: "Burocrata sem cora\xE7\xE3o!"
+    reactionOnRepouso: "Isso que \xE9 esp\xEDrito de classe! Colega de carimbo ajuda
+      colega!"
+    reactionOnReencarnacao: Escapando barato de novo! Papel realmente aceita tudo!
+    reactionOnExpurgo: "Covarde! Voc\xEA tamb\xE9m vive de carimbo e me condena por
+      um selo a mais?!"
   - archetypeId: RuralTeacher
     weight: 1.4
     minDayRequired: 1
     occupation: "Professora Prim\xE1ria"
-    certificateTemplate: "\xD3bito natural aos 68 anos. {name} lecionou alfabetiza\xE7\xE3o
-      por 35 anos, com conduta ilibada e forte desejo de continuar aprendendo."
+    certificateTemplate: "\xD3bito natural em 08/10/1969 aos 68 anos. {name} lecionou
+      alfabetiza\xE7\xE3o por 35 anos no Grupo Escolar Estadual sem infra\xE7\xF5es
+      disciplinares."
     hasRedactedText: 0
     hiddenRedactedTemplate: 
+    secondaryDocTitle: "PRONTU\xC1RIO DE MAGIST\xC9RIO"
+    secondaryDocTemplate: "<b>Ficha Funcional #77:</b> 35 anos de reg\xEAncia regular.\n<b>Declara\xE7\xE3o
+      Final:</b> \"Se houver retorno, gostaria de concluir a alfabetiza\xE7\xE3o
+      da turma do turno noturno.\"\n<b>Nota:</b> Sem rel\xEDquia nem m\xE1cula."
+    decisiveClauseTemplate: "35 anos no Grupo Escolar Estadual sem infra\xE7\xF5es
+      disciplinares"
     relicName: 
     karmicWeight: 0
     expectedVerdict: 1
@@ -214,19 +278,30 @@ MonoBehaviour:
     openingLine: Bom dia, inspetor. O senhor tem uma letra muito firme.
     inspectReaction: Tudo conferido nos conformes?
     verdictReaction: "At\xE9 a pr\xF3xima vida, inspetor."
+    reactionOnRepouso: "Oh... n\xE3o esperava um descanso definitivo, mas agrade\xE7o
+      pela delicadeza."
+    reactionOnReencarnacao: Muito obrigada! Vou voltar direto para os quadros-negros!
+    reactionOnExpurgo: "Expurgo?! Deve haver um erro no meu prontu\xE1rio, inspetor!"
   - archetypeId: EmbezzlerAccountant
     weight: 1.3
     minDayRequired: 2
     occupation: Contador
-    certificateTemplate: "\xD3bito por infarto em reparti\xE7\xE3o p\xFAblica. {name}
-      apresentava ficha aparentemente limpa como tesoureiro de funda\xE7\xE3o assistencial."
+    certificateTemplate: "\xD3bito por infarto em 05/03/1969 na reparti\xE7\xE3o
+      p\xFAblica. {name} apresentava ficha p\xFAblica elogiada como tesoureiro da
+      Funda\xE7\xE3o Lar Infantil."
     hasRedactedText: 1
     hiddenRedactedTemplate: "Auditoria sigilosa: desviou 80% das doa\xE7\xF5es do
       orfanato municipal para conta pessoal em 1966."
+    secondaryDocTitle: "BALANCETE BANC\xC1RIO ANEXO"
+    secondaryDocTemplate: "<b>Diverg\xEAncia Cont\xE1bil:</b> Arrecada\xE7\xE3o de
+      1966 = 95.000 Cr$; repassado ao orfanato = 19.000 Cr$.\n<b>Observa\xE7\xE3o:</b>
+      Folha de auditoria censurada pela Diretoria.\n<b>Item Retido:</b> Caneta-Tinteiro
+      de Ouro."
+    decisiveClauseTemplate: "tesoureiro da Funda\xE7\xE3o Lar Infantil"
     relicName: Caneta-Tinteiro de Ouro
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 14
+    baseRewardCredits: 10
     intercomQ1: "Sua gest\xE3o na funda\xE7\xE3o teve alguma irregularidade?"
     intercomA1: Jamais! Meus balancetes sempre fecharam no centavo!
     intercomQ2: "E quanto \xE0s doa\xE7\xF5es desaparecidas de 1966?"
@@ -236,20 +311,31 @@ MonoBehaviour:
       imediatamente."
     inspectReaction: "N\xE3o! Essa tinta n\xE3o devia revelar aquilo! Era confidencial!"
     verdictReaction: "Maldita auditoria do al\xE9m..."
+    reactionOnRepouso: Excelente! A papelada oficial sempre protege quem sabe fazer
+      contas.
+    reactionOnReencarnacao: "Reencarna\xE7\xE3o? \xD3timo, ainda lembro a senha do
+      cofre na Su\xED\xE7a!"
+    reactionOnExpurgo: "Maldita tinta violeta! Aquele relat\xF3rio devia ter queimado
+      junto com o arquivo!"
   - archetypeId: FramedBusDriver
     weight: 1.2
     minDayRequired: 2
     occupation: "Motorista de \xD4nibus"
-    certificateTemplate: "Acidente rodovi\xE1rio fatal na serra. O boletim preliminar
-      culpou {name} por imprud\xEAncia ao volante."
+    certificateTemplate: "Acidente rodovi\xE1rio fatal na Serra do Mar em 22/07/1969.
+      O boletim preliminar responsabilizou {name} por imprud\xEAncia na descida."
     hasRedactedText: 1
     hiddenRedactedTemplate: "Per\xEDcia ocultada pela empresa: mangueira de freio
       rompida por falta de manuten\xE7\xE3o; motorista jogou o ve\xEDculo no barranco
-      para salvar os passageiros."
+      para salvar os 38 passageiros."
+    secondaryDocTitle: "ORDEM DE SERVI\xC7O DA GARAGEM"
+    secondaryDocTemplate: "<b>Protocolo #19-G:</b> {name} assinou 3 advert\xEAncias
+      pedindo troca das lonas de freio em julho/1969.\n<b>Sobreviventes:</b> Todos
+      os 38 passageiros sa\xEDram ilesos.\n<b>Item Retido:</b> Ter\xE7o de Retrovisor."
+    decisiveClauseTemplate: "responsabilizou {name} por imprud\xEAncia na descida"
     relicName: "Ter\xE7o de Retrovisor"
     karmicWeight: -1
     expectedVerdict: 0
-    baseRewardCredits: 14
+    baseRewardCredits: 10
     intercomQ1: "O relat\xF3rio acusa excesso de velocidade na descida."
     intercomA1: "Mentira da ger\xEAncia! Eu avisei tr\xEAs vezes que o freio estava
       falhando!"
@@ -257,21 +343,33 @@ MonoBehaviour:
     intercomA2: "Joguei o \xF4nibus pro barranco do meu lado pra ningu\xE9m cair
       na ribanceira."
     openingLine: "Por favor, inspetor... leia direito esse laudo. Eu n\xE3o fui imprudente."
-    inspectReaction: "A senhora verdade apareceu... Eu sabia que algu\xE9m ia enxergar!"
+    inspectReaction: "A verdade apareceu... Eu sabia que algu\xE9m ia enxergar!"
     verdictReaction: Obrigado por limpar meu nome, inspetor.
+    reactionOnRepouso: Obrigado por limpar meu nome, inspetor... Todos os passageiros
+      chegaram bem.
+    reactionOnReencarnacao: "Queria descansar um pouco, mas pelo menos n\xE3o sa\xED
+      como culpado."
+    reactionOnExpurgo: "Eu morri no barranco para salvar 38 pessoas e voc\xEAs me
+      mandam pro Expurgo?!"
   - archetypeId: CensoredJournalist
     weight: 1.1
     minDayRequired: 2
     occupation: Jornalista
-    certificateTemplate: "\xD3bito por causas n\xE3o esclarecidas em reda\xE7\xE3o
-      de jornal. {name} respondia a processo administrativo por desacato."
+    certificateTemplate: "\xD3bito por causas n\xE3o esclarecidas em 15/11/1969 na
+      reda\xE7\xE3o do Di\xE1rio Popular. {name} respondia a processo administrativo
+      por desacato."
     hasRedactedText: 1
     hiddenRedactedTemplate: "Nota censurada: denunciava despejo ilegal de res\xEDduos
       t\xF3xicos no reservat\xF3rio da cidade antes de falecer."
+    secondaryDocTitle: LAUDA DE IMPRENSA APREENDIDA
+    secondaryDocTemplate: "<b>Edi\xE7\xE3o Extra (Suprimida):</b> Amostras de \xE1gua
+      anexadas por {name} confirmavam contamina\xE7\xE3o industrial.\n<b>Testemunho
+      Tip\xF3grafo:</b> \"Recusou suborno para engavetar a mat\xE9ria.\""
+    decisiveClauseTemplate: respondia a processo administrativo por desacato
     relicName: 
     karmicWeight: 0
     expectedVerdict: 0
-    baseRewardCredits: 14
+    baseRewardCredits: 10
     intercomQ1: "Por que sua ficha cont\xE9m trechos riscados?"
     intercomA1: "Porque incomodei gente poderosa demais antes de fechar a edi\xE7\xE3o."
     intercomQ2: "Voc\xEA publicaria a mat\xE9ria novamente?"
@@ -281,19 +379,30 @@ MonoBehaviour:
     inspectReaction: "A\xED est\xE1 a mat\xE9ria inteira. Agora o veredito \xE9 com
       o senhor."
     verdictReaction: Pelo menos aqui a verdade serviu de alguma coisa.
+    reactionOnRepouso: "Pelo menos aqui embaixo a verdade ainda ganhou primeira p\xE1gina.
+      Obrigado."
+    reactionOnReencarnacao: "Se voltar \xE0 reda\xE7\xE3o, come\xE7o a investigar
+      tudo de novo."
+    reactionOnExpurgo: "Censurado em vida e punido na morte! Voc\xEA serve aos mesmos
+      coron\xE9is!"
   - archetypeId: ClandestinePharmacist
     weight: 1.15
     minDayRequired: 2
     occupation: "Farmac\xEAutico"
-    certificateTemplate: "\xD3bito em domic\xEDlio. {name} teve o registro profissional
+    certificateTemplate: "\xD3bito em domic\xEDlio em 02/12/1969. {name} teve o registro
       cassado por violar o controle oficial de estoque de antibi\xF3ticos."
     hasRedactedText: 1
     hiddenRedactedTemplate: "Registro real: distribu\xEDa antibi\xF3ticos gratuitamente
       \xE0s fam\xEDlias do corti\xE7o durante surto de pneumonia sem cobrar um centavo."
+    secondaryDocTitle: CADERNO DE RECEITAS DA VILA
+    secondaryDocTemplate: "<b>Invent\xE1rio apreendido:</b> 0 Cr$ em caixa; 64 frascos
+      entregues a crian\xE7as febris do Corti\xE7o do Glic\xE9rio.\n<b>Regra Aplic\xE1vel:</b>
+      Verificar Isen\xE7\xE3o DD-013 no Manual.\n<b>Item Retido:</b> Frasco de Penicilina."
+    decisiveClauseTemplate: "violar o controle oficial de estoque de antibi\xF3ticos"
     relicName: "Frasco de Penicilina Sem R\xF3tulo"
     karmicWeight: 1
     expectedVerdict: 0
-    baseRewardCredits: 15
+    baseRewardCredits: 10
     intercomQ1: "O senhor violou o controle de medicamentos sabendo da puni\xE7\xE3o?"
     intercomA1: Sabia. E carrego a culpa de ter falsificado os livros de entrada.
     intercomQ2: Por que assumiu esse risco?
@@ -304,3 +413,8 @@ MonoBehaviour:
     inspectReaction: "Eu me sinto culpado pela fraude... mas n\xE3o me arrependo
       de ter salvado aquelas vidas."
     verdictReaction: "Sua compaix\xE3o honra este tribunal."
+    reactionOnRepouso: "Sua compaix\xE3o honra este tribunal, inspetor... Muito obrigado."
+    reactionOnReencarnacao: "Se voltar, continuarei preparando rem\xE9dio pra quem
+      n\xE3o pode pagar."
+    reactionOnExpurgo: "Voc\xEA leu o que a tinta revelou e ainda assim escolheu
+      a letra fria da lei?!"

@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
   soulName: Dona Zulmira Tavares
   occupation: Costureira
-  certificateSummary: "Falecimento natural aos 84 anos em domic\xEDlio. Dossi\xEA
-    civil regular, sem ocorr\xEAncias criminais ou pend\xEAncias burocr\xE1ticas."
+  certificateSummary: "Falecimento natural aos 84 anos em 12/01/1969, em domic\xEDlio
+    na Vila Mariana. Dossi\xEA civil regular, sem ocorr\xEAncias criminais ou pend\xEAncias
+    burocr\xE1ticas."
   hasRedactedText: 0
   hiddenRedactedText: 
   relicName: 
@@ -37,3 +38,17 @@ MonoBehaviour:
   hasBribeOffer: 0
   bribeOfferText: 
   baseRewardCredits: 10
+  secondaryDocTitle: FICHA CADASTRAL & TESTEMUNHO
+  secondaryDocBody: "<b>Registro Civil #007-A:</b> 50 anos como costureira aut\xF4noma;
+    zero d\xE9bitos.\n<b>Depoimento Familiar:</b> \"Dormiu tranquila ap\xF3s terminar
+    o enxoval da neta.\"\n<b>Nota do Setor 7:</b> Vida comum equilibrada; verificar
+    Manual [M]."
+  decisiveClause: "sem ocorr\xEAncias criminais ou pend\xEAncias burocr\xE1ticas"
+  reactionOnRepouso: Repouso eterno? Oh, que gentileza... mas eu ainda tinha tanta
+    vontade de costurar outra vida.
+  reactionOnReencarnacao: "Muito obrigada, meu jovem! At\xE9 logo e bom trabalho
+    a\xED nessa mesa!"
+  reactionOnExpurgo: "Expurgo?! Meu Deus do c\xE9u, o que uma velha costureira fez
+    pra merecer isso?!"
+  lucidityExtraQuestion: 
+  lucidityExtraAnswer: 

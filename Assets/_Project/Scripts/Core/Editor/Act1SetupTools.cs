@@ -148,6 +148,9 @@ namespace TribunalDasAlmas.Core.Editor
                 GameObject kaelObj = new GameObject("UI_KaelBriefing");
                 KaelBriefingController kaelBriefing = kaelObj.AddComponent<KaelBriefingController>();
 
+                GameObject ledgerObj = new GameObject("UI_EndOfDayLedger");
+                EndOfDayLedgerUI endOfDayLedger = ledgerObj.AddComponent<EndOfDayLedgerUI>();
+
                 // 3. Montagem das Zonas A, B, C, D e E na paleta oficial 70-20-10
                 (TextMeshPro quotaHeaderText, ShiftClockController shiftClock, IntercomController intercomController) =
                     BuildZoneA(sprites, shiftManager, subtitleUI, mainCamera);
@@ -171,6 +174,7 @@ namespace TribunalDasAlmas.Core.Editor
                     kaelBriefing,
                     intercomController,
                     bribeNoteController,
+                    endOfDayLedger,
                     quotaHeaderText,
                     zulmira,
                     valdir,
@@ -292,9 +296,12 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.6f,
                     minDayRequired = 1,
                     occupation = "Sapateiro",
-                    certificateTemplate = "Óbito por causas naturais aos 76 anos. {name} manteve oficina de bairro por quatro décadas sem infrações civis ou pendências espirituais.",
+                    certificateTemplate = "Óbito natural em 14/05/1969 aos 76 anos. {name} manteve oficina no bairro da Luz por 42 anos, sem registros criminais ou pendências civis.",
                     hasRedactedText = false,
                     hiddenRedactedTemplate = string.Empty,
+                    secondaryDocTitle = "EXTRATO PAROQUIAL E CIVIL",
+                    secondaryDocTemplate = "<b>Registro Civil #441-B:</b> Nenhum litígio aberto.\n<b>Testemunho Vizinhança:</b> \"Consertava botinas fiado para operários sem cobrar juros.\"\n<b>Nota:</b> Sem relíquia retida; deseja retomar o ciclo.",
+                    decisiveClauseTemplate = "sem registros criminais ou pendências civis",
                     relicName = string.Empty,
                     karmicWeight = KarmicWeightType.Neutral,
                     expectedVerdict = VerdictType.Reencarnacao,
@@ -305,30 +312,39 @@ namespace TribunalDasAlmas.Core.Editor
                     intercomA2 = "Se puder voltar, ainda tenho muito gosto pelo trabalho bem feito.",
                     openingLine = "Boa tarde, senhor inspetor. Trouxe minha certidão certinha, sem rasura.",
                     inspectReaction = "Pode conferir tudo com calma, não devo nada a ninguém.",
-                    verdictReaction = "Obrigado pela justiça, inspetor."
+                    verdictReaction = "Obrigado pela justiça, inspetor.",
+                    reactionOnRepouso = "Repouso? Agradeço a paz, inspetor... mas eu ainda tinha forças para outra vida.",
+                    reactionOnReencarnacao = "Muito obrigado, inspetor! Prometo cuidar bem da próxima oficina.",
+                    reactionOnExpurgo = "Expurgo?! Que absurdo! Eu nunca roubei nem uma sola de sapato!"
                 },
 
-                // 2. Sacrifício altruísta com isenção DD-013 (Dia 1+)
+                // 2. Sacrifício altruísta (Dia 1+)
                 new CaseArchetypeEntry
                 {
                     archetypeId = "AltruisticFirefighter",
                     weight = 1.2f,
                     minDayRequired = 1,
                     occupation = "Bombeiro Voluntário",
-                    certificateTemplate = "Óbito por intoxicação em incêndio residencial. {name} retornou ao prédio em chamas para retirar duas crianças antes do desabamento do telhado.",
+                    certificateTemplate = "Óbito por asfixia em 03/08/1969 durante incêndio no Cortiço São Jorge. {name} retornou ao 2º pavimento em chamas para retirar duas crianças.",
                     hasRedactedText = false,
                     hiddenRedactedTemplate = string.Empty,
+                    secondaryDocTitle = "BOLETIM DO CORPO DE BOMBEIROS",
+                    secondaryDocTemplate = "<b>Ocorrência #118/69:</b> Ordem de evacuação dada às 02h14.\n<b>Ato Registrado:</b> {name} entrou novamente às 02h17; 2 menores salvos antes do colapso.\n<b>Item Recolhido:</b> Apito de Latão Chamuscado.",
+                    decisiveClauseTemplate = "retornou ao 2º pavimento em chamas para retirar duas crianças",
                     relicName = "Apito de Latão Chamuscado",
                     karmicWeight = KarmicWeightType.AltruisticLevitation,
                     expectedVerdict = VerdictType.Repouso,
-                    baseRewardCredits = 12,
+                    baseRewardCredits = 10,
                     intercomQ1 = "Por que retornou ao segundo andar após o aviso de colapso?",
                     intercomA1 = "Os meninos estavam chorando atrás da porta. Não dava para sair ouvindo aquilo.",
                     intercomQ2 = "Esse apito pertenceu ao senhor em serviço?",
                     intercomA2 = "Sim, usei até o último fôlego para guiar os vizinhos pela fumaça.",
                     openingLine = "Ainda sinto cheiro de fumaça... Os meninos sobreviveram, inspetor?",
                     inspectReaction = "A balança subiu? Eu só fiz o que qualquer vizinho devia fazer.",
-                    verdictReaction = "Finalmente posso descansar um pouco."
+                    verdictReaction = "Finalmente posso descansar um pouco.",
+                    reactionOnRepouso = "Obrigado, inspetor... Saber que as crianças estão vivas já é o bastante para descansar.",
+                    reactionOnReencarnacao = "Voltar tudo de novo sem sequer um descanso? Tudo bem... se houver outro incêndio, entro de novo.",
+                    reactionOnExpurgo = "Expurgo por salvar duas crianças?! Que tribunal doente é esse?!"
                 },
 
                 // 3. Culpa grave evidente na balança (Dia 1+)
@@ -338,20 +354,26 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.3f,
                     minDayRequired = 1,
                     occupation = "Agiota",
-                    certificateTemplate = "Falecimento súbito em escritório particular. {name} acumulou dezenas de notas promissórias fraudulentas tomando moradias de famílias operárias.",
+                    certificateTemplate = "Falecimento súbito em 19/09/1969 em escritório particular. {name} executou 34 despejos mediante notas promissórias com juros adulterados.",
                     hasRedactedText = false,
                     hiddenRedactedTemplate = string.Empty,
+                    secondaryDocTitle = "AUTO DE APREENSÃO COMERCIAL",
+                    secondaryDocTemplate = "<b>Diligência #89-C:</b> Encontradas promissórias rasuradas de 10% para 140% ao mês.\n<b>Vítimas:</b> 12 famílias operárias despejadas no inverno.\n<b>Item Retido:</b> Caderneta de Juros Extorsivos.",
+                    decisiveClauseTemplate = "executou 34 despejos mediante notas promissórias com juros adulterados",
                     relicName = "Caderneta de Juros Extorsivos",
                     karmicWeight = KarmicWeightType.HeavyGuilt,
                     expectedVerdict = VerdictType.Expurgo,
-                    baseRewardCredits = 12,
+                    baseRewardCredits = 10,
                     intercomQ1 = "Confirma que adulterava taxas após a assinatura dos clientes?",
                     intercomA1 = "Negócios são negócios! Ninguém obrigou aquela gente a assinar.",
                     intercomQ2 = "Algum arrependimento pelas famílias despejadas?",
                     intercomA2 = "Arrependimento não paga juros, meu caro.",
                     openingLine = "Ande logo com esse carimbo. Meu tempo sempre valeu caro.",
                     inspectReaction = "Ei! Essa balança está desregulada! Isso é só uma caderneta de papel!",
-                    verdictReaction = "Vocês não sabem com quem estão lidando!"
+                    verdictReaction = "Vocês não sabem com quem estão lidando!",
+                    reactionOnRepouso = "Haha! Eu sabia que até aqui embaixo dinheiro e postura compram paz eterna!",
+                    reactionOnReencarnacao = "Reencarnação? Ótimo, volto sabendo exatamente onde enterrei meus cofres!",
+                    reactionOnExpurgo = "Não! Tirem esse carimbo da minha frente! Eu só cobrava o que estava no papel!"
                 },
 
                 // 4. Parteira comunitária altruísta (Dia 1+)
@@ -361,20 +383,26 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.1f,
                     minDayRequired = 1,
                     occupation = "Parteira",
-                    certificateTemplate = "Falecimento aos 79 anos após noite de plantão voluntário em vila rural. {name} realizou centenas de partos gratuitos durante décadas.",
+                    certificateTemplate = "Falecimento em 27/06/1969 aos 79 anos após caminhada noturna de 11 km na chuva para atender parto de emergência na Vila Esperança.",
                     hasRedactedText = false,
                     hiddenRedactedTemplate = string.Empty,
+                    secondaryDocTitle = "ATESTADO DA ASSOCIAÇÃO RURAL",
+                    secondaryDocTemplate = "<b>Registro Comunitário:</b> 412 nascimentos assistidos entre 1931 e 1969 sem cobrança de honorários.\n<b>Observação Médica:</b> Recusou internação própria para concluir o último parto.\n<b>Item Retido:</b> Tesoura Cirúrgica em Linho.",
+                    decisiveClauseTemplate = "atender parto de emergência na Vila Esperança",
                     relicName = "Tesoura Cirúrgica Enrolada em Linho",
                     karmicWeight = KarmicWeightType.AltruisticLevitation,
                     expectedVerdict = VerdictType.Repouso,
-                    baseRewardCredits = 12,
+                    baseRewardCredits = 10,
                     intercomQ1 = "Nunca cobrou pelos atendimentos na vila?",
                     intercomA1 = "Quem podia dava um pão ou um café. Quem não podia, ganhava um abraço.",
                     intercomQ2 = "A senhora sente cansaço dessa jornada?",
                     intercomA2 = "Um cansaço bom, meu filho. Vi muita vida começar.",
                     openingLine = "Que sala fria, meu filho... Já posso saber qual é o meu destino?",
                     inspectReaction = "Minha velha tesoura... ela nunca falhou comigo.",
-                    verdictReaction = "Deus lhe pague pela bondade."
+                    verdictReaction = "Deus lhe pague pela bondade.",
+                    reactionOnRepouso = "Muito obrigada, meu filho... Agora minhas mãos podem finalmente descansar.",
+                    reactionOnReencarnacao = "Se ainda precisam de alguém para ajudar crianças a nascer, eu volto com alegria.",
+                    reactionOnExpurgo = "Expurgo?! Meu Deus... o que foi que eu fiz de errado nesta vida?!"
                 },
 
                 // 5. Estelionatário de cartório (Dia 1+)
@@ -384,20 +412,26 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.2f,
                     minDayRequired = 1,
                     occupation = "Escrevente de Cartório",
-                    certificateTemplate = "Óbito em acidente de trânsito. {name} falsificou escrituras de terrenos de idosos para revenda a construtoras locais.",
+                    certificateTemplate = "Óbito em colisão rodoviária em 11/04/1969. {name} falsificou 19 escrituras de sítios de idosos analfabetos para revenda a construtoras.",
                     hasRedactedText = false,
                     hiddenRedactedTemplate = string.Empty,
+                    secondaryDocTitle = "LAUDO GRAFOTÉCNICO DO 4º OFÍCIO",
+                    secondaryDocTemplate = "<b>Perícia #302:</b> Carimbo duplicado apreendido no fundo falso da gaveta de {name}.\n<b>Prejuízo:</b> 19 famílias perderam terras registradas desde 1920.\n<b>Item Retido:</b> Carimbo Falso de Tabelião.",
+                    decisiveClauseTemplate = "falsificou 19 escrituras de sítios de idosos analfabetos",
                     relicName = "Carimbo Falso de Tabelião",
                     karmicWeight = KarmicWeightType.HeavyGuilt,
                     expectedVerdict = VerdictType.Expurgo,
-                    baseRewardCredits = 12,
+                    baseRewardCredits = 10,
                     intercomQ1 = "As assinaturas nas escrituras eram forjadas?",
                     intercomA1 = "Eu só acelerava a burocracia. Papel aceita tudo.",
                     intercomQ2 = "Reconhece esse carimbo adulterado?",
                     intercomA2 = "Isso foi plantado nos meus pertences! Não provei nada!",
                     openingLine = "Ah, colega de repartição! A gente pode resolver isso depressa, né?",
                     inspectReaction = "Como é que essa peça pesa tanto?! Deve ter chumbo nessa balança!",
-                    verdictReaction = "Burocrata sem coração!"
+                    verdictReaction = "Burocrata sem coração!",
+                    reactionOnRepouso = "Isso que é espírito de classe! Colega de carimbo ajuda colega!",
+                    reactionOnReencarnacao = "Escapando barato de novo! Papel realmente aceita tudo!",
+                    reactionOnExpurgo = "Covarde! Você também vive de carimbo e me condena por um selo a mais?!"
                 },
 
                 // 6. Professora rural neutra (Dia 1+)
@@ -407,9 +441,12 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.4f,
                     minDayRequired = 1,
                     occupation = "Professora Primária",
-                    certificateTemplate = "Óbito natural aos 68 anos. {name} lecionou alfabetização por 35 anos, com conduta ilibada e forte desejo de continuar aprendendo.",
+                    certificateTemplate = "Óbito natural em 08/10/1969 aos 68 anos. {name} lecionou alfabetização por 35 anos no Grupo Escolar Estadual sem infrações disciplinares.",
                     hasRedactedText = false,
                     hiddenRedactedTemplate = string.Empty,
+                    secondaryDocTitle = "PRONTUÁRIO DE MAGISTÉRIO",
+                    secondaryDocTemplate = "<b>Ficha Funcional #77:</b> 35 anos de regência regular.\n<b>Declaração Final:</b> \"Se houver retorno, gostaria de concluir a alfabetização da turma do turno noturno.\"\n<b>Nota:</b> Sem relíquia nem mácula.",
+                    decisiveClauseTemplate = "35 anos no Grupo Escolar Estadual sem infrações disciplinares",
                     relicName = string.Empty,
                     karmicWeight = KarmicWeightType.Neutral,
                     expectedVerdict = VerdictType.Reencarnacao,
@@ -420,7 +457,10 @@ namespace TribunalDasAlmas.Core.Editor
                     intercomA2 = "Apenas uma turma que deixei no meio do semestre.",
                     openingLine = "Bom dia, inspetor. O senhor tem uma letra muito firme.",
                     inspectReaction = "Tudo conferido nos conformes?",
-                    verdictReaction = "Até a próxima vida, inspetor."
+                    verdictReaction = "Até a próxima vida, inspetor.",
+                    reactionOnRepouso = "Oh... não esperava um descanso definitivo, mas agradeço pela delicadeza.",
+                    reactionOnReencarnacao = "Muito obrigada! Vou voltar direto para os quadros-negros!",
+                    reactionOnExpurgo = "Expurgo?! Deve haver um erro no meu prontuário, inspetor!"
                 },
 
                 // 7. Contador com desvio escondido sob tarja (Dia 2+)
@@ -430,20 +470,26 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.3f,
                     minDayRequired = 2,
                     occupation = "Contador",
-                    certificateTemplate = "Óbito por infarto em repartição pública. {name} apresentava ficha aparentemente limpa como tesoureiro de fundação assistencial.",
+                    certificateTemplate = "Óbito por infarto em 05/03/1969 na repartição pública. {name} apresentava ficha pública elogiada como tesoureiro da Fundação Lar Infantil.",
                     hasRedactedText = true,
                     hiddenRedactedTemplate = "Auditoria sigilosa: desviou 80% das doações do orfanato municipal para conta pessoal em 1966.",
+                    secondaryDocTitle = "BALANCETE BANCÁRIO ANEXO",
+                    secondaryDocTemplate = "<b>Divergência Contábil:</b> Arrecadação de 1966 = 95.000 Cr$; repassado ao orfanato = 19.000 Cr$.\n<b>Observação:</b> Folha de auditoria censurada pela Diretoria.\n<b>Item Retido:</b> Caneta-Tinteiro de Ouro.",
+                    decisiveClauseTemplate = "tesoureiro da Fundação Lar Infantil",
                     relicName = "Caneta-Tinteiro de Ouro",
                     karmicWeight = KarmicWeightType.HeavyGuilt,
                     expectedVerdict = VerdictType.Expurgo,
-                    baseRewardCredits = 14,
+                    baseRewardCredits = 10,
                     intercomQ1 = "Sua gestão na fundação teve alguma irregularidade?",
                     intercomA1 = "Jamais! Meus balancetes sempre fecharam no centavo!",
                     intercomQ2 = "E quanto às doações desaparecidas de 1966?",
                     intercomA2 = "Isso... isso foi arquivado sob sigilo! O senhor não tem direito de ler!",
                     openingLine = "Minha ficha está impecável. Peço que libere meu Repouso imediatamente.",
                     inspectReaction = "Não! Essa tinta não devia revelar aquilo! Era confidencial!",
-                    verdictReaction = "Maldita auditoria do além..."
+                    verdictReaction = "Maldita auditoria do além...",
+                    reactionOnRepouso = "Excelente! A papelada oficial sempre protege quem sabe fazer contas.",
+                    reactionOnReencarnacao = "Reencarnação? Ótimo, ainda lembro a senha do cofre na Suíça!",
+                    reactionOnExpurgo = "Maldita tinta violeta! Aquele relatório devia ter queimado junto com o arquivo!"
                 },
 
                 // 8. Motorista acusado injustamente — tarja inocenta (Dia 2+)
@@ -453,20 +499,26 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.2f,
                     minDayRequired = 2,
                     occupation = "Motorista de Ônibus",
-                    certificateTemplate = "Acidente rodoviário fatal na serra. O boletim preliminar culpou {name} por imprudência ao volante.",
+                    certificateTemplate = "Acidente rodoviário fatal na Serra do Mar em 22/07/1969. O boletim preliminar responsabilizou {name} por imprudência na descida.",
                     hasRedactedText = true,
-                    hiddenRedactedTemplate = "Perícia ocultada pela empresa: mangueira de freio rompida por falta de manutenção; motorista jogou o veículo no barranco para salvar os passageiros.",
+                    hiddenRedactedTemplate = "Perícia ocultada pela empresa: mangueira de freio rompida por falta de manutenção; motorista jogou o veículo no barranco para salvar os 38 passageiros.",
+                    secondaryDocTitle = "ORDEM DE SERVIÇO DA GARAGEM",
+                    secondaryDocTemplate = "<b>Protocolo #19-G:</b> {name} assinou 3 advertências pedindo troca das lonas de freio em julho/1969.\n<b>Sobreviventes:</b> Todos os 38 passageiros saíram ilesos.\n<b>Item Retido:</b> Terço de Retrovisor.",
+                    decisiveClauseTemplate = "responsabilizou {name} por imprudência na descida",
                     relicName = "Terço de Retrovisor",
                     karmicWeight = KarmicWeightType.AltruisticLevitation,
                     expectedVerdict = VerdictType.Repouso,
-                    baseRewardCredits = 14,
+                    baseRewardCredits = 10,
                     intercomQ1 = "O relatório acusa excesso de velocidade na descida.",
                     intercomA1 = "Mentira da gerência! Eu avisei três vezes que o freio estava falhando!",
                     intercomQ2 = "O que o senhor fez quando perdeu o pedal?",
                     intercomA2 = "Joguei o ônibus pro barranco do meu lado pra ninguém cair na ribanceira.",
                     openingLine = "Por favor, inspetor... leia direito esse laudo. Eu não fui imprudente.",
-                    inspectReaction = "A senhora verdade apareceu... Eu sabia que alguém ia enxergar!",
-                    verdictReaction = "Obrigado por limpar meu nome, inspetor."
+                    inspectReaction = "A verdade apareceu... Eu sabia que alguém ia enxergar!",
+                    verdictReaction = "Obrigado por limpar meu nome, inspetor.",
+                    reactionOnRepouso = "Obrigado por limpar meu nome, inspetor... Todos os passageiros chegaram bem.",
+                    reactionOnReencarnacao = "Queria descansar um pouco, mas pelo menos não saí como culpado.",
+                    reactionOnExpurgo = "Eu morri no barranco para salvar 38 pessoas e vocês me mandam pro Expurgo?!"
                 },
 
                 // 9. Jornalista censurado sob tarja (Dia 2+)
@@ -476,43 +528,55 @@ namespace TribunalDasAlmas.Core.Editor
                     weight = 1.1f,
                     minDayRequired = 2,
                     occupation = "Jornalista",
-                    certificateTemplate = "Óbito por causas não esclarecidas em redação de jornal. {name} respondia a processo administrativo por desacato.",
+                    certificateTemplate = "Óbito por causas não esclarecidas em 15/11/1969 na redação do Diário Popular. {name} respondia a processo administrativo por desacato.",
                     hasRedactedText = true,
                     hiddenRedactedTemplate = "Nota censurada: denunciava despejo ilegal de resíduos tóxicos no reservatório da cidade antes de falecer.",
+                    secondaryDocTitle = "LAUDA DE IMPRENSA APREENDIDA",
+                    secondaryDocTemplate = "<b>Edição Extra (Suprimida):</b> Amostras de água anexadas por {name} confirmavam contaminação industrial.\n<b>Testemunho Tipógrafo:</b> \"Recusou suborno para engavetar a matéria.\"",
+                    decisiveClauseTemplate = "respondia a processo administrativo por desacato",
                     relicName = string.Empty,
                     karmicWeight = KarmicWeightType.Neutral,
                     expectedVerdict = VerdictType.Repouso,
-                    baseRewardCredits = 14,
+                    baseRewardCredits = 10,
                     intercomQ1 = "Por que sua ficha contém trechos riscados?",
                     intercomA1 = "Porque incomodei gente poderosa demais antes de fechar a edição.",
                     intercomQ2 = "Você publicaria a matéria novamente?",
                     intercomA2 = "Sem hesitar. A população precisava saber o que estava na água.",
                     openingLine = "Até aqui embaixo censuram os jornais? Quero ver se o senhor lê nas entrelinhas.",
                     inspectReaction = "Aí está a matéria inteira. Agora o veredito é com o senhor.",
-                    verdictReaction = "Pelo menos aqui a verdade serviu de alguma coisa."
+                    verdictReaction = "Pelo menos aqui a verdade serviu de alguma coisa.",
+                    reactionOnRepouso = "Pelo menos aqui embaixo a verdade ainda ganhou primeira página. Obrigado.",
+                    reactionOnReencarnacao = "Se voltar à redação, começo a investigar tudo de novo.",
+                    reactionOnExpurgo = "Censurado em vida e punido na morte! Você serve aos mesmos coronéis!"
                 },
 
-                // 10. Farmacêutico que quebrou a lei para salvar carentes (Dia 2+)
+                // 10. Farmacêutico DD-013 (Dia 2+)
                 new CaseArchetypeEntry
                 {
                     archetypeId = "ClandestinePharmacist",
                     weight = 1.15f,
                     minDayRequired = 2,
                     occupation = "Farmacêutico",
-                    certificateTemplate = "Óbito em domicílio. {name} teve o registro profissional cassado por violar o controle oficial de estoque de antibióticos.",
+                    certificateTemplate = "Óbito em domicílio em 02/12/1969. {name} teve o registro cassado por violar o controle oficial de estoque de antibióticos.",
                     hasRedactedText = true,
                     hiddenRedactedTemplate = "Registro real: distribuía antibióticos gratuitamente às famílias do cortiço durante surto de pneumonia sem cobrar um centavo.",
+                    secondaryDocTitle = "CADERNO DE RECEITAS DA VILA",
+                    secondaryDocTemplate = "<b>Inventário apreendido:</b> 0 Cr$ em caixa; 64 frascos entregues a crianças febris do Cortiço do Glicério.\n<b>Regra Aplicável:</b> Verificar Isenção DD-013 no Manual.\n<b>Item Retido:</b> Frasco de Penicilina.",
+                    decisiveClauseTemplate = "violar o controle oficial de estoque de antibióticos",
                     relicName = "Frasco de Penicilina Sem Rótulo",
                     karmicWeight = KarmicWeightType.HeavyGuilt,
                     expectedVerdict = VerdictType.Repouso,
-                    baseRewardCredits = 15,
+                    baseRewardCredits = 10,
                     intercomQ1 = "O senhor violou o controle de medicamentos sabendo da punição?",
                     intercomA1 = "Sabia. E carrego a culpa de ter falsificado os livros de entrada.",
                     intercomQ2 = "Por que assumiu esse risco?",
                     intercomA2 = "Porque as crianças do cortiço estavam morrendo sem receita nem dinheiro.",
                     openingLine = "Sei que violei o regulamento, inspetor. Mas olhe além do que está riscado.",
                     inspectReaction = "Eu me sinto culpado pela fraude... mas não me arrependo de ter salvado aquelas vidas.",
-                    verdictReaction = "Sua compaixão honra este tribunal."
+                    verdictReaction = "Sua compaixão honra este tribunal.",
+                    reactionOnRepouso = "Sua compaixão honra este tribunal, inspetor... Muito obrigado.",
+                    reactionOnReencarnacao = "Se voltar, continuarei preparando remédio pra quem não pode pagar.",
+                    reactionOnExpurgo = "Você leu o que a tinta revelou e ainda assim escolheu a letra fria da lei?!"
                 }
             };
 
@@ -535,9 +599,12 @@ namespace TribunalDasAlmas.Core.Editor
             {
                 c.soulName = "Dona Zulmira Tavares";
                 c.occupation = "Costureira";
-                c.certificateSummary = "Falecimento natural aos 84 anos em domicílio. Dossiê civil regular, sem ocorrências criminais ou pendências burocráticas.";
+                c.certificateSummary = "Falecimento natural aos 84 anos em 12/01/1969, em domicílio na Vila Mariana. Dossiê civil regular, sem ocorrências criminais ou pendências burocráticas.";
                 c.hasRedactedText = false;
                 c.hiddenRedactedText = string.Empty;
+                c.secondaryDocTitle = "FICHA CADASTRAL & TESTEMUNHO";
+                c.secondaryDocBody = "<b>Registro Civil #007-A:</b> 50 anos como costureira autônoma; zero débitos.\n<b>Depoimento Familiar:</b> \"Dormiu tranquila após terminar o enxoval da neta.\"\n<b>Nota do Setor 7:</b> Vida comum equilibrada; verificar Manual [M].";
+                c.decisiveClause = "sem ocorrências criminais ou pendências burocráticas";
                 c.relicName = string.Empty;
                 c.karmicWeight = KarmicWeightType.Neutral;
                 c.expectedVerdict = VerdictType.Reencarnacao;
@@ -551,6 +618,9 @@ namespace TribunalDasAlmas.Core.Editor
                 c.openingDialogue = "Bom dia, meu filho. Disseram que é aqui o Setor 7... Trouxe minha certidão direitinho.";
                 c.inspectReactionDialogue = "Não tenho nada a esconder, pode olhar cada linha com calma.";
                 c.verdictReactionDialogue = "Muito obrigada, meu jovem. Bom trabalho aí nessa mesa!";
+                c.reactionOnRepouso = "Repouso eterno? Oh, que gentileza... mas eu ainda tinha tanta vontade de costurar outra vida.";
+                c.reactionOnReencarnacao = "Muito obrigada, meu jovem! Até logo e bom trabalho aí nessa mesa!";
+                c.reactionOnExpurgo = "Expurgo?! Meu Deus do céu, o que uma velha costureira fez pra merecer isso?!";
                 c.hasBribeOffer = false;
                 c.bribeOfferText = string.Empty;
                 c.baseRewardCredits = 10;
@@ -561,9 +631,12 @@ namespace TribunalDasAlmas.Core.Editor
             {
                 c.soulName = "Valdir Nogueira";
                 c.occupation = "Maquinista";
-                c.certificateSummary = "Laudo de acidente ferroviário no ramal sul. Permaneceu na cabine acionando manualmente o freio de emergência até o impacto, salvando mais de duzentos passageiros.";
+                c.certificateSummary = "Laudo de acidente ferroviário no Ramal Sul em 04/02/1969. Permaneceu na cabine acionando manualmente o freio de emergência até o impacto, salvando 214 passageiros.";
                 c.hasRedactedText = false;
                 c.hiddenRedactedText = string.Empty;
+                c.secondaryDocTitle = "RELATÓRIO DA REDE FERROVIÁRIA";
+                c.secondaryDocBody = "<b>Inquérito #41-RF:</b> Falha mecânica na válvula mestra às 06h42.\n<b>Testemunho do Foguista:</b> \"Valdir gritou para eu saltar e ficou segurando o freio auxiliar antes da ponte.\"\n<b>Relíquia:</b> Relógio de Bolso Derretido (parou às 06h44).";
+                c.decisiveClause = "acionando manualmente o freio de emergência até o impacto";
                 c.relicName = "Relógio de Bolso Derretido";
                 c.karmicWeight = KarmicWeightType.AltruisticLevitation;
                 c.expectedVerdict = VerdictType.Repouso;
@@ -577,9 +650,12 @@ namespace TribunalDasAlmas.Core.Editor
                 c.openingDialogue = "Com licença, inspetor. Me entregaram esse relógio na entrada... disseram que o senhor precisa pesar.";
                 c.inspectReactionDialogue = "Olha só o prato subindo... Pelo menos todos os passageiros chegaram em casa inteiros.";
                 c.verdictReactionDialogue = "Descanse o trem no pátio, finalmente.";
+                c.reactionOnRepouso = "Obrigado, inspetor... Finalmente posso estacionar a locomotiva e descansar.";
+                c.reactionOnReencarnacao = "De volta à linha? Tudo bem... se precisar de maquinista de novo, estarei lá.";
+                c.reactionOnExpurgo = "Expurgo?! Eu salvei duzentos passageiros com a minha própria vida!";
                 c.hasBribeOffer = false;
                 c.bribeOfferText = string.Empty;
-                c.baseRewardCredits = 12;
+                c.baseRewardCredits = 10;
             });
 
             // Dia 2 — Caso 1 (Libera Tinta Reveladora M3 + Interfone M5)
@@ -587,9 +663,12 @@ namespace TribunalDasAlmas.Core.Editor
             {
                 c.soulName = "Artur Mendonça";
                 c.occupation = "Operário";
-                c.certificateSummary = "Óbito por descarga elétrica durante furto de cabos de cobre em subestação desativada. Consta ocorrência policial por furto qualificado.";
+                c.certificateSummary = "Óbito por descarga elétrica em 18/05/1969 durante furto de cabos de cobre em subestação desativada. Consta B.O. policial por furto qualificado.";
                 c.hasRedactedText = true;
                 c.hiddenRedactedText = "Insulina adquirida ilegalmente para a filha com a venda dos cabos de cobre.";
+                c.secondaryDocTitle = "RECEITUÁRIO & OCORRÊNCIA POLICIAL";
+                c.secondaryDocBody = "<b>B.O. #904/69:</b> Apreendidos 4 kg de cobre e alicate.\n<b>Recibo Anexo (Farmácia Central):</b> Compra urgente de insulina pediátrica no mesmo dia.\n<b>Atenção:</b> Pese a relíquia e aplique a Tinta Reveladora na tarja!";
+                c.decisiveClause = "Consta B.O. policial por furto qualificado";
                 c.relicName = "Alicate Isolado Queimado";
                 c.karmicWeight = KarmicWeightType.HeavyGuilt;
                 c.expectedVerdict = VerdictType.Repouso;
@@ -603,9 +682,12 @@ namespace TribunalDasAlmas.Core.Editor
                 c.openingDialogue = "Eu sei o que está escrito aí em cima, inspetor... mas tem uma linha riscada que explica tudo.";
                 c.inspectReactionDialogue = "Eu carrego a culpa do roubo... mas a Clara precisava daquela insulina para viver.";
                 c.verdictReactionDialogue = "Obrigado por olhar além da tarja, senhor.";
+                c.reactionOnRepouso = "Obrigado por olhar além da tarja e da culpa, inspetor... minha filha sobreviveu graças àquela noite.";
+                c.reactionOnReencarnacao = "Se eu voltar, juro que encontro um jeito honesto de cuidar da minha família.";
+                c.reactionOnExpurgo = "O senhor nem leu o que estava escondido?! Eu só queria salvar minha filha!";
                 c.hasBribeOffer = false;
                 c.bribeOfferText = string.Empty;
-                c.baseRewardCredits = 15;
+                c.baseRewardCredits = 10;
             });
 
             // Dia 2 — Gatilho de Meio de Expediente (Dr. Otávio Magalhães — Arquivo de 1968 + Suborno)
@@ -613,9 +695,12 @@ namespace TribunalDasAlmas.Core.Editor
             {
                 c.soulName = "Dr. Otávio Magalhães";
                 c.occupation = "Ex-Diretor de Patrimônio";
-                c.certificateSummary = "Óbito por embolia em clínica privada. Ficha pública elogia serviços prestados à administração municipal nos anos 1960.";
+                c.certificateSummary = "Óbito por embolia em 09/07/1969 em clínica privada. Ficha pública elogia serviços prestados à administração municipal nos anos 1960.";
                 c.hasRedactedText = true;
                 c.hiddenRedactedText = "Mandante do incêndio criminoso do Arquivo Municipal de 1968 para destruir registros de vítimas e contratos ilícitos.";
+                c.secondaryDocTitle = "MEMORANDO DE PATRIMÔNIO (1968)";
+                c.secondaryDocBody = "<b>Ordem Interna 14/12/1968:</b> \"Autorizo a transferência de galões de solvente ao subsolo do Arquivo Municipal às 23h.\"\n<b>Assinatura:</b> O. Magalhães.\n<b>Relíquia:</b> Abotoadura Chamuscada de 1968.";
+                c.decisiveClause = "serviços prestados à administração municipal nos anos 1960";
                 c.relicName = "Abotoadura Chamuscada de 1968";
                 c.karmicWeight = KarmicWeightType.HeavyGuilt;
                 c.expectedVerdict = VerdictType.Expurgo;
@@ -629,9 +714,12 @@ namespace TribunalDasAlmas.Core.Editor
                 c.openingDialogue = "Escute bem, funcionário: o senhor Sombra já deixou um bilhete para você na fresta da mesa. Carimbe Repouso e todos ganhamos.";
                 c.inspectReactionDialogue = "Como ousa mexer nos papéis de 1968?! Aquele arquivo foi queimado para permanecer em cinzas!";
                 c.verdictReactionDialogue = "Você vai se arrepender de contrariar gente da Diretoria!";
+                c.reactionOnRepouso = "Haha! Eu sabia que até no além gente inteligente entende o valor de um bom acordo!";
+                c.reactionOnReencarnacao = "Reencarnação serve! Em poucas décadas recupero tudo o que deixei para trás!";
+                c.reactionOnExpurgo = "Você vai se arrepender amargamente de contrariar a Diretoria e os amigos de 1968!";
                 c.hasBribeOffer = true;
                 c.bribeOfferText = "Bilhete de V. Sombra (+25 CR e -1 Advertência de Kael) por carimbar Repouso Eterno.";
-                c.baseRewardCredits = 15;
+                c.baseRewardCredits = 10;
             });
 
             // Dia 3 — 2ª Alma Obrigatória (Clara Mendes — Enfermeira ligada ao Arquivo de 1968)
@@ -639,9 +727,12 @@ namespace TribunalDasAlmas.Core.Editor
             {
                 c.soulName = "Clara Mendes";
                 c.occupation = "Enfermeira";
-                c.certificateSummary = "Óbito por exaustão respiratória após incêndio de 1968. Consta advertência formal por retirada não autorizada de prontuários hospitalares.";
+                c.certificateSummary = "Óbito por exaustão respiratória após o incêndio de dezembro de 1968. Consta advertência formal por retirada não autorizada de prontuários hospitalares.";
                 c.hasRedactedText = true;
                 c.hiddenRedactedText = "Salvou os prontuários das vítimas do incêndio do Arquivo Municipal de 1968 e entregou cópias a Helena Vasconcellos.";
+                c.secondaryDocTitle = "LIVRO DE PLANTÃO — SANTA CASA (1968)";
+                c.secondaryDocBody = "<b>Registro 15/12/1968:</b> Fumaça tóxica inalada ao resgatar fichas do Arquivo vizinho.\n<b>Anotação à margem:</b> \"Entreguei a pasta azul à Arquivista Helena antes que a Diretoria fechasse a ala.\"\n<b>Relíquia:</b> Crachá da Santa Casa (1968).";
+                c.decisiveClause = "retirada não autorizada de prontuários hospitalares";
                 c.relicName = "Crachá da Santa Casa (1968)";
                 c.karmicWeight = KarmicWeightType.AltruisticLevitation;
                 c.expectedVerdict = VerdictType.Repouso;
@@ -655,9 +746,12 @@ namespace TribunalDasAlmas.Core.Editor
                 c.openingDialogue = "Inspetor... o senhor também viu os papéis de 1968 ontem? Preciso que leia o que esconderam na minha ficha.";
                 c.inspectReactionDialogue = "A Helena está logo atrás na fila... Não deixe a Diretoria apagar o nome que ela carrega.";
                 c.verdictReactionDialogue = "A verdade finalmente está chegando à mesa certa.";
+                c.reactionOnRepouso = "Obrigada, inspetor... A Helena está logo atrás. Por favor, ouça o que ela tem a dizer sobre 1968.";
+                c.reactionOnReencarnacao = "Mesmo que eu volte sem lembranças, a verdade já ficou gravada nessa mesa.";
+                c.reactionOnExpurgo = "Expurgo?! Eu salvei a memória das vítimas de 1968 e você me condena por ordem deles?!";
                 c.hasBribeOffer = false;
                 c.bribeOfferText = string.Empty;
-                c.baseRewardCredits = 16;
+                c.baseRewardCredits = 10;
             });
 
             // Dia 3 — Clímax do Ato I (Helena Vasconcellos — Revela "Gabriel Lacerda" sob a tarja)
@@ -665,9 +759,12 @@ namespace TribunalDasAlmas.Core.Editor
             {
                 c.soulName = "Helena Vasconcellos";
                 c.occupation = "Arquivista Chefe";
-                c.certificateSummary = "Falecimento por queda em escadaria da repartição durante auditoria de 1968. Registro oficial classificado sob sigilo absoluto da Diretoria.";
+                c.certificateSummary = "Falecimento por queda em escadaria da repartição em 18/12/1968 durante auditoria de 1968. Registro oficial classificado sob sigilo absoluto da Diretoria.";
                 c.hasRedactedText = true;
                 c.hiddenRedactedText = "Testemunha-chave do incêndio de 1968: protegeu até a morte o dossiê original de Gabriel Lacerda.";
+                c.secondaryDocTitle = "ATA SECRETA DO COFRE — SETOR 7";
+                c.secondaryDocBody = "<b>Dossiê #000-GL:</b> O inspetor que investigava os desvios de Dr. Otávio desapareceu na mesma noite do incêndio.\n<b>Anotação manuscrita:</b> \"Se você esqueceu seu próprio nome, use a tinta na certidão.\"\n<b>Relíquia:</b> Chave do Cofre do Setor 7.";
+                c.decisiveClause = "classificado sob sigilo absoluto da Diretoria";
                 c.relicName = "Chave do Cofre do Setor 7";
                 c.karmicWeight = KarmicWeightType.AltruisticLevitation;
                 c.expectedVerdict = VerdictType.Repouso;
@@ -675,15 +772,20 @@ namespace TribunalDasAlmas.Core.Editor
                 c.intercomAnswer1 = "Porque o nome que escondi nessa folha diz respeito diretamente a quem está sentado nessa cadeira.";
                 c.intercomQuestion2 = "Quem é Gabriel Lacerda?";
                 c.intercomAnswer2 = "Use a tinta, inspetor. Quando ler esse nome, vai entender por que o Setor 7 nunca deixou você sair.";
+                c.lucidityExtraQuestion = "Como eu — Gabriel Lacerda — acabei preso como Auditor 404?";
+                c.lucidityExtraAnswer = "Você descobriu o esquema de 1968 antes de morrer no incêndio. A Diretoria apagou sua memória e o condenou a julgar almas para sempre... mas a chave está com você agora.";
                 c.isOnboardingNoTimer = false;
                 c.isStoryCase = true;
                 c.storyDay = 3;
                 c.openingDialogue = "Finalmente cheguei à sua janela... Antes de carimbar qualquer coisa, use a tinta nessa tarja.";
                 c.inspectReactionDialogue = "Gabriel Lacerda... Você reconhece esse nome, não reconhece? Guarde essa chave. O Ato I termina aqui.";
                 c.verdictReactionDialogue = "Agora você sabe a verdade. Não confie no Auditor 404.";
+                c.reactionOnRepouso = "Você lembrou, Gabriel... Guarde essa chave. Quando o Ato II começar, abra o cofre do Setor 7.";
+                c.reactionOnReencarnacao = "Não me deixe voltar sem você lembrar quem é, Gabriel... procure pelo seu próprio nome!";
+                c.reactionOnExpurgo = "Você apagou a única testemunha da sua própria história, Gabriel... o Inspetor Kael venceu.";
                 c.hasBribeOffer = false;
                 c.bribeOfferText = string.Empty;
-                c.baseRewardCredits = 20;
+                c.baseRewardCredits = 10;
             });
         }
 
@@ -1344,6 +1446,7 @@ namespace TribunalDasAlmas.Core.Editor
             KaelBriefingController kaelBriefing,
             IntercomController intercomController,
             BribeNoteController bribeNoteController,
+            EndOfDayLedgerUI endOfDayLedger,
             TextMeshPro quotaHeaderText,
             SoulCaseData zulmira,
             SoulCaseData valdir,
@@ -1367,11 +1470,11 @@ namespace TribunalDasAlmas.Core.Editor
             so.FindProperty("deskVisualSize").vector2Value = new Vector2(19.6f, 12.6f);
 
             so.FindProperty("certificateSize").vector2Value = new Vector2(6.8f, 8.4f);
-            so.FindProperty("certificateSpawnPos").vector2Value = new Vector2(-2.6f, -4.2f);
-            so.FindProperty("auxiliarySlipSize").vector2Value = new Vector2(5.6f, 4.6f);
-            so.FindProperty("auxiliarySlipSpawnPos").vector2Value = new Vector2(4.4f, -5.8f);
-            so.FindProperty("relicItemSize").vector2Value = new Vector2(4.6f, 2.4f);
-            so.FindProperty("documentFontSize").floatValue = 5.2f;
+            so.FindProperty("certificateSpawnPos").vector2Value = new Vector2(-3.2f, -4.3f);
+            so.FindProperty("auxiliarySlipSize").vector2Value = new Vector2(5.9f, 6.8f);
+            so.FindProperty("auxiliarySlipSpawnPos").vector2Value = new Vector2(3.8f, -4.7f);
+            so.FindProperty("relicItemSize").vector2Value = new Vector2(4.6f, 2.2f);
+            so.FindProperty("documentFontSize").floatValue = 5.0f;
             so.FindProperty("offscreenSlideOffsetX").floatValue = 16.0f;
             so.FindProperty("bottomSlotExitY").floatValue = -14.5f;
 
@@ -1387,6 +1490,7 @@ namespace TribunalDasAlmas.Core.Editor
             so.FindProperty("kaelBriefing").objectReferenceValue = kaelBriefing;
             so.FindProperty("intercomController").objectReferenceValue = intercomController;
             so.FindProperty("bribeNoteController").objectReferenceValue = bribeNoteController;
+            so.FindProperty("endOfDayLedger").objectReferenceValue = endOfDayLedger;
 
             AssignRequiredStoryProperty(so, "day1Case1_Zulmira", zulmira);
             AssignRequiredStoryProperty(so, "day1Case2_Valdir", valdir);

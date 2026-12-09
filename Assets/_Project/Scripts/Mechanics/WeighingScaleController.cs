@@ -531,7 +531,10 @@ namespace TribunalDasAlmas.Mechanics
 
         private static bool IsPointerBlockedByUi()
         {
-            if (KaelBriefingController.IsAnyModalOpen || AuditorManualUI.IsManualOpen || IntercomController.IsPanelOpen)
+            if (KaelBriefingController.IsAnyModalOpen ||
+                AuditorManualUI.IsManualOpen ||
+                IntercomController.IsPanelOpen ||
+                EndOfDayLedgerUI.IsLedgerOpen)
             {
                 return true;
             }

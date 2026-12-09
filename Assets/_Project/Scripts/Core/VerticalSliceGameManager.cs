@@ -35,10 +35,11 @@ namespace TribunalDasAlmas.Core
         private const string SortingLayerDraggableDocs = "30_DraggableDocs";
 
         // Paleta de cores oficial
-        private static readonly Color ColorDeskSurface = new Color32(0x4A, 0x54, 0x48, 0xFF); // #4A5448 Oliva Decadente
-        private static readonly Color ColorDeskFrame = new Color32(0x2E, 0x23, 0x1E, 0xFF);   // #2E231E Mogno Desgastado
-        private static readonly Color ColorPaperCream = new Color32(0xDF, 0xD5, 0xC0, 0xFF);  // #DFD5C0 Creme Certidão
-        private static readonly Color ColorInkOutline = new Color32(0x1C, 0x20, 0x26, 0xFF);  // #1C2026 Contorno / Tinta
+        private static readonly Color ColorDeskSurface = new Color32(0x4A, 0x54, 0x48, 0xFF);      // #4A5448 Oliva Decadente
+        private static readonly Color ColorDeskFrame = new Color32(0x2E, 0x23, 0x1E, 0xFF);        // #2E231E Mogno Desgastado
+        private static readonly Color ColorPaperCream = new Color32(0xDF, 0xD5, 0xC0, 0xFF);       // #DFD5C0 Creme Certidão
+        private static readonly Color ColorMimeographPaper = new Color32(0xC8, 0xB9, 0x9E, 0xFF);  // #C8B99E Papel Mimeógrafo
+        private static readonly Color ColorInkOutline = new Color32(0x1C, 0x20, 0x26, 0xFF);       // #1C2026 Contorno / Tinta
 
         [Header("Casos da Vertical Slice (Ordem Sequencial)")]
         [SerializeField] private List<SoulCaseData> verticalSliceCases = new List<SoulCaseData>();
@@ -77,11 +78,15 @@ namespace TribunalDasAlmas.Core
 
         private Sprite _solidWhiteSprite;
         private Sprite _borderedPaperSprite;
+        private Sprite _borderedMimeographSprite;
 
         private Transform _deskVisualRoot;
         private Transform _documentsRoot;
         protected TextMeshPro _statusHeaderText;
         protected DraggableDocument _currentCertificateDocument;
+        protected TextMeshPro _currentCertificateText;
+        protected string _currentCertificateRawText;
+        private float _slideSpeedMultiplier = 1.0f;
 
         protected Coroutine _transitionCoroutine;
         protected int _currentCaseIndex = -1;
@@ -324,6 +329,8 @@ namespace TribunalDasAlmas.Core
             SetState(DeskState.LoadingCase);
             _hasStampApplied = false;
             _currentCertificateDocument = null;
+            _currentCertificateText = null;
+            _currentCertificateRawText = null;
 
             List<(DraggableDocument doc, Vector3 targetPos)> spawnedDocs = SpawnCaseDocuments(caseData, caseIndex);
 
@@ -380,35 +387,82 @@ namespace TribunalDasAlmas.Core
             }
         }
 
+        /// <summary>
+        /// Ajusta o multiplicador de duração das animações de entrada e saída dos papéis (ex.: 0.5f para Válvula de Alta Pressão).
+        /// </summary>
+        public void SetSlideSpeedMultiplier(float multiplier)
+        {
+            _slideSpeedMultiplier = Mathf.Clamp(multiplier, 0.2f, 2.0f);
+        }
+
+        /// <summary>
+        /// Destaca em negrito/cor de alto contraste na Certidão atual a cláusula decisiva do caso
+        /// (habilitado pelo upgrade Contrapeso de Latão Calibrado ao pesar a relíquia).
+        /// </summary>
+        public void HighlightDecisiveClauseOnCurrentCertificate()
+        {
+            SoulCaseData activeCase = CurrentCase;
+            if (activeCase == null || _currentCertificateText == null || string.IsNullOrWhiteSpace(_currentCertificateRawText))
+            {
+                return;
+            }
+
+            string clause = activeCase.decisiveClause;
+            if (string.IsNullOrWhiteSpace(clause))
+            {
+                return;
+            }
+
+            int idx = _currentCertificateRawText.IndexOf(clause, StringComparison.OrdinalIgnoreCase);
+            if (idx >= 0)
+            {
+                string originalSlice = _currentCertificateRawText.Substring(idx, clause.Length);
+                string highlighted = _currentCertificateRawText.Substring(0, idx) +
+                                     $"<color=#8C2D19><b><u>{originalSlice}</u></b></color>" +
+                                     _currentCertificateRawText.Substring(idx + clause.Length);
+                _currentCertificateText.text = highlighted;
+            }
+            else
+            {
+                _currentCertificateText.text =
+                    _currentCertificateRawText +
+                    $"\n\n<color=#8C2D19><b>[CONTRAPESO]: {clause}</b></color>";
+            }
+        }
+
         private List<(DraggableDocument doc, Vector3 targetPos)> SpawnCaseDocuments(SoulCaseData caseData, int caseIndex)
         {
             List<(DraggableDocument doc, Vector3 targetPos)> spawned = new List<(DraggableDocument, Vector3)>();
 
-            // Documento Principal: Certidão de Óbito
+            // Documento 1: Certidão de Passamento em Creme (#DFD5C0) à esquerda do tapete
             Vector3 certTargetPos = new Vector3(
                 Mathf.Clamp(certificateSpawnPos.x, deskBoundsMin.x, deskBoundsMax.x),
                 Mathf.Clamp(certificateSpawnPos.y, deskBoundsMin.y, deskBoundsMax.y),
                 0f);
 
             string certificateBody =
-                $"<b>CERTIDÃO DE ÓBITO — CASO {(caseIndex + 1):00}</b>\n" +
+                $"<b>CERTIDÃO DE PASSAMENTO — CASO {(caseIndex + 1):00}</b>\n" +
                 $"────────────────────────\n" +
                 $"<b>Alma:</b> {caseData.soulName}\n" +
                 $"<b>Ocupação:</b> {caseData.occupation}\n\n" +
-                $"<b>Resumo do Laudo:</b>\n{caseData.certificateSummary}";
+                $"<b>Laudo Oficial:</b>\n{caseData.certificateSummary}";
+
+            _currentCertificateRawText = certificateBody;
 
             DraggableDocument certificateDoc = CreatePaperDocument(
-                $"Doc_Certidao_Caso{(caseIndex + 1):00}_{caseData.soulName}",
+                $"Doc1_Certidao_Caso{(caseIndex + 1):00}_{caseData.soulName}",
                 certificateSize,
                 certificateBody,
-                certTargetPos);
+                certTargetPos,
+                _borderedPaperSprite,
+                out TextMeshPro certTmp);
             certificateDoc.IsDeathCertificate = true;
             _currentCertificateDocument = certificateDoc;
+            _currentCertificateText = certTmp;
 
             // Se o caso possuir trecho censurado (M3 / DD-011), reserva espaço inferior para a tarja e anexa RedactedArea
             if (caseData.hasRedactedText)
             {
-                TextMeshPro certTmp = certificateDoc.GetComponentInChildren<TextMeshPro>();
                 if (certTmp != null)
                 {
                     certTmp.rectTransform.sizeDelta = new Vector2(certificateSize.x - 0.65f, certificateSize.y * 0.64f);
@@ -420,7 +474,7 @@ namespace TribunalDasAlmas.Core
 
             spawned.Add((certificateDoc, certTargetPos));
 
-            // Documento Auxiliar: Guia de Triagem
+            // Documento 2: Extrato de Ocorrências / Carta Anexa em Papel Mimeógrafo (#C8B99E) à direita
             Vector3 auxTargetPos = new Vector3(
                 Mathf.Clamp(auxiliarySlipSpawnPos.x, deskBoundsMin.x, deskBoundsMax.x),
                 Mathf.Clamp(auxiliarySlipSpawnPos.y, deskBoundsMin.y, deskBoundsMax.y),
@@ -430,39 +484,59 @@ namespace TribunalDasAlmas.Core
                 ? "Nenhuma relíquia registrada."
                 : caseData.relicName;
 
-            string bribeLine = caseData.hasBribeOffer && !string.IsNullOrWhiteSpace(caseData.bribeOfferText)
-                ? $"\n\n<b>[BILHETE ANEXO]:</b> {caseData.bribeOfferText}"
-                : string.Empty;
+            string secondaryTitle = !string.IsNullOrWhiteSpace(caseData.secondaryDocTitle)
+                ? caseData.secondaryDocTitle.ToUpperInvariant()
+                : "EXTRATO DE OCORRÊNCIAS";
 
-            string auxBody =
-                $"<b>FICHA DE TRIAGEM</b>\n" +
-                $"──────────────────\n" +
-                $"<b>Relíquia:</b>\n{relicDisplay}\n\n" +
-                $"<b>Protocolo:</b>\n" +
-                $"{(caseData.isOnboardingNoTimer ? "Avaliação inicial sem limite de tempo." : "Verifique provas antes do carimbo.")}" +
-                bribeLine;
+            string auxBody;
+            if (!string.IsNullOrWhiteSpace(caseData.secondaryDocBody))
+            {
+                auxBody =
+                    $"<b>{secondaryTitle}</b>\n" +
+                    $"────────────────────\n" +
+                    $"{caseData.secondaryDocBody}\n\n" +
+                    $"<b>Relíquia Retida:</b> {relicDisplay}";
+            }
+            else
+            {
+                string bribeLine = caseData.hasBribeOffer && !string.IsNullOrWhiteSpace(caseData.bribeOfferText)
+                    ? $"\n\n<b>[BILHETE ANEXO]:</b> {caseData.bribeOfferText}"
+                    : string.Empty;
+
+                auxBody =
+                    $"<b>FICHA DE TRIAGEM</b>\n" +
+                    $"──────────────────\n" +
+                    $"<b>Relíquia:</b>\n{relicDisplay}\n\n" +
+                    $"<b>Protocolo:</b>\n" +
+                    $"{(caseData.isOnboardingNoTimer ? "Avaliação inicial sem limite de tempo." : "Verifique provas antes do carimbo.")}" +
+                    bribeLine;
+            }
 
             DraggableDocument auxDoc = CreatePaperDocument(
-                $"Doc_FichaTriagem_Caso{(caseIndex + 1):00}",
+                $"Doc2_Extrato_Caso{(caseIndex + 1):00}",
                 auxiliarySlipSize,
                 auxBody,
-                auxTargetPos);
+                auxTargetPos,
+                _borderedMimeographSprite,
+                out _);
 
             spawned.Add((auxDoc, auxTargetPos));
 
-            // Se o caso possuir relíquia física (M2), instancia o item arrastável com IsRelic = true
+            // Se o caso possuir relíquia física (M2), instancia o item arrastável no topo da bancada sem tampar os textos
             if (!string.IsNullOrWhiteSpace(caseData.relicName))
             {
                 Vector3 relicTargetPos = new Vector3(
-                    Mathf.Clamp(auxiliarySlipSpawnPos.x, deskBoundsMin.x, deskBoundsMax.x),
-                    Mathf.Clamp(auxiliarySlipSpawnPos.y + (auxiliarySlipSize.y * 0.65f) + (relicItemSize.y * 0.5f), deskBoundsMin.y, deskBoundsMax.y),
+                    Mathf.Clamp(auxiliarySlipSpawnPos.x + 0.4f, deskBoundsMin.x, deskBoundsMax.x),
+                    Mathf.Clamp(deskBoundsMax.y - (relicItemSize.y * 0.55f), deskBoundsMin.y, deskBoundsMax.y),
                     0f);
 
                 DraggableDocument relicItem = CreatePaperDocument(
                     $"Relic_Caso0{caseIndex + 1}_{caseData.relicName}",
                     relicItemSize,
                     $"<b>[RELÍQUIA]</b>\n{caseData.relicName}",
-                    relicTargetPos);
+                    relicTargetPos,
+                    _borderedPaperSprite,
+                    out _);
                 relicItem.IsRelic = true;
 
                 spawned.Add((relicItem, relicTargetPos));
@@ -485,7 +559,9 @@ namespace TribunalDasAlmas.Core
             string objectName,
             Vector2 paperSize,
             string contentText,
-            Vector3 targetDeskPosition)
+            Vector3 targetDeskPosition,
+            Sprite paperSpriteOverride,
+            out TextMeshPro createdTextMesh)
         {
             GameObject docObj = new GameObject(objectName);
             docObj.transform.SetParent(_documentsRoot, false);
@@ -494,9 +570,9 @@ namespace TribunalDasAlmas.Core
                 targetDeskPosition.y,
                 targetDeskPosition.z);
 
-            // Papel Certidão (#DFD5C0) com contorno de 1px (#1C2026) via sprite 9-sliced
+            // Papel (#DFD5C0 ou #C8B99E) com contorno de 1px (#1C2026) via sprite 9-sliced
             SpriteRenderer paperRenderer = docObj.AddComponent<SpriteRenderer>();
-            paperRenderer.sprite = _borderedPaperSprite;
+            paperRenderer.sprite = paperSpriteOverride != null ? paperSpriteOverride : _borderedPaperSprite;
             paperRenderer.drawMode = SpriteDrawMode.Sliced;
             paperRenderer.size = paperSize;
             paperRenderer.color = Color.white; // Cores já baked no sprite para preservar preenchimento + borda de 1px
@@ -521,6 +597,7 @@ namespace TribunalDasAlmas.Core
             TextMeshPro tmp = textObj.AddComponent<TextMeshPro>();
             ConfigureTmpComponent(tmp, paperSize - new Vector2(0.65f, 0.65f), contentText, documentFontSize, TextAlignmentOptions.TopLeft);
             tmp.color = ColorInkOutline;
+            createdTextMesh = tmp;
 
             MeshRenderer textRenderer = tmp.GetComponent<MeshRenderer>();
             if (textRenderer != null)
@@ -638,7 +715,12 @@ namespace TribunalDasAlmas.Core
             _generatedTextures.Add(solidTex);
             _generatedSprites.Add(_solidWhiteSprite);
 
-            // Sprite 9-sliced do Papel Certidão (#DFD5C0) com contorno exato de 1px em #1C2026
+            _borderedPaperSprite = CreateBorderedPaperSprite(ColorPaperCream);
+            _borderedMimeographSprite = CreateBorderedPaperSprite(ColorMimeographPaper);
+        }
+
+        private Sprite CreateBorderedPaperSprite(Color32 fillColor)
+        {
             const int texSize = 16;
             Texture2D paperTex = new Texture2D(texSize, texSize, TextureFormat.RGBA32, false)
             {
@@ -646,7 +728,6 @@ namespace TribunalDasAlmas.Core
                 wrapMode = TextureWrapMode.Clamp
             };
 
-            Color32 fillColor = ColorPaperCream;
             Color32 borderColor = ColorInkOutline;
             Color32[] paperPixels = new Color32[texSize * texSize];
 
@@ -662,7 +743,7 @@ namespace TribunalDasAlmas.Core
             paperTex.SetPixels32(paperPixels);
             paperTex.Apply();
 
-            _borderedPaperSprite = Sprite.Create(
+            Sprite sprite = Sprite.Create(
                 paperTex,
                 new Rect(0, 0, texSize, texSize),
                 new Vector2(0.5f, 0.5f),
@@ -672,7 +753,8 @@ namespace TribunalDasAlmas.Core
                 new Vector4(1f, 1f, 1f, 1f));
 
             _generatedTextures.Add(paperTex);
-            _generatedSprites.Add(_borderedPaperSprite);
+            _generatedSprites.Add(sprite);
+            return sprite;
         }
 
         private void ConfigureTmpComponent(
@@ -725,7 +807,7 @@ namespace TribunalDasAlmas.Core
                 startPositions[i] = docs[i].doc.transform.position;
             }
 
-            float duration = Mathf.Max(0.01f, documentSlideDuration);
+            float duration = Mathf.Max(0.01f, documentSlideDuration * _slideSpeedMultiplier);
             float elapsed = 0f;
 
             while (elapsed < duration)
@@ -780,6 +862,8 @@ namespace TribunalDasAlmas.Core
             _currentCaseIndex = displayIndex;
             _hasStampApplied = false;
             _currentCertificateDocument = null;
+            _currentCertificateText = null;
+            _currentCertificateRawText = null;
 
             List<(DraggableDocument doc, Vector3 targetPos)> spawnedDocs = SpawnCaseDocuments(caseData, displayIndex);
 
@@ -831,7 +915,7 @@ namespace TribunalDasAlmas.Core
                     startPositions[i].z);
             }
 
-            float duration = Mathf.Max(0.01f, documentSlideDuration);
+            float duration = Mathf.Max(0.01f, documentSlideDuration * _slideSpeedMultiplier);
             float elapsed = 0f;
 
             while (elapsed < duration)

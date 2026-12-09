@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
   soulName: Clara Mendes
   occupation: Enfermeira
-  certificateSummary: "\xD3bito por exaust\xE3o respirat\xF3ria ap\xF3s inc\xEAndio
-    de 1968. Consta advert\xEAncia formal por retirada n\xE3o autorizada de prontu\xE1rios
-    hospitalares."
+  certificateSummary: "\xD3bito por exaust\xE3o respirat\xF3ria ap\xF3s o inc\xEAndio
+    de dezembro de 1968. Consta advert\xEAncia formal por retirada n\xE3o autorizada
+    de prontu\xE1rios hospitalares."
   hasRedactedText: 1
   hiddenRedactedText: "Salvou os prontu\xE1rios das v\xEDtimas do inc\xEAndio do
     Arquivo Municipal de 1968 e entregou c\xF3pias a Helena Vasconcellos."
@@ -39,4 +39,18 @@ MonoBehaviour:
   verdictReactionDialogue: "A verdade finalmente est\xE1 chegando \xE0 mesa certa."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 16
+  baseRewardCredits: 10
+  secondaryDocTitle: "LIVRO DE PLANT\xC3O \u2014 SANTA CASA (1968)"
+  secondaryDocBody: "<b>Registro 15/12/1968:</b> Fuma\xE7a t\xF3xica inalada ao resgatar
+    fichas do Arquivo vizinho.\n<b>Anota\xE7\xE3o \xE0 margem:</b> \"Entreguei a
+    pasta azul \xE0 Arquivista Helena antes que a Diretoria fechasse a ala.\"\n<b>Rel\xEDquia:</b>
+    Crach\xE1 da Santa Casa (1968)."
+  decisiveClause: "retirada n\xE3o autorizada de prontu\xE1rios hospitalares"
+  reactionOnRepouso: "Obrigada, inspetor... A Helena est\xE1 logo atr\xE1s. Por favor,
+    ou\xE7a o que ela tem a dizer sobre 1968."
+  reactionOnReencarnacao: "Mesmo que eu volte sem lembran\xE7as, a verdade j\xE1
+    ficou gravada nessa mesa."
+  reactionOnExpurgo: "Expurgo?! Eu salvei a mem\xF3ria das v\xEDtimas de 1968 e voc\xEA
+    me condena por ordem deles?!"
+  lucidityExtraQuestion: 
+  lucidityExtraAnswer: 
