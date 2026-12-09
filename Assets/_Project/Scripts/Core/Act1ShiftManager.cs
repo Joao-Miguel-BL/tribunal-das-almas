@@ -482,6 +482,7 @@ namespace TribunalDasAlmas.Core
                 yield return kaelBriefing.ShowDayBriefingAndWaitRoutine(_currentDay, _kaelStrikes);
             }
 
+            AudioManager.Instance?.PlayShiftBell();
             _isPausedByModal = false;
             _dayStartCoroutine = null;
 
@@ -1253,6 +1254,7 @@ namespace TribunalDasAlmas.Core
         {
             _isShiftTimeExpired = true;
             _remainingTime = 0f;
+            AudioManager.Instance?.PlayShiftBell();
 
             if (shiftClock != null)
             {

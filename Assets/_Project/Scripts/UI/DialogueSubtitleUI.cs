@@ -196,7 +196,12 @@ namespace TribunalDasAlmas.UI
                 }
 
                 visibleFloat += Time.unscaledDeltaTime * charsPerSec;
-                _dialogueBodyText.maxVisibleCharacters = Mathf.Min(totalVisibleChars, Mathf.FloorToInt(visibleFloat));
+                int nextVisible = Mathf.Min(totalVisibleChars, Mathf.FloorToInt(visibleFloat));
+                if (nextVisible > _dialogueBodyText.maxVisibleCharacters)
+                {
+                    _dialogueBodyText.maxVisibleCharacters = nextVisible;
+                    AudioManager.Instance?.PlayTypewriterTick();
+                }
                 yield return null;
             }
 
@@ -275,7 +280,12 @@ namespace TribunalDasAlmas.UI
                 }
 
                 visibleFloat += Time.unscaledDeltaTime * charsPerSec;
-                _dialogueBodyText.maxVisibleCharacters = Mathf.Min(totalVisibleChars, Mathf.FloorToInt(visibleFloat));
+                int nextVisible = Mathf.Min(totalVisibleChars, Mathf.FloorToInt(visibleFloat));
+                if (nextVisible > _dialogueBodyText.maxVisibleCharacters)
+                {
+                    _dialogueBodyText.maxVisibleCharacters = nextVisible;
+                    AudioManager.Instance?.PlayTypewriterTick();
+                }
                 yield return null;
             }
 

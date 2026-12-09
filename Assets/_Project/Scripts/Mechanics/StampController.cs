@@ -300,6 +300,7 @@ namespace TribunalDasAlmas.Mechanics
             certificate.BringToFront();
             s_lastStampAppliedFrame = Time.frameCount;
 
+            AudioManager.Instance?.PlayStamp();
             gameManager.RegisterAppliedStamp(slot.verdict);
             OnStampAppliedToCertificate?.Invoke(slot.verdict, certificate);
             return true;

@@ -1,5 +1,6 @@
 using System;
 using TMPro;
+using TribunalDasAlmas.Core;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -202,6 +203,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnPlayAgainClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             Action callback = _onPlayAgainCallback;
             HideEnding();
             callback?.Invoke();
@@ -209,6 +211,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnReturnToMenuClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             Action callback = _onReturnToMenuCallback;
             HideEnding();
             callback?.Invoke();

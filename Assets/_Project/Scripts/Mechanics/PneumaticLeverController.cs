@@ -201,7 +201,14 @@ namespace TribunalDasAlmas.Mechanics
             yield return AnimateProgressRoutine(_currentProgress, 0.5f, jamTravelDuration);
 
             // Som + VFX metálico de trava de segurança
-            PlayClip(metallicJamClip != null ? metallicJamClip : _proceduralJamClip, 0.7f);
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayLeverLocked();
+            }
+            else
+            {
+                PlayClip(metallicJamClip != null ? metallicJamClip : _proceduralJamClip, 0.7f);
+            }
             if (metallicJamSparks != null)
             {
                 metallicJamSparks.Clear(true);
@@ -238,7 +245,14 @@ namespace TribunalDasAlmas.Mechanics
         {
             _isAnimating = true;
 
-            PlayClip(pneumaticDispatchClip != null ? pneumaticDispatchClip : _proceduralDispatchClip, 0.75f);
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayLeverDispatch();
+            }
+            else
+            {
+                PlayClip(pneumaticDispatchClip != null ? pneumaticDispatchClip : _proceduralDispatchClip, 0.75f);
+            }
 
             // Descida completa da alavanca
             yield return AnimateProgressRoutine(_currentProgress, 1f, fullPullDuration);

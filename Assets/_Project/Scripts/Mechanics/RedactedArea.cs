@@ -237,6 +237,7 @@ namespace TribunalDasAlmas.Mechanics
             _isDissolving = true;
             _isHaloActive = false;
             SetHaloVisible(false);
+            AudioManager.Instance?.PlayInkReveal();
 
             string revealedText = ResolveHiddenText();
             if (hiddenTextMesh != null)

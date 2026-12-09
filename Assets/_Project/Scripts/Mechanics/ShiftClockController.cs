@@ -54,6 +54,7 @@ namespace TribunalDasAlmas.Mechanics
 
         private float _shiftElapsedMinutes;
         private float _caseElapsedRealSeconds;
+        private float _clockTickTimer;
         private bool _isTimerPaused = true;
         private bool _isSoulAnxious;
         private bool _useExternalClockControl;
@@ -162,6 +163,8 @@ namespace TribunalDasAlmas.Mechanics
                 {
                     SetSoulAnxietyState(true);
                 }
+
+                UpdateClockTickAudio();
             }
 
             if (_isSoulAnxious && isInspecting)
@@ -203,6 +206,35 @@ namespace TribunalDasAlmas.Mechanics
         public void SetExternalTimerPaused(bool paused)
         {
             _isTimerPaused = paused;
+        }
+
+        private void UpdateClockTickAudio()
+        {
+            if (_isShiftExpired ||
+                KaelBriefingController.IsAnyModalOpen ||
+                EndOfDayLedgerUI.IsLedgerOpen)
+            {
+                return;
+            }
+
+            bool urgent = false;
+            if (gameManager is Act1ShiftManager act1)
+            {
+                if (act1.IsShiftTimeExpired)
+                {
+                    return;
+                }
+
+                urgent = act1.RemainingTime > 0f && act1.RemainingTime < 20f;
+            }
+
+            float interval = urgent ? 0.55f : 1.0f;
+            _clockTickTimer += Time.deltaTime;
+            if (_clockTickTimer >= interval)
+            {
+                _clockTickTimer -= interval;
+                AudioManager.Instance?.PlayClockTick(urgent);
+            }
         }
 
         private void HandleCaseLoaded(SoulCaseData caseData, int caseIndex)

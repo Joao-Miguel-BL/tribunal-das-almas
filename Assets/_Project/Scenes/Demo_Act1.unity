@@ -6282,6 +6282,71 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1251443488
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1251443490}
+  - component: {fileID: 1251443489}
+  m_Layer: 0
+  m_Name: _AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1251443489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1251443488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c264e35dbee034e4c94bb0e95db2d175, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.AudioManager
+  ambientSource: {fileID: 0}
+  sfxSource: {fileID: 0}
+  tonalSfxSource: {fileID: 0}
+  typewriterSource: {fileID: 0}
+  ambFluorescentStation: {fileID: 8300000, guid: 83c4ff2d07fef574bbafa97f9f9eb74f, type: 3}
+  sfxClockTick: {fileID: 8300000, guid: 35e0d283060e7b743bc4c31a65d2d09d, type: 3}
+  sfxPaperPickup: {fileID: 8300000, guid: 83c03c5571aae0441b95c83402395354, type: 3}
+  sfxPaperDrop: {fileID: 8300000, guid: 9f79ff348e933b348b00d12ed5303503, type: 3}
+  sfxScaleClink: {fileID: 8300000, guid: 055d84cc3b6a79b41934843ce721a601, type: 3}
+  sfxScaleGolden: {fileID: 8300000, guid: 73635bab9ca95d24ca25c3451b91fa21, type: 3}
+  sfxScaleGuilt: {fileID: 8300000, guid: e114bce75282f3a4b960d05dd962d4c6, type: 3}
+  sfxInkDrop: {fileID: 8300000, guid: 40be7e80f6f73484a93448914cf99b7b, type: 3}
+  sfxStampHit: {fileID: 8300000, guid: d5cfc6bce6372d947bbbc3662d4ac961, type: 3}
+  sfxLeverLocked: {fileID: 8300000, guid: 4594f5bed660d8d498afb5124aaa1f6b, type: 3}
+  sfxLeverDispatch: {fileID: 8300000, guid: 00ded814e9914cc4cb258b4e85a011b5, type: 3}
+  sfxIntercomStatic: {fileID: 8300000, guid: 541a7da7654aa7b49b777870b7d89183, type: 3}
+  sfxTypewriterTick: {fileID: 8300000, guid: 0231c63d8e1fb7546bcd07053e780cde, type: 3}
+  sfxBribeSlide: {fileID: 8300000, guid: 86189b2780bde9c4ca764513e5a5f5bb, type: 3}
+  sfxShiftBell: {fileID: 8300000, guid: 11bd681a56cfe3c4da684e189d28e546, type: 3}
+  sfxKaelInfraction: {fileID: 8300000, guid: bdae8d241fd755748b99ada63a16acd0, type: 3}
+  sfxUiClick: {fileID: 8300000, guid: e02cce83de4171343b79826da18c63dd, type: 3}
+--- !u!4 &1251443490
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1251443488}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1289716774
 GameObject:
   m_ObjectHideFlags: 0
@@ -10574,3 +10639,4 @@ SceneRoots:
   - {fileID: 703977838}
   - {fileID: 956205810}
   - {fileID: 929088045}
+  - {fileID: 1251443490}

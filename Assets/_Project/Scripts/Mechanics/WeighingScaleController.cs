@@ -502,6 +502,8 @@ namespace TribunalDasAlmas.Mechanics
                     break;
             }
 
+            AudioManager.Instance?.PlayScaleResult(weight);
+
             Debug.Log(
                 $"[WeighingScaleController] Relíquia '{relic.name}' aferida. " +
                 $"Peso cármico: {weight} -> ângulo alvo: {_targetBeamAngle:0.#}°.");

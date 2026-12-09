@@ -185,6 +185,7 @@ namespace TribunalDasAlmas.Mechanics
 
             s_lastAcceptClickedFrame = Time.frameCount;
             _isAccepted = true;
+            AudioManager.Instance?.PlayUIClick();
 
             if (shiftManager != null)
             {
@@ -244,6 +245,8 @@ namespace TribunalDasAlmas.Mechanics
                 noteDraggable.ResetZoom(instant: true);
             }
 
+            AudioManager.Instance?.PlayBribeSlide();
+
             _slideCoroutine = StartCoroutine(SlideInRoutine());
         }
 
@@ -257,6 +260,7 @@ namespace TribunalDasAlmas.Mechanics
             if (subtitleUI != null && !_hasTriggeredScaleTaunt)
             {
                 _hasTriggeredScaleTaunt = true;
+                AudioManager.Instance?.PlayBribeSlide();
                 subtitleUI.ShowSubtitle(
                     DialogueSubtitleUI.SpeakerValterSombra,
                     "Pesando meu bilhete na Balança, Auditor? Haha... pragmatismo sempre pesa mais que moralidade. Sem multas pela curiosidade.");

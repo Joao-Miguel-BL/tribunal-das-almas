@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using TMPro;
+using TribunalDasAlmas.Core;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -120,6 +121,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnStartClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             if (_titleCardCoroutine != null)
             {
                 StopCoroutine(_titleCardCoroutine);
@@ -161,18 +163,21 @@ namespace TribunalDasAlmas.UI
 
         private void OnControlsClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             _creditsSubpanelRoot.SetActive(false);
             _controlsSubpanelRoot.SetActive(!_controlsSubpanelRoot.activeSelf);
         }
 
         private void OnCreditsClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             _controlsSubpanelRoot.SetActive(false);
             _creditsSubpanelRoot.SetActive(!_creditsSubpanelRoot.activeSelf);
         }
 
         private void OnQuitClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             Debug.Log("[MainMenuUI] Sair do Expediente acionado (Application.Quit).");
             Application.Quit();
         }

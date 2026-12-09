@@ -129,6 +129,7 @@ namespace TribunalDasAlmas.UI
             _actionButtonText.text = "CIENTE";
             _pendingRestartAction = null;
 
+            AudioManager.Instance?.PlayKaelInfraction();
             yield return WaitForButtonConfirmationRoutine();
         }
 
@@ -156,6 +157,7 @@ namespace TribunalDasAlmas.UI
             _actionButtonText.text = "CIENTE";
             _pendingRestartAction = null;
 
+            AudioManager.Instance?.PlayKaelInfraction();
             yield return WaitForButtonConfirmationRoutine();
         }
 
@@ -197,6 +199,7 @@ namespace TribunalDasAlmas.UI
 
         private void HandleActionButtonClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             if (_pendingRestartAction != null)
             {
                 Action restart = _pendingRestartAction;

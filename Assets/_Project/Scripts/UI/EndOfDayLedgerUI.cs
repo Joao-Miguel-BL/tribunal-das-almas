@@ -351,6 +351,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnBuyAmpouleClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             if (_shiftManager != null && _shiftManager.TryBuyReinforcedAmpoule())
             {
                 SetFeedback("Ampola Reforçada instalada: Tinta Reveladora agora possui 4 gotas diárias.", ColorViolet);
@@ -360,6 +361,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnBuyCounterweightClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             if (_shiftManager != null && _shiftManager.TryBuyCalibratedCounterweight())
             {
                 SetFeedback("Contrapeso de Latão calibrado: cláusulas decisivas serão destacadas ao pesar relíquias.", ColorOlive);
@@ -369,6 +371,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnBuyValveClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             if (_shiftManager != null && _shiftManager.TryBuyHighPressureValve())
             {
                 SetFeedback("Válvula de Alta Pressão instalada: despacho de documentos 2x mais rápido.", ColorOlive);
@@ -378,6 +381,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnUseTonicClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             if (_shiftManager != null && _shiftManager.TryUseDirectorateTonic())
             {
                 SetFeedback("Tônico consumido: -1 Advertência de Kael, porém sua Lucidez diminuiu (-1).", ColorCrimson);
@@ -387,6 +391,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnBuyLucidityClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             if (_shiftManager != null && _shiftManager.TryBuyLucidityFragment(out string recoveredMemory))
             {
                 SetFeedback($"Fragmento de 1968 recuperado! Lucidez aumentada para {_shiftManager.LucidityLevel}/2.", ColorViolet);
@@ -402,6 +407,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnSignAndContinueClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             Action callback = _onSignedCallback;
             _onSignedCallback = null;
             HideLedger();

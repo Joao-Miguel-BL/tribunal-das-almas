@@ -461,6 +461,7 @@ namespace TribunalDasAlmas.Mechanics
             _restingOrder = s_highestRestingOrder;
             _sortingGroup.sortingOrder = _restingOrder + dragOrderBoost;
 
+            AudioManager.Instance?.PlayPaperPickup();
             OnDragStarted?.Invoke(this);
         }
 
@@ -478,6 +479,7 @@ namespace TribunalDasAlmas.Mechanics
                 _sortingGroup.sortingOrder = _restingOrder;
             }
 
+            AudioManager.Instance?.PlayPaperDrop();
             OnDragEnded?.Invoke(this);
 
             if (applySoftClamp && !_isRejectionSliding)

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using TMPro;
+using TribunalDasAlmas.Core;
 using TribunalDasAlmas.UI;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -226,22 +227,26 @@ namespace TribunalDasAlmas.Mechanics
         {
             if (isLocked)
             {
+                AudioManager.Instance?.PlayLeverLocked();
                 OnLockedInteractionAttempted?.Invoke(lockedMessage);
                 return;
             }
 
             if (_isEquipped)
             {
+                AudioManager.Instance?.PlayUIClick();
                 SetEquipped(false);
                 return;
             }
 
             if (inkDrops <= 0)
             {
+                AudioManager.Instance?.PlayLeverLocked();
                 Debug.LogWarning("[RevealingInkController] Estoque de Tinta Reveladora esgotado (0/3 gotas neste turno).");
                 return;
             }
 
+            AudioManager.Instance?.PlayUIClick();
             SetEquipped(true);
         }
 

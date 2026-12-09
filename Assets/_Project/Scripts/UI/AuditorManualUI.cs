@@ -155,6 +155,7 @@ namespace TribunalDasAlmas.UI
                 return;
             }
 
+            AudioManager.Instance?.PlayUIClick();
             SetManualOpen(!_isOpen);
         }
 

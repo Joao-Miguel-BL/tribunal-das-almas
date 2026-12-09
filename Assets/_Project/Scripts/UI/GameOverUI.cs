@@ -1,5 +1,6 @@
 using System;
 using TMPro;
+using TribunalDasAlmas.Core;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -109,6 +110,7 @@ namespace TribunalDasAlmas.UI
 
             _root.SetActive(true);
             IsGameOverOpen = true;
+            AudioManager.Instance?.PlayKaelInfraction();
         }
 
         /// <summary>
@@ -126,6 +128,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnRestartDayClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             Action callback = _onRestartDayCallback;
             HideGameOver();
             callback?.Invoke();
@@ -133,6 +136,7 @@ namespace TribunalDasAlmas.UI
 
         private void OnReturnToMenuClicked()
         {
+            AudioManager.Instance?.PlayUIClick();
             Action callback = _onReturnToMenuCallback;
             HideGameOver();
             callback?.Invoke();

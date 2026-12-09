@@ -244,10 +244,12 @@ namespace TribunalDasAlmas.Mechanics
             _isPanelOpen = true;
             IsPanelOpen = true;
             _panelRoot.SetActive(true);
+            AudioManager.Instance?.PlayIntercom();
         }
 
         private void OnLucidityQuestionClicked()
         {
+            AudioManager.Instance?.PlayIntercom();
             SoulCaseData activeCase = shiftManager != null ? shiftManager.CurrentCase : null;
             ClosePanel();
 
@@ -259,6 +261,7 @@ namespace TribunalDasAlmas.Mechanics
 
         private void OnQuestion1Clicked()
         {
+            AudioManager.Instance?.PlayIntercom();
             SoulCaseData activeCase = shiftManager != null ? shiftManager.CurrentCase : null;
             ClosePanel();
 
@@ -275,6 +278,7 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
+            AudioManager.Instance?.PlayIntercom();
             SoulCaseData activeCase = shiftManager != null ? shiftManager.CurrentCase : null;
             ClosePanel();
 
