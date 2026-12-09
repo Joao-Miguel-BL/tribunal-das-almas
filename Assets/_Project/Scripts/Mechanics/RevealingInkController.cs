@@ -35,6 +35,10 @@ namespace TribunalDasAlmas.Mechanics
         [SerializeField] private Transform cursorToolVisual;
         [SerializeField] private bool autoCreateVisualPlaceholders = true;
 
+        [Header("Controle de Desbloqueio (Ato I)")]
+        [SerializeField] private bool isLocked;
+        [SerializeField] private string lockedMessage = "Ferramenta bloqueada pela Diretoria neste expediente";
+
         private readonly List<UnityEngine.Object> _generatedResources = new List<UnityEngine.Object>();
 
         private BoxCollider2D _inkwellCollider;
@@ -42,7 +46,7 @@ namespace TribunalDasAlmas.Mechanics
         private static int s_lastInkConsumedFrame = -1;
 
         public static RevealingInkController ActiveInstance { get; private set; }
-        public static bool IsInkToolEquipped => ActiveInstance != null && ActiveInstance._isEquipped && ActiveInstance.inkDrops > 0;
+        public static bool IsInkToolEquipped => ActiveInstance != null && !ActiveInstance.isLocked && ActiveInstance._isEquipped && ActiveInstance.inkDrops > 0;
         public static bool WasInkConsumedThisFrame => s_lastInkConsumedFrame == Time.frameCount;
 
         /// <summary>
@@ -61,9 +65,19 @@ namespace TribunalDasAlmas.Mechanics
         /// </summary>
         public static event Action<RedactedArea, string> OnEvidenceRevealed;
 
+        /// <summary>
+        /// Notifica tentativa de usar o tinteiro enquanto bloqueado pela Diretoria.
+        /// </summary>
+        public event Action<string> OnLockedInteractionAttempted;
+
         public int InkDrops => inkDrops;
         public bool HasInk => inkDrops > 0;
         public bool IsEquipped => _isEquipped;
+        public bool IsLocked
+        {
+            get => isLocked;
+            set => SetLocked(value);
+        }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetStaticState()
@@ -163,10 +177,35 @@ namespace TribunalDasAlmas.Mechanics
         }
 
         /// <summary>
+        /// Bloqueia ou desbloqueia o tinteiro de Tinta Reveladora (Dia 1 -> Dia 2).
+        /// </summary>
+        public void SetLocked(bool locked, string customMessage = null)
+        {
+            isLocked = locked;
+            if (!string.IsNullOrWhiteSpace(customMessage))
+            {
+                lockedMessage = customMessage;
+            }
+
+            if (isLocked && _isEquipped)
+            {
+                SetEquipped(false);
+            }
+
+            RefreshInkwellVisuals();
+        }
+
+        /// <summary>
         /// Equipa ou desequipa a Tinta Reveladora ao clicar no tinteiro.
         /// </summary>
         public void ToggleEquipFromInkwell()
         {
+            if (isLocked)
+            {
+                OnLockedInteractionAttempted?.Invoke(lockedMessage);
+                return;
+            }
+
             if (_isEquipped)
             {
                 SetEquipped(false);
@@ -263,15 +302,24 @@ namespace TribunalDasAlmas.Mechanics
         {
             if (inkwellLiquidRenderer != null)
             {
-                float fillRatio = (float)inkDrops / MaxInkDrops;
-                inkwellLiquidRenderer.color = inkDrops > 0
-                    ? Color.Lerp(ColorInkEmpty, ColorInkLiquid, Mathf.Lerp(0.45f, 1f, fillRatio))
-                    : ColorInkEmpty;
+                if (isLocked)
+                {
+                    inkwellLiquidRenderer.color = ColorInkEmpty;
+                }
+                else
+                {
+                    float fillRatio = (float)inkDrops / MaxInkDrops;
+                    inkwellLiquidRenderer.color = inkDrops > 0
+                        ? Color.Lerp(ColorInkEmpty, ColorInkLiquid, Mathf.Lerp(0.45f, 1f, fillRatio))
+                        : ColorInkEmpty;
+                }
             }
 
             if (dropsCounterText != null)
             {
-                dropsCounterText.text = $"TINTA\n{inkDrops}/{MaxInkDrops}";
+                dropsCounterText.text = isLocked
+                    ? "TINTA\n[BLOQ.]"
+                    : $"TINTA\n{inkDrops}/{MaxInkDrops}";
             }
         }
 

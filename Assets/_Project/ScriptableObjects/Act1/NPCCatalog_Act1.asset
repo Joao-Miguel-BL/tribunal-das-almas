@@ -1,0 +1,306 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55f0f82c36581364b9e6e1bc1828f5a0, type: 3}
+  m_Name: NPCCatalog_Act1
+  m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.NPCCatalogSO
+  firstNames:
+  - value: Geraldo
+    weight: 1.3
+  - value: "Sebasti\xE3o"
+    weight: 1.2
+  - value: Benedito
+    weight: 1.1
+  - value: Oswaldo
+    weight: 1
+  - value: Waldemar
+    weight: 0.9
+  - value: "Ant\xF4nio"
+    weight: 1.5
+  - value: Joaquim
+    weight: 1.3
+  - value: Ademar
+    weight: 1
+  - value: Eurides
+    weight: 0.85
+  - value: Iracema
+    weight: 1.1
+  - value: "Concei\xE7\xE3o"
+    weight: 1.2
+  - value: Terezinha
+    weight: 1.4
+  - value: Lourdes
+    weight: 1.3
+  - value: Alzira
+    weight: 1
+  - value: Nair
+    weight: 1.1
+  - value: Marlene
+    weight: 1.2
+  - value: Odette
+    weight: 0.9
+  - value: "N\xE9lson"
+    weight: 1.2
+  lastNames:
+  - value: Ferreira
+    weight: 1.4
+  - value: Almeida
+    weight: 1.3
+  - value: Barbosa
+    weight: 1.2
+  - value: Carvalho
+    weight: 1.3
+  - value: Pacheco
+    weight: 1
+  - value: Ribeiro
+    weight: 1.4
+  - value: Teixeira
+    weight: 1.1
+  - value: Moreira
+    weight: 1.2
+  - value: Bittencourt
+    weight: 0.8
+  - value: Moraes
+    weight: 1.1
+  - value: Peixoto
+    weight: 0.95
+  - value: Cavalcanti
+    weight: 1
+  - value: Azevedo
+    weight: 1.1
+  - value: Fontes
+    weight: 1
+  - value: Machado
+    weight: 1.3
+  - value: Prado
+    weight: 1.1
+  - value: Siqueira
+    weight: 1
+  - value: Lopes
+    weight: 1.3
+  archetypes:
+  - archetypeId: HonestCobbler
+    weight: 1.6
+    minDayRequired: 1
+    occupation: Sapateiro
+    certificateTemplate: "\xD3bito por causas naturais aos 76 anos. {name} manteve
+      oficina de bairro por quatro d\xE9cadas sem infra\xE7\xF5es civis ou pend\xEAncias
+      espirituais."
+    hasRedactedText: 0
+    hiddenRedactedTemplate: 
+    relicName: 
+    karmicWeight: 0
+    expectedVerdict: 1
+    baseRewardCredits: 10
+    intercomQ1: "Deixou d\xEDvidas ou desaven\xE7as na vizinhan\xE7a?"
+    intercomA1: Nenhuma, inspetor. Sempre consertei fiado pra quem precisava e fui
+      embora em paz.
+    intercomQ2: Deseja encerrar o ciclo ou retornar?
+    intercomA2: Se puder voltar, ainda tenho muito gosto pelo trabalho bem feito.
+    openingLine: "Boa tarde, senhor inspetor. Trouxe minha certid\xE3o certinha,
+      sem rasura."
+    inspectReaction: "Pode conferir tudo com calma, n\xE3o devo nada a ningu\xE9m."
+    verdictReaction: "Obrigado pela justi\xE7a, inspetor."
+  - archetypeId: AltruisticFirefighter
+    weight: 1.2
+    minDayRequired: 1
+    occupation: "Bombeiro Volunt\xE1rio"
+    certificateTemplate: "\xD3bito por intoxica\xE7\xE3o em inc\xEAndio residencial.
+      {name} retornou ao pr\xE9dio em chamas para retirar duas crian\xE7as antes
+      do desabamento do telhado."
+    hasRedactedText: 0
+    hiddenRedactedTemplate: 
+    relicName: "Apito de Lat\xE3o Chamuscado"
+    karmicWeight: -1
+    expectedVerdict: 0
+    baseRewardCredits: 12
+    intercomQ1: "Por que retornou ao segundo andar ap\xF3s o aviso de colapso?"
+    intercomA1: "Os meninos estavam chorando atr\xE1s da porta. N\xE3o dava para
+      sair ouvindo aquilo."
+    intercomQ2: "Esse apito pertenceu ao senhor em servi\xE7o?"
+    intercomA2: "Sim, usei at\xE9 o \xFAltimo f\xF4lego para guiar os vizinhos pela
+      fuma\xE7a."
+    openingLine: "Ainda sinto cheiro de fuma\xE7a... Os meninos sobreviveram, inspetor?"
+    inspectReaction: "A balan\xE7a subiu? Eu s\xF3 fiz o que qualquer vizinho devia
+      fazer."
+    verdictReaction: Finalmente posso descansar um pouco.
+  - archetypeId: RuthlessUsurer
+    weight: 1.3
+    minDayRequired: 1
+    occupation: Agiota
+    certificateTemplate: "Falecimento s\xFAbito em escrit\xF3rio particular. {name}
+      acumulou dezenas de notas promiss\xF3rias fraudulentas tomando moradias de
+      fam\xEDlias oper\xE1rias."
+    hasRedactedText: 0
+    hiddenRedactedTemplate: 
+    relicName: Caderneta de Juros Extorsivos
+    karmicWeight: 1
+    expectedVerdict: 2
+    baseRewardCredits: 12
+    intercomQ1: "Confirma que adulterava taxas ap\xF3s a assinatura dos clientes?"
+    intercomA1: "Neg\xF3cios s\xE3o neg\xF3cios! Ningu\xE9m obrigou aquela gente
+      a assinar."
+    intercomQ2: "Algum arrependimento pelas fam\xEDlias despejadas?"
+    intercomA2: "Arrependimento n\xE3o paga juros, meu caro."
+    openingLine: Ande logo com esse carimbo. Meu tempo sempre valeu caro.
+    inspectReaction: "Ei! Essa balan\xE7a est\xE1 desregulada! Isso \xE9 s\xF3 uma
+      caderneta de papel!"
+    verdictReaction: "Voc\xEAs n\xE3o sabem com quem est\xE3o lidando!"
+  - archetypeId: CommunityMidwife
+    weight: 1.1
+    minDayRequired: 1
+    occupation: Parteira
+    certificateTemplate: "Falecimento aos 79 anos ap\xF3s noite de plant\xE3o volunt\xE1rio
+      em vila rural. {name} realizou centenas de partos gratuitos durante d\xE9cadas."
+    hasRedactedText: 0
+    hiddenRedactedTemplate: 
+    relicName: "Tesoura Cir\xFArgica Enrolada em Linho"
+    karmicWeight: -1
+    expectedVerdict: 0
+    baseRewardCredits: 12
+    intercomQ1: Nunca cobrou pelos atendimentos na vila?
+    intercomA1: "Quem podia dava um p\xE3o ou um caf\xE9. Quem n\xE3o podia, ganhava
+      um abra\xE7o."
+    intercomQ2: "A senhora sente cansa\xE7o dessa jornada?"
+    intercomA2: "Um cansa\xE7o bom, meu filho. Vi muita vida come\xE7ar."
+    openingLine: "Que sala fria, meu filho... J\xE1 posso saber qual \xE9 o meu destino?"
+    inspectReaction: Minha velha tesoura... ela nunca falhou comigo.
+    verdictReaction: Deus lhe pague pela bondade.
+  - archetypeId: RegistryForger
+    weight: 1.2
+    minDayRequired: 1
+    occupation: "Escrevente de Cart\xF3rio"
+    certificateTemplate: "\xD3bito em acidente de tr\xE2nsito. {name} falsificou
+      escrituras de terrenos de idosos para revenda a construtoras locais."
+    hasRedactedText: 0
+    hiddenRedactedTemplate: 
+    relicName: "Carimbo Falso de Tabeli\xE3o"
+    karmicWeight: 1
+    expectedVerdict: 2
+    baseRewardCredits: 12
+    intercomQ1: As assinaturas nas escrituras eram forjadas?
+    intercomA1: "Eu s\xF3 acelerava a burocracia. Papel aceita tudo."
+    intercomQ2: Reconhece esse carimbo adulterado?
+    intercomA2: "Isso foi plantado nos meus pertences! N\xE3o provei nada!"
+    openingLine: "Ah, colega de reparti\xE7\xE3o! A gente pode resolver isso depressa,
+      n\xE9?"
+    inspectReaction: "Como \xE9 que essa pe\xE7a pesa tanto?! Deve ter chumbo nessa
+      balan\xE7a!"
+    verdictReaction: "Burocrata sem cora\xE7\xE3o!"
+  - archetypeId: RuralTeacher
+    weight: 1.4
+    minDayRequired: 1
+    occupation: "Professora Prim\xE1ria"
+    certificateTemplate: "\xD3bito natural aos 68 anos. {name} lecionou alfabetiza\xE7\xE3o
+      por 35 anos, com conduta ilibada e forte desejo de continuar aprendendo."
+    hasRedactedText: 0
+    hiddenRedactedTemplate: 
+    relicName: 
+    karmicWeight: 0
+    expectedVerdict: 1
+    baseRewardCredits: 10
+    intercomQ1: A senhora gostaria de retornar ao ciclo terreno?
+    intercomA1: Com certeza. Ainda quero ver tantos livros novos nascerem.
+    intercomQ2: "H\xE1 alguma pend\xEAncia no seu registro?"
+    intercomA2: Apenas uma turma que deixei no meio do semestre.
+    openingLine: Bom dia, inspetor. O senhor tem uma letra muito firme.
+    inspectReaction: Tudo conferido nos conformes?
+    verdictReaction: "At\xE9 a pr\xF3xima vida, inspetor."
+  - archetypeId: EmbezzlerAccountant
+    weight: 1.3
+    minDayRequired: 2
+    occupation: Contador
+    certificateTemplate: "\xD3bito por infarto em reparti\xE7\xE3o p\xFAblica. {name}
+      apresentava ficha aparentemente limpa como tesoureiro de funda\xE7\xE3o assistencial."
+    hasRedactedText: 1
+    hiddenRedactedTemplate: "Auditoria sigilosa: desviou 80% das doa\xE7\xF5es do
+      orfanato municipal para conta pessoal em 1966."
+    relicName: Caneta-Tinteiro de Ouro
+    karmicWeight: 1
+    expectedVerdict: 2
+    baseRewardCredits: 14
+    intercomQ1: "Sua gest\xE3o na funda\xE7\xE3o teve alguma irregularidade?"
+    intercomA1: Jamais! Meus balancetes sempre fecharam no centavo!
+    intercomQ2: "E quanto \xE0s doa\xE7\xF5es desaparecidas de 1966?"
+    intercomA2: "Isso... isso foi arquivado sob sigilo! O senhor n\xE3o tem direito
+      de ler!"
+    openingLine: "Minha ficha est\xE1 impec\xE1vel. Pe\xE7o que libere meu Repouso
+      imediatamente."
+    inspectReaction: "N\xE3o! Essa tinta n\xE3o devia revelar aquilo! Era confidencial!"
+    verdictReaction: "Maldita auditoria do al\xE9m..."
+  - archetypeId: FramedBusDriver
+    weight: 1.2
+    minDayRequired: 2
+    occupation: "Motorista de \xD4nibus"
+    certificateTemplate: "Acidente rodovi\xE1rio fatal na serra. O boletim preliminar
+      culpou {name} por imprud\xEAncia ao volante."
+    hasRedactedText: 1
+    hiddenRedactedTemplate: "Per\xEDcia ocultada pela empresa: mangueira de freio
+      rompida por falta de manuten\xE7\xE3o; motorista jogou o ve\xEDculo no barranco
+      para salvar os passageiros."
+    relicName: "Ter\xE7o de Retrovisor"
+    karmicWeight: -1
+    expectedVerdict: 0
+    baseRewardCredits: 14
+    intercomQ1: "O relat\xF3rio acusa excesso de velocidade na descida."
+    intercomA1: "Mentira da ger\xEAncia! Eu avisei tr\xEAs vezes que o freio estava
+      falhando!"
+    intercomQ2: O que o senhor fez quando perdeu o pedal?
+    intercomA2: "Joguei o \xF4nibus pro barranco do meu lado pra ningu\xE9m cair
+      na ribanceira."
+    openingLine: "Por favor, inspetor... leia direito esse laudo. Eu n\xE3o fui imprudente."
+    inspectReaction: "A senhora verdade apareceu... Eu sabia que algu\xE9m ia enxergar!"
+    verdictReaction: Obrigado por limpar meu nome, inspetor.
+  - archetypeId: CensoredJournalist
+    weight: 1.1
+    minDayRequired: 2
+    occupation: Jornalista
+    certificateTemplate: "\xD3bito por causas n\xE3o esclarecidas em reda\xE7\xE3o
+      de jornal. {name} respondia a processo administrativo por desacato."
+    hasRedactedText: 1
+    hiddenRedactedTemplate: "Nota censurada: denunciava despejo ilegal de res\xEDduos
+      t\xF3xicos no reservat\xF3rio da cidade antes de falecer."
+    relicName: 
+    karmicWeight: 0
+    expectedVerdict: 0
+    baseRewardCredits: 14
+    intercomQ1: "Por que sua ficha cont\xE9m trechos riscados?"
+    intercomA1: "Porque incomodei gente poderosa demais antes de fechar a edi\xE7\xE3o."
+    intercomQ2: "Voc\xEA publicaria a mat\xE9ria novamente?"
+    intercomA2: "Sem hesitar. A popula\xE7\xE3o precisava saber o que estava na \xE1gua."
+    openingLine: "At\xE9 aqui embaixo censuram os jornais? Quero ver se o senhor
+      l\xEA nas entrelinhas."
+    inspectReaction: "A\xED est\xE1 a mat\xE9ria inteira. Agora o veredito \xE9 com
+      o senhor."
+    verdictReaction: Pelo menos aqui a verdade serviu de alguma coisa.
+  - archetypeId: ClandestinePharmacist
+    weight: 1.15
+    minDayRequired: 2
+    occupation: "Farmac\xEAutico"
+    certificateTemplate: "\xD3bito em domic\xEDlio. {name} teve o registro profissional
+      cassado por violar o controle oficial de estoque de antibi\xF3ticos."
+    hasRedactedText: 1
+    hiddenRedactedTemplate: "Registro real: distribu\xEDa antibi\xF3ticos gratuitamente
+      \xE0s fam\xEDlias do corti\xE7o durante surto de pneumonia sem cobrar um centavo."
+    relicName: "Frasco de Penicilina Sem R\xF3tulo"
+    karmicWeight: 1
+    expectedVerdict: 0
+    baseRewardCredits: 15
+    intercomQ1: "O senhor violou o controle de medicamentos sabendo da puni\xE7\xE3o?"
+    intercomA1: Sabia. E carrego a culpa de ter falsificado os livros de entrada.
+    intercomQ2: Por que assumiu esse risco?
+    intercomA2: "Porque as crian\xE7as do corti\xE7o estavam morrendo sem receita
+      nem dinheiro."
+    openingLine: "Sei que violei o regulamento, inspetor. Mas olhe al\xE9m do que
+      est\xE1 riscado."
+    inspectReaction: "Eu me sinto culpado pela fraude... mas n\xE3o me arrependo
+      de ter salvado aquelas vidas."
+    verdictReaction: "Sua compaix\xE3o honra este tribunal."

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a096df5f291b474a8306e65e5dc4228, type: 3}
+  m_Name: Story06_Day3_Helena
+  m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
+  soulName: Helena Vasconcellos
+  occupation: Arquivista Chefe
+  certificateSummary: "Falecimento por queda em escadaria da reparti\xE7\xE3o durante
+    auditoria de 1968. Registro oficial classificado sob sigilo absoluto da Diretoria."
+  hasRedactedText: 1
+  hiddenRedactedText: "Testemunha-chave do inc\xEAndio de 1968: protegeu at\xE9 a
+    morte o dossi\xEA original de Gabriel Lacerda."
+  relicName: Chave do Cofre do Setor 7
+  karmicWeight: -1
+  expectedVerdict: 0
+  intercomQuestion1: "Por que a Diretoria selou toda a sua certid\xE3o sob tarja
+    preta?"
+  intercomAnswer1: "Porque o nome que escondi nessa folha diz respeito diretamente
+    a quem est\xE1 sentado nessa cadeira."
+  intercomQuestion2: "Quem \xE9 Gabriel Lacerda?"
+  intercomAnswer2: "Use a tinta, inspetor. Quando ler esse nome, vai entender por
+    que o Setor 7 nunca deixou voc\xEA sair."
+  isOnboardingNoTimer: 0
+  isStoryCase: 1
+  storyDay: 3
+  openingDialogue: "Finalmente cheguei \xE0 sua janela... Antes de carimbar qualquer
+    coisa, use a tinta nessa tarja."
+  inspectReactionDialogue: "Gabriel Lacerda... Voc\xEA reconhece esse nome, n\xE3o
+    reconhece? Guarde essa chave. O Ato I termina aqui."
+  verdictReactionDialogue: "Agora voc\xEA sabe a verdade. N\xE3o confie no Auditor
+    404."
+  hasBribeOffer: 0
+  bribeOfferText: 
+  baseRewardCredits: 20

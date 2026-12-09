@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a096df5f291b474a8306e65e5dc4228, type: 3}
+  m_Name: Story03_Day2_Artur
+  m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
+  soulName: "Artur Mendon\xE7a"
+  occupation: "Oper\xE1rio"
+  certificateSummary: "\xD3bito por descarga el\xE9trica durante furto de cabos de
+    cobre em subesta\xE7\xE3o desativada. Consta ocorr\xEAncia policial por furto
+    qualificado."
+  hasRedactedText: 1
+  hiddenRedactedText: Insulina adquirida ilegalmente para a filha com a venda dos
+    cabos de cobre.
+  relicName: Alicate Isolado Queimado
+  karmicWeight: 1
+  expectedVerdict: 0
+  intercomQuestion1: O laudo acusa furto de cobre. O senhor confirma o crime?
+  intercomAnswer1: "Confirmo, senhor... A culpa me pesa no peito, mas n\xE3o vi outra
+    sa\xEDda naquela noite."
+  intercomQuestion2: Para onde foi o dinheiro obtido com os cabos?
+  intercomAnswer2: "Minha filha precisava da insulina e o posto estava sem estoque
+    h\xE1 semanas."
+  isOnboardingNoTimer: 0
+  isStoryCase: 1
+  storyDay: 2
+  openingDialogue: "Eu sei o que est\xE1 escrito a\xED em cima, inspetor... mas tem
+    uma linha riscada que explica tudo."
+  inspectReactionDialogue: Eu carrego a culpa do roubo... mas a Clara precisava daquela
+    insulina para viver.
+  verdictReactionDialogue: "Obrigado por olhar al\xE9m da tarja, senhor."
+  hasBribeOffer: 0
+  bribeOfferText: 
+  baseRewardCredits: 15

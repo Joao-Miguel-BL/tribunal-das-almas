@@ -80,19 +80,20 @@ namespace TribunalDasAlmas.Core
 
         private Transform _deskVisualRoot;
         private Transform _documentsRoot;
-        private TextMeshPro _statusHeaderText;
-        private DraggableDocument _currentCertificateDocument;
+        protected TextMeshPro _statusHeaderText;
+        protected DraggableDocument _currentCertificateDocument;
 
-        private Coroutine _transitionCoroutine;
-        private int _currentCaseIndex = -1;
-        private int _correctVerdictsCount;
-        private DeskState _currentState = DeskState.Idle;
-        private bool _hasStampApplied;
-        private VerdictType _selectedVerdict;
+        protected Coroutine _transitionCoroutine;
+        protected int _currentCaseIndex = -1;
+        protected int _correctVerdictsCount;
+        protected DeskState _currentState = DeskState.Idle;
+        protected bool _hasStampApplied;
+        protected VerdictType _selectedVerdict;
+        protected SoulCaseData _activeRuntimeCase;
 
         public DeskState CurrentState => _currentState;
         public int CurrentCaseIndex => _currentCaseIndex;
-        public int TotalCases => verticalSliceCases != null ? verticalSliceCases.Count : 0;
+        public virtual int TotalCases => verticalSliceCases != null ? verticalSliceCases.Count : 0;
         public int CorrectVerdictsCount => _correctVerdictsCount;
         public bool HasStampApplied => _hasStampApplied;
         public VerdictType SelectedVerdict => _selectedVerdict;
@@ -100,10 +101,12 @@ namespace TribunalDasAlmas.Core
         public Vector2 DeskBoundsMin => deskBoundsMin;
         public Vector2 DeskBoundsMax => deskBoundsMax;
         public TMP_FontAsset CustomFontAsset => customFontAsset;
-        public SoulCaseData CurrentCase =>
-            verticalSliceCases != null && _currentCaseIndex >= 0 && _currentCaseIndex < verticalSliceCases.Count
-                ? verticalSliceCases[_currentCaseIndex]
-                : null;
+        public virtual SoulCaseData CurrentCase =>
+            _activeRuntimeCase != null
+                ? _activeRuntimeCase
+                : (verticalSliceCases != null && _currentCaseIndex >= 0 && _currentCaseIndex < verticalSliceCases.Count
+                    ? verticalSliceCases[_currentCaseIndex]
+                    : null);
 
         public event Action<DeskState> OnStateChanged;
         public event Action<SoulCaseData, int> OnCaseLoaded;
@@ -111,7 +114,7 @@ namespace TribunalDasAlmas.Core
         public event Action<SoulCaseData, VerdictType, bool> OnCaseCompleted;
         public event Action<int, int> OnAllCasesCompleted;
 
-        private void Awake()
+        protected virtual void Awake()
         {
             CreateProceduralSprites();
 
@@ -128,7 +131,7 @@ namespace TribunalDasAlmas.Core
             EnsureDocumentsContainer();
         }
 
-        private void Start()
+        protected virtual void Start()
         {
             if (autoStartOnPlay)
             {
@@ -136,7 +139,7 @@ namespace TribunalDasAlmas.Core
             }
         }
 
-        private void OnDestroy()
+        protected virtual void OnDestroy()
         {
             for (int i = 0; i < _generatedSprites.Count; i++)
             {
@@ -241,7 +244,7 @@ namespace TribunalDasAlmas.Core
         /// <summary>
         /// Registra o veredito submetido para o caso atual e avança suavemente para o próximo caso da sequência.
         /// </summary>
-        public void CompleteCurrentCase(VerdictType submittedVerdict)
+        public virtual void CompleteCurrentCase(VerdictType submittedVerdict)
         {
             if (_currentState != DeskState.InspectingCase)
             {
@@ -268,14 +271,14 @@ namespace TribunalDasAlmas.Core
                 $"Veredito submetido: {submittedVerdict} | Esperado: {completedCase.expectedVerdict} | " +
                 $"Resultado: {(isCorrect ? "CORRETO" : "DIVERGENTE")}");
 
-            OnCaseCompleted?.Invoke(completedCase, submittedVerdict, isCorrect);
+            InvokeCaseCompleted(completedCase, submittedVerdict, isCorrect);
             AdvanceToNextCase();
         }
 
         /// <summary>
         /// Avança suavemente para o próximo caso ou finaliza o turno caso o Caso 3 já tenha sido concluído.
         /// </summary>
-        public void AdvanceToNextCase()
+        public virtual void AdvanceToNextCase()
         {
             if (_currentState == DeskState.TransitioningCase || _currentState == DeskState.LoadingCase)
             {
@@ -388,14 +391,14 @@ namespace TribunalDasAlmas.Core
                 0f);
 
             string certificateBody =
-                $"<b>CERTIDÃO DE ÓBITO — CASO 0{caseIndex + 1}</b>\n" +
+                $"<b>CERTIDÃO DE ÓBITO — CASO {(caseIndex + 1):00}</b>\n" +
                 $"────────────────────────\n" +
                 $"<b>Alma:</b> {caseData.soulName}\n" +
                 $"<b>Ocupação:</b> {caseData.occupation}\n\n" +
                 $"<b>Resumo do Laudo:</b>\n{caseData.certificateSummary}";
 
             DraggableDocument certificateDoc = CreatePaperDocument(
-                $"Doc_Certidao_Caso0{caseIndex + 1}_{caseData.soulName}",
+                $"Doc_Certidao_Caso{(caseIndex + 1):00}_{caseData.soulName}",
                 certificateSize,
                 certificateBody,
                 certTargetPos);
@@ -427,15 +430,20 @@ namespace TribunalDasAlmas.Core
                 ? "Nenhuma relíquia registrada."
                 : caseData.relicName;
 
+            string bribeLine = caseData.hasBribeOffer && !string.IsNullOrWhiteSpace(caseData.bribeOfferText)
+                ? $"\n\n<b>[BILHETE ANEXO]:</b> {caseData.bribeOfferText}"
+                : string.Empty;
+
             string auxBody =
                 $"<b>FICHA DE TRIAGEM</b>\n" +
                 $"──────────────────\n" +
                 $"<b>Relíquia:</b>\n{relicDisplay}\n\n" +
                 $"<b>Protocolo:</b>\n" +
-                $"{(caseData.isOnboardingNoTimer ? "Avaliação inicial sem limite de tempo." : "Verifique provas antes do carimbo.")}";
+                $"{(caseData.isOnboardingNoTimer ? "Avaliação inicial sem limite de tempo." : "Verifique provas antes do carimbo.")}" +
+                bribeLine;
 
             DraggableDocument auxDoc = CreatePaperDocument(
-                $"Doc_FichaTriagem_Caso0{caseIndex + 1}",
+                $"Doc_FichaTriagem_Caso{(caseIndex + 1):00}",
                 auxiliarySlipSize,
                 auxBody,
                 auxTargetPos);
@@ -745,7 +753,55 @@ namespace TribunalDasAlmas.Core
             }
         }
 
-        private IEnumerator SlideActiveDocumentsOutRoutine()
+        protected IEnumerator LoadDynamicCaseRoutine(
+            SoulCaseData caseData,
+            int displayIndex,
+            string bannerText,
+            bool animateOutPrevious)
+        {
+            SetState(animateOutPrevious ? DeskState.TransitioningCase : DeskState.LoadingCase);
+
+            if (animateOutPrevious && _activeDocuments.Count > 0)
+            {
+                yield return SlideActiveDocumentsOutRoutine();
+                ClearActiveDocumentsImmediate();
+            }
+
+            if (caseData == null)
+            {
+                Debug.LogError($"{LogPrefix} Caso dinâmico nulo recebido em LoadDynamicCaseRoutine.");
+                SetState(DeskState.Idle);
+                _transitionCoroutine = null;
+                yield break;
+            }
+
+            SetState(DeskState.LoadingCase);
+            _activeRuntimeCase = caseData;
+            _currentCaseIndex = displayIndex;
+            _hasStampApplied = false;
+            _currentCertificateDocument = null;
+
+            List<(DraggableDocument doc, Vector3 targetPos)> spawnedDocs = SpawnCaseDocuments(caseData, displayIndex);
+
+            if (!string.IsNullOrEmpty(bannerText))
+            {
+                UpdateStatusBanner(bannerText);
+            }
+
+            yield return SlideDocumentsInRoutine(spawnedDocs);
+
+            for (int i = 0; i < spawnedDocs.Count; i++)
+            {
+                spawnedDocs[i].doc.SetInteractable(true);
+            }
+
+            SetState(DeskState.InspectingCase);
+            _transitionCoroutine = null;
+
+            InvokeCaseLoaded(caseData, displayIndex);
+        }
+
+        protected IEnumerator SlideActiveDocumentsOutRoutine()
         {
             int count = _activeDocuments.Count;
             if (count == 0)
@@ -795,7 +851,7 @@ namespace TribunalDasAlmas.Core
             }
         }
 
-        private void ClearScenePreviewObjects()
+        protected void ClearScenePreviewObjects()
         {
             if (scenePreviewObjectsToClear == null || scenePreviewObjectsToClear.Count == 0)
             {
@@ -813,7 +869,7 @@ namespace TribunalDasAlmas.Core
             scenePreviewObjectsToClear.Clear();
         }
 
-        private void ClearActiveDocumentsImmediate()
+        protected void ClearActiveDocumentsImmediate()
         {
             for (int i = 0; i < _activeDocuments.Count; i++)
             {
@@ -826,7 +882,7 @@ namespace TribunalDasAlmas.Core
             _activeDocuments.Clear();
         }
 
-        private void UpdateStatusBanner(string message)
+        protected void UpdateStatusBanner(string message)
         {
             if (_statusHeaderText != null)
             {
@@ -834,7 +890,7 @@ namespace TribunalDasAlmas.Core
             }
         }
 
-        private void SetState(DeskState newState)
+        protected void SetState(DeskState newState)
         {
             if (_currentState == newState)
             {
@@ -843,6 +899,21 @@ namespace TribunalDasAlmas.Core
 
             _currentState = newState;
             OnStateChanged?.Invoke(_currentState);
+        }
+
+        protected void InvokeCaseLoaded(SoulCaseData caseData, int caseIndex)
+        {
+            OnCaseLoaded?.Invoke(caseData, caseIndex);
+        }
+
+        protected void InvokeCaseCompleted(SoulCaseData completedCase, VerdictType submittedVerdict, bool isCorrect)
+        {
+            OnCaseCompleted?.Invoke(completedCase, submittedVerdict, isCorrect);
+        }
+
+        protected void InvokeAllCasesCompleted(int correctCount, int totalCount)
+        {
+            OnAllCasesCompleted?.Invoke(correctCount, totalCount);
         }
 
         private static string ResolveSortingLayerOrDefault(string layerName)

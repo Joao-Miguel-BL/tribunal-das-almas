@@ -49,6 +49,8 @@ namespace TribunalDasAlmas.Mechanics
         private float _caseElapsedRealSeconds;
         private bool _isTimerPaused = true;
         private bool _isSoulAnxious;
+        private bool _useExternalClockControl;
+        private bool _isShiftExpired;
 
         private Vector3 _silhouetteBaseLocalPos;
         private Quaternion _silhouetteBaseLocalRot = Quaternion.identity;
@@ -130,13 +132,16 @@ namespace TribunalDasAlmas.Mechanics
 
             if (!_isTimerPaused && isInspecting)
             {
-                _shiftElapsedMinutes += Time.deltaTime * inGameMinutesPerRealSecond;
-                _caseElapsedRealSeconds += Time.deltaTime;
+                if (!_useExternalClockControl)
+                {
+                    _shiftElapsedMinutes += Time.deltaTime * inGameMinutesPerRealSecond;
+                    float totalMinutes = _shiftElapsedMinutes;
+                    float currentHours = startHour + (totalMinutes / 60f);
+                    float currentMinutes = totalMinutes % 60f;
+                    ApplyClockHandAngles(currentHours, currentMinutes);
+                }
 
-                float totalMinutes = _shiftElapsedMinutes;
-                float currentHours = startHour + (totalMinutes / 60f);
-                float currentMinutes = totalMinutes % 60f;
-                ApplyClockHandAngles(currentHours, currentMinutes);
+                _caseElapsedRealSeconds += Time.deltaTime;
 
                 if (!_isSoulAnxious && _caseElapsedRealSeconds > anxietyThresholdSeconds)
                 {
@@ -148,6 +153,41 @@ namespace TribunalDasAlmas.Mechanics
             {
                 UpdateSoulAnxietyTremor();
             }
+        }
+
+        /// <summary>
+        /// Permite que o Act1ShiftManager controle diretamente o horário exibido (08:00 a 18:00)
+        /// e o estado congelado de "FIM DE EXPEDIENTE" sem interferir na ansiedade da silhueta.
+        /// </summary>
+        public void SetExternalClockControl(bool enabled)
+        {
+            _useExternalClockControl = enabled;
+        }
+
+        /// <summary>
+        /// Atualiza os ponteiros e o visor do relógio a partir do progresso do expediente do Ato I.
+        /// </summary>
+        public void SetExternalClockDisplay(float hours24, float minutes, bool isShiftExpired)
+        {
+            _isShiftExpired = isShiftExpired;
+            ApplyClockHandAngles(hours24, minutes);
+
+            if (digitalReadoutText != null)
+            {
+                int displayHour = Mathf.FloorToInt(hours24) % 24;
+                int displayMin = Mathf.FloorToInt(minutes) % 60;
+                digitalReadoutText.text = isShiftExpired
+                    ? $"{displayHour:00}:{displayMin:00}\n<color=#D4AF37>FIM DE EXPEDIENTE</color>"
+                    : $"{displayHour:00}:{displayMin:00}";
+            }
+        }
+
+        /// <summary>
+        /// Define externamente se o cronômetro de ansiedade da alma está pausado (ex.: onboarding DD-012).
+        /// </summary>
+        public void SetExternalTimerPaused(bool paused)
+        {
+            _isTimerPaused = paused;
         }
 
         private void HandleCaseLoaded(SoulCaseData caseData, int caseIndex)
@@ -194,8 +234,11 @@ namespace TribunalDasAlmas.Mechanics
             {
                 // DD-012: Caso 1 (Onboarding) mantém o relógio estático em 08:00.
                 _isTimerPaused = true;
-                _shiftElapsedMinutes = 0f;
-                ApplyClockHandAngles(startHour, 0f);
+                if (!_useExternalClockControl)
+                {
+                    _shiftElapsedMinutes = 0f;
+                    ApplyClockHandAngles(startHour, 0f);
+                }
                 Debug.Log("[ShiftClockController] Onboarding ativo (DD-012): relógio pausado em 08:00.");
             }
             else

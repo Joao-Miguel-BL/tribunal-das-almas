@@ -1,0 +1,86 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace TribunalDasAlmas.Core
+{
+    /// <summary>
+    /// Entrada textual com peso para seleção por roleta ponderada (weighted random).
+    /// </summary>
+    [Serializable]
+    public class WeightedNameEntry
+    {
+        public string value;
+        [Min(0.01f)]
+        public float weight = 1f;
+
+        public WeightedNameEntry() { }
+
+        public WeightedNameEntry(string value, float weight = 1f)
+        {
+            this.value = value;
+            this.weight = Mathf.Max(0.01f, weight);
+        }
+    }
+
+    /// <summary>
+    /// Arquétipo ponderado de alma para geração procedural durante os expedientes do Ato I.
+    /// </summary>
+    [Serializable]
+    public class CaseArchetypeEntry
+    {
+        public string archetypeId;
+        [Min(0.01f)]
+        public float weight = 1f;
+        [Range(1, 3)]
+        public int minDayRequired = 1;
+
+        [Header("Dados da Certidão")]
+        public string occupation;
+        [TextArea(3, 6)]
+        public string certificateTemplate;
+        public bool hasRedactedText;
+        [TextArea(2, 5)]
+        public string hiddenRedactedTemplate;
+
+        [Header("Relíquia e Julgamento")]
+        public string relicName;
+        public KarmicWeightType karmicWeight = KarmicWeightType.Neutral;
+        public VerdictType expectedVerdict = VerdictType.Reencarnacao;
+        public int baseRewardCredits = 10;
+
+        [Header("Interfone (M5)")]
+        public string intercomQ1;
+        [TextArea(2, 4)]
+        public string intercomA1;
+        public string intercomQ2;
+        [TextArea(2, 4)]
+        public string intercomA2;
+
+        [Header("Legendas Diegéticas")]
+        [TextArea(2, 4)]
+        public string openingLine;
+        [TextArea(2, 4)]
+        public string inspectReaction;
+        [TextArea(2, 4)]
+        public string verdictReaction;
+    }
+
+    /// <summary>
+    /// Catálogo ponderado de nomes brasileiros dos anos 1960 e arquétipos de caso
+    /// utilizado pelo ProceduralSoulGenerator no Ato I.
+    /// </summary>
+    [CreateAssetMenu(
+        fileName = "NPCCatalog_Act1",
+        menuName = "Tribunal das Almas/NPC Catalog (Ato I)",
+        order = 2)]
+    public class NPCCatalogSO : ScriptableObject
+    {
+        [Header("Nomes Brasileiros (Anos 1960)")]
+        public List<WeightedNameEntry> firstNames = new List<WeightedNameEntry>();
+        public List<WeightedNameEntry> lastNames = new List<WeightedNameEntry>();
+
+        [Header("Arquétipos de Caso Ponderados")]
+        public List<CaseArchetypeEntry> archetypes = new List<CaseArchetypeEntry>();
+    }
+}

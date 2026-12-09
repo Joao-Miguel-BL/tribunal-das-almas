@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a096df5f291b474a8306e65e5dc4228, type: 3}
+  m_Name: Story04_Day2_Otavio
+  m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Core.SoulCaseData
+  soulName: "Dr. Ot\xE1vio Magalh\xE3es"
+  occupation: "Ex-Diretor de Patrim\xF4nio"
+  certificateSummary: "\xD3bito por embolia em cl\xEDnica privada. Ficha p\xFAblica
+    elogia servi\xE7os prestados \xE0 administra\xE7\xE3o municipal nos anos 1960."
+  hasRedactedText: 1
+  hiddenRedactedText: "Mandante do inc\xEAndio criminoso do Arquivo Municipal de
+    1968 para destruir registros de v\xEDtimas e contratos il\xEDcitos."
+  relicName: Abotoadura Chamuscada de 1968
+  karmicWeight: 1
+  expectedVerdict: 2
+  intercomQuestion1: "O senhor esteve no Arquivo Municipal na noite do inc\xEAndio
+    de 1968?"
+  intercomAnswer1: "Cal\xFAnia absurda! Aquilo foi um curto-circuito lament\xE1vel
+    e encerrado!"
+  intercomQuestion2: "Por que insiste em oferecer cr\xE9ditos ao Setor de Triagem?"
+  intercomAnswer2: "Todo funcion\xE1rio tem um pre\xE7o, meu rapaz. Carimbe Repouso
+    e ambos sa\xEDmos ganhando."
+  isOnboardingNoTimer: 0
+  isStoryCase: 1
+  storyDay: 2
+  openingDialogue: "Escute bem, funcion\xE1rio: carimbe meu Repouso sem fazer perguntas
+    e fa\xE7o chegar 40 cr\xE9ditos extras na sua cota."
+  inspectReactionDialogue: "Como ousa mexer nos pap\xE9is de 1968?! Aquele arquivo
+    foi queimado para permanecer em cinzas!"
+  verdictReactionDialogue: "Voc\xEA vai se arrepender de contrariar gente da Diretoria!"
+  hasBribeOffer: 1
+  bribeOfferText: Oferta velada de suborno (+40 CR) para ignorar o laudo de 1968
+    e carimbar Repouso.
+  baseRewardCredits: 15

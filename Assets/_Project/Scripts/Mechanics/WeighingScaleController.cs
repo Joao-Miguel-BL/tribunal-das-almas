@@ -3,6 +3,9 @@ using System.Collections;
 using System.Collections.Generic;
 using TribunalDasAlmas.Core;
 using UnityEngine;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
 
 namespace TribunalDasAlmas.Mechanics
 {
@@ -54,14 +57,20 @@ namespace TribunalDasAlmas.Mechanics
         [Header("Placeholders Visuais")]
         [SerializeField] private bool autoCreateVisualPlaceholders = true;
 
+        [Header("Controle de Desbloqueio (Ato I)")]
+        [SerializeField] private bool isLocked;
+        [SerializeField] private string lockedMessage = "Ferramenta bloqueada pela Diretoria neste expediente";
+
         private readonly HashSet<DraggableDocument> _documentsInPan = new HashSet<DraggableDocument>();
         private readonly Dictionary<DraggableDocument, float> _rejectionTimestamps = new Dictionary<DraggableDocument, float>();
         private readonly List<UnityEngine.Object> _generatedResources = new List<UnityEngine.Object>();
+        private readonly Dictionary<SpriteRenderer, Color> _originalSpriteColors = new Dictionary<SpriteRenderer, Color>();
 
         private DraggableDocument _weighedRelic;
         private float _targetBeamAngle;
         private float _currentBeamAngle;
         private float _activeTiltSpeed;
+        private float _lastLockedWarningTime = -10f;
 
         private Coroutine _cameraShakeCoroutine;
         private Vector3 _cameraOriginalPosition;
@@ -69,9 +78,15 @@ namespace TribunalDasAlmas.Mechanics
 
         public DraggableDocument CurrentWeighedRelic => _weighedRelic;
         public float CurrentBeamAngle => _currentBeamAngle;
+        public bool IsLocked
+        {
+            get => isLocked;
+            set => SetLocked(value);
+        }
 
         public event Action<KarmicWeightType, DraggableDocument> OnRelicWeighed;
         public event Action<DraggableDocument> OnDocumentRejected;
+        public event Action<string> OnLockedInteractionAttempted;
 
         private void Awake()
         {
@@ -85,6 +100,8 @@ namespace TribunalDasAlmas.Mechanics
             ConfigureLeftPanTrigger();
             EnsureParticleSystems();
             ApplySortingLayerToScaleRenderers();
+            CacheOriginalSpriteColors();
+            ApplyLockedVisualState();
         }
 
         private void OnEnable()
@@ -126,6 +143,30 @@ namespace TribunalDasAlmas.Mechanics
             UpdateBeamRotation();
             UpdateWeighedRelicPosition();
             EvaluateDocumentsInPan();
+
+            if (isLocked)
+            {
+                CheckLockedScaleClick();
+            }
+        }
+
+        /// <summary>
+        /// Bloqueia ou desbloqueia a Balança do Pesar (usado no desbloqueio gradual do Ato I).
+        /// </summary>
+        public void SetLocked(bool locked, string customMessage = null)
+        {
+            isLocked = locked;
+            if (!string.IsNullOrWhiteSpace(customMessage))
+            {
+                lockedMessage = customMessage;
+            }
+
+            if (isLocked)
+            {
+                ResetScale();
+            }
+
+            ApplyLockedVisualState();
         }
 
         /// <summary>
@@ -245,6 +286,13 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
+            if (isLocked)
+            {
+                RejectNonRelicDocument(doc);
+                NotifyLockedAttempt();
+                return;
+            }
+
             if (!doc.IsRelic)
             {
                 RejectNonRelicDocument(doc);
@@ -257,6 +305,95 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             AcceptAndWeighRelic(doc);
+        }
+
+        private void CheckLockedScaleClick()
+        {
+            ResolveDependencies();
+            if (shakeCamera == null)
+            {
+                return;
+            }
+
+#if ENABLE_INPUT_SYSTEM
+            Mouse mouse = Mouse.current;
+            if (mouse == null || !mouse.leftButton.wasPressedThisFrame)
+            {
+                return;
+            }
+            Vector2 screenPos = mouse.position.ReadValue();
+#else
+            if (!Input.GetMouseButtonDown(0))
+            {
+                return;
+            }
+            Vector2 screenPos = Input.mousePosition;
+#endif
+
+            float depth = Mathf.Abs(shakeCamera.transform.position.z - transform.position.z);
+            Vector3 worldPos = shakeCamera.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, depth));
+            Vector2 point2D = new Vector2(worldPos.x, worldPos.y);
+
+            if (leftPanTrigger != null && leftPanTrigger.OverlapPoint(point2D))
+            {
+                NotifyLockedAttempt();
+                return;
+            }
+
+            SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>(false);
+            for (int i = 0; i < renderers.Length; i++)
+            {
+                if (renderers[i] != null && renderers[i].bounds.Contains(new Vector3(point2D.x, point2D.y, renderers[i].bounds.center.z)))
+                {
+                    NotifyLockedAttempt();
+                    return;
+                }
+            }
+        }
+
+        private void NotifyLockedAttempt()
+        {
+            if (Time.time - _lastLockedWarningTime < 0.35f)
+            {
+                return;
+            }
+
+            _lastLockedWarningTime = Time.time;
+            OnLockedInteractionAttempted?.Invoke(lockedMessage);
+        }
+
+        private void CacheOriginalSpriteColors()
+        {
+            _originalSpriteColors.Clear();
+            SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>(true);
+            for (int i = 0; i < renderers.Length; i++)
+            {
+                if (renderers[i] != null)
+                {
+                    _originalSpriteColors[renderers[i]] = renderers[i].color;
+                }
+            }
+        }
+
+        private void ApplyLockedVisualState()
+        {
+            if (_originalSpriteColors.Count == 0)
+            {
+                CacheOriginalSpriteColors();
+            }
+
+            foreach (KeyValuePair<SpriteRenderer, Color> kvp in _originalSpriteColors)
+            {
+                if (kvp.Key == null)
+                {
+                    continue;
+                }
+
+                Color baseColor = kvp.Value;
+                kvp.Key.color = isLocked
+                    ? new Color(baseColor.r * 0.55f, baseColor.g * 0.55f, baseColor.b * 0.55f, baseColor.a)
+                    : baseColor;
+            }
         }
 
         private void RejectNonRelicDocument(DraggableDocument doc)

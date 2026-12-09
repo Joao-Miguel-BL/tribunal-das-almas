@@ -59,5 +59,20 @@ namespace TribunalDasAlmas.Core
 
         [Header("Configuração do Caso")]
         public bool isOnboardingNoTimer;
+
+        [Header("Demo Ato I — Narrativa e Economia (Opcional / Retrocompatível)")]
+        public bool isStoryCase;
+        [Range(1, 3)]
+        public int storyDay = 1;
+        [TextArea(2, 5)]
+        public string openingDialogue;
+        [TextArea(2, 5)]
+        public string inspectReactionDialogue;
+        [TextArea(2, 5)]
+        public string verdictReactionDialogue;
+        public bool hasBribeOffer;
+        [TextArea(2, 4)]
+        public string bribeOfferText;
+        public int baseRewardCredits = 10;
     }
 }
