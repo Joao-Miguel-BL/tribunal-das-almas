@@ -47,6 +47,7 @@ namespace TribunalDasAlmas.Mechanics
 
         [Header("Carimbos (Zona D — Auto-criados se vazios)")]
         [SerializeField] private List<StampSlot> stampSlots = new List<StampSlot>();
+        [SerializeField] private Sprite stampSealSprite;
         [SerializeField] private bool autoCreateVisualPlaceholders = true;
         [SerializeField] private float placeholderSpacingY = 1.15f;
 
@@ -293,7 +294,8 @@ namespace TribunalDasAlmas.Mechanics
                 slot.stampColor,
                 slot.displayLabel,
                 new Vector2(localPos3D.x, localPos3D.y),
-                font);
+                font,
+                stampSealSprite);
 
             certificate.BringToFront();
             s_lastStampAppliedFrame = Time.frameCount;

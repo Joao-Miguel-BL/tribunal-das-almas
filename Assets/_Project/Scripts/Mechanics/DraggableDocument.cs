@@ -274,7 +274,8 @@ namespace TribunalDasAlmas.Mechanics
             Color sealColor,
             string sealLabel,
             Vector2 localPosition,
-            TMP_FontAsset fontAsset = null)
+            TMP_FontAsset fontAsset = null,
+            Sprite customSealSprite = null)
         {
             if (_appliedStampVisual != null)
             {
@@ -282,7 +283,10 @@ namespace TribunalDasAlmas.Mechanics
                 _appliedStampVisual = null;
             }
 
-            EnsureStampBorderSprite();
+            if (customSealSprite == null)
+            {
+                EnsureStampBorderSprite();
+            }
 
             GameObject stampObj = new GameObject($"AppliedStamp_{verdict}");
             stampObj.transform.SetParent(transform, false);
@@ -307,7 +311,7 @@ namespace TribunalDasAlmas.Mechanics
 
             // Moldura do selo (9-sliced com centro translúcido para parecer tinta de carimbo)
             SpriteRenderer frameSr = stampObj.AddComponent<SpriteRenderer>();
-            frameSr.sprite = _generatedStampSprite;
+            frameSr.sprite = customSealSprite != null ? customSealSprite : _generatedStampSprite;
             frameSr.drawMode = SpriteDrawMode.Sliced;
             frameSr.size = sealSize;
             frameSr.color = new Color(sealColor.r, sealColor.g, sealColor.b, 0.92f);

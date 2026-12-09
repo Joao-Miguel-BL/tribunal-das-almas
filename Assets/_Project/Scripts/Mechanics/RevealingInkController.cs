@@ -35,6 +35,7 @@ namespace TribunalDasAlmas.Mechanics
         [SerializeField] private SpriteRenderer inkwellLiquidRenderer;
         [SerializeField] private TextMeshPro dropsCounterText;
         [SerializeField] private Transform cursorToolVisual;
+        [SerializeField] private Sprite dropperCursorSprite;
         [SerializeField] private bool autoCreateVisualPlaceholders = true;
 
         [Header("Controle de Desbloqueio (Ato I)")]
@@ -418,22 +419,33 @@ namespace TribunalDasAlmas.Mechanics
 
         private void BuildCursorToolIndicator()
         {
-            Sprite solidSprite = CreateSolidSprite();
             string vfxLayer = ResolveSortingLayerOrDefault(ActiveToolSortingLayerName);
 
             GameObject cursorObj = new GameObject("RevealingInk_CursorDropper");
             cursorObj.transform.SetParent(transform, false);
 
-            // Ponta do conta-gotas iluminada em violeta (#BB8FCE)
             GameObject tipObj = new GameObject("Dropper_Tip");
             tipObj.transform.SetParent(cursorObj.transform, false);
-            tipObj.transform.localPosition = new Vector3(0.18f, 0.18f, 0f);
-            tipObj.transform.localRotation = Quaternion.Euler(0f, 0f, -45f);
-            tipObj.transform.localScale = new Vector3(0.16f, 0.45f, 1f);
 
             SpriteRenderer tipSr = tipObj.AddComponent<SpriteRenderer>();
-            tipSr.sprite = solidSprite;
-            tipSr.color = ColorInkViolet;
+            if (dropperCursorSprite != null)
+            {
+                tipObj.transform.localPosition = new Vector3(0.35f, 0.35f, 0f);
+                tipObj.transform.localRotation = Quaternion.Euler(0f, 0f, -25f);
+                tipObj.transform.localScale = new Vector3(0.85f, 0.85f, 1f);
+                tipSr.sprite = dropperCursorSprite;
+                tipSr.color = Color.white;
+            }
+            else
+            {
+                Sprite solidSprite = CreateSolidSprite();
+                tipObj.transform.localPosition = new Vector3(0.18f, 0.18f, 0f);
+                tipObj.transform.localRotation = Quaternion.Euler(0f, 0f, -45f);
+                tipObj.transform.localScale = new Vector3(0.16f, 0.45f, 1f);
+                tipSr.sprite = solidSprite;
+                tipSr.color = ColorInkViolet;
+            }
+
             tipSr.sortingLayerName = vfxLayer;
             tipSr.sortingOrder = 50;
 

@@ -66,6 +66,17 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private float documentFontSize = 2.0f;
         [SerializeField] private TMP_FontAsset customFontAsset;
 
+        [Header("Pixel Art 1960 (Opcional — Bloco 4A)")]
+        [SerializeField] private Sprite certificatePaperSprite;
+        [SerializeField] private Sprite mimeographPaperSprite;
+        [SerializeField] private Sprite redactedBarSprite;
+        [SerializeField] private Sprite relicPocketWatchSprite;
+        [SerializeField] private Sprite relicInsulinSprite;
+        [SerializeField] private Sprite relicGoldRingSprite;
+        [SerializeField] private Sprite relicArchiveKeySprite;
+        [SerializeField] private Sprite relicBurnedNotebookSprite;
+        [SerializeField] private Sprite relicGenericSprite;
+
         [Header("Transições e Despacho (Zona E)")]
         [SerializeField] private float documentSlideDuration = 0.35f;
         [SerializeField] private float offscreenSlideOffsetX = 9.5f;
@@ -454,7 +465,7 @@ namespace TribunalDasAlmas.Core
                 certificateSize,
                 certificateBody,
                 certTargetPos,
-                _borderedPaperSprite,
+                certificatePaperSprite != null ? certificatePaperSprite : _borderedPaperSprite,
                 out TextMeshPro certTmp);
             certificateDoc.IsDeathCertificate = true;
             _currentCertificateDocument = certificateDoc;
@@ -517,7 +528,7 @@ namespace TribunalDasAlmas.Core
                 auxiliarySlipSize,
                 auxBody,
                 auxTargetPos,
-                _borderedMimeographSprite,
+                mimeographPaperSprite != null ? mimeographPaperSprite : _borderedMimeographSprite,
                 out _);
 
             spawned.Add((auxDoc, auxTargetPos));
@@ -535,14 +546,81 @@ namespace TribunalDasAlmas.Core
                     relicItemSize,
                     $"<b>[RELÍQUIA]</b>\n{caseData.relicName}",
                     relicTargetPos,
-                    _borderedPaperSprite,
-                    out _);
+                    certificatePaperSprite != null ? certificatePaperSprite : _borderedPaperSprite,
+                    out TextMeshPro relicTmp);
                 relicItem.IsRelic = true;
+
+                Sprite relicIcon = ResolveRelicSprite(caseData.relicName);
+                if (relicIcon != null)
+                {
+                    AttachRelicIconToItem(relicItem, relicTmp, relicIcon);
+                }
 
                 spawned.Add((relicItem, relicTargetPos));
             }
 
             return spawned;
+        }
+
+        private Sprite ResolveRelicSprite(string relicName)
+        {
+            if (string.IsNullOrWhiteSpace(relicName))
+            {
+                return relicGenericSprite;
+            }
+
+            string n = relicName.ToLowerInvariant();
+            if (n.Contains("relógio") || n.Contains("relogio") || n.Contains("bolso"))
+            {
+                return relicPocketWatchSprite != null ? relicPocketWatchSprite : relicGenericSprite;
+            }
+
+            if (n.Contains("insulina") || n.Contains("frasco") || n.Contains("penicilina") || n.Contains("remédio") || n.Contains("remedio") || n.Contains("ampola"))
+            {
+                return relicInsulinSprite != null ? relicInsulinSprite : relicGenericSprite;
+            }
+
+            if (n.Contains("anel") || n.Contains("aliança") || n.Contains("alianca") || n.Contains("medalha") || n.Contains("broche") || n.Contains("ouro"))
+            {
+                return relicGoldRingSprite != null ? relicGoldRingSprite : relicGenericSprite;
+            }
+
+            if (n.Contains("chave") || n.Contains("arquivo") || n.Contains("cofre") || n.Contains("crachá") || n.Contains("cracha"))
+            {
+                return relicArchiveKeySprite != null ? relicArchiveKeySprite : relicGenericSprite;
+            }
+
+            if (n.Contains("caderno") || n.Contains("diário") || n.Contains("diario") || n.Contains("livro") || n.Contains("bloco") || n.Contains("lauda") || n.Contains("queimad"))
+            {
+                return relicBurnedNotebookSprite != null ? relicBurnedNotebookSprite : relicGenericSprite;
+            }
+
+            return relicGenericSprite;
+        }
+
+        private void AttachRelicIconToItem(DraggableDocument relicItem, TextMeshPro relicTmp, Sprite relicIcon)
+        {
+            GameObject iconObj = new GameObject("Relic_IconSprite");
+            iconObj.transform.SetParent(relicItem.transform, false);
+            iconObj.transform.localPosition = new Vector3(-relicItemSize.x * 0.32f, 0f, -0.015f);
+
+            float targetMaxHeight = relicItemSize.y * 0.78f;
+            Vector2 spriteSize = relicIcon.bounds.size;
+            float maxDim = Mathf.Max(0.01f, Mathf.Max(spriteSize.x, spriteSize.y));
+            float uniformScale = targetMaxHeight / maxDim;
+            iconObj.transform.localScale = new Vector3(uniformScale, uniformScale, 1f);
+
+            SpriteRenderer iconSr = iconObj.AddComponent<SpriteRenderer>();
+            iconSr.sprite = relicIcon;
+            iconSr.color = Color.white;
+            iconSr.sortingLayerName = ResolveSortingLayerOrDefault(SortingLayerDraggableDocs);
+            iconSr.sortingOrder = 2;
+
+            if (relicTmp != null)
+            {
+                relicTmp.transform.localPosition = new Vector3(relicItemSize.x * 0.14f, 0f, -0.01f);
+                relicTmp.rectTransform.sizeDelta = new Vector2(relicItemSize.x * 0.62f, relicItemSize.y - 0.35f);
+            }
         }
 
         private void AttachRedactedAreaToDocument(DraggableDocument document, SoulCaseData caseData)
@@ -552,7 +630,7 @@ namespace TribunalDasAlmas.Core
             redactedObj.transform.localPosition = new Vector3(0f, -certificateSize.y * 0.32f, -0.02f);
 
             RedactedArea redactedArea = redactedObj.AddComponent<RedactedArea>();
-            redactedArea.Configure(caseData, new Vector2(certificateSize.x - 0.6f, certificateSize.y * 0.22f), customFontAsset);
+            redactedArea.Configure(caseData, new Vector2(certificateSize.x - 0.6f, certificateSize.y * 0.22f), customFontAsset, redactedBarSprite);
         }
 
         private DraggableDocument CreatePaperDocument(

@@ -201,6 +201,13 @@ namespace TribunalDasAlmas.Core.Editor
                     clara,
                     helena);
 
+                // 4.5 Reaplica automaticamente Pixel Art 1960 se os sprites já estiverem gerados em Assets/_Project/Art/Sprites/
+                if (Act1PixelArtGenerator.TryLoadExistingSprites(out Act1PixelArtGenerator.PixelArtSpriteBundle pixelArtBundle))
+                {
+                    int appliedPixelArt = Act1PixelArtGenerator.ApplyPixelArtToOpenScene(scene, pixelArtBundle);
+                    Debug.Log($"{LogPrefix} Pixel Art 1960 reaplicada automaticamente na cena ({appliedPixelArt} sprites aplicados).");
+                }
+
                 // 5. Salvar Assets/_Project/Scenes/Demo_Act1.unity e adicionar como cena principal (índice 0) das Build Settings
                 EditorSceneManager.MarkSceneDirty(scene);
                 bool saved = EditorSceneManager.SaveScene(scene, DemoScenePath);

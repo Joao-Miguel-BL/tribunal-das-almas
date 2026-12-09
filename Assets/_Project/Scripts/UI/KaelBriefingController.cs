@@ -29,6 +29,7 @@ namespace TribunalDasAlmas.UI
 
         [Header("Referências (Opcional)")]
         [SerializeField] private TMP_FontAsset customFontAsset;
+        [SerializeField] private Sprite kaelPortraitSprite;
 
         private Canvas _canvas;
         private GameObject _modalRoot;
@@ -482,6 +483,23 @@ namespace TribunalDasAlmas.UI
             bgRect.offsetMax = new Vector2(-4f, -4f);
             Image bgImg = portraitBg.AddComponent<Image>();
             bgImg.color = new Color32(0x12, 0x15, 0x1A, 0xFF);
+
+            if (kaelPortraitSprite != null)
+            {
+                GameObject artObj = new GameObject("Kael_PixelArtPortrait");
+                artObj.transform.SetParent(portraitBg.transform, false);
+                RectTransform artRect = artObj.AddComponent<RectTransform>();
+                artRect.anchorMin = Vector2.zero;
+                artRect.anchorMax = Vector2.one;
+                artRect.offsetMin = new Vector2(4f, 4f);
+                artRect.offsetMax = new Vector2(-4f, -4f);
+
+                Image artImg = artObj.AddComponent<Image>();
+                artImg.sprite = kaelPortraitSprite;
+                artImg.preserveAspect = true;
+                artImg.color = Color.white;
+                return;
+            }
 
             // Ombros / sobretudo escuro
             CreatePortraitRect("Shoulders", portraitBg.transform, new Vector2(0.12f, 0.0f), new Vector2(0.88f, 0.36f), ColorDarkPanel);

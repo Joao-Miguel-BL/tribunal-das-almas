@@ -44,6 +44,12 @@ namespace TribunalDasAlmas.Mechanics
         [Header("Placeholders Visuais")]
         [SerializeField] private bool autoCreateVisualPlaceholders = true;
 
+        [Header("Silhuetas Pixel Art (Opcional — Bloco 4A)")]
+        [SerializeField] private SpriteRenderer soulSilhouetteRenderer;
+        [SerializeField] private Sprite soulSilhouetteCommon;
+        [SerializeField] private Sprite soulSilhouetteExecutive;
+        [SerializeField] private Sprite soulSilhouetteHelena;
+
         private readonly List<UnityEngine.Object> _generatedResources = new List<UnityEngine.Object>();
 
         private float _shiftElapsedMinutes;
@@ -233,6 +239,16 @@ namespace TribunalDasAlmas.Mechanics
                 soulSilhouetteTransform.gameObject.SetActive(caseData != null);
             }
 
+            if (soulSilhouetteRenderer != null && caseData != null)
+            {
+                Sprite chosen = ResolveSoulSilhouette(caseData);
+                if (chosen != null)
+                {
+                    soulSilhouetteRenderer.sprite = chosen;
+                    soulSilhouetteRenderer.color = Color.white;
+                }
+            }
+
             if (caseData == null)
             {
                 _isTimerPaused = true;
@@ -255,6 +271,36 @@ namespace TribunalDasAlmas.Mechanics
                 _isTimerPaused = false;
                 Debug.Log($"[ShiftClockController] Relógio de turno em andamento para '{caseData.soulName}'.");
             }
+        }
+
+        private Sprite ResolveSoulSilhouette(SoulCaseData caseData)
+        {
+            string nameLower = string.IsNullOrWhiteSpace(caseData.soulName) ? string.Empty : caseData.soulName.ToLowerInvariant();
+            string occLower = string.IsNullOrWhiteSpace(caseData.occupation) ? string.Empty : caseData.occupation.ToLowerInvariant();
+
+            if (nameLower.Contains("helena") || nameLower.Contains("zulmira") || nameLower.Contains("clara") ||
+                nameLower.Contains("maria") || nameLower.Contains("dona ") || nameLower.Contains("teresinha") ||
+                nameLower.Contains("conceição") || nameLower.Contains("irene") || nameLower.Contains("neusa") ||
+                nameLower.Contains("beatriz") || nameLower.Contains("eunice"))
+            {
+                if (soulSilhouetteHelena != null)
+                {
+                    return soulSilhouetteHelena;
+                }
+            }
+
+            if (nameLower.Contains("dr.") || nameLower.Contains("otávio") || nameLower.Contains("otavio") ||
+                nameLower.Contains("valdir") || occLower.Contains("médic") || occLower.Contains("medic") ||
+                occLower.Contains("maquinista") || occLower.Contains("juiz") || occLower.Contains("auditor") ||
+                occLower.Contains("diretor") || occLower.Contains("engenheiro") || occLower.Contains("advogad"))
+            {
+                if (soulSilhouetteExecutive != null)
+                {
+                    return soulSilhouetteExecutive;
+                }
+            }
+
+            return soulSilhouetteCommon;
         }
 
         private void SetSoulAnxietyState(bool anxious)

@@ -55,6 +55,7 @@ namespace TribunalDasAlmas.Mechanics
         private DraggableDocument _parentDocument;
         private bool _isHaloActive;
         private bool _isDissolving;
+        private bool _usesCustomBarSprite;
         private Vector2 _configuredSize = new Vector2(2.8f, 0.85f);
 
         public bool EvidenceUnlocked => evidenceUnlocked;
@@ -144,7 +145,7 @@ namespace TribunalDasAlmas.Mechanics
         /// <summary>
         /// Configura dinamicamente a área tarjada a partir de um SoulCaseData (usado pelo VerticalSliceGameManager ou prefabs).
         /// </summary>
-        public void Configure(SoulCaseData caseData, Vector2 areaSize, TMP_FontAsset fontAsset = null)
+        public void Configure(SoulCaseData caseData, Vector2 areaSize, TMP_FontAsset fontAsset = null, Sprite customBarSprite = null)
         {
             soulCaseData = caseData;
             _configuredSize = areaSize;
@@ -161,7 +162,20 @@ namespace TribunalDasAlmas.Mechanics
 
             if (redactionBarRenderer != null)
             {
-                redactionBarRenderer.transform.localScale = new Vector3(_configuredSize.x, _configuredSize.y, 1f);
+                if (customBarSprite != null)
+                {
+                    redactionBarRenderer.sprite = customBarSprite;
+                    _usesCustomBarSprite = true;
+                    Vector2 spriteBounds = customBarSprite.bounds.size;
+                    float sx = spriteBounds.x > 0.001f ? _configuredSize.x / spriteBounds.x : _configuredSize.x;
+                    float sy = spriteBounds.y > 0.001f ? _configuredSize.y / spriteBounds.y : _configuredSize.y;
+                    redactionBarRenderer.transform.localScale = new Vector3(sx, sy, 1f);
+                }
+                else
+                {
+                    _usesCustomBarSprite = false;
+                    redactionBarRenderer.transform.localScale = new Vector3(_configuredSize.x, _configuredSize.y, 1f);
+                }
             }
 
             if (violetHaloRenderer != null)
@@ -248,7 +262,7 @@ namespace TribunalDasAlmas.Mechanics
                 // Dissolução suave da tarja preta (#1C2026)
                 if (redactionBarRenderer != null)
                 {
-                    Color barColor = ColorRedactionBar;
+                    Color barColor = _usesCustomBarSprite ? Color.white : ColorRedactionBar;
                     barColor.a = Mathf.Lerp(1f, 0f, smoothT);
                     redactionBarRenderer.color = barColor;
 
@@ -407,7 +421,7 @@ namespace TribunalDasAlmas.Mechanics
         {
             if (redactionBarRenderer != null)
             {
-                redactionBarRenderer.color = ColorRedactionBar;
+                redactionBarRenderer.color = _usesCustomBarSprite ? Color.white : ColorRedactionBar;
                 redactionBarRenderer.enabled = !evidenceUnlocked;
             }
 
