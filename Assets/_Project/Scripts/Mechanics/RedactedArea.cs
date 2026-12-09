@@ -3,7 +3,9 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using TribunalDasAlmas.Core;
+using TribunalDasAlmas.UI;
 using UnityEngine;
+using UnityEngine.EventSystems;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -103,6 +105,14 @@ namespace TribunalDasAlmas.Mechanics
             UpdateVioletHaloPulse();
 
             if (evidenceUnlocked || _isDissolving || !RevealingInkController.IsInkToolEquipped)
+            {
+                return;
+            }
+
+            if (KaelBriefingController.IsAnyModalOpen ||
+                AuditorManualUI.IsManualOpen ||
+                IntercomController.IsPanelOpen ||
+                (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()))
             {
                 return;
             }

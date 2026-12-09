@@ -2,7 +2,9 @@ using System;
 using System.Collections.Generic;
 using TMPro;
 using TribunalDasAlmas.Core;
+using TribunalDasAlmas.UI;
 using UnityEngine;
+using UnityEngine.EventSystems;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -157,6 +159,11 @@ namespace TribunalDasAlmas.Mechanics
                     mouseWorldPos.x,
                     mouseWorldPos.y,
                     transform.position.z - 0.15f);
+            }
+
+            if (!_isHoldingSelectedStamp && IsInputBlockedByUi())
+            {
+                return;
             }
 
             // Modo arraste contínuo (Mouse0 mantido pressionado)
@@ -555,6 +562,18 @@ namespace TribunalDasAlmas.Mechanics
             cancelDown = Input.GetMouseButtonDown(1) || Input.GetKeyDown(KeyCode.Escape);
             return true;
 #endif
+        }
+
+        private static bool IsInputBlockedByUi()
+        {
+            if (KaelBriefingController.IsAnyModalOpen ||
+                AuditorManualUI.IsManualOpen ||
+                IntercomController.IsPanelOpen)
+            {
+                return true;
+            }
+
+            return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
         }
 
         private static string ResolveSortingLayerOrDefault(string layerName)

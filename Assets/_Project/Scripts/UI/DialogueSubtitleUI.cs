@@ -4,7 +4,11 @@ using TMPro;
 using TribunalDasAlmas.Core;
 using TribunalDasAlmas.Mechanics;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
 
 namespace TribunalDasAlmas.UI
 {
@@ -19,6 +23,7 @@ namespace TribunalDasAlmas.UI
         public const string SpeakerSoul = "ALMA";
         public const string SpeakerKael = "INSPETOR KAEL";
         public const string SpeakerAuditor = "AUDITOR 404";
+        public const string SpeakerValterSombra = "V. SOMBRA";
 
         // Paleta oficial 70-20-10
         private static readonly Color ColorBoxBg = new Color(0.11f, 0.125f, 0.15f, 0.92f);         // #1C2026 translúcido
@@ -26,6 +31,8 @@ namespace TribunalDasAlmas.UI
         private static readonly Color ColorBadgeSoul = new Color32(0xDF, 0xD5, 0xC0, 0xFF);        // #DFD5C0 Creme
         private static readonly Color ColorBadgeKael = new Color32(0xD4, 0xAF, 0x37, 0xFF);        // #D4AF37 Dourado
         private static readonly Color ColorBadgeAuditor = new Color32(0x6C, 0x34, 0x83, 0xFF);     // #6C3483 Violeta
+        private static readonly Color ColorBadgeSombra = new Color32(0x2E, 0x23, 0x1E, 0xFF);      // #2E231E Mogno Escuro
+        private static readonly Color ColorTextViolet = new Color32(0xBB, 0x8F, 0xCE, 0xFF);       // #BB8FCE Violeta Claro
         private static readonly Color ColorDarkInk = new Color32(0x1C, 0x20, 0x26, 0xFF);          // #1C2026
 
         [Header("Referências (Auto-resolvidas se vazias)")]
@@ -33,18 +40,29 @@ namespace TribunalDasAlmas.UI
         [SerializeField] private WeighingScaleController weighingScale;
         [SerializeField] private TMP_FontAsset customFontAsset;
 
-        [Header("Animação Typewriter")]
+        [Header("Animação Typewriter e Ritmo de Leitura")]
         [SerializeField] private float charactersPerSecond = 62f;
-        [SerializeField] private float defaultAutoHideSeconds = 7.0f;
+        [SerializeField] private float minDisplayDurationSeconds = 4.5f;
+        [SerializeField] private float secondsPerCharacter = 0.065f;
 
         private Canvas _subtitleCanvas;
         private GameObject _boxRoot;
         private Image _speakerBadgeImage;
         private TextMeshProUGUI _speakerNameText;
         private TextMeshProUGUI _dialogueBodyText;
+        private TextMeshProUGUI _skipHintText;
 
         private Coroutine _typingCoroutine;
         private bool _isSubscribed;
+
+        /// <summary>
+        /// Calcula a duração mínima confortável de leitura em segundos: Mathf.Max(4.5f, text.Length * 0.065f).
+        /// </summary>
+        public static float CalculateMinimumReadingDuration(string text)
+        {
+            int length = string.IsNullOrEmpty(text) ? 0 : text.Length;
+            return Mathf.Max(4.5f, length * 0.065f);
+        }
 
         private void Awake()
         {
@@ -106,9 +124,93 @@ namespace TribunalDasAlmas.UI
                 StopCoroutine(_typingCoroutine);
             }
 
-            float hideDelay = autoHideSeconds > 0f ? autoHideSeconds : defaultAutoHideSeconds;
+            string trimmed = message.Trim();
+            float minDuration = Mathf.Max(minDisplayDurationSeconds, trimmed.Length * secondsPerCharacter);
+            float hideDelay = autoHideSeconds > 0f ? Mathf.Max(autoHideSeconds, minDuration) : minDuration;
+
+            SetSkipHintVisible(false);
             SetVisible(true);
-            _typingCoroutine = StartCoroutine(TypewriterRoutine(message.Trim(), hideDelay));
+            _typingCoroutine = StartCoroutine(TypewriterRoutine(trimmed, hideDelay));
+        }
+
+        /// <summary>
+        /// Exibe uma fala em legenda e aguarda o tempo confortável de leitura (ou clique / Espaço para pular),
+        /// impedindo que a próxima alma atropele a reação da alma despachada.
+        /// </summary>
+        public IEnumerator ShowSubtitleAndWaitRoutine(string speaker, string message)
+        {
+            if (string.IsNullOrWhiteSpace(message))
+            {
+                yield break;
+            }
+
+            if (_boxRoot == null)
+            {
+                BuildSubtitleCanvas();
+            }
+
+            if (_typingCoroutine != null)
+            {
+                StopCoroutine(_typingCoroutine);
+                _typingCoroutine = null;
+            }
+
+            string trimmed = message.Trim();
+            string normalizedSpeaker = string.IsNullOrWhiteSpace(speaker)
+                ? SpeakerSoul
+                : speaker.Trim().ToUpperInvariant();
+
+            ApplySpeakerStyle(normalizedSpeaker);
+            SetSkipHintVisible(true);
+            SetVisible(true);
+
+            _dialogueBodyText.text = trimmed;
+            _dialogueBodyText.maxVisibleCharacters = 0;
+            _dialogueBodyText.ForceMeshUpdate();
+
+            int totalVisibleChars = _dialogueBodyText.textInfo.characterCount;
+            if (totalVisibleChars <= 0)
+            {
+                totalVisibleChars = trimmed.Length;
+            }
+
+            // Aguarda um frame antes de aceitar o clique/Espaço de pulo para evitar consumir o mesmo clique da alavanca
+            yield return null;
+
+            float charsPerSec = Mathf.Max(15f, charactersPerSecond);
+            float visibleFloat = 0f;
+
+            while (_dialogueBodyText.maxVisibleCharacters < totalVisibleChars)
+            {
+                if (IsAdvanceInputPressed())
+                {
+                    _dialogueBodyText.maxVisibleCharacters = int.MaxValue;
+                    yield return null;
+                    break;
+                }
+
+                visibleFloat += Time.unscaledDeltaTime * charsPerSec;
+                _dialogueBodyText.maxVisibleCharacters = Mathf.Min(totalVisibleChars, Mathf.FloorToInt(visibleFloat));
+                yield return null;
+            }
+
+            _dialogueBodyText.maxVisibleCharacters = int.MaxValue;
+
+            float waitDuration = Mathf.Max(minDisplayDurationSeconds, trimmed.Length * secondsPerCharacter);
+            float elapsed = 0f;
+            while (elapsed < waitDuration)
+            {
+                if (IsAdvanceInputPressed())
+                {
+                    break;
+                }
+
+                elapsed += Time.unscaledDeltaTime;
+                yield return null;
+            }
+
+            SetSkipHintVisible(false);
+            SetVisible(false);
         }
 
         /// <summary>
@@ -179,7 +281,7 @@ namespace TribunalDasAlmas.UI
 
             if (!string.IsNullOrWhiteSpace(caseData.openingDialogue))
             {
-                ShowSubtitle(SpeakerSoul, caseData.openingDialogue, 8.5f);
+                ShowSubtitle(SpeakerSoul, caseData.openingDialogue);
             }
             else
             {
@@ -203,7 +305,7 @@ namespace TribunalDasAlmas.UI
             SoulCaseData activeCase = gameManager != null ? gameManager.CurrentCase : null;
             if (activeCase != null && !string.IsNullOrWhiteSpace(activeCase.inspectReactionDialogue))
             {
-                ShowSubtitle(SpeakerSoul, activeCase.inspectReactionDialogue, 7.5f);
+                ShowSubtitle(SpeakerSoul, activeCase.inspectReactionDialogue);
             }
         }
 
@@ -224,6 +326,11 @@ namespace TribunalDasAlmas.UI
                 _speakerBadgeImage.color = ColorBadgeKael;
                 _speakerNameText.color = ColorDarkInk;
             }
+            else if (speaker.Contains("SOMBRA"))
+            {
+                _speakerBadgeImage.color = ColorBadgeSombra;
+                _speakerNameText.color = ColorTextViolet;
+            }
             else if (speaker.Contains("AUDITOR") || speaker.Contains("DIRETORIA"))
             {
                 _speakerBadgeImage.color = ColorBadgeAuditor;
@@ -234,6 +341,41 @@ namespace TribunalDasAlmas.UI
                 _speakerBadgeImage.color = ColorBadgeSoul;
                 _speakerNameText.color = ColorDarkInk;
             }
+        }
+
+        private void SetSkipHintVisible(bool visible)
+        {
+            if (_skipHintText != null)
+            {
+                _skipHintText.gameObject.SetActive(visible);
+            }
+        }
+
+        private static bool IsAdvanceInputPressed()
+        {
+            bool spacePressed;
+            bool mouseClicked;
+
+#if ENABLE_INPUT_SYSTEM
+            spacePressed = Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame;
+            mouseClicked = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
+#else
+            spacePressed = Input.GetKeyDown(KeyCode.Space);
+            mouseClicked = Input.GetMouseButtonDown(0);
+#endif
+
+            if (spacePressed)
+            {
+                return true;
+            }
+
+            if (mouseClicked)
+            {
+                bool overBlockingUi = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+                return !overBlockingUi;
+            }
+
+            return false;
         }
 
         private void SetVisible(bool visible)
@@ -383,6 +525,19 @@ namespace TribunalDasAlmas.UI
             _dialogueBodyText.enableAutoSizing = true;
             _dialogueBodyText.fontSizeMin = 19f;
             _dialogueBodyText.fontSizeMax = 26f;
+
+            // Dica discreta de pulo no canto inferior direito (exibida durante esperas de despacho)
+            GameObject skipObj = new GameObject("Subtitle_SkipHint");
+            skipObj.transform.SetParent(innerObj.transform, false);
+            RectTransform skipRect = skipObj.AddComponent<RectTransform>();
+            skipRect.anchorMin = new Vector2(0.55f, 0f);
+            skipRect.anchorMax = new Vector2(1f, 0.28f);
+            skipRect.offsetMin = new Vector2(0f, 4f);
+            skipRect.offsetMax = new Vector2(-12f, 0f);
+
+            _skipHintText = skipObj.AddComponent<TextMeshProUGUI>();
+            ConfigureTmp(_skipHintText, "[Clique ou Espaço para continuar]", 16f, FontStyles.Italic, TextAlignmentOptions.BottomRight, ColorBadgeKael);
+            _skipHintText.gameObject.SetActive(false);
         }
 
         private void ConfigureTmp(

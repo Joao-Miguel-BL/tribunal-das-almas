@@ -59,6 +59,9 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private WeighingScaleController weighingScale;
         [SerializeField] private RevealingInkController revealingInk;
         [SerializeField] private ShiftClockController shiftClock;
+        [SerializeField] private KaelBriefingController kaelBriefing;
+        [SerializeField] private IntercomController intercomController;
+        [SerializeField] private BribeNoteController bribeNoteController;
 
         [Header("Casos Obrigatórios de História — Dia 1")]
         [SerializeField] private SoulCaseData day1Case1_Zulmira;
@@ -78,8 +81,11 @@ namespace TribunalDasAlmas.Core
         private float _remainingTime;
         private bool _isShiftTimeExpired;
         private bool _isClockPausedForOnboarding;
+        private bool _isPausedByModal;
         private bool _isShiftActive;
         private int _soulsSpawnedToday;
+        private Coroutine _dayStartCoroutine;
+        private Coroutine _dispatchCoroutine;
 
         // Métricas do dia atual e acumulados
         private int _soulsProcessed;
@@ -88,6 +94,8 @@ namespace TribunalDasAlmas.Core
         private int _earnedCredits;
         private int _totalAccumulatedCredits;
         private int _kaelStrikes;
+        private int _dayKaelStrikes;
+        private bool _hasAcceptedBribe;
         private bool _isIntercomUnlocked;
 
         // Painel provisório de fim de dia (Canvas Overlay)
@@ -107,6 +115,7 @@ namespace TribunalDasAlmas.Core
         public int WrongVerdicts => _wrongVerdicts;
         public int EarnedCredits => _earnedCredits;
         public int KaelStrikes => _kaelStrikes;
+        public bool HasAcceptedBribe => _hasAcceptedBribe;
         public IReadOnlyList<SoulCaseData> PendingMandatoryStoryCases => _pendingMandatoryStoryCases;
 
         public override int TotalCases => Mathf.Max(1, _soulsSpawnedToday);
@@ -147,6 +156,7 @@ namespace TribunalDasAlmas.Core
             }
 
             _totalAccumulatedCredits = 0;
+            _kaelStrikes = 0;
             StartDay(startingDay);
         }
 
@@ -190,7 +200,11 @@ namespace TribunalDasAlmas.Core
 
         private void Update()
         {
-            if (!_isShiftActive || _isShiftTimeExpired || _isClockPausedForOnboarding)
+            if (!_isShiftActive ||
+                _isShiftTimeExpired ||
+                _isClockPausedForOnboarding ||
+                _isPausedByModal ||
+                (kaelBriefing != null && kaelBriefing.IsModalOpen))
             {
                 return;
             }
@@ -210,8 +224,22 @@ namespace TribunalDasAlmas.Core
         }
 
         /// <summary>
-        /// Inicia o expediente do dia especificado (1, 2 ou 3), configurando fila de história,
-        /// relógio de expediente, desbloqueios graduais e métricas zeradas.
+        /// Registra que o jogador aceitou o acordo de Valter Sombra para o caso atual.
+        /// </summary>
+        public void AcceptBribeForCurrentCase()
+        {
+            if (CurrentCase == null || !CurrentCase.hasBribeOffer)
+            {
+                return;
+            }
+
+            _hasAcceptedBribe = true;
+            Debug.Log($"{Act1LogPrefix} Acordo de V. Sombra aceito para '{CurrentCase.soulName}'.");
+        }
+
+        /// <summary>
+        /// Inicia o expediente do dia especificado (1, 2 ou 3), exibindo o briefing do Inspetor Kael
+        /// antes de liberar a 1ª alma do turno.
         /// </summary>
         public void StartDay(int dayNumber)
         {
@@ -223,24 +251,47 @@ namespace TribunalDasAlmas.Core
                 _transitionCoroutine = null;
             }
 
+            if (_dayStartCoroutine != null)
+            {
+                StopCoroutine(_dayStartCoroutine);
+                _dayStartCoroutine = null;
+            }
+
+            if (_dispatchCoroutine != null)
+            {
+                StopCoroutine(_dispatchCoroutine);
+                _dispatchCoroutine = null;
+            }
+
             SetEndOfDayPanelVisible(false);
+            if (intercomController != null)
+            {
+                intercomController.ClosePanel();
+            }
+            if (bribeNoteController != null)
+            {
+                bribeNoteController.HideNoteImmediate();
+            }
+
             ClearScenePreviewObjects();
             ClearActiveDocumentsImmediate();
             _activeRuntimeCase = null;
             _hasStampApplied = false;
+            _hasAcceptedBribe = false;
 
-            // Reinicia métricas do expediente
+            // Reinicia métricas do expediente (mantém _kaelStrikes acumulado entre os dias!)
             _soulsSpawnedToday = 0;
             _soulsProcessed = 0;
             _correctVerdicts = 0;
             _wrongVerdicts = 0;
             _earnedCredits = 0;
-            _kaelStrikes = 0;
+            _dayKaelStrikes = 0;
 
             // Reinicia relógio do expediente (08:00 -> 18:00)
             _remainingTime = Mathf.Max(15f, shiftDurationSeconds);
             _isShiftTimeExpired = false;
             _isShiftActive = true;
+            _isPausedByModal = true;
 
             if (soulGenerator != null)
             {
@@ -264,25 +315,52 @@ namespace TribunalDasAlmas.Core
                 }
             }
 
+            if (subtitleUI != null)
+            {
+                subtitleUI.ClearSubtitle();
+            }
+
+            if (shiftClock != null)
+            {
+                shiftClock.SetExternalTimerPaused(true);
+            }
+
             UpdateClockVisuals();
+            UpdateStatusBanner($"DIA {_currentDay}/{MaxAct1Days}\nBRIEFING — INSPETOR KAEL");
             OnDayStarted?.Invoke(_currentDay);
 
-            Debug.Log($"{Act1LogPrefix} === INÍCIO DO DIA {_currentDay}/{MaxAct1Days} (Duração: {shiftDurationSeconds:0}s, Obrigatórios: {_pendingMandatoryStoryCases.Count}) ===");
+            Debug.Log($"{Act1LogPrefix} === INÍCIO DO DIA {_currentDay}/{MaxAct1Days} (Duração: {shiftDurationSeconds:0}s, Strikes acumulados: {_kaelStrikes}/3, Obrigatórios: {_pendingMandatoryStoryCases.Count}) ===");
+
+            _dayStartCoroutine = StartCoroutine(StartDayWithBriefingRoutine());
+        }
+
+        private IEnumerator StartDayWithBriefingRoutine()
+        {
+            SetState(DeskState.LoadingCase);
+
+            if (kaelBriefing != null)
+            {
+                yield return kaelBriefing.ShowDayBriefingAndWaitRoutine(_currentDay, _kaelStrikes);
+            }
+
+            _isPausedByModal = false;
+            _dayStartCoroutine = null;
 
             SoulCaseData firstCase = SelectNextCaseToSpawn();
             if (firstCase == null)
             {
                 Debug.LogError($"{Act1LogPrefix} Não foi possível obter o primeiro caso do Dia {_currentDay}.");
                 SetState(DeskState.Idle);
-                return;
+                yield break;
             }
 
             SpawnNextSoulCase(firstCase, animateOutPrevious: false);
         }
 
         /// <summary>
-        /// Registra o veredito submetido pela Alavanca Pneumática, atualiza métricas do dia,
-        /// exibe reação em legenda e decide o próximo caso ou encerramento do dia.
+        /// Registra o veredito submetido pela Alavanca Pneumática, recolhe os documentos,
+        /// aplica Auto de Infração ou Bônus de Suborno, aguarda leitura da fala de despacho
+        /// e só então chama a próxima alma.
         /// </summary>
         public override void CompleteCurrentCase(VerdictType submittedVerdict)
         {
@@ -299,45 +377,146 @@ namespace TribunalDasAlmas.Core
                 return;
             }
 
+            if (_dispatchCoroutine != null)
+            {
+                StopCoroutine(_dispatchCoroutine);
+            }
+
+            _dispatchCoroutine = StartCoroutine(DispatchAndEvaluateRoutine(completedCase, submittedVerdict));
+        }
+
+        private IEnumerator DispatchAndEvaluateRoutine(SoulCaseData completedCase, VerdictType submittedVerdict)
+        {
+            SetState(DeskState.TransitioningCase);
+            _isPausedByModal = true;
+
+            if (intercomController != null)
+            {
+                intercomController.ClosePanel();
+            }
+
+            if (bribeNoteController != null)
+            {
+                bribeNoteController.HideNote();
+            }
+
+            if (shiftClock != null)
+            {
+                shiftClock.SetExternalTimerPaused(true);
+            }
+
+            // Recolhe os papéis pela fresta inferior (Zona E) antes das reações/modais
+            yield return SlideActiveDocumentsOutRoutine();
+            ClearActiveDocumentsImmediate();
+
             bool isCorrect = submittedVerdict == completedCase.expectedVerdict;
+            bool fulfilledBribe = completedCase.hasBribeOffer && _hasAcceptedBribe && submittedVerdict == VerdictType.Repouso;
+            _hasAcceptedBribe = false;
+
             _soulsProcessed++;
 
-            if (isCorrect)
+            if (fulfilledBribe)
+            {
+                // Cumprimento do acordo de V. Sombra: +25 CR e remoção de 1 advertência de Kael
+                _correctVerdicts++;
+                _correctVerdictsCount++;
+                _earnedCredits += 25;
+                _totalAccumulatedCredits += 25;
+                _kaelStrikes = Mathf.Max(0, _kaelStrikes - 1);
+
+                Debug.Log(
+                    $"{Act1LogPrefix} [Dia {_currentDay}] Acordo de V. Sombra cumprido para '{completedCase.soulName}': " +
+                    $"+25 CR | Strikes atualizados: {_kaelStrikes}/3.");
+
+                InvokeCaseCompleted(completedCase, submittedVerdict, true);
+
+                if (subtitleUI != null)
+                {
+                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(
+                        DialogueSubtitleUI.SpeakerValterSombra,
+                        "Excelente serviço, Auditor 404. +25 créditos já estão na sua folha e o arquivo de Kael foi... ajustado.");
+                }
+            }
+            else if (isCorrect)
             {
                 _correctVerdicts++;
                 _correctVerdictsCount++;
                 int reward = Mathf.Max(1, completedCase.baseRewardCredits);
                 _earnedCredits += reward;
                 _totalAccumulatedCredits += reward;
+
+                Debug.Log(
+                    $"{Act1LogPrefix} [Dia {_currentDay}] Alma #{_soulsProcessed} despachada: '{completedCase.soulName}' | " +
+                    $"Veredito: {submittedVerdict} (CORRETO) | Créditos dia: {_earnedCredits} | Strikes: {_kaelStrikes}/3");
+
+                InvokeCaseCompleted(completedCase, submittedVerdict, true);
+
+                if (subtitleUI != null && !string.IsNullOrWhiteSpace(completedCase.verdictReactionDialogue))
+                {
+                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(
+                        DialogueSubtitleUI.SpeakerSoul,
+                        completedCase.verdictReactionDialogue);
+                }
             }
             else
             {
                 _wrongVerdicts++;
                 _kaelStrikes++;
+                _dayKaelStrikes++;
+
+                Debug.LogWarning(
+                    $"{Act1LogPrefix} [Dia {_currentDay}] INFRAÇÃO #{_kaelStrikes}/3 em '{completedCase.soulName}' | " +
+                    $"Submetido: {submittedVerdict} | Esperado: {completedCase.expectedVerdict}");
+
+                InvokeCaseCompleted(completedCase, submittedVerdict, false);
+
+                if (kaelBriefing != null)
+                {
+                    yield return kaelBriefing.ShowInfractionNoticeAndWaitRoutine(
+                        completedCase,
+                        submittedVerdict,
+                        _kaelStrikes,
+                        3);
+
+                    if (_kaelStrikes >= 3)
+                    {
+                        _isShiftActive = false;
+                        _dispatchCoroutine = null;
+                        kaelBriefing.ShowSummaryDismissal(_kaelStrikes, RestartDemoFromDismissal);
+                        yield break;
+                    }
+                }
+
+                if (subtitleUI != null && !string.IsNullOrWhiteSpace(completedCase.verdictReactionDialogue))
+                {
+                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(
+                        DialogueSubtitleUI.SpeakerSoul,
+                        completedCase.verdictReactionDialogue);
+                }
             }
 
-            Debug.Log(
-                $"{Act1LogPrefix} [Dia {_currentDay}] Alma #{_soulsProcessed} despachada: '{completedCase.soulName}' | " +
-                $"Veredito: {submittedVerdict} (Esperado: {completedCase.expectedVerdict}) | " +
-                $"{(isCorrect ? "CORRETO" : "INFRAÇÃO")} | Créditos dia: {_earnedCredits} | Strikes: {_kaelStrikes}");
+            _isPausedByModal = false;
+            _dispatchCoroutine = null;
 
-            if (subtitleUI != null)
-            {
-                if (!string.IsNullOrWhiteSpace(completedCase.verdictReactionDialogue))
-                {
-                    subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, completedCase.verdictReactionDialogue, 3.5f);
-                }
-                else if (!isCorrect)
-                {
-                    subtitleUI.ShowSubtitle(
-                        DialogueSubtitleUI.SpeakerKael,
-                        "Divergência registrada no protocolo. Atenção redobrada às provas, Triador.",
-                        4.0f);
-                }
-            }
-
-            InvokeCaseCompleted(completedCase, submittedVerdict, isCorrect);
+            // Libera o estado de transição antes de chamar o próximo caso
+            SetState(DeskState.Idle);
             AdvanceToNextCase();
+        }
+
+        private void RestartDemoFromDismissal()
+        {
+            Time.timeScale = 1f;
+            string targetScene = string.IsNullOrWhiteSpace(demoSceneName) ? DefaultDemoSceneName : demoSceneName;
+            if (Application.CanStreamedLevelBeLoaded(targetScene))
+            {
+                SceneManager.LoadScene(targetScene);
+            }
+            else
+            {
+                _totalAccumulatedCredits = 0;
+                _kaelStrikes = 0;
+                StartDay(1);
+            }
         }
 
         /// <summary>
@@ -399,6 +578,7 @@ namespace TribunalDasAlmas.Core
         private void SpawnNextSoulCase(SoulCaseData caseData, bool animateOutPrevious)
         {
             _soulsSpawnedToday++;
+            _hasAcceptedBribe = false;
             ConfigureDayToolUnlocks(_currentDay, _soulsSpawnedToday);
 
             if (caseData.isOnboardingNoTimer && _currentDay == 1 && _soulsSpawnedToday == 1)
@@ -769,6 +949,21 @@ namespace TribunalDasAlmas.Core
             {
                 shiftClock = FindFirstObjectByType<ShiftClockController>();
             }
+
+            if (kaelBriefing == null)
+            {
+                kaelBriefing = FindFirstObjectByType<KaelBriefingController>();
+            }
+
+            if (intercomController == null)
+            {
+                intercomController = FindFirstObjectByType<IntercomController>();
+            }
+
+            if (bribeNoteController == null)
+            {
+                bribeNoteController = FindFirstObjectByType<BribeNoteController>();
+            }
         }
 
         #region Painel Provisório de Fim de Dia (Canvas Overlay)
@@ -895,7 +1090,7 @@ namespace TribunalDasAlmas.Core
                     $"<b>Erros:</b> {metrics.wrongVerdicts}\n" +
                     $"<b>Créditos do Dia:</b> {metrics.earnedCredits} CR\n" +
                     $"<b>Créditos Acumulados:</b> {_totalAccumulatedCredits} CR\n" +
-                    $"<b>Advertências do Inspetor Kael:</b> {metrics.kaelStrikes}";
+                    $"<b>Advertências do Inspetor Kael (Acumuladas):</b> {metrics.kaelStrikes}/3";
             }
 
             if (_endOfDayButtonText != null)
@@ -925,6 +1120,7 @@ namespace TribunalDasAlmas.Core
             else
             {
                 _totalAccumulatedCredits = 0;
+                _kaelStrikes = 0;
                 StartDay(1);
             }
         }

@@ -2,7 +2,9 @@ using System;
 using System.Collections;
 using TMPro;
 using TribunalDasAlmas.Core;
+using TribunalDasAlmas.UI;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.Rendering;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
@@ -24,6 +26,7 @@ namespace TribunalDasAlmas.Mechanics
         [Header("Identificação")]
         [SerializeField] private bool isRelic;
         [SerializeField] private bool isDeathCertificate;
+        [SerializeField] private bool isBribeNote;
 
         [Header("Referências")]
         [SerializeField] private Camera targetCamera;
@@ -88,6 +91,12 @@ namespace TribunalDasAlmas.Mechanics
         {
             get => isDeathCertificate;
             set => isDeathCertificate = value;
+        }
+
+        public bool IsBribeNote
+        {
+            get => isBribeNote;
+            set => isBribeNote = value;
         }
 
         public bool IsDragging => _isDragging;
@@ -179,6 +188,11 @@ namespace TribunalDasAlmas.Mechanics
             Vector3 mouseWorldPos = ScreenToDocumentWorldPoint(mouseScreenPos);
             Vector2 mouseWorldPoint2D = new Vector2(mouseWorldPos.x, mouseWorldPos.y);
 
+            if (!_isDragging && IsInputBlockedByOverlayOrTool())
+            {
+                return;
+            }
+
             if (_isDragging)
             {
                 if (leftHeld)
@@ -201,7 +215,7 @@ namespace TribunalDasAlmas.Mechanics
                 BeginDrag(mouseWorldPos);
             }
 
-            if (rightDown && IsTopmostDocumentAtPoint(mouseWorldPoint2D))
+            if (rightDown && !IsInputBlockedByOverlayOrTool() && IsTopmostDocumentAtPoint(mouseWorldPoint2D))
             {
                 ToggleFocalZoom();
             }
@@ -569,9 +583,23 @@ namespace TribunalDasAlmas.Mechanics
             }
         }
 
+        private static bool IsInputBlockedByOverlayOrTool()
+        {
+            if (KaelBriefingController.IsAnyModalOpen ||
+                AuditorManualUI.IsManualOpen ||
+                IntercomController.IsPanelOpen)
+            {
+                return true;
+            }
+
+            return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+        }
+
         private bool IsClickBlockedByActiveTool(Vector2 worldPoint)
         {
-            if (RevealingInkController.WasInkConsumedThisFrame || StampController.WasStampAppliedThisFrame)
+            if (RevealingInkController.WasInkConsumedThisFrame ||
+                StampController.WasStampAppliedThisFrame ||
+                BribeNoteController.WasAcceptClickedThisFrame)
             {
                 return true;
             }

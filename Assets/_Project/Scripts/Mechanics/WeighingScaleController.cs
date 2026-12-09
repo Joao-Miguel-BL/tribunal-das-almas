@@ -1,8 +1,11 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using TribunalDasAlmas.Core;
+using TribunalDasAlmas.UI;
 using UnityEngine;
+using UnityEngine.EventSystems;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -24,7 +27,9 @@ namespace TribunalDasAlmas.Mechanics
         private static readonly Color ColorWoodBase = new Color32(0x2E, 0x23, 0x1E, 0xFF);        // #2E231E Mogno Desgastado
         private static readonly Color ColorMetal = new Color32(0x34, 0x3C, 0x47, 0xFF);           // #343C47 Metálico
         private static readonly Color ColorPurpleSoot = new Color32(0x6C, 0x34, 0x83, 0xFF);      // #6C3483 Fuligem Púrpura
+        private static readonly Color ColorVioletResult = new Color32(0xBB, 0x8F, 0xCE, 0xFF);    // #BB8FCE Rótulo Culpa / Suborno
         private static readonly Color ColorGoldenGlow = new Color32(0xD4, 0xAF, 0x37, 0xFF);      // #D4AF37 Brilho Dourado
+        private static readonly Color ColorCreamText = new Color32(0xDF, 0xD5, 0xC0, 0xFF);       // #DFD5C0 Creme
 
         [Header("Referências Externas")]
         [SerializeField] private VerticalSliceGameManager gameManager;
@@ -35,6 +40,10 @@ namespace TribunalDasAlmas.Mechanics
         [SerializeField] private Collider2D leftPanTrigger;
         [SerializeField] private Transform leftPanAnchor;
         [SerializeField] private Transform rightPanAnchor;
+
+        [Header("Placa e Resultado Visual (Ato I)")]
+        [SerializeField] private TextMeshPro scaleLegendPlateText;
+        [SerializeField] private TextMeshPro scaleResultText;
 
         [Header("Ângulos e Dinâmica da Haste")]
         [SerializeField] private float neutralAngle = 0f;
@@ -86,6 +95,7 @@ namespace TribunalDasAlmas.Mechanics
 
         public event Action<KarmicWeightType, DraggableDocument> OnRelicWeighed;
         public event Action<DraggableDocument> OnDocumentRejected;
+        public event Action<DraggableDocument> OnBribeNoteWeighed;
         public event Action<string> OnLockedInteractionAttempted;
 
         private void Awake()
@@ -102,6 +112,13 @@ namespace TribunalDasAlmas.Mechanics
             ApplySortingLayerToScaleRenderers();
             CacheOriginalSpriteColors();
             ApplyLockedVisualState();
+
+            if (scaleLegendPlateText != null)
+            {
+                scaleLegendPlateText.text = "SOBE: ALTRUÍSMO | RETO: NEUTRO | CAI: CULPA";
+            }
+
+            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
         }
 
         private void OnEnable()
@@ -167,6 +184,7 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             ApplyLockedVisualState();
+            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
         }
 
         /// <summary>
@@ -179,6 +197,7 @@ namespace TribunalDasAlmas.Mechanics
             _targetBeamAngle = neutralAngle;
             _activeTiltSpeed = smoothTiltSpeed;
             StopAllScaleParticles();
+            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
         }
 
         /// <summary>
@@ -293,6 +312,16 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
+            // DD-013: Bilhete de suborno de Valter Sombra colocado no prato dispara fumaça púrpura sem penalidade.
+            if (doc.IsBribeNote)
+            {
+                PlayParticles(heavyGuiltSootParticles);
+                UpdateScaleResultText("RESULTADO: SUBORNO DE V. SOMBRA", ColorVioletResult);
+                RejectNonRelicDocument(doc);
+                OnBribeNoteWeighed?.Invoke(doc);
+                return;
+            }
+
             if (!doc.IsRelic)
             {
                 RejectNonRelicDocument(doc);
@@ -309,6 +338,11 @@ namespace TribunalDasAlmas.Mechanics
 
         private void CheckLockedScaleClick()
         {
+            if (IsPointerBlockedByUi())
+            {
+                return;
+            }
+
             ResolveDependencies();
             if (shakeCamera == null)
             {
@@ -447,6 +481,7 @@ namespace TribunalDasAlmas.Mechanics
                 case KarmicWeightType.Neutral:
                     _targetBeamAngle = neutralAngle;
                     _activeTiltSpeed = smoothTiltSpeed;
+                    UpdateScaleResultText("RESULTADO: EQUILÍBRIO NEUTRO (0)", ColorCreamText);
                     break;
 
                 case KarmicWeightType.HeavyGuilt:
@@ -455,6 +490,7 @@ namespace TribunalDasAlmas.Mechanics
                     _activeTiltSpeed = abruptHeavyTiltSpeed;
                     PlayParticles(heavyGuiltSootParticles);
                     TriggerCameraShake(heavyGuiltShakePixels, heavyGuiltShakeDuration);
+                    UpdateScaleResultText("RESULTADO: CULPA GRAVE (+1)", ColorVioletResult);
                     break;
 
                 case KarmicWeightType.AltruisticLevitation:
@@ -462,6 +498,7 @@ namespace TribunalDasAlmas.Mechanics
                     _targetBeamAngle = altruisticLevitationAngle;
                     _activeTiltSpeed = smoothTiltSpeed;
                     PlayParticles(altruisticGoldParticles);
+                    UpdateScaleResultText("RESULTADO: SACRIFÍCIO ALTRUÍSTA (-1)", ColorGoldenGlow);
                     break;
             }
 
@@ -478,6 +515,28 @@ namespace TribunalDasAlmas.Mechanics
             _targetBeamAngle = neutralAngle;
             _activeTiltSpeed = smoothTiltSpeed;
             StopAllScaleParticles();
+            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
+        }
+
+        private void UpdateScaleResultText(string message, Color color)
+        {
+            if (scaleResultText == null)
+            {
+                return;
+            }
+
+            scaleResultText.text = message;
+            scaleResultText.color = color;
+        }
+
+        private static bool IsPointerBlockedByUi()
+        {
+            if (KaelBriefingController.IsAnyModalOpen || AuditorManualUI.IsManualOpen || IntercomController.IsPanelOpen)
+            {
+                return true;
+            }
+
+            return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
         }
 
         private void UpdateBeamRotation()

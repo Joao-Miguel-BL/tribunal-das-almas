@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
 using TMPro;
+using TribunalDasAlmas.UI;
 using UnityEngine;
+using UnityEngine.EventSystems;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -170,10 +172,22 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
-            if (leftDown && _inkwellCollider != null && _inkwellCollider.OverlapPoint(mouseWorldPoint2D))
+            if (leftDown && !IsInputBlockedByUi() && _inkwellCollider != null && _inkwellCollider.OverlapPoint(mouseWorldPoint2D))
             {
                 ToggleEquipFromInkwell();
             }
+        }
+
+        private static bool IsInputBlockedByUi()
+        {
+            if (KaelBriefingController.IsAnyModalOpen ||
+                AuditorManualUI.IsManualOpen ||
+                IntercomController.IsPanelOpen)
+            {
+                return true;
+            }
+
+            return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
         }
 
         /// <summary>

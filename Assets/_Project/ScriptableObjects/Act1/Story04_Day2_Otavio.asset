@@ -32,12 +32,12 @@ MonoBehaviour:
   isOnboardingNoTimer: 0
   isStoryCase: 1
   storyDay: 2
-  openingDialogue: "Escute bem, funcion\xE1rio: carimbe meu Repouso sem fazer perguntas
-    e fa\xE7o chegar 40 cr\xE9ditos extras na sua cota."
+  openingDialogue: "Escute bem, funcion\xE1rio: o senhor Sombra j\xE1 deixou um bilhete
+    para voc\xEA na fresta da mesa. Carimbe Repouso e todos ganhamos."
   inspectReactionDialogue: "Como ousa mexer nos pap\xE9is de 1968?! Aquele arquivo
     foi queimado para permanecer em cinzas!"
   verdictReactionDialogue: "Voc\xEA vai se arrepender de contrariar gente da Diretoria!"
   hasBribeOffer: 1
-  bribeOfferText: Oferta velada de suborno (+40 CR) para ignorar o laudo de 1968
-    e carimbar Repouso.
+  bribeOfferText: "Bilhete de V. Sombra (+25 CR e -1 Advert\xEAncia de Kael) por
+    carimbar Repouso Eterno."
   baseRewardCredits: 15

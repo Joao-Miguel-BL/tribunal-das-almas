@@ -3,7 +3,9 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using TribunalDasAlmas.Core;
+using TribunalDasAlmas.UI;
 using UnityEngine;
+using UnityEngine.EventSystems;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -154,7 +156,7 @@ namespace TribunalDasAlmas.Mechanics
                     }
                 }
             }
-            else if (leftDown && _leverCollider != null && _leverCollider.OverlapPoint(mouseWorldPoint2D))
+            else if (leftDown && !IsInputBlockedByUi() && _leverCollider != null && _leverCollider.OverlapPoint(mouseWorldPoint2D))
             {
                 if (gameManager != null && gameManager.CurrentState == DeskState.InspectingCase)
                 {
@@ -547,6 +549,18 @@ namespace TribunalDasAlmas.Mechanics
             leftUp = Input.GetMouseButtonUp(0);
             return true;
 #endif
+        }
+
+        private static bool IsInputBlockedByUi()
+        {
+            if (KaelBriefingController.IsAnyModalOpen ||
+                AuditorManualUI.IsManualOpen ||
+                IntercomController.IsPanelOpen)
+            {
+                return true;
+            }
+
+            return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
         }
 
         private static string ResolveSortingLayerOrDefault(string layerName)

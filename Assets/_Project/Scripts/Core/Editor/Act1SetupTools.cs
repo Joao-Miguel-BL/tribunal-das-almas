@@ -42,6 +42,7 @@ namespace TribunalDasAlmas.Core.Editor
         private const string LayerBackgroundBooth = "00_Background_Booth";
         private const string LayerDeskSurface = "10_DeskSurface";
         private const string LayerDeskPropsFixed = "20_DeskProps_Fixed";
+        private const string LayerDraggableDocs = "30_DraggableDocs";
 
         // Paleta Oficial 70-20-10
         private static readonly Color ColorInkDark = new Color32(0x1C, 0x20, 0x26, 0xFF);          // #1C2026
@@ -141,15 +142,23 @@ namespace TribunalDasAlmas.Core.Editor
                 GameObject subtitleObj = new GameObject("ZoneA_DialogueSubtitleUI");
                 DialogueSubtitleUI subtitleUI = subtitleObj.AddComponent<DialogueSubtitleUI>();
 
+                GameObject manualObj = new GameObject("UI_AuditorManual");
+                manualObj.AddComponent<AuditorManualUI>();
+
+                GameObject kaelObj = new GameObject("UI_KaelBriefing");
+                KaelBriefingController kaelBriefing = kaelObj.AddComponent<KaelBriefingController>();
+
                 // 3. Montagem das Zonas A, B, C, D e E na paleta oficial 70-20-10
-                (TextMeshPro quotaHeaderText, ShiftClockController shiftClock) = BuildZoneA(sprites, shiftManager);
+                (TextMeshPro quotaHeaderText, ShiftClockController shiftClock, IntercomController intercomController) =
+                    BuildZoneA(sprites, shiftManager, subtitleUI, mainCamera);
                 WeighingScaleController weighingScale = BuildZoneB(sprites, shiftManager, mainCamera);
                 BuildZoneC(sprites);
                 (RevealingInkController revealingInk, StampController stampController, PneumaticLeverController leverController) =
                     BuildZoneD(sprites, shiftManager, mainCamera);
-                BuildZoneEBottomSlot(sprites);
+                BribeNoteController bribeNoteController = BuildZoneEBottomSlot(sprites, shiftManager, subtitleUI, weighingScale, mainCamera);
 
                 // 4. Vincular referências via SerializedObject
+                ConfigureIntercomDependencies(intercomController, weighingScale);
                 ConfigureGenerator(generator, catalog);
                 ConfigureSubtitleUI(subtitleUI, shiftManager, weighingScale);
                 ConfigureAct1ShiftManager(
@@ -159,6 +168,9 @@ namespace TribunalDasAlmas.Core.Editor
                     weighingScale,
                     revealingInk,
                     shiftClock,
+                    kaelBriefing,
+                    intercomController,
+                    bribeNoteController,
                     quotaHeaderText,
                     zulmira,
                     valdir,
@@ -614,11 +626,11 @@ namespace TribunalDasAlmas.Core.Editor
                 c.isOnboardingNoTimer = false;
                 c.isStoryCase = true;
                 c.storyDay = 2;
-                c.openingDialogue = "Escute bem, funcionário: carimbe meu Repouso sem fazer perguntas e faço chegar 40 créditos extras na sua cota.";
+                c.openingDialogue = "Escute bem, funcionário: o senhor Sombra já deixou um bilhete para você na fresta da mesa. Carimbe Repouso e todos ganhamos.";
                 c.inspectReactionDialogue = "Como ousa mexer nos papéis de 1968?! Aquele arquivo foi queimado para permanecer em cinzas!";
                 c.verdictReactionDialogue = "Você vai se arrepender de contrariar gente da Diretoria!";
                 c.hasBribeOffer = true;
-                c.bribeOfferText = "Oferta velada de suborno (+40 CR) para ignorar o laudo de 1968 e carimbar Repouso.";
+                c.bribeOfferText = "Bilhete de V. Sombra (+25 CR e -1 Advertência de Kael) por carimbar Repouso Eterno.";
                 c.baseRewardCredits = 15;
             });
 
@@ -742,9 +754,11 @@ namespace TribunalDasAlmas.Core.Editor
 #endif
         }
 
-        private static (TextMeshPro quotaText, ShiftClockController clockController) BuildZoneA(
+        private static (TextMeshPro quotaText, ShiftClockController clockController, IntercomController intercomController) BuildZoneA(
             PlaceholderSprites sprites,
-            Act1ShiftManager shiftManager)
+            Act1ShiftManager shiftManager,
+            DialogueSubtitleUI subtitleUI,
+            Camera mainCamera)
         {
             GameObject zoneA = new GameObject("ZoneA_BoothBackground");
             string boothLayer = ResolveSortingLayerOrDefault(LayerBackgroundBooth);
@@ -853,7 +867,45 @@ namespace TribunalDasAlmas.Core.Editor
             clockSo.FindProperty("autoCreateVisualPlaceholders").boolValue = false;
             clockSo.ApplyModifiedPropertiesWithoutUndo();
 
-            return (quotaText, clockController);
+            // Botão físico do Interfone (M5) na Zona A
+            GameObject intercomObj = new GameObject("ZoneA_Intercom");
+            intercomObj.transform.SetParent(zoneA.transform, false);
+            intercomObj.transform.position = new Vector3(-15.8f, 6.6f, 0.45f);
+
+            BoxCollider2D intercomCol = intercomObj.AddComponent<BoxCollider2D>();
+            intercomCol.size = new Vector2(4.4f, 3.0f);
+
+            CreateSpriteChild("Intercom_Frame", intercomObj.transform, Vector3.zero, new Vector3(4.3f, 2.9f, 1f), sprites.Square, ColorWoodMahogany, propsLayer, 1);
+            CreateSpriteChild("Intercom_Body", intercomObj.transform, new Vector3(0f, 0f, -0.01f), new Vector3(3.9f, 2.5f, 1f), sprites.Square, ColorBoothWall, propsLayer, 2);
+            CreateSpriteChild("Intercom_SpeakerGrille", intercomObj.transform, new Vector3(0f, 0.45f, -0.02f), new Vector3(3.1f, 0.9f, 1f), sprites.Square, ColorInkDark, propsLayer, 3);
+            SpriteRenderer intercomLed = CreateSpriteChild("Intercom_LED", intercomObj.transform, new Vector3(-1.4f, -0.62f, -0.03f), new Vector3(0.42f, 0.42f, 1f), sprites.Circle, ColorStampExpurgo, propsLayer, 4);
+
+            TextMeshPro intercomLabel = CreateWorldTmp(
+                "Intercom_Label",
+                intercomObj.transform,
+                new Vector3(0.25f, -0.62f, -0.03f),
+                new Vector2(3.0f, 1.0f),
+                "INTERFONE\n[BLOQ.]",
+                3.2f,
+                TextAlignmentOptions.Center,
+                Color.white,
+                propsLayer,
+                4,
+                FontStyles.Bold,
+                autoSize: true,
+                minFontSize: 2.4f);
+
+            IntercomController intercomController = intercomObj.AddComponent<IntercomController>();
+            SerializedObject intercomSo = new SerializedObject(intercomController);
+            intercomSo.Update();
+            intercomSo.FindProperty("shiftManager").objectReferenceValue = shiftManager;
+            intercomSo.FindProperty("subtitleUI").objectReferenceValue = subtitleUI;
+            intercomSo.FindProperty("targetCamera").objectReferenceValue = mainCamera;
+            intercomSo.FindProperty("ledRenderer").objectReferenceValue = intercomLed;
+            intercomSo.FindProperty("buttonLabelText").objectReferenceValue = intercomLabel;
+            intercomSo.ApplyModifiedPropertiesWithoutUndo();
+
+            return (quotaText, clockController, intercomController);
         }
 
         private static WeighingScaleController BuildZoneB(
@@ -908,24 +960,59 @@ namespace TribunalDasAlmas.Core.Editor
             CreateWorldTmp(
                 "Scale_Label",
                 scaleObj.transform,
-                new Vector3(0f, -4.55f, -0.05f),
-                new Vector2(8.0f, 1.3f),
+                new Vector3(0f, -4.35f, -0.05f),
+                new Vector2(8.0f, 1.0f),
                 "BALANÇA DO PESAR",
-                4.8f,
+                4.2f,
                 TextAlignmentOptions.Center,
                 Color.white,
                 propsLayer,
                 5,
                 FontStyles.Bold);
 
+            // Placa explicativa fixa na base da Balança + Rótulo dinâmico do resultado aferido
+            CreateSpriteChild("Scale_LegendPlateBg", scaleObj.transform, new Vector3(0f, -5.25f, -0.02f), new Vector3(9.4f, 0.88f, 1f), sprites.Square, ColorInkDark, propsLayer, 4);
+            TextMeshPro scaleLegendPlate = CreateWorldTmp(
+                "Scale_LegendPlate",
+                scaleObj.transform,
+                new Vector3(0f, -5.25f, -0.05f),
+                new Vector2(9.2f, 0.82f),
+                "SOBE: ALTRUÍSMO | RETO: NEUTRO | CAI: CULPA",
+                2.8f,
+                TextAlignmentOptions.Center,
+                ColorPaperCream,
+                propsLayer,
+                6,
+                FontStyles.Bold,
+                autoSize: true,
+                minFontSize: 2.0f);
+
+            TextMeshPro scaleResultLabel = CreateWorldTmp(
+                "Scale_ResultLabel",
+                scaleObj.transform,
+                new Vector3(0f, -6.25f, -0.05f),
+                new Vector2(9.2f, 1.0f),
+                "AGUARDANDO RELÍQUIA...",
+                3.0f,
+                TextAlignmentOptions.Center,
+                ColorPaperCream,
+                propsLayer,
+                6,
+                FontStyles.Bold,
+                autoSize: true,
+                minFontSize: 2.1f);
+
             WeighingScaleController scaleController = scaleObj.AddComponent<WeighingScaleController>();
             SerializedObject scaleSo = new SerializedObject(scaleController);
+            scaleSo.Update();
             scaleSo.FindProperty("gameManager").objectReferenceValue = shiftManager;
             scaleSo.FindProperty("shakeCamera").objectReferenceValue = mainCamera;
             scaleSo.FindProperty("beamPivot").objectReferenceValue = beamPivot.transform;
             scaleSo.FindProperty("leftPanTrigger").objectReferenceValue = panTrigger;
             scaleSo.FindProperty("leftPanAnchor").objectReferenceValue = leftPanObj.transform;
             scaleSo.FindProperty("rightPanAnchor").objectReferenceValue = rightPanObj.transform;
+            scaleSo.FindProperty("scaleLegendPlateText").objectReferenceValue = scaleLegendPlate;
+            scaleSo.FindProperty("scaleResultText").objectReferenceValue = scaleResultLabel;
             scaleSo.FindProperty("autoCreateVisualPlaceholders").boolValue = false;
             scaleSo.ApplyModifiedPropertiesWithoutUndo();
 
@@ -1090,13 +1177,112 @@ namespace TribunalDasAlmas.Core.Editor
             return (inkController, stampController, leverController);
         }
 
-        private static void BuildZoneEBottomSlot(PlaceholderSprites sprites)
+        private static BribeNoteController BuildZoneEBottomSlot(
+            PlaceholderSprites sprites,
+            Act1ShiftManager shiftManager,
+            DialogueSubtitleUI subtitleUI,
+            WeighingScaleController weighingScale,
+            Camera mainCamera)
         {
             GameObject zoneE = new GameObject("ZoneE_DispatchSlot");
             string propsLayer = ResolveSortingLayerOrDefault(LayerDeskPropsFixed);
+            string docLayer = ResolveSortingLayerOrDefault(LayerDraggableDocs);
 
             CreateSpriteChild("DispatchSlot_Trim", zoneE.transform, new Vector3(0f, -10.85f, 0.2f), new Vector3(12.6f, 0.85f, 1f), sprites.Square, ColorBoothWall, propsLayer, 2);
             CreateSpriteChild("DispatchSlot_Opening", zoneE.transform, new Vector3(0f, -10.85f, 0.15f), new Vector3(11.8f, 0.45f, 1f), sprites.Square, ColorInkDark, propsLayer, 3);
+
+            // Bilhete escuro de suborno de Valter Sombra (#2E231E, texto #BB8FCE) deslizando da Zona E
+            GameObject bribeObj = new GameObject("ZoneE_BribeNote");
+            bribeObj.transform.SetParent(zoneE.transform, false);
+            bribeObj.transform.position = new Vector3(-5.2f, -13.8f, -0.05f);
+
+            BoxCollider2D bribeCol = bribeObj.AddComponent<BoxCollider2D>();
+            bribeCol.size = new Vector2(5.4f, 3.2f);
+
+            SortingGroup bribeSg = bribeObj.AddComponent<SortingGroup>();
+            bribeSg.sortingLayerName = docLayer;
+            bribeSg.sortingOrder = 20;
+
+            CreateSpriteChild("Bribe_Border", bribeObj.transform, Vector3.zero, new Vector3(5.4f, 3.2f, 1f), sprites.Square, ColorRevealingInk, docLayer, 0);
+            CreateSpriteChild("Bribe_Paper", bribeObj.transform, new Vector3(0f, 0f, -0.005f), new Vector3(5.2f, 3.0f, 1f), sprites.Square, ColorWoodMahogany, docLayer, 1);
+
+            TextMeshPro bribeBodyTmp = CreateWorldTmp(
+                "Bribe_BodyText",
+                bribeObj.transform,
+                new Vector3(0f, 0.42f, -0.01f),
+                new Vector2(4.8f, 1.8f),
+                "<b>PROPOSTA CONFIDENCIAL</b>\nCarimbe <b>REPOUSO ETERNO</b>.\nRetorno: <b>+25 CR</b> e <b>-1 Advertência</b>.\n<i>— V. Sombra</i>",
+                3.1f,
+                TextAlignmentOptions.TopLeft,
+                ColorVioletHalo,
+                docLayer,
+                2,
+                FontStyles.Normal,
+                autoSize: true,
+                minFontSize: 2.3f);
+
+            GameObject acceptBtnObj = new GameObject("Bribe_AcceptButton");
+            acceptBtnObj.transform.SetParent(bribeObj.transform, false);
+            acceptBtnObj.transform.localPosition = new Vector3(0f, -0.95f, -0.02f);
+
+            BoxCollider2D acceptCol = acceptBtnObj.AddComponent<BoxCollider2D>();
+            acceptCol.size = new Vector2(4.2f, 0.78f);
+
+            SpriteRenderer acceptBg = CreateSpriteChild("Accept_Bg", acceptBtnObj.transform, Vector3.zero, new Vector3(4.2f, 0.78f, 1f), sprites.Square, ColorRevealingInk, docLayer, 3);
+            TextMeshPro acceptTxt = CreateWorldTmp(
+                "Accept_Label",
+                acceptBtnObj.transform,
+                new Vector3(0f, 0f, -0.01f),
+                new Vector2(4.0f, 0.7f),
+                "ACEITAR ACORDO",
+                3.0f,
+                TextAlignmentOptions.Center,
+                Color.white,
+                docLayer,
+                4,
+                FontStyles.Bold,
+                autoSize: true,
+                minFontSize: 2.2f);
+
+            DraggableDocument bribeDraggable = bribeObj.AddComponent<DraggableDocument>();
+            SerializedObject bribeDragSo = new SerializedObject(bribeDraggable);
+            bribeDragSo.Update();
+            bribeDragSo.FindProperty("isBribeNote").boolValue = true;
+            bribeDragSo.FindProperty("isRelic").boolValue = false;
+            bribeDragSo.FindProperty("targetCamera").objectReferenceValue = mainCamera;
+            bribeDragSo.FindProperty("deskBoundsMin").vector2Value = new Vector2(-16.5f, -9.2f);
+            bribeDragSo.FindProperty("deskBoundsMax").vector2Value = new Vector2(8.2f, 0.4f);
+            bribeDragSo.ApplyModifiedPropertiesWithoutUndo();
+
+            BribeNoteController bribeController = bribeObj.AddComponent<BribeNoteController>();
+            SerializedObject bribeSo = new SerializedObject(bribeController);
+            bribeSo.Update();
+            bribeSo.FindProperty("shiftManager").objectReferenceValue = shiftManager;
+            bribeSo.FindProperty("subtitleUI").objectReferenceValue = subtitleUI;
+            bribeSo.FindProperty("weighingScale").objectReferenceValue = weighingScale;
+            bribeSo.FindProperty("targetCamera").objectReferenceValue = mainCamera;
+            bribeSo.FindProperty("noteDraggable").objectReferenceValue = bribeDraggable;
+            bribeSo.FindProperty("acceptButtonCollider").objectReferenceValue = acceptCol;
+            bribeSo.FindProperty("acceptButtonBg").objectReferenceValue = acceptBg;
+            bribeSo.FindProperty("noteBodyText").objectReferenceValue = bribeBodyTmp;
+            bribeSo.FindProperty("acceptButtonText").objectReferenceValue = acceptTxt;
+            bribeSo.ApplyModifiedPropertiesWithoutUndo();
+
+            return bribeController;
+        }
+
+        private static void ConfigureIntercomDependencies(IntercomController intercomController, WeighingScaleController weighingScale)
+        {
+            if (intercomController == null)
+            {
+                return;
+            }
+
+            SerializedObject intercomSo = new SerializedObject(intercomController);
+            intercomSo.Update();
+            intercomSo.FindProperty("weighingScale").objectReferenceValue = weighingScale;
+            intercomSo.ApplyModifiedPropertiesWithoutUndo();
+            EditorUtility.SetDirty(intercomController);
         }
 
         private static T LoadRequiredAsset<T>(string assetPath) where T : UnityEngine.Object
@@ -1155,6 +1341,9 @@ namespace TribunalDasAlmas.Core.Editor
             WeighingScaleController weighingScale,
             RevealingInkController revealingInk,
             ShiftClockController shiftClock,
+            KaelBriefingController kaelBriefing,
+            IntercomController intercomController,
+            BribeNoteController bribeNoteController,
             TextMeshPro quotaHeaderText,
             SoulCaseData zulmira,
             SoulCaseData valdir,
@@ -1195,6 +1384,9 @@ namespace TribunalDasAlmas.Core.Editor
             so.FindProperty("weighingScale").objectReferenceValue = weighingScale;
             so.FindProperty("revealingInk").objectReferenceValue = revealingInk;
             so.FindProperty("shiftClock").objectReferenceValue = shiftClock;
+            so.FindProperty("kaelBriefing").objectReferenceValue = kaelBriefing;
+            so.FindProperty("intercomController").objectReferenceValue = intercomController;
+            so.FindProperty("bribeNoteController").objectReferenceValue = bribeNoteController;
 
             AssignRequiredStoryProperty(so, "day1Case1_Zulmira", zulmira);
             AssignRequiredStoryProperty(so, "day1Case2_Valdir", valdir);
