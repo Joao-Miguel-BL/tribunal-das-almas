@@ -1277,8 +1277,13 @@ namespace TribunalDasAlmas.Core.Editor
         {
             const int w = 48;
             const int h = 56;
-            Color32 baseLight = isMimeograph ? ColMimeograph : ColCreamLight;
-            Color32 baseDark = isMimeograph ? ColMimeographDark : ColCream;
+            Color32 mimeoEdgeLight = new Color32(0xDC, 0xD0, 0xB8, 0xFF);
+            Color32 mimeoCenterBase = new Color32(0xE2, 0xD6, 0xBE, 0xFF);
+            Color32 mimeoCenterSoftDark = new Color32(0xDD, 0xD1, 0xB8, 0xFF);
+            Color32 mimeoCenterSoftLight = new Color32(0xE6, 0xDB, 0xC6, 0xFF);
+
+            Color32 baseLight = isMimeograph ? mimeoEdgeLight : ColCreamLight;
+            Color32 baseDark = isMimeograph ? ColMimeograph : ColCream;
             Color32[] px = CreateBuffer(w, h, baseDark);
 
             for (int y = 0; y < h; y++)
@@ -1292,13 +1297,41 @@ namespace TribunalDasAlmas.Core.Editor
                         continue;
                     }
 
+                    if (isMimeograph)
+                    {
+                        bool inAgingRim = x <= 4 || y <= 4 || x >= w - 5 || y >= h - 5;
+                        float hash = DeterministicHash(x, y, 103);
+                        if (inAgingRim)
+                        {
+                            Color32 rimCol = PickDitheredColor(ColMimeograph, mimeoEdgeLight, Mathf.Clamp01(0.45f + (hash - 0.5f) * 0.16f), x, y, use4x4: true);
+                            px[y * w + x] = rimCol;
+                        }
+                        else
+                        {
+                            // Miolo limpo creme-areia (#E2D6BE) com variação mínima (<= 5%) para alto contraste WCAG AAA
+                            if (hash < 0.12f)
+                            {
+                                px[y * w + x] = mimeoCenterSoftDark;
+                            }
+                            else if (hash > 0.88f)
+                            {
+                                px[y * w + x] = mimeoCenterSoftLight;
+                            }
+                            else
+                            {
+                                px[y * w + x] = mimeoCenterBase;
+                            }
+                        }
+                        continue;
+                    }
+
                     bool nearEdge = x <= 2 || y <= 2 || x >= w - 3 || y >= h - 3;
-                    float hash = DeterministicHash(x, y, isMimeograph ? 103 : 117);
+                    float certHash = DeterministicHash(x, y, 117);
                     float grad = nearEdge ? 0.25f : 0.72f;
-                    Color32 c = PickDitheredColor(baseDark, baseLight, Mathf.Clamp01(grad + (hash - 0.5f) * 0.22f), x, y, use4x4: true);
+                    Color32 c = PickDitheredColor(baseDark, baseLight, Mathf.Clamp01(grad + (certHash - 0.5f) * 0.22f), x, y, use4x4: true);
 
                     // Faixa sutil de cabeçalho de arquivo
-                    if (!isMimeograph && (y == h - 5 || y == h - 6) && x >= 4 && x <= w - 5)
+                    if ((y == h - 5 || y == h - 6) && x >= 4 && x <= w - 5)
                     {
                         c = ColMimeographDark;
                     }
@@ -1360,17 +1393,26 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static Sprite CreateRelicPocketWatchSprite()
         {
-            const int w = 24;
-            const int h = 24;
+            const int w = 32;
+            const int h = 32;
             Color32[] px = CreateBuffer(w, h, new Color32(0, 0, 0, 0));
 
-            DrawFilledRect(px, w, h, 10, 18, 4, 3, ColGoldDark);
-            DrawFilledCircle(px, w, h, 12, 10, 7.2f, ColGoldDark);
-            DrawFilledCircle(px, w, h, 12, 10, 5.2f, ColCream);
-            DrawPixelLine(px, w, h, 12, 10, 12, 14, ColInkDark);
-            DrawPixelLine(px, w, h, 12, 10, 15, 9, ColInkDark);
-            // Mancha derretida / fuligem
-            DrawFilledRect(px, w, h, 14, 5, 4, 3, ColMahogany);
+            // Coroa superior e argola do relógio
+            DrawFilledCircle(px, w, h, 16, 27, 2.2f, ColGold);
+            DrawFilledCircle(px, w, h, 16, 27, 1.0f, new Color32(0, 0, 0, 0));
+            DrawFilledRect(px, w, h, 13, 23, 6, 3, ColGoldDark);
+
+            // Caixa metálica dourada oxidada + mostrador creme
+            DrawFilledCircle(px, w, h, 16, 13.5f, 10.2f, ColGoldDark);
+            DrawFilledCircle(px, w, h, 16, 14.0f, 8.8f, ColGold);
+            DrawFilledCircle(px, w, h, 16, 13.5f, 6.8f, ColCreamLight);
+
+            // Ponteiros e trinca/fuligem
+            DrawPixelLine(px, w, h, 16, 14, 16, 19, ColInkDark);
+            DrawPixelLine(px, w, h, 16, 14, 20, 11, ColInkDark);
+            DrawFilledCircle(px, w, h, 16, 14, 1.3f, ColCrimson);
+            DrawFilledRect(px, w, h, 19, 7, 5, 4, ColMahogany);
+            DrawFilledRect(px, w, h, 20, 8, 3, 2, ColInkDeep);
 
             ApplySelectiveOutline(px, w, h, ColInkDark);
             return SaveAndImportPixelArtSprite(px, w, h, "PA_Relic_PocketWatch.png", 16f, TextureWrapMode.Clamp);
@@ -1378,16 +1420,20 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static Sprite CreateRelicInsulinSprite()
         {
-            const int w = 24;
-            const int h = 24;
+            const int w = 32;
+            const int h = 32;
             Color32[] px = CreateBuffer(w, h, new Color32(0, 0, 0, 0));
 
-            // Cartela / frasco medicinal
-            DrawFilledRect(px, w, h, 7, 3, 10, 13, ColCreamLight);
-            DrawFilledRect(px, w, h, 8, 5, 8, 5, ColBlueLight);
-            DrawFilledRect(px, w, h, 9, 16, 6, 3, ColSlateLight);
-            DrawFilledRect(px, w, h, 8, 19, 8, 2, ColGold);
-            DrawFilledRect(px, w, h, 10, 8, 4, 1, ColCrimson);
+            // Ampola de insulina 32x32 transparente ao redor
+            DrawDitheredRect(px, w, h, 9, 4, 14, 17, ColCream, ColCreamLight, use4x4: true, horizontalGrad: true);
+            DrawDitheredRect(px, w, h, 10, 6, 12, 8, ColBlueDark, ColBlueLight, use4x4: true, horizontalGrad: false);
+            DrawFilledRect(px, w, h, 11, 9, 10, 2, ColCreamLight);
+            DrawFilledRect(px, w, h, 14, 7, 4, 6, ColCrimsonLight); // Cruz médica
+            DrawFilledRect(px, w, h, 12, 9, 8, 2, ColCrimsonLight);
+
+            // Gargalo e tampa lacrada dourada
+            DrawFilledRect(px, w, h, 12, 21, 8, 3, ColSlateLight);
+            DrawDitheredRect(px, w, h, 11, 24, 10, 4, ColGoldDark, ColGoldLight, use4x4: false, horizontalGrad: true);
 
             ApplySelectiveOutline(px, w, h, ColInkDark);
             return SaveAndImportPixelArtSprite(px, w, h, "PA_Relic_Insulin.png", 16f, TextureWrapMode.Clamp);
@@ -1395,14 +1441,18 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static Sprite CreateRelicGoldRingSprite()
         {
-            const int w = 24;
-            const int h = 24;
+            const int w = 32;
+            const int h = 32;
             Color32[] px = CreateBuffer(w, h, new Color32(0, 0, 0, 0));
 
-            DrawFilledCircle(px, w, h, 12, 11, 7.0f, ColGoldDark);
-            DrawFilledCircle(px, w, h, 12, 12, 5.5f, ColGoldLight);
-            DrawFilledCircle(px, w, h, 12, 11, 3.0f, new Color32(0, 0, 0, 0));
-            DrawFilledRect(px, w, h, 10, 17, 4, 2, ColCrimsonLight);
+            DrawFilledCircle(px, w, h, 16, 14, 9.8f, ColGoldDark);
+            DrawFilledCircle(px, w, h, 16, 15, 8.2f, ColGoldLight);
+            DrawFilledCircle(px, w, h, 16, 14, 4.6f, new Color32(0, 0, 0, 0));
+
+            // Engaste e gema carmim
+            DrawFilledRect(px, w, h, 12, 21, 8, 5, ColGoldDark);
+            DrawFilledRect(px, w, h, 13, 22, 6, 4, ColCrimsonLight);
+            DrawFilledRect(px, w, h, 14, 24, 2, 1, ColWhite);
 
             ApplySelectiveOutline(px, w, h, ColInkDark);
             return SaveAndImportPixelArtSprite(px, w, h, "PA_Relic_GoldRing.png", 16f, TextureWrapMode.Clamp);
@@ -1410,15 +1460,19 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static Sprite CreateRelicArchiveKeySprite()
         {
-            const int w = 24;
-            const int h = 24;
+            const int w = 32;
+            const int h = 32;
             Color32[] px = CreateBuffer(w, h, new Color32(0, 0, 0, 0));
 
-            DrawFilledCircle(px, w, h, 7, 13, 4.2f, ColGold);
-            DrawFilledCircle(px, w, h, 7, 13, 1.8f, new Color32(0, 0, 0, 0));
-            DrawFilledRect(px, w, h, 10, 12, 10, 2, ColGoldDark);
-            DrawFilledRect(px, w, h, 16, 8, 2, 4, ColGold);
-            DrawFilledRect(px, w, h, 19, 9, 2, 3, ColGold);
+            // Cabeça ornamentada da chave de arquivo (diagonal/horizontal bem legível)
+            DrawFilledCircle(px, w, h, 9, 17, 6.2f, ColGoldDark);
+            DrawFilledCircle(px, w, h, 9, 17.5f, 4.8f, ColGoldLight);
+            DrawFilledCircle(px, w, h, 9, 17, 2.3f, new Color32(0, 0, 0, 0));
+
+            // Haste e dentes metálicos
+            DrawDitheredRect(px, w, h, 14, 15, 14, 4, ColGoldDark, ColGold, use4x4: false, horizontalGrad: false);
+            DrawFilledRect(px, w, h, 21, 10, 3, 5, ColGoldDark);
+            DrawFilledRect(px, w, h, 25, 11, 3, 4, ColGoldLight);
 
             ApplySelectiveOutline(px, w, h, ColInkDark);
             return SaveAndImportPixelArtSprite(px, w, h, "PA_Relic_ArchiveKey.png", 16f, TextureWrapMode.Clamp);
@@ -1426,16 +1480,18 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static Sprite CreateRelicBurnedNotebookSprite()
         {
-            const int w = 24;
-            const int h = 24;
+            const int w = 32;
+            const int h = 32;
             Color32[] px = CreateBuffer(w, h, new Color32(0, 0, 0, 0));
 
-            DrawDitheredRect(px, w, h, 5, 3, 14, 18, ColMahoganyDark, ColMahoganyLight, use4x4: true, horizontalGrad: false);
-            DrawFilledRect(px, w, h, 5, 3, 2, 18, ColInkDeep);
-            DrawFilledRect(px, w, h, 9, 14, 7, 4, ColCream);
-            DrawFilledRect(px, w, h, 14, 2, 3, 5, ColCrimson);
-            // Borda superior direita chamuscada
-            DrawFilledRect(px, w, h, 15, 18, 4, 3, new Color32(0, 0, 0, 0));
+            DrawDitheredRect(px, w, h, 6, 4, 20, 24, ColMahoganyDark, ColMahoganyLight, use4x4: true, horizontalGrad: false);
+            DrawFilledRect(px, w, h, 6, 4, 3, 24, ColInkDeep);
+            DrawFilledRect(px, w, h, 12, 18, 10, 6, ColCream);
+            DrawFilledRect(px, w, h, 13, 20, 8, 1, ColInkDark);
+            DrawFilledRect(px, w, h, 19, 2, 4, 6, ColCrimson);
+            // Canto superior direito chamuscado pelas chamas
+            DrawFilledRect(px, w, h, 21, 22, 6, 6, new Color32(0, 0, 0, 0));
+            DrawFilledRect(px, w, h, 19, 21, 3, 3, ColInkDeep);
 
             ApplySelectiveOutline(px, w, h, ColInkDark);
             return SaveAndImportPixelArtSprite(px, w, h, "PA_Relic_BurnedNotebook.png", 16f, TextureWrapMode.Clamp);
@@ -1443,14 +1499,15 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static Sprite CreateRelicGenericSprite()
         {
-            const int w = 24;
-            const int h = 24;
+            const int w = 32;
+            const int h = 32;
             Color32[] px = CreateBuffer(w, h, new Color32(0, 0, 0, 0));
 
-            DrawDitheredRect(px, w, h, 4, 4, 16, 15, ColMimeographDark, ColCream, use4x4: false, horizontalGrad: false);
-            DrawFilledRect(px, w, h, 11, 4, 2, 15, ColMahogany);
-            DrawFilledRect(px, w, h, 4, 11, 16, 2, ColMahogany);
-            DrawFilledCircle(px, w, h, 12, 12, 2.5f, ColGold);
+            DrawDitheredRect(px, w, h, 5, 5, 22, 21, ColMimeographDark, ColCream, use4x4: true, horizontalGrad: false);
+            DrawFilledRect(px, w, h, 15, 5, 2, 21, ColMahogany);
+            DrawFilledRect(px, w, h, 5, 14, 22, 2, ColMahogany);
+            DrawFilledCircle(px, w, h, 16, 15, 3.6f, ColCrimson);
+            DrawFilledCircle(px, w, h, 16, 15, 1.8f, ColGold);
 
             ApplySelectiveOutline(px, w, h, ColInkDark);
             return SaveAndImportPixelArtSprite(px, w, h, "PA_Relic_Generic.png", 16f, TextureWrapMode.Clamp);

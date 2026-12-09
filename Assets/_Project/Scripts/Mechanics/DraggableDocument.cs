@@ -78,6 +78,8 @@ namespace TribunalDasAlmas.Mechanics
         private Color _originalRendererColor = Color.white;
         private bool _hasCachedRendererColor;
         private GameObject _appliedStampVisual;
+        private GameObject _hoverTooltipRoot;
+        private float _dragStartUnscaledTime = -10f;
         private Texture2D _generatedStampTexture;
         private Sprite _generatedStampSprite;
 
@@ -143,6 +145,11 @@ namespace TribunalDasAlmas.Mechanics
                 EndDrag(applySoftClamp: false);
             }
 
+            if (_hoverTooltipRoot != null)
+            {
+                _hoverTooltipRoot.SetActive(false);
+            }
+
             RestoreWarningFlashColor();
         }
 
@@ -190,6 +197,7 @@ namespace TribunalDasAlmas.Mechanics
 
             if (!_isDragging && IsInputBlockedByOverlayOrTool())
             {
+                UpdateHoverTooltip(show: false);
                 return;
             }
 
@@ -215,9 +223,32 @@ namespace TribunalDasAlmas.Mechanics
                 BeginDrag(mouseWorldPos);
             }
 
+            bool isHoveringTop = _isDragging || (!IsInputBlockedByOverlayOrTool() && IsTopmostDocumentAtPoint(mouseWorldPoint2D));
+            UpdateHoverTooltip(isHoveringTop);
+
             if (rightDown && !IsInputBlockedByOverlayOrTool() && IsTopmostDocumentAtPoint(mouseWorldPoint2D))
             {
                 ToggleFocalZoom();
+            }
+        }
+
+        /// <summary>
+        /// Associa uma etiqueta/tooltip visual discreta exibida ao passar o mouse ou arrastar o objeto.
+        /// </summary>
+        public void SetHoverTooltip(GameObject tooltipRoot)
+        {
+            _hoverTooltipRoot = tooltipRoot;
+            if (_hoverTooltipRoot != null)
+            {
+                _hoverTooltipRoot.SetActive(false);
+            }
+        }
+
+        private void UpdateHoverTooltip(bool show)
+        {
+            if (_hoverTooltipRoot != null && _hoverTooltipRoot.activeSelf != show)
+            {
+                _hoverTooltipRoot.SetActive(show);
             }
         }
 
@@ -228,9 +259,13 @@ namespace TribunalDasAlmas.Mechanics
         {
             _isInteractable = interactable;
 
-            if (!interactable && _isDragging)
+            if (!interactable)
             {
-                EndDrag(applySoftClamp: false);
+                UpdateHoverTooltip(false);
+                if (_isDragging)
+                {
+                    EndDrag(applySoftClamp: false);
+                }
             }
         }
 
@@ -447,6 +482,7 @@ namespace TribunalDasAlmas.Mechanics
         private void BeginDrag(Vector3 mouseWorldPos)
         {
             _isDragging = true;
+            _dragStartUnscaledTime = Time.unscaledTime;
             s_currentlyDragged = this;
 
             _isSoftClamping = false;
@@ -479,7 +515,12 @@ namespace TribunalDasAlmas.Mechanics
                 _sortingGroup.sortingOrder = _restingOrder;
             }
 
-            AudioManager.Instance?.PlayPaperDrop();
+            // Evita disparo duplicado de soltar papel em cliques rápidos menores que 80ms
+            if (Time.unscaledTime - _dragStartUnscaledTime >= 0.08f)
+            {
+                AudioManager.Instance?.PlayPaperDrop();
+            }
+
             OnDragEnded?.Invoke(this);
 
             if (applySoftClamp && !_isRejectionSliding)

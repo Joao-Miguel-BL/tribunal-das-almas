@@ -17,6 +17,7 @@ namespace TribunalDasAlmas.Core.Editor
     {
         private const string LogPrefix = "[Act1AudioGenerator]";
         private const string AudioFolder = "Assets/_Project/Audio";
+        private const string MusicFolder = "Assets/_Project/Audio/Music";
         private const string DemoScenePath = "Assets/_Project/Scenes/Demo_Act1.unity";
         private const int SampleRate = 44100;
 
@@ -77,6 +78,52 @@ namespace TribunalDasAlmas.Core.Editor
             catch (Exception ex)
             {
                 Debug.LogError($"{LogPrefix} Erro ao gerar/aplicar áudio diegético: {ex}");
+            }
+        }
+
+        [MenuItem("Tools/Demo Ato 1/5. Aplicar Ajustes Bloco 5A e Conectar Musicas")]
+        public static void ApplyBloco5AAndConnectMusic()
+        {
+            try
+            {
+                EnsureMusicFolderAndReadme();
+
+                // 1. Regenera sprites Pixel Art ajustados (mimeógrafo limpo + relíquias 32x32 transparentes) e .wav suavizados
+                Act1PixelArtGenerator.PixelArtSpriteBundle pixelArtBundle = Act1PixelArtGenerator.GenerateAllSprites();
+                AudioClipBundle audioBundle = GenerateAllAudioClips();
+
+                if (!File.Exists(Path.GetFullPath(DemoScenePath)))
+                {
+                    Debug.LogWarning(
+                        $"{LogPrefix} Assets do Bloco 5A gerados, mas '{DemoScenePath}' ainda não existe. " +
+                        "Execute 'Tools/Demo Ato 1/2. Criar Cena Demo_Act1' primeiro.");
+                    return;
+                }
+
+                // 2. Abre Demo_Act1.unity sem recriar do zero, aplica Pixel Art 5A + Áudio + BGMs e salva
+                Scene scene = EditorSceneManager.OpenScene(DemoScenePath, OpenSceneMode.Single);
+                int appliedSprites = Act1PixelArtGenerator.ApplyPixelArtToOpenScene(scene, pixelArtBundle);
+                int connectedAudio = ApplyAudioToOpenScene(scene, audioBundle);
+
+                EditorSceneManager.MarkSceneDirty(scene);
+                bool saved = EditorSceneManager.SaveScene(scene, DemoScenePath);
+                AssetDatabase.SaveAssets();
+                AssetDatabase.Refresh();
+
+                if (!saved)
+                {
+                    Debug.LogError($"{LogPrefix} Falha ao salvar '{DemoScenePath}' durante o Bloco 5A.");
+                    return;
+                }
+
+                Debug.Log(
+                    $"{LogPrefix} Bloco 5A aplicado com sucesso em '{DemoScenePath}'! " +
+                    $"Sprites atualizados: {appliedSprites} | Áudios/BGMs conectados em _AudioManager: {connectedAudio}. " +
+                    $"Coloque trilhas (.mp3/.wav/.ogg) em '{MusicFolder}' para conexão automática.");
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError($"{LogPrefix} Erro ao aplicar Bloco 5A: {ex}");
             }
         }
 
@@ -187,6 +234,18 @@ namespace TribunalDasAlmas.Core.Editor
             connected += AssignClip(so, "sfxKaelInfraction", bundle.SfxKaelInfraction);
             connected += AssignClip(so, "sfxUiClick", bundle.SfxUiClick);
 
+            // Conecta automaticamente trilhas musicais encontradas em Assets/_Project/Audio/Music/ (silencioso se ausentes)
+            EnsureMusicFolderAndReadme();
+            AudioClip bgmMenuClip = FindMusicClipByStem("bgm_menu");
+            AudioClip bgmDeskClip = FindMusicClipByStem("bgm_desk_loop");
+            AudioClip bgmFreedomClip = FindMusicClipByStem("bgm_ending_freedom");
+            AudioClip bgmDarkClip = FindMusicClipByStem("bgm_ending_dark");
+
+            connected += AssignClip(so, "bgmMenu", bgmMenuClip);
+            connected += AssignClip(so, "bgmDesk", bgmDeskClip);
+            connected += AssignClip(so, "bgmEndingFreedom", bgmFreedomClip);
+            connected += AssignClip(so, "bgmEndingDark", bgmDarkClip);
+
             so.ApplyModifiedPropertiesWithoutUndo();
             EditorUtility.SetDirty(audioManager);
 
@@ -289,6 +348,58 @@ namespace TribunalDasAlmas.Core.Editor
             return AssetDatabase.LoadAssetAtPath<AudioClip>($"{AudioFolder}/{fileName}");
         }
 
+        private static void EnsureMusicFolderAndReadme()
+        {
+            EnsureFolderHierarchyExists(MusicFolder);
+            string readmeAssetPath = $"{MusicFolder}/README.txt";
+            string readmeFullPath = Path.GetFullPath(readmeAssetPath);
+
+            if (!File.Exists(readmeFullPath))
+            {
+                const string readmeContent =
+                    "# Trilhas Musicais (BGM) — O Tribunal das Almas (Setor de Triagem 7)\n\n" +
+                    "Coloque nesta pasta (Assets/_Project/Audio/Music/) arquivos .mp3, .wav ou .ogg com os nomes:\n" +
+                    "- bgm_menu\n" +
+                    "- bgm_desk_loop\n" +
+                    "- bgm_ending_freedom\n" +
+                    "- bgm_ending_dark\n\n" +
+                    "Depois rode na Unity: Tools/Demo Ato 1/5. Aplicar Ajustes Bloco 5A e Conectar Musicas\n";
+                File.WriteAllText(readmeFullPath, readmeContent, Encoding.UTF8);
+                AssetDatabase.ImportAsset(readmeAssetPath);
+            }
+        }
+
+        private static AudioClip FindMusicClipByStem(string stem)
+        {
+            if (string.IsNullOrWhiteSpace(stem) || !AssetDatabase.IsValidFolder(MusicFolder))
+            {
+                return null;
+            }
+
+            string[] extensions = { ".mp3", ".wav", ".ogg" };
+            for (int i = 0; i < extensions.Length; i++)
+            {
+                AudioClip direct = AssetDatabase.LoadAssetAtPath<AudioClip>($"{MusicFolder}/{stem}{extensions[i]}");
+                if (direct != null)
+                {
+                    return direct;
+                }
+            }
+
+            string[] guids = AssetDatabase.FindAssets("t:AudioClip", new[] { MusicFolder });
+            for (int i = 0; i < guids.Length; i++)
+            {
+                string path = AssetDatabase.GUIDToAssetPath(guids[i]);
+                string fileStem = Path.GetFileNameWithoutExtension(path);
+                if (string.Equals(fileStem, stem, StringComparison.OrdinalIgnoreCase))
+                {
+                    return AssetDatabase.LoadAssetAtPath<AudioClip>(path);
+                }
+            }
+
+            return null;
+        }
+
         #region Sintetizadores PCM (16-bit, 44100Hz, Mono)
 
         private static float[] SynthesizeAmbientStationLoop()
@@ -352,7 +463,7 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static float[] SynthesizeClockTick()
         {
-            const float duration = 0.075f;
+            const float duration = 0.068f;
             int n = Mathf.RoundToInt(SampleRate * duration);
             float[] buf = new float[n];
             System.Random rng = new System.Random(196802);
@@ -360,45 +471,44 @@ namespace TribunalDasAlmas.Core.Editor
             for (int i = 0; i < n; i++)
             {
                 float t = (float)i / SampleRate;
-                float env = EnvelopeAR(t, 0.0015f, duration, 55f);
-                float body = Mathf.Sin(2f * Mathf.PI * 1420f * t) * 0.55f +
-                             Mathf.Sin(2f * Mathf.PI * 2650f * t) * 0.30f;
-                float click = (float)(rng.NextDouble() * 2.0 - 1.0) * Mathf.Exp(-t * 220f) * 0.45f;
+                float env = EnvelopeAR(t, 0.003f, duration, 62f);
+                float body = Mathf.Sin(2f * Mathf.PI * 1240f * t) * 0.55f +
+                             Mathf.Sin(2f * Mathf.PI * 2180f * t) * 0.25f;
+                float click = (float)(rng.NextDouble() * 2.0 - 1.0) * Mathf.Exp(-t * 240f) * 0.30f;
                 buf[i] = (body + click) * env;
             }
 
-            NormalizeAndSoftLimit(buf, 0.72f);
+            NormalizeAndSoftLimit(buf, 0.38f);
             return buf;
         }
 
         private static float[] SynthesizePaperFriction(bool isPickup)
         {
-            float duration = isPickup ? 0.14f : 0.16f;
+            float duration = isPickup ? 0.13f : 0.14f;
             int n = Mathf.RoundToInt(SampleRate * duration);
             float[] buf = new float[n];
             System.Random rng = new System.Random(isPickup ? 196803 : 196804);
 
             float prev = 0f;
             float lp = 0f;
-            float baseCutoff = isPickup ? 0.24f : 0.18f;
+            float baseCutoff = isPickup ? 0.14f : 0.11f;
+            float attack = isPickup ? 0.022f : 0.014f;
 
             for (int i = 0; i < n; i++)
             {
                 float t = (float)i / SampleRate;
                 float white = (float)(rng.NextDouble() * 2.0 - 1.0);
-                // Band-pass simples (diferenciação + passa-baixa) para som fibroso de papel espesso
-                float hp = white - prev * 0.82f;
+                // Band-pass suave e quente para atrito discreto de papel sem estalo agudo
+                float hp = white - prev * 0.68f;
                 prev = white;
                 lp = lp * (1f - baseCutoff) + hp * baseCutoff;
 
-                float env = isPickup
-                    ? EnvelopeAR(t, 0.012f, duration, 22f)
-                    : EnvelopeAR(t, 0.004f, duration, 20f);
-                float thump = isPickup ? 0f : Mathf.Sin(2f * Mathf.PI * 135f * t) * Mathf.Exp(-t * 45f) * 0.35f;
-                buf[i] = lp * env * 2.2f + thump;
+                float env = EnvelopeAR(t, attack, duration, 24f);
+                float thump = isPickup ? 0f : Mathf.Sin(2f * Mathf.PI * 118f * t) * Mathf.Exp(-t * 50f) * 0.22f;
+                buf[i] = lp * env * 1.4f + thump;
             }
 
-            NormalizeAndSoftLimit(buf, 0.72f);
+            NormalizeAndSoftLimit(buf, isPickup ? 0.26f : 0.24f);
             return buf;
         }
 
@@ -611,8 +721,8 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static float[] SynthesizeTypewriterTick()
         {
-            // Tick curtíssimo e discreto de máquina de escrever (32ms)
-            const float duration = 0.032f;
+            // Tick curtíssimo e discreto de máquina de escrever (30ms, suave e sem estalo)
+            const float duration = 0.030f;
             int n = Mathf.RoundToInt(SampleRate * duration);
             float[] buf = new float[n];
             System.Random rng = new System.Random(196813);
@@ -620,14 +730,14 @@ namespace TribunalDasAlmas.Core.Editor
             for (int i = 0; i < n; i++)
             {
                 float t = (float)i / SampleRate;
-                float env = EnvelopeAR(t, 0.001f, duration, 140f);
-                float strike = Mathf.Sin(2f * Mathf.PI * 2200f * t) * 0.45f +
-                               Mathf.Sin(2f * Mathf.PI * 3600f * t) * 0.25f +
-                               (float)(rng.NextDouble() * 2.0 - 1.0) * 0.40f;
+                float env = EnvelopeAR(t, 0.004f, duration, 150f);
+                float strike = Mathf.Sin(2f * Mathf.PI * 1650f * t) * 0.50f +
+                               Mathf.Sin(2f * Mathf.PI * 2600f * t) * 0.22f +
+                               (float)(rng.NextDouble() * 2.0 - 1.0) * 0.28f;
                 buf[i] = strike * env;
             }
 
-            NormalizeAndSoftLimit(buf, 0.56f);
+            NormalizeAndSoftLimit(buf, 0.24f);
             return buf;
         }
 
@@ -713,20 +823,20 @@ namespace TribunalDasAlmas.Core.Editor
 
         private static float[] SynthesizeUiClick()
         {
-            const float duration = 0.048f;
+            const float duration = 0.045f;
             int n = Mathf.RoundToInt(SampleRate * duration);
             float[] buf = new float[n];
 
             for (int i = 0; i < n; i++)
             {
                 float t = (float)i / SampleRate;
-                float env = EnvelopeAR(t, 0.0015f, duration, 85f);
-                float tone = Mathf.Sin(2f * Mathf.PI * 980f * t) * 0.60f +
-                             Mathf.Sin(2f * Mathf.PI * 1920f * t) * 0.35f;
+                float env = EnvelopeAR(t, 0.006f, duration, 92f);
+                float tone = Mathf.Sin(2f * Mathf.PI * 620f * t) * 0.65f +
+                             Mathf.Sin(2f * Mathf.PI * 1140f * t) * 0.28f;
                 buf[i] = tone * env;
             }
 
-            NormalizeAndSoftLimit(buf, 0.65f);
+            NormalizeAndSoftLimit(buf, 0.22f);
             return buf;
         }
 

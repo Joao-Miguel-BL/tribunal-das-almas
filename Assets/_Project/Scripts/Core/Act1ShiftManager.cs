@@ -359,6 +359,7 @@ namespace TribunalDasAlmas.Core
         {
             Time.timeScale = 1f;
             _currentDay = Mathf.Clamp(dayNumber, 1, MaxAct1Days);
+            AudioManager.Instance?.PlayDeskMusic();
 
             if (captureSnapshot)
             {

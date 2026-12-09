@@ -122,6 +122,15 @@ namespace TribunalDasAlmas.UI
 
             _root.SetActive(true);
             IsEndingOpen = true;
+
+            if (stats.endingType == Act1EndingType.SaltoLivre)
+            {
+                AudioManager.Instance?.PlayEndingFreedomMusic();
+            }
+            else
+            {
+                AudioManager.Instance?.PlayEndingDarkMusic();
+            }
         }
 
         /// <summary>

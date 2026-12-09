@@ -36,6 +36,8 @@ namespace TribunalDasAlmas.UI
         private GameObject _pauseRoot;
         private Slider _volumeSlider;
         private TextMeshProUGUI _volumeLabelText;
+        private Slider _musicVolumeSlider;
+        private TextMeshProUGUI _musicVolumeLabelText;
         private Image _muteButtonBg;
         private TextMeshProUGUI _muteButtonText;
         private bool _isPaused;
@@ -241,7 +243,28 @@ namespace TribunalDasAlmas.UI
                 AudioListener.volume = Mathf.Clamp01(value);
             }
 
-            RefreshAudioUiLabels(value, AudioManager.Instance != null && AudioManager.Instance.IsMuted);
+            RefreshAudioUiLabels(
+                value,
+                AudioManager.Instance != null ? AudioManager.Instance.MusicVolume : 0.35f,
+                AudioManager.Instance != null && AudioManager.Instance.IsMuted);
+        }
+
+        private void OnMusicVolumeSliderChanged(float value)
+        {
+            if (_isUpdatingAudioUi)
+            {
+                return;
+            }
+
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.SetMusicVolume(value);
+            }
+
+            RefreshAudioUiLabels(
+                AudioManager.Instance != null ? AudioManager.Instance.MasterVolume : AudioListener.volume,
+                value,
+                AudioManager.Instance != null && AudioManager.Instance.IsMuted);
         }
 
         private void OnMuteToggleClicked()
@@ -262,6 +285,7 @@ namespace TribunalDasAlmas.UI
         private void SyncAudioControlsFromManager()
         {
             float vol = AudioManager.Instance != null ? AudioManager.Instance.MasterVolume : AudioListener.volume;
+            float musicVol = AudioManager.Instance != null ? AudioManager.Instance.MusicVolume : 0.35f;
             bool muted = AudioManager.Instance != null ? AudioManager.Instance.IsMuted : (AudioListener.volume <= 0.001f);
 
             _isUpdatingAudioUi = true;
@@ -269,12 +293,16 @@ namespace TribunalDasAlmas.UI
             {
                 _volumeSlider.SetValueWithoutNotify(Mathf.Clamp01(vol));
             }
+            if (_musicVolumeSlider != null)
+            {
+                _musicVolumeSlider.SetValueWithoutNotify(Mathf.Clamp01(musicVol));
+            }
             _isUpdatingAudioUi = false;
 
-            RefreshAudioUiLabels(vol, muted);
+            RefreshAudioUiLabels(vol, musicVol, muted);
         }
 
-        private void RefreshAudioUiLabels(float volume, bool isMuted)
+        private void RefreshAudioUiLabels(float volume, float musicVolume, bool isMuted)
         {
             if (_volumeLabelText != null)
             {
@@ -282,6 +310,12 @@ namespace TribunalDasAlmas.UI
                 _volumeLabelText.text = isMuted
                     ? $"VOLUME GERAL: {pct}% (MUDO)"
                     : $"VOLUME GERAL: {pct}%";
+            }
+
+            if (_musicVolumeLabelText != null)
+            {
+                int musicPct = Mathf.RoundToInt(Mathf.Clamp01(musicVolume) * 100f);
+                _musicVolumeLabelText.text = $"VOLUME DA MÚSICA: {musicPct}%";
             }
 
             if (_muteButtonBg != null)
@@ -345,7 +379,7 @@ namespace TribunalDasAlmas.UI
             RectTransform borderRect = borderObj.AddComponent<RectTransform>();
             borderRect.anchorMin = new Vector2(0.5f, 0.5f);
             borderRect.anchorMax = new Vector2(0.5f, 0.5f);
-            borderRect.sizeDelta = new Vector2(720f, 680f);
+            borderRect.sizeDelta = new Vector2(720f, 750f);
             borderObj.AddComponent<Image>().color = ColorGold;
 
             GameObject frameObj = CreateInset("Pause_Frame", borderObj.transform, 4f, ColorSteelFrame);
@@ -354,7 +388,7 @@ namespace TribunalDasAlmas.UI
             GameObject headerBar = new GameObject("Pause_Header");
             headerBar.transform.SetParent(cardObj.transform, false);
             RectTransform hRect = headerBar.AddComponent<RectTransform>();
-            hRect.anchorMin = new Vector2(0f, 0.87f);
+            hRect.anchorMin = new Vector2(0f, 0.88f);
             hRect.anchorMax = new Vector2(1f, 1f);
             hRect.offsetMin = Vector2.zero;
             hRect.offsetMax = Vector2.zero;
@@ -376,45 +410,45 @@ namespace TribunalDasAlmas.UI
             CreateButton(
                 "Btn_Continuar",
                 cardObj.transform,
-                new Vector2(0.10f, 0.53f),
-                new Vector2(0.90f, 0.64f),
+                new Vector2(0.10f, 0.46f),
+                new Vector2(0.90f, 0.56f),
                 "CONTINUAR EXPEDIENTE",
                 ColorOlive,
                 ColorPaperCream,
-                23f,
+                22f,
                 OnContinueClicked);
 
             CreateButton(
                 "Btn_ManualControles",
                 cardObj.transform,
-                new Vector2(0.10f, 0.38f),
-                new Vector2(0.90f, 0.49f),
+                new Vector2(0.10f, 0.33f),
+                new Vector2(0.90f, 0.43f),
                 "MANUAL & CONTROLES",
                 ColorSteelFrame,
                 ColorPaperCream,
-                22f,
+                21f,
                 OnManualClicked);
 
             CreateButton(
                 "Btn_ReiniciarDia",
                 cardObj.transform,
-                new Vector2(0.10f, 0.23f),
-                new Vector2(0.90f, 0.34f),
+                new Vector2(0.10f, 0.20f),
+                new Vector2(0.90f, 0.30f),
                 "REINICIAR DIA ATUAL",
                 ColorMahogany,
                 ColorPaperCream,
-                22f,
+                21f,
                 OnRestartCurrentDayClicked);
 
             CreateButton(
                 "Btn_VoltarMenu",
                 cardObj.transform,
-                new Vector2(0.10f, 0.06f),
-                new Vector2(0.90f, 0.18f),
+                new Vector2(0.10f, 0.05f),
+                new Vector2(0.90f, 0.16f),
                 "VOLTAR AO MENU PRINCIPAL",
                 ColorCrimson,
                 Color.white,
-                22f,
+                21f,
                 OnReturnToMainMenuClicked);
         }
 
@@ -423,8 +457,8 @@ namespace TribunalDasAlmas.UI
             GameObject audioFrame = new GameObject("AudioSettings_Frame");
             audioFrame.transform.SetParent(cardParent, false);
             RectTransform afRect = audioFrame.AddComponent<RectTransform>();
-            afRect.anchorMin = new Vector2(0.10f, 0.67f);
-            afRect.anchorMax = new Vector2(0.90f, 0.84f);
+            afRect.anchorMin = new Vector2(0.10f, 0.59f);
+            afRect.anchorMax = new Vector2(0.90f, 0.85f);
             afRect.offsetMin = Vector2.zero;
             afRect.offsetMax = Vector2.zero;
             audioFrame.AddComponent<Image>().color = ColorSteelFrame;
@@ -434,10 +468,10 @@ namespace TribunalDasAlmas.UI
             _volumeLabelText = CreateText(
                 "VolumeLabel",
                 audioInner.transform,
-                new Vector2(0.04f, 0.52f),
-                new Vector2(0.64f, 0.94f),
+                new Vector2(0.04f, 0.68f),
+                new Vector2(0.64f, 0.96f),
                 "VOLUME GERAL: 80%",
-                19f,
+                18f,
                 FontStyles.Bold,
                 TextAlignmentOptions.MidlineLeft,
                 ColorPaperCream);
@@ -446,8 +480,8 @@ namespace TribunalDasAlmas.UI
             GameObject muteBtnObj = new GameObject("Btn_ToggleMute");
             muteBtnObj.transform.SetParent(audioInner.transform, false);
             RectTransform muteRect = muteBtnObj.AddComponent<RectTransform>();
-            muteRect.anchorMin = new Vector2(0.66f, 0.48f);
-            muteRect.anchorMax = new Vector2(0.96f, 0.90f);
+            muteRect.anchorMin = new Vector2(0.66f, 0.66f);
+            muteRect.anchorMax = new Vector2(0.96f, 0.95f);
             muteRect.offsetMin = Vector2.zero;
             muteRect.offsetMax = Vector2.zero;
             muteBtnObj.AddComponent<Image>().color = ColorGold;
@@ -465,25 +499,59 @@ namespace TribunalDasAlmas.UI
                 Vector2.zero,
                 Vector2.one,
                 "SOM ATIVADO",
-                17f,
+                16f,
                 FontStyles.Bold,
                 TextAlignmentOptions.Center,
                 Color.white);
 
-            // Slider 0..1 abaixo
-            GameObject sliderObj = new GameObject("Slider_MasterVolume");
-            sliderObj.transform.SetParent(audioInner.transform, false);
+            _volumeSlider = CreateStyledSlider(
+                "Slider_MasterVolume",
+                audioInner.transform,
+                new Vector2(0.04f, 0.46f),
+                new Vector2(0.96f, 0.63f),
+                OnVolumeSliderChanged);
+
+            _musicVolumeLabelText = CreateText(
+                "MusicVolumeLabel",
+                audioInner.transform,
+                new Vector2(0.04f, 0.23f),
+                new Vector2(0.96f, 0.43f),
+                "VOLUME DA MÚSICA: 35%",
+                18f,
+                FontStyles.Bold,
+                TextAlignmentOptions.MidlineLeft,
+                ColorPaperCream);
+
+            _musicVolumeSlider = CreateStyledSlider(
+                "Slider_MusicVolume",
+                audioInner.transform,
+                new Vector2(0.04f, 0.04f),
+                new Vector2(0.96f, 0.21f),
+                OnMusicVolumeSliderChanged);
+
+            SyncAudioControlsFromManager();
+        }
+
+        private static Slider CreateStyledSlider(
+            string objectName,
+            Transform parent,
+            Vector2 anchorMin,
+            Vector2 anchorMax,
+            UnityEngine.Events.UnityAction<float> onValueChanged)
+        {
+            GameObject sliderObj = new GameObject(objectName);
+            sliderObj.transform.SetParent(parent, false);
             RectTransform sliderRect = sliderObj.AddComponent<RectTransform>();
-            sliderRect.anchorMin = new Vector2(0.04f, 0.12f);
-            sliderRect.anchorMax = new Vector2(0.96f, 0.38f);
+            sliderRect.anchorMin = anchorMin;
+            sliderRect.anchorMax = anchorMax;
             sliderRect.offsetMin = Vector2.zero;
             sliderRect.offsetMax = Vector2.zero;
 
             GameObject bgObj = new GameObject("Background");
             bgObj.transform.SetParent(sliderObj.transform, false);
             RectTransform bgRect = bgObj.AddComponent<RectTransform>();
-            bgRect.anchorMin = new Vector2(0f, 0.28f);
-            bgRect.anchorMax = new Vector2(1f, 0.72f);
+            bgRect.anchorMin = new Vector2(0f, 0.26f);
+            bgRect.anchorMax = new Vector2(1f, 0.74f);
             bgRect.offsetMin = Vector2.zero;
             bgRect.offsetMax = Vector2.zero;
             bgObj.AddComponent<Image>().color = ColorSteelFrame;
@@ -491,8 +559,8 @@ namespace TribunalDasAlmas.UI
             GameObject fillAreaObj = new GameObject("Fill Area");
             fillAreaObj.transform.SetParent(sliderObj.transform, false);
             RectTransform fillAreaRect = fillAreaObj.AddComponent<RectTransform>();
-            fillAreaRect.anchorMin = new Vector2(0f, 0.28f);
-            fillAreaRect.anchorMax = new Vector2(1f, 0.72f);
+            fillAreaRect.anchorMin = new Vector2(0f, 0.26f);
+            fillAreaRect.anchorMax = new Vector2(1f, 0.74f);
             fillAreaRect.offsetMin = Vector2.zero;
             fillAreaRect.offsetMax = Vector2.zero;
 
@@ -516,20 +584,19 @@ namespace TribunalDasAlmas.UI
             GameObject handleObj = new GameObject("Handle");
             handleObj.transform.SetParent(handleAreaObj.transform, false);
             RectTransform handleRect = handleObj.AddComponent<RectTransform>();
-            handleRect.sizeDelta = new Vector2(22f, 30f);
+            handleRect.sizeDelta = new Vector2(20f, 26f);
             Image handleImg = handleObj.AddComponent<Image>();
             handleImg.color = ColorPaperCream;
 
-            _volumeSlider = sliderObj.AddComponent<Slider>();
-            _volumeSlider.minValue = 0f;
-            _volumeSlider.maxValue = 1f;
-            _volumeSlider.fillRect = fillRect;
-            _volumeSlider.handleRect = handleRect;
-            _volumeSlider.targetGraphic = handleImg;
-            _volumeSlider.direction = Slider.Direction.LeftToRight;
-            _volumeSlider.onValueChanged.AddListener(OnVolumeSliderChanged);
-
-            SyncAudioControlsFromManager();
+            Slider slider = sliderObj.AddComponent<Slider>();
+            slider.minValue = 0f;
+            slider.maxValue = 1f;
+            slider.fillRect = fillRect;
+            slider.handleRect = handleRect;
+            slider.targetGraphic = handleImg;
+            slider.direction = Slider.Direction.LeftToRight;
+            slider.onValueChanged.AddListener(onValueChanged);
+            return slider;
         }
 
         private void CreateButton(

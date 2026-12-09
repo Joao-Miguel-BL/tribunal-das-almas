@@ -111,6 +111,7 @@ namespace TribunalDasAlmas.UI
             _root.SetActive(true);
             IsGameOverOpen = true;
             AudioManager.Instance?.PlayKaelInfraction();
+            AudioManager.Instance?.PlayEndingDarkMusic();
         }
 
         /// <summary>

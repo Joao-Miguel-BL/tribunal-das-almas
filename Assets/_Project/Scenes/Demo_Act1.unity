@@ -6315,6 +6315,17 @@ MonoBehaviour:
   sfxSource: {fileID: 0}
   tonalSfxSource: {fileID: 0}
   typewriterSource: {fileID: 0}
+  musicSource: {fileID: 0}
+  sfxVolume: 0.65
+  paperVolume: 0.25
+  uiClickVolume: 0.22
+  typewriterVolume: 0.2
+  clickDebounceSeconds: 0.08
+  bgmMenu: {fileID: 8300000, guid: bb949bb43eaab8948b006fa9e070cd5f, type: 3}
+  bgmDesk: {fileID: 8300000, guid: da68ccb9b8e93564dbed82b774dbaaa4, type: 3}
+  bgmEndingFreedom: {fileID: 8300000, guid: eb2ad50b133807a4ba3fcb388f6a55d4, type: 3}
+  bgmEndingDark: {fileID: 8300000, guid: b03f9b829198ca047baaaee3de7d5605, type: 3}
+  musicFadeDuration: 0.8
   ambFluorescentStation: {fileID: 8300000, guid: 83c4ff2d07fef574bbafa97f9f9eb74f, type: 3}
   sfxClockTick: {fileID: 8300000, guid: 35e0d283060e7b743bc4c31a65d2d09d, type: 3}
   sfxPaperPickup: {fileID: 8300000, guid: 83c03c5571aae0441b95c83402395354, type: 3}

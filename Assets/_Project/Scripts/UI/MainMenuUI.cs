@@ -64,6 +64,14 @@ namespace TribunalDasAlmas.UI
             }
         }
 
+        private void Start()
+        {
+            if (_mainMenuRoot != null && _mainMenuRoot.activeSelf)
+            {
+                AudioManager.Instance?.PlayMenuMusic();
+            }
+        }
+
         private void OnDestroy()
         {
             if (_titleCardCoroutine != null)
@@ -98,6 +106,7 @@ namespace TribunalDasAlmas.UI
             _titleCardRoot.SetActive(false);
 
             IsMenuOrTitleCardOpen = true;
+            AudioManager.Instance?.PlayMenuMusic();
         }
 
         /// <summary>

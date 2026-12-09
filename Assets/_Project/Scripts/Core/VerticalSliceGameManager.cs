@@ -39,7 +39,7 @@ namespace TribunalDasAlmas.Core
         private static readonly Color ColorDeskFrame = new Color32(0x2E, 0x23, 0x1E, 0xFF);        // #2E231E Mogno Desgastado
         private static readonly Color ColorPaperCream = new Color32(0xDF, 0xD5, 0xC0, 0xFF);       // #DFD5C0 Creme Certidão
         private static readonly Color ColorMimeographPaper = new Color32(0xC8, 0xB9, 0x9E, 0xFF);  // #C8B99E Papel Mimeógrafo
-        private static readonly Color ColorInkOutline = new Color32(0x1C, 0x20, 0x26, 0xFF);       // #1C2026 Contorno / Tinta
+        private static readonly Color ColorInkOutline = new Color32(0x18, 0x1A, 0x1E, 0xFF);       // #181A1E Alto Contraste WCAG AAA
 
         [Header("Casos da Vertical Slice (Ordem Sequencial)")]
         [SerializeField] private List<SoulCaseData> verticalSliceCases = new List<SoulCaseData>();
@@ -533,33 +533,138 @@ namespace TribunalDasAlmas.Core
 
             spawned.Add((auxDoc, auxTargetPos));
 
-            // Se o caso possuir relíquia física (M2), instancia o item arrastável no topo da bancada sem tampar os textos
+            // Se o caso possuir relíquia física (M2), instancia como objeto físico puro (sem cartão de papel atrás)
             if (!string.IsNullOrWhiteSpace(caseData.relicName))
             {
                 Vector3 relicTargetPos = new Vector3(
                     Mathf.Clamp(auxiliarySlipSpawnPos.x + 0.4f, deskBoundsMin.x, deskBoundsMax.x),
-                    Mathf.Clamp(deskBoundsMax.y - (relicItemSize.y * 0.55f), deskBoundsMin.y, deskBoundsMax.y),
+                    Mathf.Clamp(deskBoundsMax.y - (relicItemSize.y * 0.65f), deskBoundsMin.y, deskBoundsMax.y),
                     0f);
 
-                DraggableDocument relicItem = CreatePaperDocument(
-                    $"Relic_Caso0{caseIndex + 1}_{caseData.relicName}",
-                    relicItemSize,
-                    $"<b>[RELÍQUIA]</b>\n{caseData.relicName}",
-                    relicTargetPos,
-                    certificatePaperSprite != null ? certificatePaperSprite : _borderedPaperSprite,
-                    out TextMeshPro relicTmp);
-                relicItem.IsRelic = true;
-
                 Sprite relicIcon = ResolveRelicSprite(caseData.relicName);
+                DraggableDocument relicItem;
+
                 if (relicIcon != null)
                 {
-                    AttachRelicIconToItem(relicItem, relicTmp, relicIcon);
+                    relicItem = CreatePhysicalRelicObject(caseData, caseIndex, relicTargetPos, relicIcon);
+                }
+                else
+                {
+                    // Fallback para Sandbox_VerticalSlice ou casos sem sprite atribuído
+                    relicItem = CreatePaperDocument(
+                        $"Relic_Caso0{caseIndex + 1}_{caseData.relicName}",
+                        relicItemSize,
+                        $"<b>[RELÍQUIA]</b>\n{caseData.relicName}",
+                        relicTargetPos,
+                        certificatePaperSprite != null ? certificatePaperSprite : _borderedPaperSprite,
+                        out _);
+                    relicItem.IsRelic = true;
                 }
 
                 spawned.Add((relicItem, relicTargetPos));
             }
 
             return spawned;
+        }
+
+        private DraggableDocument CreatePhysicalRelicObject(
+            SoulCaseData caseData,
+            int caseIndex,
+            Vector3 targetDeskPosition,
+            Sprite relicIcon)
+        {
+            string docLayer = ResolveSortingLayerOrDefault(SortingLayerDraggableDocs);
+
+            GameObject relicObj = new GameObject($"Relic_Caso0{caseIndex + 1}_{caseData.relicName}");
+            relicObj.transform.SetParent(_documentsRoot, false);
+            relicObj.transform.position = new Vector3(
+                targetDeskPosition.x + offscreenSlideOffsetX,
+                targetDeskPosition.y,
+                targetDeskPosition.z);
+
+            // Escala o sprite recortado para tamanho manipulável bem visível na bancada (~2.35 unidades)
+            Vector2 rawBounds = relicIcon.bounds.size;
+            float maxDim = Mathf.Max(0.1f, Mathf.Max(rawBounds.x, rawBounds.y));
+            float targetVisualSize = Mathf.Max(2.35f, relicItemSize.y * 1.08f);
+            float visualScale = targetVisualSize / maxDim;
+            Vector2 worldSpriteSize = new Vector2(rawBounds.x * visualScale, rawBounds.y * visualScale);
+
+            GameObject visualObj = new GameObject("Relic_SpriteVisual");
+            visualObj.transform.SetParent(relicObj.transform, false);
+            visualObj.transform.localPosition = Vector3.zero;
+            visualObj.transform.localScale = new Vector3(visualScale, visualScale, 1f);
+
+            SpriteRenderer relicSr = visualObj.AddComponent<SpriteRenderer>();
+            relicSr.sprite = relicIcon;
+            relicSr.color = Color.white;
+            relicSr.sortingLayerName = docLayer;
+            relicSr.sortingOrder = 1;
+
+            BoxCollider2D col = relicObj.AddComponent<BoxCollider2D>();
+            col.size = new Vector2(
+                Mathf.Max(1.35f, worldSpriteSize.x),
+                Mathf.Max(1.35f, worldSpriteSize.y));
+
+            SortingGroup sortingGroup = relicObj.AddComponent<SortingGroup>();
+            sortingGroup.sortingLayerName = docLayer;
+
+            DraggableDocument draggable = relicObj.AddComponent<DraggableDocument>();
+            draggable.IsRelic = true;
+            draggable.ConfigureDeskBounds(deskBoundsMin, deskBoundsMax);
+            draggable.SetInteractable(false);
+
+            // Etiqueta / tooltip discreta abaixo do objeto exibida ao passar o mouse ou arrastar
+            GameObject tooltipObj = new GameObject("Relic_TooltipTag");
+            tooltipObj.transform.SetParent(relicObj.transform, false);
+            tooltipObj.transform.localPosition = new Vector3(0f, -(col.size.y * 0.5f) - 0.44f, -0.02f);
+
+            float pillWidth = Mathf.Clamp((caseData.relicName.Length * 0.22f) + 0.9f, 3.1f, 6.4f);
+            float pillHeight = 0.78f;
+
+            GameObject pillBgObj = new GameObject("Tooltip_Bg");
+            pillBgObj.transform.SetParent(tooltipObj.transform, false);
+            pillBgObj.transform.localScale = new Vector3(pillWidth, pillHeight, 1f);
+
+            SpriteRenderer pillSr = pillBgObj.AddComponent<SpriteRenderer>();
+            pillSr.sprite = _solidWhiteSprite;
+            pillSr.color = new Color(0.11f, 0.125f, 0.15f, 0.94f);
+            pillSr.sortingLayerName = docLayer;
+            pillSr.sortingOrder = 10;
+
+            GameObject pillTextObj = new GameObject("Tooltip_Text");
+            pillTextObj.transform.SetParent(tooltipObj.transform, false);
+            pillTextObj.transform.localPosition = new Vector3(0f, 0f, -0.01f);
+
+            TextMeshPro pillTmp = pillTextObj.AddComponent<TextMeshPro>();
+            pillTmp.rectTransform.sizeDelta = new Vector2(pillWidth - 0.25f, pillHeight - 0.1f);
+            pillTmp.text = caseData.relicName;
+            pillTmp.fontSize = 3.2f;
+            pillTmp.enableAutoSizing = true;
+            pillTmp.fontSizeMin = 2.0f;
+            pillTmp.fontSizeMax = 3.4f;
+            pillTmp.fontStyle = FontStyles.Bold;
+            pillTmp.alignment = TextAlignmentOptions.Center;
+            pillTmp.textWrappingMode = TextWrappingModes.Normal;
+            pillTmp.color = ColorPaperCream;
+            if (customFontAsset != null)
+            {
+                pillTmp.font = customFontAsset;
+            }
+            else if (pillTmp.font == null && TMP_Settings.defaultFontAsset != null)
+            {
+                pillTmp.font = TMP_Settings.defaultFontAsset;
+            }
+
+            MeshRenderer pillMr = pillTmp.GetComponent<MeshRenderer>();
+            if (pillMr != null)
+            {
+                pillMr.sortingLayerName = docLayer;
+                pillMr.sortingOrder = 11;
+            }
+
+            draggable.SetHoverTooltip(tooltipObj);
+            _activeDocuments.Add(draggable);
+            return draggable;
         }
 
         private Sprite ResolveRelicSprite(string relicName)
@@ -598,6 +703,7 @@ namespace TribunalDasAlmas.Core
             return relicGenericSprite;
         }
 
+        // Helper legado mantido para retrocompatibilidade; relíquias com sprite usam CreatePhysicalRelicObject.
         private void AttachRelicIconToItem(DraggableDocument relicItem, TextMeshPro relicTmp, Sprite relicIcon)
         {
             GameObject iconObj = new GameObject("Relic_IconSprite");
