@@ -5,6 +5,16 @@ using UnityEngine;
 namespace TribunalDasAlmas.Core
 {
     /// <summary>
+    /// Gênero usado para parear o primeiro nome sorteado com um retrato compatível.
+    /// </summary>
+    public enum PortraitGender
+    {
+        Any = 0,
+        Male = 1,
+        Female = 2
+    }
+
+    /// <summary>
     /// Entrada textual com peso para seleção por roleta ponderada (weighted random).
     /// </summary>
     [Serializable]
@@ -13,13 +23,15 @@ namespace TribunalDasAlmas.Core
         public string value;
         [Min(0.01f)]
         public float weight = 1f;
+        public PortraitGender gender = PortraitGender.Any;
 
         public WeightedNameEntry() { }
 
-        public WeightedNameEntry(string value, float weight = 1f)
+        public WeightedNameEntry(string value, float weight = 1f, PortraitGender gender = PortraitGender.Any)
         {
             this.value = value;
             this.weight = Mathf.Max(0.01f, weight);
+            this.gender = gender;
         }
     }
 
@@ -96,5 +108,9 @@ namespace TribunalDasAlmas.Core
 
         [Header("Arquétipos de Caso Ponderados")]
         public List<CaseArchetypeEntry> archetypes = new List<CaseArchetypeEntry>();
+
+        [Header("Retratos Pixel Art dos NPCs Aleatórios (Bloco 6A)")]
+        public List<Sprite> maleNpcPortraits = new List<Sprite>();
+        public List<Sprite> femaleNpcPortraits = new List<Sprite>();
     }
 }

@@ -561,6 +561,7 @@ namespace TribunalDasAlmas.Core.Editor
             if (catalog != null)
             {
                 PopulateExpandedCatalog(catalog);
+                Act1NpcPortraitSyncTool.SyncIntoCatalog(catalog, runBfsCleanupAndImport: false, out _, out _, out _, out _, out _);
                 EditorUtility.SetDirty(catalog);
             }
             else
@@ -634,7 +635,12 @@ namespace TribunalDasAlmas.Core.Editor
             };
             for (int i = 0; i < firstNames.Length; i++)
             {
-                catalog.firstNames.Add(new WeightedNameEntry { value = firstNames[i], weight = fnWeights[i] });
+                catalog.firstNames.Add(new WeightedNameEntry
+                {
+                    value = firstNames[i],
+                    weight = fnWeights[i],
+                    gender = Act1NpcPortraitSyncTool.ClassifyFirstName(firstNames[i])
+                });
             }
 
             catalog.lastNames.Clear();

@@ -191,13 +191,20 @@ namespace TribunalDasAlmas.Mechanics
 
             if (customPortraitRenderer != null)
             {
+                customPortraitRenderer.gameObject.SetActive(true);
                 customPortraitRenderer.sprite = portraitSprite;
                 customPortraitRenderer.enabled = true;
+                customPortraitRenderer.flipX = false;
+                customPortraitRenderer.sortingLayerName = SortingLayer.NameToID(BoothSortingLayerName) != 0
+                    ? BoothSortingLayerName
+                    : "Default";
+                customPortraitRenderer.sortingOrder = 4;
 
                 Vector2 spriteSize = portraitSprite.bounds.size;
                 float scaleX = spriteSize.x > 0.001f ? customPortraitMaxWidth / spriteSize.x : 1f;
                 float scaleY = spriteSize.y > 0.001f ? customPortraitMaxHeight / spriteSize.y : 1f;
                 float fitScale = Mathf.Min(scaleX, scaleY);
+                customPortraitRenderer.transform.localRotation = Quaternion.identity;
                 customPortraitRenderer.transform.localScale = new Vector3(fitScale, fitScale, 1f);
                 customPortraitRenderer.transform.localPosition = new Vector3(0f, 0.35f, 0f);
             }
@@ -209,6 +216,7 @@ namespace TribunalDasAlmas.Mechanics
             if (customPortraitRenderer != null)
             {
                 customPortraitRenderer.enabled = false;
+                customPortraitRenderer.gameObject.SetActive(false);
             }
 
             System.Random rng = new System.Random(seed);
@@ -244,8 +252,10 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
+            bool hasSprite = sprite != null;
+            sr.gameObject.SetActive(hasSprite);
             sr.sprite = sprite;
-            sr.enabled = sprite != null;
+            sr.enabled = hasSprite;
             sr.transform.localPosition = new Vector3(0f, 0.35f, 0f);
             sr.transform.localScale = new Vector3(uniformScale, uniformScale, 1f);
         }
@@ -340,17 +350,35 @@ namespace TribunalDasAlmas.Mechanics
 
         private void SetModularRenderersEnabled(bool enabled)
         {
-            if (faceLayerRenderer != null) faceLayerRenderer.enabled = enabled;
-            if (outfitLayerRenderer != null) outfitLayerRenderer.enabled = enabled;
-            if (eyesLayerRenderer != null) eyesLayerRenderer.enabled = enabled;
-            if (hairLayerRenderer != null) hairLayerRenderer.enabled = enabled;
-            if (detailLayerRenderer != null) detailLayerRenderer.enabled = enabled;
+            ToggleLayerRenderer(faceLayerRenderer, enabled);
+            ToggleLayerRenderer(outfitLayerRenderer, enabled);
+            ToggleLayerRenderer(eyesLayerRenderer, enabled);
+            ToggleLayerRenderer(hairLayerRenderer, enabled);
+            ToggleLayerRenderer(detailLayerRenderer, enabled);
         }
 
         private void SetAllRenderersEnabled(bool enabled)
         {
-            if (customPortraitRenderer != null) customPortraitRenderer.enabled = enabled;
-            SetModularRenderersEnabled(enabled);
+            if (customPortraitRenderer != null)
+            {
+                customPortraitRenderer.enabled = enabled && _isCustomMode;
+                customPortraitRenderer.gameObject.SetActive(enabled && _isCustomMode);
+            }
+            SetModularRenderersEnabled(enabled && !_isCustomMode);
+        }
+
+        private static void ToggleLayerRenderer(SpriteRenderer sr, bool enabled)
+        {
+            if (sr == null)
+            {
+                return;
+            }
+
+            sr.enabled = enabled;
+            if (sr.gameObject.activeSelf != enabled)
+            {
+                sr.gameObject.SetActive(enabled);
+            }
         }
 
         private void EnsureRenderersStructure()

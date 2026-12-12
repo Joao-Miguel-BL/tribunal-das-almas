@@ -20,6 +20,13 @@ namespace TribunalDasAlmas.Core
         private readonly HashSet<int> _usedVisualSeedsToday = new HashSet<int>();
         private readonly List<SoulCaseData> _spawnedRuntimeCases = new List<SoulCaseData>();
 
+        // Baralhos globais de retratos que persistem entre os Dias 1, 2 e 3 da mesma run
+        private readonly List<int> _usedMalePortraitIndices = new List<int>();
+        private readonly List<int> _usedFemalePortraitIndices = new List<int>();
+        private readonly Queue<int> _malePortraitQueue = new Queue<int>();
+        private readonly Queue<int> _femalePortraitQueue = new Queue<int>();
+        private Sprite _lastPortraitSprite;
+
         private string _lastArchetypeId;
         private string _lastGeneratedName;
 
@@ -36,6 +43,7 @@ namespace TribunalDasAlmas.Core
 
         /// <summary>
         /// Reinicia o histórico de nomes e último arquétipo ao iniciar um novo dia.
+        /// Preserva os baralhos de retratos entre os Dias 1, 2 e 3 da mesma campanha.
         /// </summary>
         public void ResetDayHistory()
         {
@@ -43,6 +51,18 @@ namespace TribunalDasAlmas.Core
             _usedVisualSeedsToday.Clear();
             _lastArchetypeId = null;
             _lastGeneratedName = null;
+        }
+
+        /// <summary>
+        /// Reinicia o baralho global de retratos (masculinos e femininos) no início de uma nova run.
+        /// </summary>
+        public void ResetRunPortraitDeck()
+        {
+            _usedMalePortraitIndices.Clear();
+            _usedFemalePortraitIndices.Clear();
+            _malePortraitQueue.Clear();
+            _femalePortraitQueue.Clear();
+            _lastPortraitSprite = null;
         }
 
         /// <summary>
@@ -93,7 +113,7 @@ namespace TribunalDasAlmas.Core
                 return null;
             }
 
-            string fullName = GenerateUniqueName();
+            string fullName = GenerateUniqueNameWithGender(out PortraitGender chosenGender);
             _usedNamesToday.Add(fullName);
             _lastGeneratedName = fullName;
             _lastArchetypeId = string.IsNullOrWhiteSpace(chosenArchetype.archetypeId)
@@ -138,7 +158,7 @@ namespace TribunalDasAlmas.Core
             runtimeCase.reactionOnReencarnacao = FormatTemplate(chosenArchetype.reactionOnReencarnacao, fullName, runtimeCase.occupation);
             runtimeCase.reactionOnExpurgo = FormatTemplate(chosenArchetype.reactionOnExpurgo, fullName, runtimeCase.occupation);
 
-            runtimeCase.customPortrait = null;
+            runtimeCase.customPortrait = PickPortraitForGender(chosenGender);
             runtimeCase.modularPortraitSeed = GenerateUniqueVisualSeed();
 
             _spawnedRuntimeCases.Add(runtimeCase);
@@ -229,29 +249,34 @@ namespace TribunalDasAlmas.Core
             return pool[pool.Count - 1];
         }
 
-        private string GenerateUniqueName()
+        private string GenerateUniqueNameWithGender(out PortraitGender chosenGender)
         {
+            chosenGender = PortraitGender.Any;
+
             const int maxQuickAttempts = 60;
             for (int attempt = 0; attempt < maxQuickAttempts; attempt++)
             {
-                string first = PickWeightedName(catalog.firstNames);
-                string last = PickWeightedName(catalog.lastNames);
+                WeightedNameEntry firstEntry = PickWeightedNameEntry(catalog.firstNames);
+                WeightedNameEntry lastEntry = PickWeightedNameEntry(catalog.lastNames);
+                string first = firstEntry != null && !string.IsNullOrWhiteSpace(firstEntry.value) ? firstEntry.value.Trim() : string.Empty;
+                string last = lastEntry != null && !string.IsNullOrWhiteSpace(lastEntry.value) ? lastEntry.value.Trim() : string.Empty;
                 string candidate = $"{first} {last}".Trim();
 
                 if (!string.IsNullOrWhiteSpace(candidate) &&
                     !_usedNamesToday.Contains(candidate) &&
                     !string.Equals(candidate, _lastGeneratedName, StringComparison.OrdinalIgnoreCase))
                 {
+                    chosenGender = firstEntry != null ? firstEntry.gender : PortraitGender.Any;
                     return candidate;
                 }
             }
 
             // Se as tentativas rápidas colidirem, realiza roleta ponderada diretamente sobre
-            // todas as combinações reais (18x18 = 324) ainda não usadas no dia, sem sufixos numéricos.
-            List<(string fullName, float combinedWeight)> remainingPairs = CollectUnusedNameCombinations();
+            // todas as combinações reais ainda não usadas no dia, sem sufixos numéricos.
+            List<(string fullName, PortraitGender gender, float combinedWeight)> remainingPairs = CollectUnusedNameCombinations();
             if (remainingPairs.Count == 0)
             {
-                // Somente se todas as 324 combinações já tiverem saído no mesmo dia, reinicia o pool do dia
+                // Somente se todas as combinações já tiverem saído no mesmo dia, reinicia o pool do dia
                 // mantendo apenas o último nome gerado fora para não repetir consecutivamente.
                 _usedNamesToday.Clear();
                 if (!string.IsNullOrWhiteSpace(_lastGeneratedName))
@@ -276,19 +301,28 @@ namespace TribunalDasAlmas.Core
                     cumulative += remainingPairs[i].combinedWeight;
                     if (roll <= cumulative)
                     {
+                        chosenGender = remainingPairs[i].gender;
                         return remainingPairs[i].fullName;
                     }
                 }
 
-                return remainingPairs[remainingPairs.Count - 1].fullName;
+                var lastPair = remainingPairs[remainingPairs.Count - 1];
+                chosenGender = lastPair.gender;
+                return lastPair.fullName;
             }
 
-            return $"{PickWeightedName(catalog.firstNames)} {PickWeightedName(catalog.lastNames)}".Trim();
+            WeightedNameEntry fallbackFirst = PickWeightedNameEntry(catalog.firstNames);
+            WeightedNameEntry fallbackLast = PickWeightedNameEntry(catalog.lastNames);
+            chosenGender = fallbackFirst != null ? fallbackFirst.gender : PortraitGender.Any;
+            string fVal = fallbackFirst != null && !string.IsNullOrWhiteSpace(fallbackFirst.value) ? fallbackFirst.value.Trim() : string.Empty;
+            string lVal = fallbackLast != null && !string.IsNullOrWhiteSpace(fallbackLast.value) ? fallbackLast.value.Trim() : string.Empty;
+            return $"{fVal} {lVal}".Trim();
         }
 
-        private List<(string fullName, float combinedWeight)> CollectUnusedNameCombinations()
+        private List<(string fullName, PortraitGender gender, float combinedWeight)> CollectUnusedNameCombinations()
         {
-            List<(string fullName, float combinedWeight)> pairs = new List<(string, float)>();
+            List<(string fullName, PortraitGender gender, float combinedWeight)> pairs =
+                new List<(string, PortraitGender, float)>();
             for (int i = 0; i < catalog.firstNames.Count; i++)
             {
                 WeightedNameEntry f = catalog.firstNames[i];
@@ -308,7 +342,7 @@ namespace TribunalDasAlmas.Core
                     string full = $"{f.value.Trim()} {l.value.Trim()}";
                     if (!_usedNamesToday.Contains(full))
                     {
-                        pairs.Add((full, f.weight * l.weight));
+                        pairs.Add((full, f.gender, f.weight * l.weight));
                     }
                 }
             }
@@ -316,8 +350,13 @@ namespace TribunalDasAlmas.Core
             return pairs;
         }
 
-        private static string PickWeightedName(List<WeightedNameEntry> entries)
+        private static WeightedNameEntry PickWeightedNameEntry(List<WeightedNameEntry> entries)
         {
+            if (entries == null || entries.Count == 0)
+            {
+                return null;
+            }
+
             List<WeightedNameEntry> validEntries = new List<WeightedNameEntry>(entries.Count);
             float totalWeight = 0f;
 
@@ -332,7 +371,7 @@ namespace TribunalDasAlmas.Core
 
             if (validEntries.Count == 0 || totalWeight <= 0f)
             {
-                return string.Empty;
+                return null;
             }
 
             float roll = UnityEngine.Random.Range(0f, totalWeight);
@@ -343,11 +382,160 @@ namespace TribunalDasAlmas.Core
                 cumulative += validEntries[i].weight;
                 if (roll <= cumulative)
                 {
-                    return validEntries[i].value.Trim();
+                    return validEntries[i];
                 }
             }
 
-            return validEntries[validEntries.Count - 1].value.Trim();
+            return validEntries[validEntries.Count - 1];
+        }
+
+        private Sprite PickPortraitForGender(PortraitGender gender)
+        {
+            if (catalog == null)
+            {
+                return null;
+            }
+
+            bool hasMale = HasAnyValidSprite(catalog.maleNpcPortraits);
+            bool hasFemale = HasAnyValidSprite(catalog.femaleNpcPortraits);
+
+            if (!hasMale && !hasFemale)
+            {
+                return null;
+            }
+
+            PortraitGender resolved = gender;
+            if (resolved == PortraitGender.Any)
+            {
+                if (hasMale && hasFemale)
+                {
+                    resolved = UnityEngine.Random.value < 0.5f ? PortraitGender.Male : PortraitGender.Female;
+                }
+                else
+                {
+                    resolved = hasMale ? PortraitGender.Male : PortraitGender.Female;
+                }
+            }
+            else if (resolved == PortraitGender.Male && !hasMale)
+            {
+                resolved = PortraitGender.Female;
+            }
+            else if (resolved == PortraitGender.Female && !hasFemale)
+            {
+                resolved = PortraitGender.Male;
+            }
+
+            return resolved == PortraitGender.Female
+                ? DrawPortraitFromDeck(catalog.femaleNpcPortraits, _femalePortraitQueue, _usedFemalePortraitIndices)
+                : DrawPortraitFromDeck(catalog.maleNpcPortraits, _malePortraitQueue, _usedMalePortraitIndices);
+        }
+
+        private Sprite DrawPortraitFromDeck(List<Sprite> portraitPool, Queue<int> deckQueue, List<int> usedIndices)
+        {
+            if (portraitPool == null || portraitPool.Count == 0)
+            {
+                return null;
+            }
+
+            List<int> validIndices = new List<int>(portraitPool.Count);
+            for (int i = 0; i < portraitPool.Count; i++)
+            {
+                if (portraitPool[i] != null)
+                {
+                    validIndices.Add(i);
+                }
+            }
+
+            if (validIndices.Count == 0)
+            {
+                return null;
+            }
+
+            // Filtra eventuais índices inválidos que tenham ficado na fila após edição de catálogo
+            int queuedCount = deckQueue.Count;
+            for (int i = 0; i < queuedCount; i++)
+            {
+                int q = deckQueue.Dequeue();
+                if (q >= 0 && q < portraitPool.Count && portraitPool[q] != null && !usedIndices.Contains(q))
+                {
+                    deckQueue.Enqueue(q);
+                }
+            }
+
+            if (deckQueue.Count == 0)
+            {
+                List<int> candidates = new List<int>(validIndices.Count);
+                for (int i = 0; i < validIndices.Count; i++)
+                {
+                    int idx = validIndices[i];
+                    if (!usedIndices.Contains(idx))
+                    {
+                        candidates.Add(idx);
+                    }
+                }
+
+                if (candidates.Count == 0)
+                {
+                    usedIndices.Clear();
+                    candidates.AddRange(validIndices);
+                }
+
+                // Embaralha via Fisher-Yates
+                for (int i = candidates.Count - 1; i > 0; i--)
+                {
+                    int swapIdx = UnityEngine.Random.Range(0, i + 1);
+                    int tmp = candidates[i];
+                    candidates[i] = candidates[swapIdx];
+                    candidates[swapIdx] = tmp;
+                }
+
+                // Garante que o primeiro rosto do novo ciclo nunca repita o último exibido
+                if (candidates.Count > 1 && _lastPortraitSprite != null && portraitPool[candidates[0]] == _lastPortraitSprite)
+                {
+                    int altIdx = UnityEngine.Random.Range(1, candidates.Count);
+                    int tmp = candidates[0];
+                    candidates[0] = candidates[altIdx];
+                    candidates[altIdx] = tmp;
+                }
+
+                for (int i = 0; i < candidates.Count; i++)
+                {
+                    deckQueue.Enqueue(candidates[i]);
+                }
+            }
+
+            if (deckQueue.Count == 0)
+            {
+                return null;
+            }
+
+            int nextIndex = deckQueue.Dequeue();
+            if (!usedIndices.Contains(nextIndex))
+            {
+                usedIndices.Add(nextIndex);
+            }
+
+            Sprite chosen = portraitPool[nextIndex];
+            _lastPortraitSprite = chosen;
+            return chosen;
+        }
+
+        private static bool HasAnyValidSprite(List<Sprite> sprites)
+        {
+            if (sprites == null || sprites.Count == 0)
+            {
+                return false;
+            }
+
+            for (int i = 0; i < sprites.Count; i++)
+            {
+                if (sprites[i] != null)
+                {
+                    return true;
+                }
+            }
+
+            return false;
         }
 
         private static string FormatTemplate(string template, string fullName, string occupation)
@@ -359,6 +547,7 @@ namespace TribunalDasAlmas.Core
 
             return template
                 .Replace("{name}", fullName)
+                .Replace("{NAME}", fullName)
                 .Replace("{occupation}", occupation);
         }
 

@@ -1,0 +1,2743 @@
+fileFormatVersion: 2
+guid: 86be59b617aa9db46b415ab209bbef56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6171720502413709899
+    second: npc_f_13_0
+  - first:
+      213: 6625629236366598809
+    second: npc_f_13_1
+  - first:
+      213: 26546426313837467
+    second: npc_f_13_2
+  - first:
+      213: 9216641280647397788
+    second: npc_f_13_3
+  - first:
+      213: 6675196346469216195
+    second: npc_f_13_4
+  - first:
+      213: -4543808907159112574
+    second: npc_f_13_5
+  - first:
+      213: 6244996491869944914
+    second: npc_f_13_6
+  - first:
+      213: 6873157145428214314
+    second: npc_f_13_7
+  - first:
+      213: 773211609216846106
+    second: npc_f_13_8
+  - first:
+      213: 4580959099113823598
+    second: npc_f_13_9
+  - first:
+      213: -1976209676078306766
+    second: npc_f_13_10
+  - first:
+      213: 8674267323629635982
+    second: npc_f_13_11
+  - first:
+      213: -277636530103779159
+    second: npc_f_13_12
+  - first:
+      213: 5461585542455026088
+    second: npc_f_13_13
+  - first:
+      213: 1511731505671424225
+    second: npc_f_13_14
+  - first:
+      213: -6141260783769600229
+    second: npc_f_13_15
+  - first:
+      213: 7555446546377192066
+    second: npc_f_13_16
+  - first:
+      213: -7218701893194665946
+    second: npc_f_13_17
+  - first:
+      213: -5752100329935150701
+    second: npc_f_13_18
+  - first:
+      213: 6456933053218620787
+    second: npc_f_13_19
+  - first:
+      213: 8146995922691829603
+    second: npc_f_13_20
+  - first:
+      213: 4419115908955569089
+    second: npc_f_13_21
+  - first:
+      213: -8462790210034691027
+    second: npc_f_13_22
+  - first:
+      213: -4605028122716250242
+    second: npc_f_13_23
+  - first:
+      213: 5453255144737713672
+    second: npc_f_13_24
+  - first:
+      213: 6238448889014977867
+    second: npc_f_13_25
+  - first:
+      213: -4173563879761842696
+    second: npc_f_13_26
+  - first:
+      213: -7128615098975347479
+    second: npc_f_13_27
+  - first:
+      213: -8446421852920070733
+    second: npc_f_13_28
+  - first:
+      213: 183692876492286590
+    second: npc_f_13_29
+  - first:
+      213: 3481125690020410705
+    second: npc_f_13_30
+  - first:
+      213: 8668495417246742148
+    second: npc_f_13_31
+  - first:
+      213: -1383221608714820986
+    second: npc_f_13_32
+  - first:
+      213: -61479905074009892
+    second: npc_f_13_33
+  - first:
+      213: 8612336265681540508
+    second: npc_f_13_34
+  - first:
+      213: 6161479590625146177
+    second: npc_f_13_35
+  - first:
+      213: -206910328600812198
+    second: npc_f_13_36
+  - first:
+      213: -2999066796796622706
+    second: npc_f_13_37
+  - first:
+      213: 2607769628559188913
+    second: npc_f_13_38
+  - first:
+      213: 5637683192775976865
+    second: npc_f_13_39
+  - first:
+      213: -187873750913451764
+    second: npc_f_13_40
+  - first:
+      213: -5880189969785984842
+    second: npc_f_13_41
+  - first:
+      213: -7710787320324313420
+    second: npc_f_13_42
+  - first:
+      213: 630930887441960161
+    second: npc_f_13_43
+  - first:
+      213: 4184000637003164860
+    second: npc_f_13_44
+  - first:
+      213: -2559820067984707668
+    second: npc_f_13_45
+  - first:
+      213: 1113823734285449148
+    second: npc_f_13_46
+  - first:
+      213: 118961194768212255
+    second: npc_f_13_47
+  - first:
+      213: 1958114840690335181
+    second: npc_f_13_48
+  - first:
+      213: 6040702842768725422
+    second: npc_f_13_49
+  - first:
+      213: 417123131784462651
+    second: npc_f_13_50
+  - first:
+      213: -267028162575403776
+    second: npc_f_13_51
+  - first:
+      213: 1737996895053339080
+    second: npc_f_13_52
+  - first:
+      213: 7750591309688927991
+    second: npc_f_13_53
+  - first:
+      213: 1524512525029258873
+    second: npc_f_13_54
+  - first:
+      213: 6214425386143401131
+    second: npc_f_13_55
+  - first:
+      213: 7368515897607698602
+    second: npc_f_13_56
+  - first:
+      213: 4062194334546999489
+    second: npc_f_13_57
+  - first:
+      213: -8525129922534494865
+    second: npc_f_13_58
+  - first:
+      213: -2140153262726756518
+    second: npc_f_13_59
+  - first:
+      213: 1369286501735029387
+    second: npc_f_13_60
+  - first:
+      213: 6315297496692698805
+    second: npc_f_13_61
+  - first:
+      213: -4751637095646484260
+    second: npc_f_13_62
+  - first:
+      213: 2897474333989637483
+    second: npc_f_13_63
+  - first:
+      213: 4296950300456550693
+    second: npc_f_13_64
+  - first:
+      213: -1920394464501496717
+    second: npc_f_13_65
+  - first:
+      213: -4174177866568246730
+    second: npc_f_13_66
+  - first:
+      213: -4197709999527959554
+    second: npc_f_13_67
+  - first:
+      213: -4296851291897882526
+    second: npc_f_13_68
+  - first:
+      213: -4850843290014703819
+    second: npc_f_13_69
+  - first:
+      213: -1464675828010477599
+    second: npc_f_13_70
+  - first:
+      213: -1706227733839957559
+    second: npc_f_13_71
+  - first:
+      213: -3326267862274480813
+    second: npc_f_13_72
+  - first:
+      213: 209693570603485050
+    second: npc_f_13_73
+  - first:
+      213: 3119962222784450263
+    second: npc_f_13_74
+  - first:
+      213: 5781728168106175733
+    second: npc_f_13_75
+  - first:
+      213: -1820584663097015800
+    second: npc_f_13_76
+  - first:
+      213: 1022684523543143856
+    second: npc_f_13_77
+  - first:
+      213: 3926886661388843499
+    second: npc_f_13_78
+  - first:
+      213: 6492276296512463882
+    second: npc_f_13_79
+  - first:
+      213: 3977587708520115298
+    second: npc_f_13_80
+  - first:
+      213: 3250834209571867521
+    second: npc_f_13_81
+  - first:
+      213: -1769854629644511497
+    second: npc_f_13_82
+  - first:
+      213: -1737283912470508692
+    second: npc_f_13_83
+  - first:
+      213: -3014378180497432731
+    second: npc_f_13_84
+  - first:
+      213: 8781504482419840486
+    second: npc_f_13_85
+  - first:
+      213: -366470081743963496
+    second: npc_f_13_86
+  - first:
+      213: -310783275221576997
+    second: npc_f_13_87
+  - first:
+      213: -6306428584248454171
+    second: npc_f_13_88
+  - first:
+      213: 3887913839402913772
+    second: npc_f_13_89
+  - first:
+      213: -410725426025074999
+    second: npc_f_13_90
+  - first:
+      213: -9058071233692623165
+    second: npc_f_13_91
+  - first:
+      213: 7898956510385303854
+    second: npc_f_13_92
+  - first:
+      213: 4191469322356545477
+    second: npc_f_13_93
+  - first:
+      213: -3483460858522836673
+    second: npc_f_13_94
+  - first:
+      213: 1074225319966322933
+    second: npc_f_13_95
+  - first:
+      213: 7811268780156031539
+    second: npc_f_13_96
+  - first:
+      213: 2748032810414682326
+    second: npc_f_13_97
+  - first:
+      213: -6073982560293908689
+    second: npc_f_13_98
+  - first:
+      213: 6984402795042648806
+    second: npc_f_13_99
+  - first:
+      213: -3917604553827364069
+    second: npc_f_13_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: npc_f_13_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bda2a8f6e4a95aa0800000000000000
+      internalID: -6171720502413709899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_1
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 2008
+        width: 17
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992e217bfa6f2fb50800000000000000
+      internalID: 6625629236366598809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_2
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1986
+        width: 67
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b0e7685df4e5000800000000000000
+      internalID: 26546426313837467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_3
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 2038
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c918033b96618ef70800000000000000
+      internalID: 9216641280647397788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_4
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 2043
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf684dd5bf03ac50800000000000000
+      internalID: 6675196346469216195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_5
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 2038
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28476818fd521f0c0800000000000000
+      internalID: -4543808907159112574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_6
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 2041
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cf771d83faaa650800000000000000
+      internalID: 6244996491869944914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_7
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 2039
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22cfaa120c526f50800000000000000
+      internalID: 6873157145428214314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_8
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 2013
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a190497acdffaba00800000000000000
+      internalID: 773211609216846106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_9
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1946
+        width: 40
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dd5499706d29f30800000000000000
+      internalID: 4580959099113823598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_10
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 2038
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23aa9af15c71394e0800000000000000
+      internalID: -1976209676078306766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_11
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 2031
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8909bf2c20316870800000000000000
+      internalID: 8674267323629635982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_12
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 2026
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a00e7efb03a52cf0800000000000000
+      internalID: -277636530103779159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_13
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 2037
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1e0783d137bcb40800000000000000
+      internalID: 5461585542455026088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_14
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 2026
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8cf4f7bcfbaf410800000000000000
+      internalID: 1511731505671424225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_15
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 1994
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f306edadbd5caa0800000000000000
+      internalID: -6141260783769600229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_16
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 2042
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282b34c7a965ad860800000000000000
+      internalID: 7555446546377192066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_17
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 2030
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62031bcdfd402db90800000000000000
+      internalID: -7218701893194665946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_18
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 2029
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391eec1d93f6c20b0800000000000000
+      internalID: -5752100329935150701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_19
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 2036
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375039fc662ab9950800000000000000
+      internalID: 6456933053218620787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_20
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 2035
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f2a9680a1ff0170800000000000000
+      internalID: 8146995922691829603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_21
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 2019
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbf296718ad35d30800000000000000
+      internalID: 4419115908955569089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_22
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 2030
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d249a3a44212e8a80800000000000000
+      internalID: -8462790210034691027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_23
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 2014
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f50d42257a710c0800000000000000
+      internalID: -4605028122716250242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_24
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 2032
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ea9ab59aaddab40800000000000000
+      internalID: 5453255144737713672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_25
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 2032
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b450b2b363c639650800000000000000
+      internalID: 6238448889014977867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_26
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 2032
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fde46b83c58416c0800000000000000
+      internalID: -4173563879761842696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_27
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 2020
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec96152652121d90800000000000000
+      internalID: -7128615098975347479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_28
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 2016
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd3a99631848ca80800000000000000
+      internalID: -8446421852920070733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_29
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1990
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7aa71ba2bb9c8200800000000000000
+      internalID: 183692876492286590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_30
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 2026
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155372c0f517f4030800000000000000
+      internalID: 3481125690020410705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_31
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 2014
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486f71287aeac4870800000000000000
+      internalID: 8668495417246742148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_32
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 2017
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682a8e6864fcdcce0800000000000000
+      internalID: -1383221608714820986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_33
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 2006
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd82d312a54952ff0800000000000000
+      internalID: -61479905074009892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_34
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2012
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95992a143a258770800000000000000
+      internalID: 8612336265681540508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_35
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 2020
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145f702fa09f18550800000000000000
+      internalID: 6161479590625146177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_36
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 2013
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55a3630728e02df0800000000000000
+      internalID: -206910328600812198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_37
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 2020
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88c44753ac2166d0800000000000000
+      internalID: -2999066796796622706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_38
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 2013
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3a25e19a8a03420800000000000000
+      internalID: 2607769628559188913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_39
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1993
+        width: 13
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a72a9d7ef21d3e40800000000000000
+      internalID: 5637683192775976865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_40
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 2001
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09fe26a1d9846df0800000000000000
+      internalID: -187873750913451764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_41
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 2002
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b86717806e556ea0800000000000000
+      internalID: -5880189969785984842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_42
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1979
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beab7129c7cdf490800000000000000
+      internalID: -7710787320324313420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_43
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 2005
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eccccf9c4481c800800000000000000
+      internalID: 630930887441960161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_44
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 2011
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbce49c596e801a30800000000000000
+      internalID: 4184000637003164860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_45
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 2006
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafeadee531b97cd0800000000000000
+      internalID: -2559820067984707668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_46
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 2003
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7bb78f8c8157f00800000000000000
+      internalID: 1113823734285449148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_47
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 2008
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11273c8392a6a100800000000000000
+      internalID: 118961194768212255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_48
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1999
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd94c4b21f9c2b10800000000000000
+      internalID: 1958114840690335181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_49
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 1996
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea51ce00b33e4d350800000000000000
+      internalID: 6040702842768725422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_50
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 2009
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b318c91474be9c500800000000000000
+      internalID: 417123131784462651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_51
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 1712
+        width: 95
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005faa80d435b4cf0800000000000000
+      internalID: -267028162575403776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_52
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1986
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9d26eb7fa9e1810800000000000000
+      internalID: 1737996895053339080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_53
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 1951
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6fc355bb1af8b60800000000000000
+      internalID: 7750591309688927991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_54
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 1468
+        width: 103
+        height: 537
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976b0067018282510800000000000000
+      internalID: 1524512525029258873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_55
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 1990
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba44f3896f21e3650800000000000000
+      internalID: 6214425386143401131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_56
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 1898
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8b9b63b2a324660800000000000000
+      internalID: 7368515897607698602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_57
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1955
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8374f8930df5830800000000000000
+      internalID: 4062194334546999489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_58
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 1981
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d2747e087a0b980800000000000000
+      internalID: -8525129922534494865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_59
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1998
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57474252f5ac42e0800000000000000
+      internalID: -2140153262726756518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_60
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 1989
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a57ab81dea00310800000000000000
+      internalID: 1369286501735029387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_61
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 1954
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be28450d9174a750800000000000000
+      internalID: 6315297496692698805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_62
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 1975
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd82c6c9c3bce0eb0800000000000000
+      internalID: -4751637095646484260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_63
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 1899
+        width: 24
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d83472e85e53820800000000000000
+      internalID: 2897474333989637483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_64
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1750
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52188343885d1ab30800000000000000
+      internalID: 4296950300456550693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_65
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1729
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37403c2c8636955e0800000000000000
+      internalID: -1920394464501496717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_66
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1733
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ad6e998575216c0800000000000000
+      internalID: -4174177866568246730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_67
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1728
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3e700fefcbeb5c0800000000000000
+      internalID: -4197709999527959554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_68
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1727
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2689fb504848e54c0800000000000000
+      internalID: -4296851291897882526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1690
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f16958ab75eacb0800000000000000
+      internalID: -4850843290014703819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_70
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1723
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e79558381d6cabe0800000000000000
+      internalID: -1464675828010477599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_71
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1714
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1bc828ae24258e0800000000000000
+      internalID: -1706227733839957559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1679
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355e459a009b6d1d0800000000000000
+      internalID: -3326267862274480813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_73
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1693
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a770183013bf8e200800000000000000
+      internalID: 209693570603485050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_74
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1685
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de84b18c155c4b20800000000000000
+      internalID: 3119962222784450263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_75
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1695
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fca6dfc223dc3050800000000000000
+      internalID: 5781728168106175733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_76
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1695
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802049015ebfbb6e0800000000000000
+      internalID: -1820584663097015800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_77
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1683
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5241fd72e413e00800000000000000
+      internalID: 1022684523543143856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_78
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1673
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be93d4dec9a1f7630800000000000000
+      internalID: 3926886661388843499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1662
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a046055e4e2391a50800000000000000
+      internalID: 6492276296512463882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_80
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1667
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c2d4d52fa333730800000000000000
+      internalID: 3977587708520115298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_81
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1669
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b083d6d784d1d20800000000000000
+      internalID: 3250834209571867521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_82
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1665
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f655f767963077e0800000000000000
+      internalID: -1769854629644511497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_83
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1671
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bc1337c7de3e7e0800000000000000
+      internalID: -1737283912470508692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1614
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f13c40407ca26d0800000000000000
+      internalID: -3014378180497432731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_85
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1663
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e59224eccb2ed970800000000000000
+      internalID: 8781504482419840486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_86
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1649
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ab7dcf6690aeaf0800000000000000
+      internalID: -366470081743963496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_87
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1645
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2194ef140efabf0800000000000000
+      internalID: -310783275221576997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_88
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1639
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e350829d901b78a0800000000000000
+      internalID: -6306428584248454171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_89
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1639
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef8fe2b905a4f530800000000000000
+      internalID: 3887913839402913772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_90
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1630
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ceed81b66fcc4af0800000000000000
+      internalID: -410725426025074999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_91
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1613
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce119564344b4280800000000000000
+      internalID: -9058071233692623165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_92
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1619
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2176c1881bbe9d60800000000000000
+      internalID: 7898956510385303854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_93
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1602
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7520e24271b2a30800000000000000
+      internalID: 4191469322356545477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_94
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 51
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31e4ca2ec248afc0800000000000000
+      internalID: -3483460858522836673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_95
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0b25dac3a68ee00800000000000000
+      internalID: 1074225319966322933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_96
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 41
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3329c46d193376c60800000000000000
+      internalID: 7811268780156031539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_97
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 30
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0b2e70849f22620800000000000000
+      internalID: 2748032810414682326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_98
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 0
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f83c1fa01e4bba0800000000000000
+      internalID: -6073982560293908689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_99
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e233ce46559de060800000000000000
+      internalID: 6984402795042648806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_f_13_100
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13daa62a6fd1a9c0800000000000000
+      internalID: -3917604553827364069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      npc_f_13_0: -6171720502413709899
+      npc_f_13_1: 6625629236366598809
+      npc_f_13_10: -1976209676078306766
+      npc_f_13_100: -3917604553827364069
+      npc_f_13_11: 8674267323629635982
+      npc_f_13_12: -277636530103779159
+      npc_f_13_13: 5461585542455026088
+      npc_f_13_14: 1511731505671424225
+      npc_f_13_15: -6141260783769600229
+      npc_f_13_16: 7555446546377192066
+      npc_f_13_17: -7218701893194665946
+      npc_f_13_18: -5752100329935150701
+      npc_f_13_19: 6456933053218620787
+      npc_f_13_2: 26546426313837467
+      npc_f_13_20: 8146995922691829603
+      npc_f_13_21: 4419115908955569089
+      npc_f_13_22: -8462790210034691027
+      npc_f_13_23: -4605028122716250242
+      npc_f_13_24: 5453255144737713672
+      npc_f_13_25: 6238448889014977867
+      npc_f_13_26: -4173563879761842696
+      npc_f_13_27: -7128615098975347479
+      npc_f_13_28: -8446421852920070733
+      npc_f_13_29: 183692876492286590
+      npc_f_13_3: 9216641280647397788
+      npc_f_13_30: 3481125690020410705
+      npc_f_13_31: 8668495417246742148
+      npc_f_13_32: -1383221608714820986
+      npc_f_13_33: -61479905074009892
+      npc_f_13_34: 8612336265681540508
+      npc_f_13_35: 6161479590625146177
+      npc_f_13_36: -206910328600812198
+      npc_f_13_37: -2999066796796622706
+      npc_f_13_38: 2607769628559188913
+      npc_f_13_39: 5637683192775976865
+      npc_f_13_4: 6675196346469216195
+      npc_f_13_40: -187873750913451764
+      npc_f_13_41: -5880189969785984842
+      npc_f_13_42: -7710787320324313420
+      npc_f_13_43: 630930887441960161
+      npc_f_13_44: 4184000637003164860
+      npc_f_13_45: -2559820067984707668
+      npc_f_13_46: 1113823734285449148
+      npc_f_13_47: 118961194768212255
+      npc_f_13_48: 1958114840690335181
+      npc_f_13_49: 6040702842768725422
+      npc_f_13_5: -4543808907159112574
+      npc_f_13_50: 417123131784462651
+      npc_f_13_51: -267028162575403776
+      npc_f_13_52: 1737996895053339080
+      npc_f_13_53: 7750591309688927991
+      npc_f_13_54: 1524512525029258873
+      npc_f_13_55: 6214425386143401131
+      npc_f_13_56: 7368515897607698602
+      npc_f_13_57: 4062194334546999489
+      npc_f_13_58: -8525129922534494865
+      npc_f_13_59: -2140153262726756518
+      npc_f_13_6: 6244996491869944914
+      npc_f_13_60: 1369286501735029387
+      npc_f_13_61: 6315297496692698805
+      npc_f_13_62: -4751637095646484260
+      npc_f_13_63: 2897474333989637483
+      npc_f_13_64: 4296950300456550693
+      npc_f_13_65: -1920394464501496717
+      npc_f_13_66: -4174177866568246730
+      npc_f_13_67: -4197709999527959554
+      npc_f_13_68: -4296851291897882526
+      npc_f_13_69: -4850843290014703819
+      npc_f_13_7: 6873157145428214314
+      npc_f_13_70: -1464675828010477599
+      npc_f_13_71: -1706227733839957559
+      npc_f_13_72: -3326267862274480813
+      npc_f_13_73: 209693570603485050
+      npc_f_13_74: 3119962222784450263
+      npc_f_13_75: 5781728168106175733
+      npc_f_13_76: -1820584663097015800
+      npc_f_13_77: 1022684523543143856
+      npc_f_13_78: 3926886661388843499
+      npc_f_13_79: 6492276296512463882
+      npc_f_13_8: 773211609216846106
+      npc_f_13_80: 3977587708520115298
+      npc_f_13_81: 3250834209571867521
+      npc_f_13_82: -1769854629644511497
+      npc_f_13_83: -1737283912470508692
+      npc_f_13_84: -3014378180497432731
+      npc_f_13_85: 8781504482419840486
+      npc_f_13_86: -366470081743963496
+      npc_f_13_87: -310783275221576997
+      npc_f_13_88: -6306428584248454171
+      npc_f_13_89: 3887913839402913772
+      npc_f_13_9: 4580959099113823598
+      npc_f_13_90: -410725426025074999
+      npc_f_13_91: -9058071233692623165
+      npc_f_13_92: 7898956510385303854
+      npc_f_13_93: 4191469322356545477
+      npc_f_13_94: -3483460858522836673
+      npc_f_13_95: 1074225319966322933
+      npc_f_13_96: 7811268780156031539
+      npc_f_13_97: 2748032810414682326
+      npc_f_13_98: -6073982560293908689
+      npc_f_13_99: 6984402795042648806
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

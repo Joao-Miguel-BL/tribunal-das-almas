@@ -264,6 +264,10 @@ namespace TribunalDasAlmas.Core
             {
                 revealingInk.SetMaxInkDrops(RevealingInkController.MaxInkDrops, refillNow: true);
             }
+            if (soulGenerator != null)
+            {
+                soulGenerator.ResetRunPortraitDeck();
+            }
         }
 
         private bool ValidateRequiredReferences()
