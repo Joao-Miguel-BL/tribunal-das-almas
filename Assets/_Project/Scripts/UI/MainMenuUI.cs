@@ -33,6 +33,7 @@ namespace TribunalDasAlmas.UI
         [SerializeField] private bool showOnAwake = true;
         [SerializeField] private float titleCardDurationSeconds = 2.5f;
         [SerializeField] private TMP_FontAsset customFontAsset;
+        [SerializeField] private Sprite mainMenuBackgroundSprite;
 
         private Canvas _canvas;
         private GameObject _mainMenuRoot;
@@ -224,6 +225,122 @@ namespace TribunalDasAlmas.UI
         {
             _mainMenuRoot = CreateFullRectObject("MainMenu_Root", parent);
             Image bgImg = _mainMenuRoot.AddComponent<Image>();
+
+            if (mainMenuBackgroundSprite != null)
+            {
+                bgImg.sprite = mainMenuBackgroundSprite;
+                bgImg.preserveAspect = false;
+                bgImg.color = Color.white;
+
+                // Título e subtítulo no terço superior esquerdo sobre a parede de concreto escura
+                GameObject titleBox = new GameObject("Title_UpperLeft");
+                titleBox.transform.SetParent(_mainMenuRoot.transform, false);
+                RectTransform tbRect = titleBox.AddComponent<RectTransform>();
+                tbRect.anchorMin = new Vector2(0.03f, 0.70f);
+                tbRect.anchorMax = new Vector2(0.50f, 0.95f);
+                tbRect.offsetMin = Vector2.zero;
+                tbRect.offsetMax = Vector2.zero;
+                titleBox.AddComponent<Image>().color = new Color(0.08f, 0.095f, 0.115f, 0.72f);
+
+                CreateText(
+                    "DossierTag",
+                    titleBox.transform,
+                    new Vector2(0.04f, 0.76f),
+                    new Vector2(0.96f, 0.94f),
+                    "DEPARTAMENTO DE TRIAGEM PÓS-ÓBITO — REGISTRO 1968",
+                    17f,
+                    FontStyles.Bold,
+                    TextAlignmentOptions.MidlineLeft,
+                    ColorGold);
+
+                TextMeshProUGUI mainTitleTmp = CreateText(
+                    "MainTitle",
+                    titleBox.transform,
+                    new Vector2(0.04f, 0.28f),
+                    new Vector2(0.96f, 0.76f),
+                    "O TRIBUNAL DAS ALMAS",
+                    48f,
+                    FontStyles.Bold,
+                    TextAlignmentOptions.MidlineLeft,
+                    ColorPaperCream);
+                Shadow titleShadow = mainTitleTmp.gameObject.AddComponent<Shadow>();
+                titleShadow.effectColor = new Color(0f, 0f, 0f, 0.85f);
+                titleShadow.effectDistance = new Vector2(3f, -3f);
+
+                CreateText(
+                    "MainSubtitle",
+                    titleBox.transform,
+                    new Vector2(0.04f, 0.04f),
+                    new Vector2(0.96f, 0.28f),
+                    "Ato I — Setor de Triagem 7 (Demo)",
+                    23f,
+                    FontStyles.Bold,
+                    TextAlignmentOptions.MidlineLeft,
+                    ColorGold);
+
+                // Faixa metálica escura inferior abrigando Selo 16+ (esq.) e 4 botões 2x2 (dir.)
+                GameObject bottomBar = new GameObject("MainMenu_BottomMetallicBar");
+                bottomBar.transform.SetParent(_mainMenuRoot.transform, false);
+                RectTransform bbRect = bottomBar.AddComponent<RectTransform>();
+                bbRect.anchorMin = new Vector2(0f, 0f);
+                bbRect.anchorMax = new Vector2(1f, 0.235f);
+                bbRect.offsetMin = Vector2.zero;
+                bbRect.offsetMax = Vector2.zero;
+                bottomBar.AddComponent<Image>().color = new Color(0.08f, 0.09f, 0.11f, 0.92f);
+
+                CreateColorBar("BottomBar_TopTrim", bottomBar.transform, new Vector2(0f, 0.97f), new Vector2(1f, 1f), ColorSteelFrame);
+
+                // Selo Classificação Indicativa 16+ no canto inferior esquerdo dentro da faixa escura
+                BuildAgeRatingBadge(bottomBar.transform, new Vector2(0.018f, 0.10f), new Vector2(0.41f, 0.88f));
+
+                // Grade 2x2 de botões no lado direito da faixa escura
+                CreateMenuButton(
+                    "Btn_IniciarExpediente",
+                    bottomBar.transform,
+                    new Vector2(0.43f, 0.52f),
+                    new Vector2(0.70f, 0.89f),
+                    "INICIAR EXPEDIENTE",
+                    ColorOlive,
+                    ColorPaperCream,
+                    22f,
+                    OnStartClicked);
+
+                CreateMenuButton(
+                    "Btn_ControlesRegras",
+                    bottomBar.transform,
+                    new Vector2(0.715f, 0.52f),
+                    new Vector2(0.982f, 0.89f),
+                    "CONTROLES & REGRAS",
+                    ColorSteelFrame,
+                    ColorPaperCream,
+                    20f,
+                    OnControlsClicked);
+
+                CreateMenuButton(
+                    "Btn_Creditos",
+                    bottomBar.transform,
+                    new Vector2(0.43f, 0.10f),
+                    new Vector2(0.70f, 0.47f),
+                    "CRÉDITOS",
+                    ColorSteelFrame,
+                    ColorPaperCream,
+                    20f,
+                    OnCreditsClicked);
+
+                CreateMenuButton(
+                    "Btn_SairExpediente",
+                    bottomBar.transform,
+                    new Vector2(0.715f, 0.10f),
+                    new Vector2(0.982f, 0.47f),
+                    "SAIR DO EXPEDIENTE",
+                    ColorCrimson,
+                    Color.white,
+                    20f,
+                    OnQuitClicked);
+
+                return;
+            }
+
             bgImg.color = ColorVoidBg;
 
             // Moldura brutalista externa de arquivo (#343C47)
@@ -344,7 +461,7 @@ namespace TribunalDasAlmas.UI
                 OnQuitClicked);
 
             // Selo obrigatório de Classificação Indicativa 16+ no canto inferior esquerdo
-            BuildAgeRatingBadge(innerBg.transform);
+            BuildAgeRatingBadge(innerBg.transform, new Vector2(0.025f, 0.03f), new Vector2(0.56f, 0.165f));
 
             // Nota discreta de versão no canto inferior direito
             CreateText(
@@ -359,13 +476,13 @@ namespace TribunalDasAlmas.UI
                 ColorMimeograph);
         }
 
-        private void BuildAgeRatingBadge(Transform parent)
+        private void BuildAgeRatingBadge(Transform parent, Vector2 anchorMin, Vector2 anchorMax)
         {
             GameObject badgeGroup = new GameObject("AgeRating_16Plus_Badge");
             badgeGroup.transform.SetParent(parent, false);
             RectTransform groupRect = badgeGroup.AddComponent<RectTransform>();
-            groupRect.anchorMin = new Vector2(0.025f, 0.03f);
-            groupRect.anchorMax = new Vector2(0.56f, 0.165f);
+            groupRect.anchorMin = anchorMin;
+            groupRect.anchorMax = anchorMax;
             groupRect.offsetMin = Vector2.zero;
             groupRect.offsetMax = Vector2.zero;
 

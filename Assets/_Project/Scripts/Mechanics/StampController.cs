@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using TribunalDasAlmas.Core;
@@ -63,6 +64,7 @@ namespace TribunalDasAlmas.Mechanics
         private bool _isHoldingSelectedStamp;
         private bool _hasDraggedBeyondThreshold;
         private Vector2 _pressScreenPos;
+        private Coroutine _stampShakeCoroutine;
 
         public static bool IsAnyStampEquipped => s_activeInstance != null && s_activeInstance._selectedStamp != null;
         public static bool WasStampAppliedThisFrame => s_lastStampAppliedFrame == Time.frameCount;
@@ -301,9 +303,46 @@ namespace TribunalDasAlmas.Mechanics
             s_lastStampAppliedFrame = Time.frameCount;
 
             AudioManager.Instance?.PlayStamp();
+            TriggerStampMicroShake();
             gameManager.RegisterAppliedStamp(slot.verdict);
             OnStampAppliedToCertificate?.Invoke(slot.verdict, certificate);
             return true;
+        }
+
+        private void TriggerStampMicroShake()
+        {
+            if (targetCamera == null || !gameObject.activeInHierarchy)
+            {
+                return;
+            }
+
+            if (_stampShakeCoroutine != null)
+            {
+                StopCoroutine(_stampShakeCoroutine);
+            }
+
+            _stampShakeCoroutine = StartCoroutine(StampMicroShakeRoutine());
+        }
+
+        private IEnumerator StampMicroShakeRoutine()
+        {
+            Vector3 origin = targetCamera.transform.position;
+            const float duration = 0.08f;
+            const float amplitude = 0.08f;
+            float elapsed = 0f;
+
+            while (elapsed < duration)
+            {
+                elapsed += Time.deltaTime;
+                float damp = 1f - Mathf.Clamp01(elapsed / duration);
+                float dx = UnityEngine.Random.Range(-1f, 1f) * amplitude * damp;
+                float dy = UnityEngine.Random.Range(-1f, 1f) * amplitude * damp;
+                targetCamera.transform.position = new Vector3(origin.x + dx, origin.y + dy, origin.z);
+                yield return null;
+            }
+
+            targetCamera.transform.position = origin;
+            _stampShakeCoroutine = null;
         }
 
         private bool IsPointInsideZoneC(Vector2 worldPoint)

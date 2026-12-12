@@ -54,3 +54,5 @@ MonoBehaviour:
     minha filha!"
   lucidityExtraQuestion: 
   lucidityExtraAnswer: 
+  customPortrait: {fileID: 21300000, guid: 252006b528f622a4492f58c10992acff, type: 3}
+  modularPortraitSeed: 0

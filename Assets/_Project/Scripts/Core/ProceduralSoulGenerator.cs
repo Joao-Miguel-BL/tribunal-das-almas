@@ -17,6 +17,7 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private NPCCatalogSO catalog;
 
         private readonly HashSet<string> _usedNamesToday = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        private readonly HashSet<int> _usedVisualSeedsToday = new HashSet<int>();
         private readonly List<SoulCaseData> _spawnedRuntimeCases = new List<SoulCaseData>();
 
         private string _lastArchetypeId;
@@ -39,6 +40,7 @@ namespace TribunalDasAlmas.Core
         public void ResetDayHistory()
         {
             _usedNamesToday.Clear();
+            _usedVisualSeedsToday.Clear();
             _lastArchetypeId = null;
             _lastGeneratedName = null;
         }
@@ -136,8 +138,47 @@ namespace TribunalDasAlmas.Core
             runtimeCase.reactionOnReencarnacao = FormatTemplate(chosenArchetype.reactionOnReencarnacao, fullName, runtimeCase.occupation);
             runtimeCase.reactionOnExpurgo = FormatTemplate(chosenArchetype.reactionOnExpurgo, fullName, runtimeCase.occupation);
 
+            runtimeCase.customPortrait = null;
+            runtimeCase.modularPortraitSeed = GenerateUniqueVisualSeed();
+
             _spawnedRuntimeCases.Add(runtimeCase);
             return runtimeCase;
+        }
+
+        private int GenerateUniqueVisualSeed()
+        {
+            for (int attempt = 0; attempt < 64; attempt++)
+            {
+                int face = UnityEngine.Random.Range(0, 5);
+                int skin = UnityEngine.Random.Range(0, 4);
+                int outfit = UnityEngine.Random.Range(0, 6);
+                int outfitCol = UnityEngine.Random.Range(0, 4);
+                int eyes = UnityEngine.Random.Range(0, 6);
+                int hair = UnityEngine.Random.Range(0, 8);
+                int hairCol = UnityEngine.Random.Range(0, 5);
+                int detail = UnityEngine.Random.Range(0, 6);
+
+                // Codifica uma combinação visual distinta para cada alma aleatória do expediente
+                int seed = ((face * 31 + skin) * 37 + outfit * 7 + outfitCol) * 193 +
+                           ((eyes * 41 + hair) * 29 + hairCol * 13 + detail);
+
+                if (seed == 0)
+                {
+                    seed = 104729 + attempt;
+                }
+
+                if (_usedVisualSeedsToday.Add(seed))
+                {
+                    return seed;
+                }
+            }
+
+            int fallback = UnityEngine.Random.Range(100000, int.MaxValue - 1);
+            while (!_usedVisualSeedsToday.Add(fallback))
+            {
+                fallback++;
+            }
+            return fallback;
         }
 
         private CaseArchetypeEntry PickWeightedArchetype(int currentDay)

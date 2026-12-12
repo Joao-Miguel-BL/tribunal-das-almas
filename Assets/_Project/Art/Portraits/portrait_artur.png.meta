@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 252006b528f622a4492f58c10992acff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 698314841890479873
+    second: portrait_artur_0
+  - first:
+      213: 7087859411087566862
+    second: portrait_artur_1
+  - first:
+      213: 8119778687854148047
+    second: portrait_artur_2
+  - first:
+      213: -8915662034115406555
+    second: portrait_artur_3
+  - first:
+      213: 5707001239048996297
+    second: portrait_artur_4
+  - first:
+      213: -7471801013740043707
+    second: portrait_artur_5
+  - first:
+      213: 7041841687501682503
+    second: portrait_artur_6
+  - first:
+      213: -6096682274089876694
+    second: portrait_artur_7
+  - first:
+      213: -5457795574385779710
+    second: portrait_artur_8
+  - first:
+      213: -8951358591870965266
+    second: portrait_artur_9
+  - first:
+      213: 7819340198398417052
+    second: portrait_artur_10
+  - first:
+      213: 3040945425793497944
+    second: portrait_artur_11
+  - first:
+      213: -454733778362567264
+    second: portrait_artur_12
+  - first:
+      213: -8978907999551201762
+    second: portrait_artur_13
+  - first:
+      213: -3045272090012518587
+    second: portrait_artur_14
+  - first:
+      213: 878157396967251024
+    second: portrait_artur_15
+  - first:
+      213: -4951406060193543990
+    second: portrait_artur_16
+  - first:
+      213: 7063250768512080552
+    second: portrait_artur_17
+  - first:
+      213: 6126981756045224610
+    second: portrait_artur_18
+  - first:
+      213: 6313252829434519383
+    second: portrait_artur_19
+  - first:
+      213: -8338681393380315196
+    second: portrait_artur_20
+  - first:
+      213: -4837613692216401714
+    second: portrait_artur_21
+  - first:
+      213: 5347772561123172815
+    second: portrait_artur_22
+  - first:
+      213: 8888833673329557323
+    second: portrait_artur_23
+  - first:
+      213: 3058879857435006477
+    second: portrait_artur_24
+  - first:
+      213: -8144876993065789699
+    second: portrait_artur_25
+  - first:
+      213: -3981809532826606510
+    second: portrait_artur_26
+  - first:
+      213: 9174028380746965822
+    second: portrait_artur_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portrait_artur_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fd34c16a9e0b900800000000000000
+      internalID: 698314841890479873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1835
+        width: 55
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08a8cfc4922d5260800000000000000
+      internalID: 7087859411087566862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2028
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9755832bf3fa070800000000000000
+      internalID: 8119778687854148047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_3
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2021
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5255d1ffd94354480800000000000000
+      internalID: -8915662034115406555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_4
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 2032
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5ca32d367533f40800000000000000
+      internalID: 5707001239048996297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_5
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 2028
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5420f97b094de4890800000000000000
+      internalID: -7471801013740043707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_6
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 2041
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747331c94b5a9b160800000000000000
+      internalID: 7041841687501682503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_7
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 2040
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23c378f5cb346ba0800000000000000
+      internalID: -6096682274089876694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_8
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2035
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c590c77d30244b0800000000000000
+      internalID: -5457795574385779710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_9
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 2027
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9e36a79c266c380800000000000000
+      internalID: -8951358591870965266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_10
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2012
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9858775b70e38c60800000000000000
+      internalID: 7819340198398417052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_11
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 2035
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b35cdc0cb933a20800000000000000
+      internalID: 3040945425793497944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_12
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 2034
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5f351b90670b9f0800000000000000
+      internalID: -454733778362567264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 2036
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e56d72fb2846380800000000000000
+      internalID: -8978907999551201762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_14
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 2040
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547746e2b250db5d0800000000000000
+      internalID: -3045272090012518587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_15
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 2030
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c5d17ff77df2c00800000000000000
+      internalID: 878157396967251024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2021
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac882730c62194bb0800000000000000
+      internalID: -4951406060193543990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_17
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2002
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aadaa8b625b50260800000000000000
+      internalID: 7063250768512080552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_18
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 2011
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aaef5ae179670550800000000000000
+      internalID: 6126981756045224610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_19
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 2018
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f9ca3dffd2d9750800000000000000
+      internalID: 6313252829434519383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_20
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 2025
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf2864f37d074c80800000000000000
+      internalID: -8338681393380315196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1995
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec020ea4af75ddcb0800000000000000
+      internalID: -4837613692216401714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_22
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1996
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1e3558fca173a40800000000000000
+      internalID: 5347772561123172815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_23
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1955
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fb65e712b7b5b70800000000000000
+      internalID: 8888833673329557323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1976
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06d2011603537a20800000000000000
+      internalID: 3058879857435006477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_25
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 704
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6df09378597fe80800000000000000
+      internalID: -8144876993065789699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_26
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2542b909355cdb8c0800000000000000
+      internalID: -3981809532826606510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_artur_27
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 0
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3366c9c432b05f70800000000000000
+      internalID: 9174028380746965822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portrait_artur_0: 698314841890479873
+      portrait_artur_1: 7087859411087566862
+      portrait_artur_10: 7819340198398417052
+      portrait_artur_11: 3040945425793497944
+      portrait_artur_12: -454733778362567264
+      portrait_artur_13: -8978907999551201762
+      portrait_artur_14: -3045272090012518587
+      portrait_artur_15: 878157396967251024
+      portrait_artur_16: -4951406060193543990
+      portrait_artur_17: 7063250768512080552
+      portrait_artur_18: 6126981756045224610
+      portrait_artur_19: 6313252829434519383
+      portrait_artur_2: 8119778687854148047
+      portrait_artur_20: -8338681393380315196
+      portrait_artur_21: -4837613692216401714
+      portrait_artur_22: 5347772561123172815
+      portrait_artur_23: 8888833673329557323
+      portrait_artur_24: 3058879857435006477
+      portrait_artur_25: -8144876993065789699
+      portrait_artur_26: -3981809532826606510
+      portrait_artur_27: 9174028380746965822
+      portrait_artur_3: -8915662034115406555
+      portrait_artur_4: 5707001239048996297
+      portrait_artur_5: -7471801013740043707
+      portrait_artur_6: 7041841687501682503
+      portrait_artur_7: -6096682274089876694
+      portrait_artur_8: -5457795574385779710
+      portrait_artur_9: -8951358591870965266
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

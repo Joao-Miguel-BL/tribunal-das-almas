@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: df5114e2fe4c9f94b910550e95f3ed49
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3120289986239028272
+    second: portrait_kael_0
+  - first:
+      213: -1562659784809958332
+    second: portrait_kael_1
+  - first:
+      213: -8266772149882607041
+    second: portrait_kael_2
+  - first:
+      213: -6970738204333146112
+    second: portrait_kael_3
+  - first:
+      213: -147532106288579087
+    second: portrait_kael_4
+  - first:
+      213: 4862725966750132255
+    second: portrait_kael_5
+  - first:
+      213: -6317791671489099329
+    second: portrait_kael_6
+  - first:
+      213: -3393333531544004405
+    second: portrait_kael_7
+  - first:
+      213: 8828395399469978555
+    second: portrait_kael_8
+  - first:
+      213: 1551630704364896868
+    second: portrait_kael_9
+  - first:
+      213: 8876708305990773261
+    second: portrait_kael_10
+  - first:
+      213: -6419480993247770793
+    second: portrait_kael_11
+  - first:
+      213: 9215249663793175616
+    second: portrait_kael_12
+  - first:
+      213: 1980587267527999117
+    second: portrait_kael_13
+  - first:
+      213: -5401700136850279268
+    second: portrait_kael_14
+  - first:
+      213: -6665518729732840052
+    second: portrait_kael_15
+  - first:
+      213: 3407700878961993496
+    second: portrait_kael_16
+  - first:
+      213: -2456513888191969447
+    second: portrait_kael_17
+  - first:
+      213: 8821405771270814880
+    second: portrait_kael_18
+  - first:
+      213: 7291998722412701383
+    second: portrait_kael_19
+  - first:
+      213: 7403249026730049173
+    second: portrait_kael_20
+  - first:
+      213: 3871247464922994760
+    second: portrait_kael_21
+  - first:
+      213: -6385793743652021708
+    second: portrait_kael_22
+  - first:
+      213: -6917212773705965302
+    second: portrait_kael_23
+  - first:
+      213: -3457181125459433537
+    second: portrait_kael_24
+  - first:
+      213: 7573510010361611869
+    second: portrait_kael_25
+  - first:
+      213: -7750516002273496144
+    second: portrait_kael_26
+  - first:
+      213: 3895394973209223726
+    second: portrait_kael_27
+  - first:
+      213: 3293855358614180327
+    second: portrait_kael_28
+  - first:
+      213: 8648286397641942902
+    second: portrait_kael_29
+  - first:
+      213: 5509464234185001693
+    second: portrait_kael_30
+  - first:
+      213: -7143002523315770081
+    second: portrait_kael_31
+  - first:
+      213: 7457125614666808157
+    second: portrait_kael_32
+  - first:
+      213: 8853034478588117694
+    second: portrait_kael_33
+  - first:
+      213: 3850811918704865558
+    second: portrait_kael_34
+  - first:
+      213: 9220358766581213739
+    second: portrait_kael_35
+  - first:
+      213: -643079547316804479
+    second: portrait_kael_36
+  - first:
+      213: -5773710041948910427
+    second: portrait_kael_37
+  - first:
+      213: -2467232609776496945
+    second: portrait_kael_38
+  - first:
+      213: -590642494876502425
+    second: portrait_kael_39
+  - first:
+      213: -6357015975909701770
+    second: portrait_kael_40
+  - first:
+      213: -3616054019217548668
+    second: portrait_kael_41
+  - first:
+      213: 6845577455417317533
+    second: portrait_kael_42
+  - first:
+      213: 8050108653138243363
+    second: portrait_kael_43
+  - first:
+      213: 6141607498441143565
+    second: portrait_kael_44
+  - first:
+      213: -5364412086243187513
+    second: portrait_kael_45
+  - first:
+      213: 3739063134274135232
+    second: portrait_kael_46
+  - first:
+      213: -1212592757929794500
+    second: portrait_kael_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portrait_kael_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3a30e1ac082b4d0800000000000000
+      internalID: -3120289986239028272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2010
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4443d9d7431505ae0800000000000000
+      internalID: -1562659784809958332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_2
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2037
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3aa7276786864d80800000000000000
+      internalID: -8266772149882607041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_3
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 2012
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0008a742986f24f90800000000000000
+      internalID: -6970738204333146112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_4
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 2033
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd34bbb45cd3fdf0800000000000000
+      internalID: -147532106288579087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_5
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 2043
+        width: 41
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18a530c08fdb7340800000000000000
+      internalID: 4862725966750132255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_6
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 2000
+        width: 91
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb988f7a2f1b258a0800000000000000
+      internalID: -6317791671489099329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_7
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 1903
+        width: 289
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8d5e7b12578e0d0800000000000000
+      internalID: -3393333531544004405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_8
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 2041
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3d91a47d2c48a70800000000000000
+      internalID: 8828395399469978555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_9
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 2026
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462424c97ef788510800000000000000
+      internalID: 1551630704364896868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_10
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 2043
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ae6596c27603b70800000000000000
+      internalID: 8876708305990773261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_11
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 2022
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757481b6c0c69e6a0800000000000000
+      internalID: -6419480993247770793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_12
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 2038
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c1ee6aeb423ef70800000000000000
+      internalID: 9215249663793175616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_13
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 1924
+        width: 53
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8efaaf40a57c7b10800000000000000
+      internalID: 1980587267527999117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_14
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 2032
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c943cdf485e4905b0800000000000000
+      internalID: -5401700136850279268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1975
+        width: 18
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85af8ed7025f73a0800000000000000
+      internalID: -6665518729732840052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1925
+        width: 31
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817e05705e59a4f20800000000000000
+      internalID: 3407700878961993496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_17
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 2006
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957018442a5b8edd0800000000000000
+      internalID: -2456513888191969447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_18
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1997
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac7d28afcdeb6a70800000000000000
+      internalID: 8821405771270814880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_19
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2011
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6e2001432623560800000000000000
+      internalID: 7291998722412701383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_20
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 2006
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e300604cf9db660800000000000000
+      internalID: 7403249026730049173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_21
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1988
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848dd500f0f69b530800000000000000
+      internalID: 3871247464922994760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_22
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 2015
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a95bc6c6a1167a0800000000000000
+      internalID: -6385793743652021708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_23
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 2018
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01267b91af1100a0800000000000000
+      internalID: -6917212773705965302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_24
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1997
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb72ec45510a500d0800000000000000
+      internalID: -3457181125459433537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_25
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 2013
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56087e6a338a1960800000000000000
+      internalID: 7573510010361611869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_26
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 2007
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3f18a82c2a07490800000000000000
+      internalID: -7750516002273496144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_27
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2002
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e226af5e6193f0630800000000000000
+      internalID: 3895394973209223726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_28
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1991
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e117bf3fff16bd20800000000000000
+      internalID: 3293855358614180327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_29
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1999
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6776a4778a2e40870800000000000000
+      internalID: 8648286397641942902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_30
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1999
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda0155d78c857c40800000000000000
+      internalID: 5509464234185001693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_31
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 1996
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d6b00ec05fedc90800000000000000
+      internalID: -7143002523315770081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_32
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 2002
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b7eabac380d7760800000000000000
+      internalID: 7457125614666808157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1966
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2c780f3fb4cda70800000000000000
+      internalID: 8853034478588117694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1884
+        width: 32
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6117e3f9905d07530800000000000000
+      internalID: 3850811918704865558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1953
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a6bb7527b45ff70800000000000000
+      internalID: 9220358766581213739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1970
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184ecd31f825317f0800000000000000
+      internalID: -643079547316804479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_37
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1965
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac8789ae49afdfa0800000000000000
+      internalID: -5773710041948910427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_38
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1950
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce030c6301a2cdd0800000000000000
+      internalID: -2467232609776496945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_39
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1986
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766b2afb7cd9dc7f0800000000000000
+      internalID: -590642494876502425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_40
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1983
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6774b6c96a757c7a0800000000000000
+      internalID: -6357015975909701770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_41
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1962
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a1ae7370231ddc0800000000000000
+      internalID: -3616054019217548668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_42
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 1969
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9852902d60600f50800000000000000
+      internalID: 6845577455417317533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_43
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 80
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f6a913b2bb7bf60800000000000000
+      internalID: 8050108653138243363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_44
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 56
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05b57eea7f5b3550800000000000000
+      internalID: 6141607498441143565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_45
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 46
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4a9a221a7cd85b0800000000000000
+      internalID: -5364412086243187513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_46
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 47
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c42b273c12d3e330800000000000000
+      internalID: 3739063134274135232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_kael_47
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 0
+        width: 71
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34226eaf410c2fe0800000000000000
+      internalID: -1212592757929794500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portrait_kael_0: -3120289986239028272
+      portrait_kael_1: -1562659784809958332
+      portrait_kael_10: 8876708305990773261
+      portrait_kael_11: -6419480993247770793
+      portrait_kael_12: 9215249663793175616
+      portrait_kael_13: 1980587267527999117
+      portrait_kael_14: -5401700136850279268
+      portrait_kael_15: -6665518729732840052
+      portrait_kael_16: 3407700878961993496
+      portrait_kael_17: -2456513888191969447
+      portrait_kael_18: 8821405771270814880
+      portrait_kael_19: 7291998722412701383
+      portrait_kael_2: -8266772149882607041
+      portrait_kael_20: 7403249026730049173
+      portrait_kael_21: 3871247464922994760
+      portrait_kael_22: -6385793743652021708
+      portrait_kael_23: -6917212773705965302
+      portrait_kael_24: -3457181125459433537
+      portrait_kael_25: 7573510010361611869
+      portrait_kael_26: -7750516002273496144
+      portrait_kael_27: 3895394973209223726
+      portrait_kael_28: 3293855358614180327
+      portrait_kael_29: 8648286397641942902
+      portrait_kael_3: -6970738204333146112
+      portrait_kael_30: 5509464234185001693
+      portrait_kael_31: -7143002523315770081
+      portrait_kael_32: 7457125614666808157
+      portrait_kael_33: 8853034478588117694
+      portrait_kael_34: 3850811918704865558
+      portrait_kael_35: 9220358766581213739
+      portrait_kael_36: -643079547316804479
+      portrait_kael_37: -5773710041948910427
+      portrait_kael_38: -2467232609776496945
+      portrait_kael_39: -590642494876502425
+      portrait_kael_4: -147532106288579087
+      portrait_kael_40: -6357015975909701770
+      portrait_kael_41: -3616054019217548668
+      portrait_kael_42: 6845577455417317533
+      portrait_kael_43: 8050108653138243363
+      portrait_kael_44: 6141607498441143565
+      portrait_kael_45: -5364412086243187513
+      portrait_kael_46: 3739063134274135232
+      portrait_kael_47: -1212592757929794500
+      portrait_kael_5: 4862725966750132255
+      portrait_kael_6: -6317791671489099329
+      portrait_kael_7: -3393333531544004405
+      portrait_kael_8: 8828395399469978555
+      portrait_kael_9: 1551630704364896868
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

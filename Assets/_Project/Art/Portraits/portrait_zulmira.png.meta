@@ -1,0 +1,3393 @@
+fileFormatVersion: 2
+guid: 01e8ec9b71a55ac43ab415568dcc2328
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -468921931935098038
+    second: portrait_zulmira_0
+  - first:
+      213: -8266326459593944047
+    second: portrait_zulmira_1
+  - first:
+      213: 8766997619959616905
+    second: portrait_zulmira_2
+  - first:
+      213: -3735804438342903529
+    second: portrait_zulmira_3
+  - first:
+      213: 7259687893378762938
+    second: portrait_zulmira_4
+  - first:
+      213: -7550595814531595413
+    second: portrait_zulmira_5
+  - first:
+      213: 7524906656378074092
+    second: portrait_zulmira_6
+  - first:
+      213: 4671969665533722523
+    second: portrait_zulmira_7
+  - first:
+      213: -5749227750892714019
+    second: portrait_zulmira_8
+  - first:
+      213: 4887843982233098705
+    second: portrait_zulmira_9
+  - first:
+      213: -2530549122569318026
+    second: portrait_zulmira_10
+  - first:
+      213: -6762396940944834411
+    second: portrait_zulmira_11
+  - first:
+      213: 6925792624752354674
+    second: portrait_zulmira_12
+  - first:
+      213: -2764288608403095613
+    second: portrait_zulmira_13
+  - first:
+      213: 8935489632904158349
+    second: portrait_zulmira_14
+  - first:
+      213: 8066376576488329743
+    second: portrait_zulmira_15
+  - first:
+      213: -3889240275945906474
+    second: portrait_zulmira_16
+  - first:
+      213: 7387840977377079822
+    second: portrait_zulmira_17
+  - first:
+      213: -641290379887661362
+    second: portrait_zulmira_18
+  - first:
+      213: 8483276709152333388
+    second: portrait_zulmira_19
+  - first:
+      213: -2906133233851923963
+    second: portrait_zulmira_20
+  - first:
+      213: -5181439891960087183
+    second: portrait_zulmira_21
+  - first:
+      213: 4354845746302699058
+    second: portrait_zulmira_22
+  - first:
+      213: 3938619943306542233
+    second: portrait_zulmira_23
+  - first:
+      213: 1564665586248572308
+    second: portrait_zulmira_24
+  - first:
+      213: -663200866423287555
+    second: portrait_zulmira_25
+  - first:
+      213: 9007254303514019463
+    second: portrait_zulmira_26
+  - first:
+      213: 8007448468641404380
+    second: portrait_zulmira_27
+  - first:
+      213: -1157900755597645079
+    second: portrait_zulmira_28
+  - first:
+      213: -8583499462849433872
+    second: portrait_zulmira_29
+  - first:
+      213: -7531981680997316536
+    second: portrait_zulmira_30
+  - first:
+      213: 6211121469033784691
+    second: portrait_zulmira_31
+  - first:
+      213: -2891182029937281545
+    second: portrait_zulmira_32
+  - first:
+      213: -5848643669335967555
+    second: portrait_zulmira_33
+  - first:
+      213: -444812779786287990
+    second: portrait_zulmira_34
+  - first:
+      213: 4993001907398659523
+    second: portrait_zulmira_35
+  - first:
+      213: -5960121156638847637
+    second: portrait_zulmira_36
+  - first:
+      213: 6469104309311728348
+    second: portrait_zulmira_37
+  - first:
+      213: 2178273168204692107
+    second: portrait_zulmira_38
+  - first:
+      213: -3886125360846526005
+    second: portrait_zulmira_39
+  - first:
+      213: -4707142144041726648
+    second: portrait_zulmira_40
+  - first:
+      213: 4195983762880006035
+    second: portrait_zulmira_41
+  - first:
+      213: 6099383778531155941
+    second: portrait_zulmira_42
+  - first:
+      213: -6126454885180459873
+    second: portrait_zulmira_43
+  - first:
+      213: -6831974683543065067
+    second: portrait_zulmira_44
+  - first:
+      213: 4623400216694766397
+    second: portrait_zulmira_45
+  - first:
+      213: -7363444701678388894
+    second: portrait_zulmira_46
+  - first:
+      213: 6383801287150197003
+    second: portrait_zulmira_47
+  - first:
+      213: 104380071247274383
+    second: portrait_zulmira_48
+  - first:
+      213: 85545569858797599
+    second: portrait_zulmira_49
+  - first:
+      213: 3011776710930854158
+    second: portrait_zulmira_50
+  - first:
+      213: 4391314024292690081
+    second: portrait_zulmira_51
+  - first:
+      213: 832347744121362679
+    second: portrait_zulmira_52
+  - first:
+      213: -2049735558991015238
+    second: portrait_zulmira_53
+  - first:
+      213: -588531921546039077
+    second: portrait_zulmira_54
+  - first:
+      213: 1847119544545101057
+    second: portrait_zulmira_55
+  - first:
+      213: 4945380738780952545
+    second: portrait_zulmira_56
+  - first:
+      213: 5930588408231792015
+    second: portrait_zulmira_57
+  - first:
+      213: 4601278593021237593
+    second: portrait_zulmira_58
+  - first:
+      213: 7765637654479610201
+    second: portrait_zulmira_59
+  - first:
+      213: -4131371591747540064
+    second: portrait_zulmira_60
+  - first:
+      213: 3165899527588683890
+    second: portrait_zulmira_61
+  - first:
+      213: -2285459101866808716
+    second: portrait_zulmira_62
+  - first:
+      213: 2466918771214714699
+    second: portrait_zulmira_63
+  - first:
+      213: -7677805033722860137
+    second: portrait_zulmira_64
+  - first:
+      213: -4071118765351480052
+    second: portrait_zulmira_65
+  - first:
+      213: 6495617548429648142
+    second: portrait_zulmira_66
+  - first:
+      213: 2468511878817090267
+    second: portrait_zulmira_67
+  - first:
+      213: -9054243811653382642
+    second: portrait_zulmira_68
+  - first:
+      213: 7940360219962615693
+    second: portrait_zulmira_69
+  - first:
+      213: 5896026324145811223
+    second: portrait_zulmira_70
+  - first:
+      213: -7465095410699749343
+    second: portrait_zulmira_71
+  - first:
+      213: -3682287843918560356
+    second: portrait_zulmira_72
+  - first:
+      213: -6962961055264662610
+    second: portrait_zulmira_73
+  - first:
+      213: -7951374120228489816
+    second: portrait_zulmira_74
+  - first:
+      213: 6093015408069768631
+    second: portrait_zulmira_75
+  - first:
+      213: -2926954441058914670
+    second: portrait_zulmira_76
+  - first:
+      213: 3111841893383568036
+    second: portrait_zulmira_77
+  - first:
+      213: -1308496696678528594
+    second: portrait_zulmira_78
+  - first:
+      213: -2808423762422275482
+    second: portrait_zulmira_79
+  - first:
+      213: 6269607837142567963
+    second: portrait_zulmira_80
+  - first:
+      213: 3827770172735152411
+    second: portrait_zulmira_81
+  - first:
+      213: 7910931327077684869
+    second: portrait_zulmira_82
+  - first:
+      213: 8524074120252247857
+    second: portrait_zulmira_83
+  - first:
+      213: 6838485512208400781
+    second: portrait_zulmira_84
+  - first:
+      213: 4470040062952952053
+    second: portrait_zulmira_85
+  - first:
+      213: -3186142426092923317
+    second: portrait_zulmira_86
+  - first:
+      213: -1458725538365221874
+    second: portrait_zulmira_87
+  - first:
+      213: 9083201326004020337
+    second: portrait_zulmira_88
+  - first:
+      213: 7261019338191313441
+    second: portrait_zulmira_89
+  - first:
+      213: -168767644473965896
+    second: portrait_zulmira_90
+  - first:
+      213: -643712660654425220
+    second: portrait_zulmira_91
+  - first:
+      213: -9104499866954690970
+    second: portrait_zulmira_92
+  - first:
+      213: -5950462427676660824
+    second: portrait_zulmira_93
+  - first:
+      213: 7924454427088793627
+    second: portrait_zulmira_94
+  - first:
+      213: -7477313210648722375
+    second: portrait_zulmira_95
+  - first:
+      213: -2877360444103162154
+    second: portrait_zulmira_96
+  - first:
+      213: 3688024875509326601
+    second: portrait_zulmira_97
+  - first:
+      213: -4789354333247284777
+    second: portrait_zulmira_98
+  - first:
+      213: 1589726786752222922
+    second: portrait_zulmira_99
+  - first:
+      213: 3186240943956580993
+    second: portrait_zulmira_100
+  - first:
+      213: -5927280398647617670
+    second: portrait_zulmira_101
+  - first:
+      213: 5483188018422820112
+    second: portrait_zulmira_102
+  - first:
+      213: 7077936378584672912
+    second: portrait_zulmira_103
+  - first:
+      213: -3657447815322546732
+    second: portrait_zulmira_104
+  - first:
+      213: 7647337883153417981
+    second: portrait_zulmira_105
+  - first:
+      213: 9162584560248906125
+    second: portrait_zulmira_106
+  - first:
+      213: -4763866404070599174
+    second: portrait_zulmira_107
+  - first:
+      213: 5785111886996651887
+    second: portrait_zulmira_108
+  - first:
+      213: -543618732709406800
+    second: portrait_zulmira_109
+  - first:
+      213: -3955125813685090006
+    second: portrait_zulmira_110
+  - first:
+      213: 5254426857907951096
+    second: portrait_zulmira_111
+  - first:
+      213: -8445524414831726752
+    second: portrait_zulmira_112
+  - first:
+      213: -1846472835622772814
+    second: portrait_zulmira_113
+  - first:
+      213: -2277616776006644220
+    second: portrait_zulmira_114
+  - first:
+      213: 8768473643271026455
+    second: portrait_zulmira_115
+  - first:
+      213: 3253054213555295555
+    second: portrait_zulmira_116
+  - first:
+      213: -2517088792053803888
+    second: portrait_zulmira_117
+  - first:
+      213: -4769297085337784632
+    second: portrait_zulmira_118
+  - first:
+      213: 3517362062326058512
+    second: portrait_zulmira_119
+  - first:
+      213: -5712008167751207019
+    second: portrait_zulmira_120
+  - first:
+      213: -1293961100843669047
+    second: portrait_zulmira_121
+  - first:
+      213: 4951147377100834490
+    second: portrait_zulmira_122
+  - first:
+      213: -4793185019083798042
+    second: portrait_zulmira_123
+  - first:
+      213: 8844444834075716936
+    second: portrait_zulmira_124
+  - first:
+      213: -3743976089195884443
+    second: portrait_zulmira_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portrait_zulmira_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b5e93ccfd0e79f0800000000000000
+      internalID: -468921931935098038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2026
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1149d72c1eb184d80800000000000000
+      internalID: -8266326459593944047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_2
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 2035
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9855364c2e1aaa970800000000000000
+      internalID: 8766997619959616905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_3
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1973
+        width: 40
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7195e3e08a1c72cc0800000000000000
+      internalID: -3735804438342903529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_4
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 2036
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab88b01fca79fb460800000000000000
+      internalID: 7259687893378762938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_5
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1999
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b630b488c15e63790800000000000000
+      internalID: -7550595814531595413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_6
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 2038
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3336d3cb6dd6860800000000000000
+      internalID: 7524906656378074092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_7
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 2041
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fb98b58ab26d040800000000000000
+      internalID: 4671969665533722523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7c83f32d3a630b0800000000000000
+      internalID: -5749227750892714019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2020
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9d886743c15d340800000000000000
+      internalID: 4887843982233098705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_10
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2022
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671549efafea1ecd0800000000000000
+      internalID: -2530549122569318026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_11
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 2020
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5908bc89fc32722a0800000000000000
+      internalID: -6762396940944834411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_12
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 2030
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2756262a2bb5d1060800000000000000
+      internalID: 6925792624752354674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_13
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 2002
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf797f082643a9d0800000000000000
+      internalID: -2764288608403095613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_14
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2014
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c10779a7c310c70800000000000000
+      internalID: 8935489632904158349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_15
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 2020
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f025e1242c681ff60800000000000000
+      internalID: 8066376576488329743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2005
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de1a1a3394a60ac0800000000000000
+      internalID: -3889240275945906474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_17
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1417
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02b2a9f932e68660800000000000000
+      internalID: 7387840977377079822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1412
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eceabe41ccda917f0800000000000000
+      internalID: -641290379887661362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1399
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e9e5c7837aab570800000000000000
+      internalID: 8483276709152333388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1399
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5028c4e98375ba7d0800000000000000
+      internalID: -2906133233851923963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_21
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1404
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d3ea6eed3d718b0800000000000000
+      internalID: -5181439891960087183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_22
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1392
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2364eff12258f6c30800000000000000
+      internalID: 4354845746302699058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_23
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1395
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c3e0288f9c8a630800000000000000
+      internalID: 3938619943306542233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1380
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ddf9c8f0fc6b510800000000000000
+      internalID: 1564665586248572308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1380
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0db166356dbc6f0800000000000000
+      internalID: -663200866423287555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_26
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1378
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786cf8a0112300d70800000000000000
+      internalID: 9007254303514019463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_27
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5dd9af4fb202f60800000000000000
+      internalID: 8007448468641404380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_28
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1384
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea2279c56f4eefe0800000000000000
+      internalID: -1157900755597645079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1376
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe6a1347b841e880800000000000000
+      internalID: -8583499462849433872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1362
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848c7693196097790800000000000000
+      internalID: -7531981680997316536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_31
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1366
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375af827116523650800000000000000
+      internalID: 6211121469033784691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_32
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1361
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5789c034570e7d0800000000000000
+      internalID: -2891182029937281545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_33
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1364
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db87467f19175dea0800000000000000
+      internalID: -5848643669335967555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1346
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84c84d2225b3d9f0800000000000000
+      internalID: -444812779786287990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_35
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1346
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd485dd7c4ba4540800000000000000
+      internalID: 4993001907398659523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_36
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1342
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d4048d265694da0800000000000000
+      internalID: -5960121156638847637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_37
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1354
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda69733810e6c950800000000000000
+      internalID: 6469104309311728348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_38
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1350
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8afa9ec7e7ca3e10800000000000000
+      internalID: 2178273168204692107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_39
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1356
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc92b1ae295b11ac0800000000000000
+      internalID: -3886125360846526005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_40
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1348
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d4f15d82fdcaeb0800000000000000
+      internalID: -4707142144041726648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_41
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1306
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39705c540012b3a30800000000000000
+      internalID: 4195983762880006035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_42
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1349
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef112c0b3d55a450800000000000000
+      internalID: 6099383778531155941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1334
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94bc54cdb57afaa0800000000000000
+      internalID: -6126454885180459873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_44
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1341
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e24f00933ff21a0800000000000000
+      internalID: -6831974683543065067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_45
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1335
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b3e82500e992040800000000000000
+      internalID: 4623400216694766397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_46
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1334
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2693a399e0acfc990800000000000000
+      internalID: -7363444701678388894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_47
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1315
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09d445a271d79850800000000000000
+      internalID: 6383801287150197003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1312
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81e25c2f15d27100800000000000000
+      internalID: 104380071247274383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_49
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1320
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10ca871e3bef2100800000000000000
+      internalID: 85545569858797599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_50
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1315
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01f3d526fafbc920800000000000000
+      internalID: 3011776710930854158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1310
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a82823c6d411fc30800000000000000
+      internalID: 4391314024292690081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_52
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1279
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f893f10dd71d8b00800000000000000
+      internalID: 832347744121362679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_53
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1305
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab29ada7e50ed83e0800000000000000
+      internalID: -2049735558991015238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_54
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1307
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd03545e55d15d7f0800000000000000
+      internalID: -588531921546039077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_55
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1305
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105ca46707942a910800000000000000
+      internalID: 1847119544545101057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_56
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1300
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7f816849581a440800000000000000
+      internalID: 4945380738780952545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_57
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1288
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d84b55cbead4250800000000000000
+      internalID: 5930588408231792015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_58
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1288
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959d3a170860bdf30800000000000000
+      internalID: 4601278593021237593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_59
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1285
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951a7a97d4615cb60800000000000000
+      internalID: 7765637654479610201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_60
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1275
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab6fbe1d6b6aa6c0800000000000000
+      internalID: -4131371591747540064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_61
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1289
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2702080c8d88feb20800000000000000
+      internalID: 3165899527588683890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_62
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1285
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47aab844e0b6840e0800000000000000
+      internalID: -2285459101866808716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_63
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1276
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b470ff75d814c3220800000000000000
+      internalID: 2466918771214714699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_64
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1281
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d2e362005f27590800000000000000
+      internalID: -7677805033722860137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_65
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1278
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c055cc87d0b7087c0800000000000000
+      internalID: -4071118765351480052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_66
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1280
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0161fabeb1152a50800000000000000
+      internalID: 6495617548429648142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_67
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1274
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda89bc997ae14220800000000000000
+      internalID: 2468511878817090267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_68
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1272
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e0f98893dd85280800000000000000
+      internalID: -9054243811653382642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_69
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1269
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87a38bdc83d13e60800000000000000
+      internalID: 7940360219962615693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_70
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1267
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f201d04b4e2d150800000000000000
+      internalID: 5896026324145811223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_71
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1263
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128b7d69647a66890800000000000000
+      internalID: -7465095410699749343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_72
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1264
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93ce7e27b2e5ecc0800000000000000
+      internalID: -3682287843918560356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_73
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1248
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab1214cfc79e5f90800000000000000
+      internalID: -6962961055264662610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_74
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1252
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5fb87ad5b07a190800000000000000
+      internalID: -7951374120228489816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_75
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1250
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5faf04b3dbe8450800000000000000
+      internalID: 6093015408069768631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_76
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1261
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e6eea817e5167d0800000000000000
+      internalID: -2926954441058914670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_77
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1264
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa7e4cf6bb7f2b20800000000000000
+      internalID: 3111841893383568036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_78
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1254
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea944b4ef2947dde0800000000000000
+      internalID: -1308496696678528594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_79
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1245
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662ed0eb7797609d0800000000000000
+      internalID: -2808423762422275482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_80
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c43ed2c1f120750800000000000000
+      internalID: 6269607837142567963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_81
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1245
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11e6b311b8fe1530800000000000000
+      internalID: 3827770172735152411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_82
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1248
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58699f8c02649cd60800000000000000
+      internalID: 7910931327077684869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_83
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1254
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f4cb8ff389b4670800000000000000
+      internalID: 8524074120252247857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_84
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1228
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8146dc675e27ee50800000000000000
+      internalID: 6838485512208400781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_85
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1235
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0531401c5c80e30800000000000000
+      internalID: 4470040062952952053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_86
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1227
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b461ee8285c88c3d0800000000000000
+      internalID: -3186142426092923317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_87
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1226
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0453fcf9d091cbe0800000000000000
+      internalID: -1458725538365221874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_88
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1216
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174a3db2b730e0e70800000000000000
+      internalID: 9083201326004020337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_89
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1183
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a92281e9254c460800000000000000
+      internalID: 7261019338191313441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_90
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2cc85b8ba68adf0800000000000000
+      internalID: -168767644473965896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_91
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1184
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b7544eeb21117f0800000000000000
+      internalID: -643712660654425220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_92
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 735
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e0394db9156a180800000000000000
+      internalID: -9104499866954690970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_93
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 132
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab260de2f5bb6da0800000000000000
+      internalID: -5950462427676660824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_94
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 105
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10366dd05159fd60800000000000000
+      internalID: 7924454427088793627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_95
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93482fc504f3b3890800000000000000
+      internalID: -7477313210648722375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_96
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d68876cbef8118d0800000000000000
+      internalID: -2877360444103162154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_97
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 88
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903a983951f7e2330800000000000000
+      internalID: 3688024875509326601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_98
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 86
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d95157eb9bc88db0800000000000000
+      internalID: -4789354333247284777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_99
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 94
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac61a4ef618df0610800000000000000
+      internalID: 1589726786752222922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_100
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 89
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a5651d14dc73c20800000000000000
+      internalID: 3186240943956580993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_101
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 78
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77197aa1e11ebda0800000000000000
+      internalID: -5927280398647617670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_102
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 76
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d25ca9372381c40800000000000000
+      internalID: 5483188018422820112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_103
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 70
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09aaa54c2a1e93260800000000000000
+      internalID: 7077936378584672912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_104
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddcb2707922e3dc0800000000000000
+      internalID: -3657447815322546732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_105
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 82
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df64fb2994dc02a60800000000000000
+      internalID: 7647337883153417981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_106
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d816d12bc1a082f70800000000000000
+      internalID: 9162584560248906125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_107
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 69
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af554fbdeb853edb0800000000000000
+      internalID: -4763866404070599174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_108
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 64
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f33524c98d84050800000000000000
+      internalID: 5785111886996651887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_109
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b79b9f84ada478f0800000000000000
+      internalID: -543618732709406800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_110
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 70
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29825117029c19c0800000000000000
+      internalID: -3955125813685090006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_111
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 63
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f510eb53697be840800000000000000
+      internalID: 5254426857907951096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_112
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fe0108a487bca80800000000000000
+      internalID: -8445524414831726752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_113
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 62
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfdb413db20066e0800000000000000
+      internalID: -1846472835622772814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_114
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 58
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e47ab0c974460e0800000000000000
+      internalID: -2277616776006644220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_115
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 59
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7177b893250efa970800000000000000
+      internalID: 8768473643271026455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_116
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 59
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3451d02629b252d20800000000000000
+      internalID: 3253054213555295555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_117
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 50
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09414896411811dd0800000000000000
+      internalID: -2517088792053803888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_118
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 60
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cea228d19d00ddb0800000000000000
+      internalID: -4769297085337784632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_119
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 48
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e416fe82e20d030800000000000000
+      internalID: 3517362062326058512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_120
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 50
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5973f0fb5dedab0b0800000000000000
+      internalID: -5712008167751207019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_121
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 50
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c92a070c3dea0ee0800000000000000
+      internalID: -1293961100843669047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_122
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6c3b2ae4206b440800000000000000
+      internalID: 4951147377100834490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_123
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 0
+        width: 71
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e949cade9f2b7db0800000000000000
+      internalID: -4793185019083798042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_124
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 48
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d2f9a77b7cdba70800000000000000
+      internalID: 8844444834075716936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_zulmira_125
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 33
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5605ce35599ba0cc0800000000000000
+      internalID: -3743976089195884443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portrait_zulmira_0: -468921931935098038
+      portrait_zulmira_1: -8266326459593944047
+      portrait_zulmira_10: -2530549122569318026
+      portrait_zulmira_100: 3186240943956580993
+      portrait_zulmira_101: -5927280398647617670
+      portrait_zulmira_102: 5483188018422820112
+      portrait_zulmira_103: 7077936378584672912
+      portrait_zulmira_104: -3657447815322546732
+      portrait_zulmira_105: 7647337883153417981
+      portrait_zulmira_106: 9162584560248906125
+      portrait_zulmira_107: -4763866404070599174
+      portrait_zulmira_108: 5785111886996651887
+      portrait_zulmira_109: -543618732709406800
+      portrait_zulmira_11: -6762396940944834411
+      portrait_zulmira_110: -3955125813685090006
+      portrait_zulmira_111: 5254426857907951096
+      portrait_zulmira_112: -8445524414831726752
+      portrait_zulmira_113: -1846472835622772814
+      portrait_zulmira_114: -2277616776006644220
+      portrait_zulmira_115: 8768473643271026455
+      portrait_zulmira_116: 3253054213555295555
+      portrait_zulmira_117: -2517088792053803888
+      portrait_zulmira_118: -4769297085337784632
+      portrait_zulmira_119: 3517362062326058512
+      portrait_zulmira_12: 6925792624752354674
+      portrait_zulmira_120: -5712008167751207019
+      portrait_zulmira_121: -1293961100843669047
+      portrait_zulmira_122: 4951147377100834490
+      portrait_zulmira_123: -4793185019083798042
+      portrait_zulmira_124: 8844444834075716936
+      portrait_zulmira_125: -3743976089195884443
+      portrait_zulmira_13: -2764288608403095613
+      portrait_zulmira_14: 8935489632904158349
+      portrait_zulmira_15: 8066376576488329743
+      portrait_zulmira_16: -3889240275945906474
+      portrait_zulmira_17: 7387840977377079822
+      portrait_zulmira_18: -641290379887661362
+      portrait_zulmira_19: 8483276709152333388
+      portrait_zulmira_2: 8766997619959616905
+      portrait_zulmira_20: -2906133233851923963
+      portrait_zulmira_21: -5181439891960087183
+      portrait_zulmira_22: 4354845746302699058
+      portrait_zulmira_23: 3938619943306542233
+      portrait_zulmira_24: 1564665586248572308
+      portrait_zulmira_25: -663200866423287555
+      portrait_zulmira_26: 9007254303514019463
+      portrait_zulmira_27: 8007448468641404380
+      portrait_zulmira_28: -1157900755597645079
+      portrait_zulmira_29: -8583499462849433872
+      portrait_zulmira_3: -3735804438342903529
+      portrait_zulmira_30: -7531981680997316536
+      portrait_zulmira_31: 6211121469033784691
+      portrait_zulmira_32: -2891182029937281545
+      portrait_zulmira_33: -5848643669335967555
+      portrait_zulmira_34: -444812779786287990
+      portrait_zulmira_35: 4993001907398659523
+      portrait_zulmira_36: -5960121156638847637
+      portrait_zulmira_37: 6469104309311728348
+      portrait_zulmira_38: 2178273168204692107
+      portrait_zulmira_39: -3886125360846526005
+      portrait_zulmira_4: 7259687893378762938
+      portrait_zulmira_40: -4707142144041726648
+      portrait_zulmira_41: 4195983762880006035
+      portrait_zulmira_42: 6099383778531155941
+      portrait_zulmira_43: -6126454885180459873
+      portrait_zulmira_44: -6831974683543065067
+      portrait_zulmira_45: 4623400216694766397
+      portrait_zulmira_46: -7363444701678388894
+      portrait_zulmira_47: 6383801287150197003
+      portrait_zulmira_48: 104380071247274383
+      portrait_zulmira_49: 85545569858797599
+      portrait_zulmira_5: -7550595814531595413
+      portrait_zulmira_50: 3011776710930854158
+      portrait_zulmira_51: 4391314024292690081
+      portrait_zulmira_52: 832347744121362679
+      portrait_zulmira_53: -2049735558991015238
+      portrait_zulmira_54: -588531921546039077
+      portrait_zulmira_55: 1847119544545101057
+      portrait_zulmira_56: 4945380738780952545
+      portrait_zulmira_57: 5930588408231792015
+      portrait_zulmira_58: 4601278593021237593
+      portrait_zulmira_59: 7765637654479610201
+      portrait_zulmira_6: 7524906656378074092
+      portrait_zulmira_60: -4131371591747540064
+      portrait_zulmira_61: 3165899527588683890
+      portrait_zulmira_62: -2285459101866808716
+      portrait_zulmira_63: 2466918771214714699
+      portrait_zulmira_64: -7677805033722860137
+      portrait_zulmira_65: -4071118765351480052
+      portrait_zulmira_66: 6495617548429648142
+      portrait_zulmira_67: 2468511878817090267
+      portrait_zulmira_68: -9054243811653382642
+      portrait_zulmira_69: 7940360219962615693
+      portrait_zulmira_7: 4671969665533722523
+      portrait_zulmira_70: 5896026324145811223
+      portrait_zulmira_71: -7465095410699749343
+      portrait_zulmira_72: -3682287843918560356
+      portrait_zulmira_73: -6962961055264662610
+      portrait_zulmira_74: -7951374120228489816
+      portrait_zulmira_75: 6093015408069768631
+      portrait_zulmira_76: -2926954441058914670
+      portrait_zulmira_77: 3111841893383568036
+      portrait_zulmira_78: -1308496696678528594
+      portrait_zulmira_79: -2808423762422275482
+      portrait_zulmira_8: -5749227750892714019
+      portrait_zulmira_80: 6269607837142567963
+      portrait_zulmira_81: 3827770172735152411
+      portrait_zulmira_82: 7910931327077684869
+      portrait_zulmira_83: 8524074120252247857
+      portrait_zulmira_84: 6838485512208400781
+      portrait_zulmira_85: 4470040062952952053
+      portrait_zulmira_86: -3186142426092923317
+      portrait_zulmira_87: -1458725538365221874
+      portrait_zulmira_88: 9083201326004020337
+      portrait_zulmira_89: 7261019338191313441
+      portrait_zulmira_9: 4887843982233098705
+      portrait_zulmira_90: -168767644473965896
+      portrait_zulmira_91: -643712660654425220
+      portrait_zulmira_92: -9104499866954690970
+      portrait_zulmira_93: -5950462427676660824
+      portrait_zulmira_94: 7924454427088793627
+      portrait_zulmira_95: -7477313210648722375
+      portrait_zulmira_96: -2877360444103162154
+      portrait_zulmira_97: 3688024875509326601
+      portrait_zulmira_98: -4789354333247284777
+      portrait_zulmira_99: 1589726786752222922
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

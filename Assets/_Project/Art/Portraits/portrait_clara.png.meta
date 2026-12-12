@@ -1,0 +1,2639 @@
+fileFormatVersion: 2
+guid: be9ca5af9252fe142a4b4516be107f7a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3338306983194953340
+    second: portrait_clara_0
+  - first:
+      213: 2687655382831387261
+    second: portrait_clara_1
+  - first:
+      213: 2751496747708256454
+    second: portrait_clara_2
+  - first:
+      213: -9114838480278244876
+    second: portrait_clara_3
+  - first:
+      213: -6216465714719756179
+    second: portrait_clara_4
+  - first:
+      213: -4616807361805997885
+    second: portrait_clara_5
+  - first:
+      213: 2687555130034941266
+    second: portrait_clara_6
+  - first:
+      213: -9130807751656481606
+    second: portrait_clara_7
+  - first:
+      213: -9162888599218747828
+    second: portrait_clara_8
+  - first:
+      213: 3590426451042708074
+    second: portrait_clara_9
+  - first:
+      213: -839500650400038349
+    second: portrait_clara_10
+  - first:
+      213: -4180192412018703301
+    second: portrait_clara_11
+  - first:
+      213: 4922795911285954603
+    second: portrait_clara_12
+  - first:
+      213: -965087370677455229
+    second: portrait_clara_13
+  - first:
+      213: -4559926566994327742
+    second: portrait_clara_14
+  - first:
+      213: -6639244448016138848
+    second: portrait_clara_15
+  - first:
+      213: -7854280903112215051
+    second: portrait_clara_16
+  - first:
+      213: 9029648420511556843
+    second: portrait_clara_17
+  - first:
+      213: 4020372139360407266
+    second: portrait_clara_18
+  - first:
+      213: 484623790541536344
+    second: portrait_clara_19
+  - first:
+      213: 522685273256837580
+    second: portrait_clara_20
+  - first:
+      213: -92893603233892055
+    second: portrait_clara_21
+  - first:
+      213: -6043104968112173373
+    second: portrait_clara_22
+  - first:
+      213: 1429654204715787146
+    second: portrait_clara_23
+  - first:
+      213: 7277660283586186740
+    second: portrait_clara_24
+  - first:
+      213: -572446531247654999
+    second: portrait_clara_25
+  - first:
+      213: 8833404144654907962
+    second: portrait_clara_26
+  - first:
+      213: -637050829035169212
+    second: portrait_clara_27
+  - first:
+      213: 997030719929316292
+    second: portrait_clara_28
+  - first:
+      213: 4684514022110577686
+    second: portrait_clara_29
+  - first:
+      213: -7540063379818341065
+    second: portrait_clara_30
+  - first:
+      213: -4099477945002361917
+    second: portrait_clara_31
+  - first:
+      213: -7029140785447820066
+    second: portrait_clara_32
+  - first:
+      213: -4412885951592642690
+    second: portrait_clara_33
+  - first:
+      213: 2255712741595725178
+    second: portrait_clara_34
+  - first:
+      213: -8487711138960585174
+    second: portrait_clara_35
+  - first:
+      213: 3748869245899097236
+    second: portrait_clara_36
+  - first:
+      213: 6227320433950917978
+    second: portrait_clara_37
+  - first:
+      213: 2244884313589345846
+    second: portrait_clara_38
+  - first:
+      213: -8967195510932453489
+    second: portrait_clara_39
+  - first:
+      213: 4602299514230220237
+    second: portrait_clara_40
+  - first:
+      213: -2485882337421284953
+    second: portrait_clara_41
+  - first:
+      213: -2659035908871576066
+    second: portrait_clara_42
+  - first:
+      213: 7843094918718050728
+    second: portrait_clara_43
+  - first:
+      213: 7442159533660966476
+    second: portrait_clara_44
+  - first:
+      213: -892911458393579279
+    second: portrait_clara_45
+  - first:
+      213: 6704613811773237407
+    second: portrait_clara_46
+  - first:
+      213: -3954344608754866621
+    second: portrait_clara_47
+  - first:
+      213: 8807077604603590543
+    second: portrait_clara_48
+  - first:
+      213: 8071488193822522495
+    second: portrait_clara_49
+  - first:
+      213: -8792353685083645159
+    second: portrait_clara_50
+  - first:
+      213: -6317462703003575842
+    second: portrait_clara_51
+  - first:
+      213: -8484700904181794111
+    second: portrait_clara_52
+  - first:
+      213: -2087796671345620917
+    second: portrait_clara_53
+  - first:
+      213: -7528903166402435956
+    second: portrait_clara_54
+  - first:
+      213: -6601449782399643044
+    second: portrait_clara_55
+  - first:
+      213: -8753630348270737783
+    second: portrait_clara_56
+  - first:
+      213: 8191944472872785035
+    second: portrait_clara_57
+  - first:
+      213: -2884371608694067576
+    second: portrait_clara_58
+  - first:
+      213: -3603201285481522381
+    second: portrait_clara_59
+  - first:
+      213: 7486039396398003683
+    second: portrait_clara_60
+  - first:
+      213: -4624082152813474069
+    second: portrait_clara_61
+  - first:
+      213: -9175684345137876178
+    second: portrait_clara_62
+  - first:
+      213: -8533157331459454077
+    second: portrait_clara_63
+  - first:
+      213: -5588158099822957569
+    second: portrait_clara_64
+  - first:
+      213: -7122316668807179611
+    second: portrait_clara_65
+  - first:
+      213: 6983425203374953015
+    second: portrait_clara_66
+  - first:
+      213: 2357725910539081668
+    second: portrait_clara_67
+  - first:
+      213: 6526746675314884643
+    second: portrait_clara_68
+  - first:
+      213: -7048261140033034481
+    second: portrait_clara_69
+  - first:
+      213: 8163849512523519804
+    second: portrait_clara_70
+  - first:
+      213: 2291199148564694019
+    second: portrait_clara_71
+  - first:
+      213: 7044793090225431894
+    second: portrait_clara_72
+  - first:
+      213: -4018836535128930230
+    second: portrait_clara_73
+  - first:
+      213: -242964482679125392
+    second: portrait_clara_74
+  - first:
+      213: -6009124075802658484
+    second: portrait_clara_75
+  - first:
+      213: -8872099112049484075
+    second: portrait_clara_76
+  - first:
+      213: 5041643854287703171
+    second: portrait_clara_77
+  - first:
+      213: -1348912406375279715
+    second: portrait_clara_78
+  - first:
+      213: -8645155034070883805
+    second: portrait_clara_79
+  - first:
+      213: 8030442333514078444
+    second: portrait_clara_80
+  - first:
+      213: -7026727123459711157
+    second: portrait_clara_81
+  - first:
+      213: 7600350041152762640
+    second: portrait_clara_82
+  - first:
+      213: 6162897538189199509
+    second: portrait_clara_83
+  - first:
+      213: 329192829731341882
+    second: portrait_clara_84
+  - first:
+      213: -4647349976680027644
+    second: portrait_clara_85
+  - first:
+      213: -6259463433888611372
+    second: portrait_clara_86
+  - first:
+      213: -8235405604170987515
+    second: portrait_clara_87
+  - first:
+      213: -6881368829624859396
+    second: portrait_clara_88
+  - first:
+      213: 3551141038909202468
+    second: portrait_clara_89
+  - first:
+      213: -331552143386938305
+    second: portrait_clara_90
+  - first:
+      213: 5267817063414667224
+    second: portrait_clara_91
+  - first:
+      213: -5941937506186053336
+    second: portrait_clara_92
+  - first:
+      213: 1574461665424549210
+    second: portrait_clara_93
+  - first:
+      213: 8568156901877149868
+    second: portrait_clara_94
+  - first:
+      213: -2768357109548547855
+    second: portrait_clara_95
+  - first:
+      213: 4876188777552935707
+    second: portrait_clara_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portrait_clara_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2038
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48975736c73fba1d0800000000000000
+      internalID: -3338306983194953340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2010
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72d454b4587c4520800000000000000
+      internalID: 2687655382831387261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_2
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 2042
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c01bc7c6b74f2620800000000000000
+      internalID: 2751496747708256454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 2028
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f134f5d1b6918180800000000000000
+      internalID: -9114838480278244876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_4
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2043
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60fbb36e5daab9a0800000000000000
+      internalID: -6216465714719756179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_5
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2023
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c825235a2ecdefb0800000000000000
+      internalID: -4616807361805997885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_6
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1951
+        width: 92
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25de208c62d1c4520800000000000000
+      internalID: 2687555130034941266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 1969
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcd12a1abad84180800000000000000
+      internalID: -9130807751656481606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_8
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 1963
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c460717bd51e6d080800000000000000
+      internalID: -9162888599218747828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_9
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1930
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a219695d1c3d130800000000000000
+      internalID: 3590426451042708074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_10
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 2023
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33242383b9e7954f0800000000000000
+      internalID: -839500650400038349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_11
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2038
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3487dc1629fcf5c0800000000000000
+      internalID: -4180192412018703301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_12
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1809
+        width: 95
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28d1f99cc8415440800000000000000
+      internalID: 4922795911285954603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_13
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 2020
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386fd8d46225b92f0800000000000000
+      internalID: -965087370677455229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_14
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 2032
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247cf6462f2e7b0c0800000000000000
+      internalID: -4559926566994327742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_15
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 2034
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad730bc95aacd3a0800000000000000
+      internalID: -6639244448016138848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_16
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 2030
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5bcd3e12dfff290800000000000000
+      internalID: -7854280903112215051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_17
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 2041
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be42247b561cf4d70800000000000000
+      internalID: 9029648420511556843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_18
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 2029
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee447fe82b3bc730800000000000000
+      internalID: 4020372139360407266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_19
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 2042
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c7ee415cab9b600800000000000000
+      internalID: 484623790541536344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_20
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 2041
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc14dc99c73f04700800000000000000
+      internalID: 522685273256837580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_21
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1999
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929765192c9f5bef0800000000000000
+      internalID: -92893603233892055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_22
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 2024
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce864b9c04922ca0800000000000000
+      internalID: -6043104968112173373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_23
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 2000
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a836abface627d310800000000000000
+      internalID: 1429654204715787146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_24
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 2022
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd8f1f18717ff460800000000000000
+      internalID: 7277660283586186740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_25
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 2013
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7341ca9e24e08f0800000000000000
+      internalID: -572446531247654999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_26
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 2030
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a7e97a44e869a70800000000000000
+      internalID: 8833404144654907962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_27
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 1989
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a9d7f65adb827f0800000000000000
+      internalID: -637050829035169212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_28
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 2004
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3f983482a26dd00800000000000000
+      internalID: 997030719929316292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_29
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 2026
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614cc39feacb20140800000000000000
+      internalID: 4684514022110577686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_30
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 2020
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d1ff51e405c5790800000000000000
+      internalID: -7540063379818341065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_31
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 2013
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbf59b678abb17c0800000000000000
+      internalID: -4099477945002361917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_32
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 2023
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed42c2792b9737e90800000000000000
+      internalID: -7029140785447820066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_33
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2021
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7742058b9742c2c0800000000000000
+      internalID: -4412885951592642690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_34
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 2010
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7db22689c6ed4f10800000000000000
+      internalID: 2255712741595725178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_35
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 2013
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ec02e50b7953a80800000000000000
+      internalID: -8487711138960585174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_36
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 2021
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494c33f77b8a60430800000000000000
+      internalID: 3748869245899097236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1998
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a550d20e0f2eb6650800000000000000
+      internalID: 6227320433950917978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_38
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2001
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ee659a36e672f10800000000000000
+      internalID: 2244884313589345846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_39
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 2012
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87c46b613f1e8380800000000000000
+      internalID: -8967195510932453489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_40
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 1941
+        width: 32
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc525af2607aedf30800000000000000
+      internalID: 4602299514230220237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_41
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 2002
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a926945f2f508dd0800000000000000
+      internalID: -2485882337421284953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 117
+        height: 2006
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5a3b6dde4391bd0800000000000000
+      internalID: -2659035908871576066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1989
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a15cd9264548dc60800000000000000
+      internalID: 7843094918718050728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1972
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e06a56aacd74760800000000000000
+      internalID: 7442159533660966476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_45
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1982
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0239a62cdbb93f0800000000000000
+      internalID: -892911458393579279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1990
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98ebee3db29b0d50800000000000000
+      internalID: 6704613811773237407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_47
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1991
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3466fa387885f19c0800000000000000
+      internalID: -3954344608754866621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_48
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1989
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87f1b36b66093a70800000000000000
+      internalID: 8807077604603590543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_49
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1986
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cfc896fbfa30070800000000000000
+      internalID: 8071488193822522495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_50
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1980
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b1ef448e84bf580800000000000000
+      internalID: -8792353685083645159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_51
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2002
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed951b9942dd358a0800000000000000
+      internalID: -6317462703003575842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_52
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1975
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cafec44b79404a80800000000000000
+      internalID: -8484700904181794111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_53
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1990
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4883313df7a603e0800000000000000
+      internalID: -2087796671345620917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_54
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 1971
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84e442c576f38790800000000000000
+      internalID: -7528903166402435956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_55
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 1994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c525d7d1660f264a0800000000000000
+      internalID: -6601449782399643044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_56
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 1995
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9866e34b39bd48680800000000000000
+      internalID: -8753630348270737783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_57
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1731
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b849e456812afa170800000000000000
+      internalID: 8191944472872785035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1710
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e619fcd47a8f7d0800000000000000
+      internalID: -2884371608694067576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_59
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1714
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b94ac758bdefdc0800000000000000
+      internalID: -3603201285481522381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_60
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1656
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5f1e41b21c3e760800000000000000
+      internalID: 7486039396398003683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_61
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1631
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee445d08c5f3dfb0800000000000000
+      internalID: -4624082152813474069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_62
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1343
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23b1f4f3bb69a080800000000000000
+      internalID: -9175684345137876178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_63
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1344
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bc6dd1e92249980800000000000000
+      internalID: -8533157331459454077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_64
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 1156
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffba457c0dfd272b0800000000000000
+      internalID: -5588158099822957569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_65
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1155
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a297e1b9b2782d90800000000000000
+      internalID: -7122316668807179611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_66
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7329ca2093c1ae060800000000000000
+      internalID: 6983425203374953015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_67
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 1079
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c79a6f493358b020800000000000000
+      internalID: 2357725910539081668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_68
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 962
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3200b116589a39a50800000000000000
+      internalID: 6526746675314884643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_69
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 965
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07242026db8f2e90800000000000000
+      internalID: -7048261140033034481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_70
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 955
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37d5b1b0e1db4170800000000000000
+      internalID: 8163849512523519804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_71
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 807
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30440ef7c79fbcf10800000000000000
+      internalID: 2291199148564694019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_72
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 793
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655630b9df124c160800000000000000
+      internalID: 7044793090225431894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_73
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 773
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a484749c6793a38c0800000000000000
+      internalID: -4018836535128930230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_74
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 582
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07acfdc1711d0acf0800000000000000
+      internalID: -242964482679125392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_75
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 302
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49f882ad7d4b9ca0800000000000000
+      internalID: -6009124075802658484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_76
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 298
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de5b3e2dd8ffd480800000000000000
+      internalID: -8872099112049484075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_77
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 291
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c89daaf5487f540800000000000000
+      internalID: 5041643854287703171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_78
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 291
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9352e03053b74de0800000000000000
+      internalID: -1348912406375279715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_79
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 281
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322660eec4d360880800000000000000
+      internalID: -8645155034070883805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_80
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 284
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce89d5651ccd17f60800000000000000
+      internalID: 8030442333514078444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_81
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 276
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fd49019ec0c7e90800000000000000
+      internalID: -7026727123459711157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_82
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 258
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0133983181ed97960800000000000000
+      internalID: 7600350041152762640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_83
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 252
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59885e698a2078550800000000000000
+      internalID: 6162897538189199509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_84
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 244
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a360ebe6227819400800000000000000
+      internalID: 329192829731341882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_85
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 78
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a2115a1db418fb0800000000000000
+      internalID: -4647349976680027644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_86
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 68
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3c582cb2be129a0800000000000000
+      internalID: -6259463433888611372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_87
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 0
+        width: 98
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508802e6c36f5bd80800000000000000
+      internalID: -8235405604170987515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_88
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4c3cd22877080a0800000000000000
+      internalID: -6881368829624859396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_89
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420ae7bc5ff284130800000000000000
+      internalID: 3551141038909202468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_90
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34f6ec0517166bf0800000000000000
+      internalID: -331552143386938305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_91
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 56
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7929685bb0b1940800000000000000
+      internalID: 5267817063414667224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_92
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 41
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829b532e15ff98da0800000000000000
+      internalID: -5941937506186053336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_93
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55a918fa8c99d510800000000000000
+      internalID: 1574461665424549210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_94
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 18
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0f2346e4538e670800000000000000
+      internalID: 8568156901877149868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_95
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f08ee150e1d499d0800000000000000
+      internalID: -2768357109548547855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_clara_96
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 5
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bf9c7abd3bba340800000000000000
+      internalID: 4876188777552935707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portrait_clara_0: -3338306983194953340
+      portrait_clara_1: 2687655382831387261
+      portrait_clara_10: -839500650400038349
+      portrait_clara_11: -4180192412018703301
+      portrait_clara_12: 4922795911285954603
+      portrait_clara_13: -965087370677455229
+      portrait_clara_14: -4559926566994327742
+      portrait_clara_15: -6639244448016138848
+      portrait_clara_16: -7854280903112215051
+      portrait_clara_17: 9029648420511556843
+      portrait_clara_18: 4020372139360407266
+      portrait_clara_19: 484623790541536344
+      portrait_clara_2: 2751496747708256454
+      portrait_clara_20: 522685273256837580
+      portrait_clara_21: -92893603233892055
+      portrait_clara_22: -6043104968112173373
+      portrait_clara_23: 1429654204715787146
+      portrait_clara_24: 7277660283586186740
+      portrait_clara_25: -572446531247654999
+      portrait_clara_26: 8833404144654907962
+      portrait_clara_27: -637050829035169212
+      portrait_clara_28: 997030719929316292
+      portrait_clara_29: 4684514022110577686
+      portrait_clara_3: -9114838480278244876
+      portrait_clara_30: -7540063379818341065
+      portrait_clara_31: -4099477945002361917
+      portrait_clara_32: -7029140785447820066
+      portrait_clara_33: -4412885951592642690
+      portrait_clara_34: 2255712741595725178
+      portrait_clara_35: -8487711138960585174
+      portrait_clara_36: 3748869245899097236
+      portrait_clara_37: 6227320433950917978
+      portrait_clara_38: 2244884313589345846
+      portrait_clara_39: -8967195510932453489
+      portrait_clara_4: -6216465714719756179
+      portrait_clara_40: 4602299514230220237
+      portrait_clara_41: -2485882337421284953
+      portrait_clara_42: -2659035908871576066
+      portrait_clara_43: 7843094918718050728
+      portrait_clara_44: 7442159533660966476
+      portrait_clara_45: -892911458393579279
+      portrait_clara_46: 6704613811773237407
+      portrait_clara_47: -3954344608754866621
+      portrait_clara_48: 8807077604603590543
+      portrait_clara_49: 8071488193822522495
+      portrait_clara_5: -4616807361805997885
+      portrait_clara_50: -8792353685083645159
+      portrait_clara_51: -6317462703003575842
+      portrait_clara_52: -8484700904181794111
+      portrait_clara_53: -2087796671345620917
+      portrait_clara_54: -7528903166402435956
+      portrait_clara_55: -6601449782399643044
+      portrait_clara_56: -8753630348270737783
+      portrait_clara_57: 8191944472872785035
+      portrait_clara_58: -2884371608694067576
+      portrait_clara_59: -3603201285481522381
+      portrait_clara_6: 2687555130034941266
+      portrait_clara_60: 7486039396398003683
+      portrait_clara_61: -4624082152813474069
+      portrait_clara_62: -9175684345137876178
+      portrait_clara_63: -8533157331459454077
+      portrait_clara_64: -5588158099822957569
+      portrait_clara_65: -7122316668807179611
+      portrait_clara_66: 6983425203374953015
+      portrait_clara_67: 2357725910539081668
+      portrait_clara_68: 6526746675314884643
+      portrait_clara_69: -7048261140033034481
+      portrait_clara_7: -9130807751656481606
+      portrait_clara_70: 8163849512523519804
+      portrait_clara_71: 2291199148564694019
+      portrait_clara_72: 7044793090225431894
+      portrait_clara_73: -4018836535128930230
+      portrait_clara_74: -242964482679125392
+      portrait_clara_75: -6009124075802658484
+      portrait_clara_76: -8872099112049484075
+      portrait_clara_77: 5041643854287703171
+      portrait_clara_78: -1348912406375279715
+      portrait_clara_79: -8645155034070883805
+      portrait_clara_8: -9162888599218747828
+      portrait_clara_80: 8030442333514078444
+      portrait_clara_81: -7026727123459711157
+      portrait_clara_82: 7600350041152762640
+      portrait_clara_83: 6162897538189199509
+      portrait_clara_84: 329192829731341882
+      portrait_clara_85: -4647349976680027644
+      portrait_clara_86: -6259463433888611372
+      portrait_clara_87: -8235405604170987515
+      portrait_clara_88: -6881368829624859396
+      portrait_clara_89: 3551141038909202468
+      portrait_clara_9: 3590426451042708074
+      portrait_clara_90: -331552143386938305
+      portrait_clara_91: 5267817063414667224
+      portrait_clara_92: -5941937506186053336
+      portrait_clara_93: 1574461665424549210
+      portrait_clara_94: 8568156901877149868
+      portrait_clara_95: -2768357109548547855
+      portrait_clara_96: 4876188777552935707
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

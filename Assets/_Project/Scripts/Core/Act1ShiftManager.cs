@@ -67,6 +67,7 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private GameOverUI gameOverUI;
         [SerializeField] private EndingScreenUI endingScreenUI;
         [SerializeField] private AuditorManualUI auditorManual;
+        [SerializeField] private DayDirectiveMemoUI dayDirectiveMemo;
 
         [Header("Casos Obrigatórios de História — Dia 1")]
         [SerializeField] private SoulCaseData day1Case1_Zulmira;
@@ -440,6 +441,11 @@ namespace TribunalDasAlmas.Core
             if (subtitleUI != null)
             {
                 subtitleUI.ClearSubtitle();
+            }
+
+            if (dayDirectiveMemo != null)
+            {
+                dayDirectiveMemo.SetDay(_currentDay);
             }
 
             if (shiftClock != null)
@@ -980,9 +986,15 @@ namespace TribunalDasAlmas.Core
             return true;
         }
 
+        public int GetMaxAllowedLucidityForDay(int completedDay)
+        {
+            return completedDay <= 1 ? 1 : 2;
+        }
+
         public bool TryBuyLucidityFragment(out string recoveredMemoryText)
         {
-            if (_lucidityLevel >= 2 || _totalCredits < CostLucidityFragment)
+            int maxAllowed = GetMaxAllowedLucidityForDay(_currentDay);
+            if (_lucidityLevel >= maxAllowed || _lucidityLevel >= 2 || _totalCredits < CostLucidityFragment)
             {
                 recoveredMemoryText = string.Empty;
                 return false;
@@ -1234,9 +1246,15 @@ namespace TribunalDasAlmas.Core
             return next;
         }
 
+        protected override bool ShouldSpawnRelicsForCurrentCase()
+        {
+            return _currentDay >= 2;
+        }
+
         private void ConfigureDayToolUnlocks(int day, int soulNumberInDay)
         {
-            bool unlockScaleM2 = day >= 2 || (day == 1 && soulNumberInDay >= 2);
+            // Dia 1: puramente investigativo (documentos cruzados); Balança, Relíquias, Tinta e Interfone abrem juntos no Dia 2.
+            bool unlockScaleM2 = day >= 2;
             bool unlockInkM3 = day >= 2;
             _isIntercomUnlocked = day >= 2;
 
@@ -1340,6 +1358,11 @@ namespace TribunalDasAlmas.Core
             if (subtitleUI != null)
             {
                 subtitleUI.ClearSubtitle();
+            }
+
+            if (dayDirectiveMemo != null)
+            {
+                dayDirectiveMemo.SetDay(_currentDay);
             }
 
             // Fechamento contábil com Taxa Obrigatória de Manutenção & Arquivo (-15 CR)
@@ -1540,6 +1563,16 @@ namespace TribunalDasAlmas.Core
                     endingScreenUI = endObj.AddComponent<EndingScreenUI>();
                 }
             }
+
+            if (dayDirectiveMemo == null)
+            {
+                dayDirectiveMemo = FindFirstObjectByType<DayDirectiveMemoUI>();
+                if (dayDirectiveMemo == null)
+                {
+                    GameObject memoObj = new GameObject("UI_DayDirectiveMemo");
+                    dayDirectiveMemo = memoObj.AddComponent<DayDirectiveMemoUI>();
+                }
+            }
         }
 
         private bool IsHelenaCase(SoulCaseData caseData)
@@ -1689,6 +1722,11 @@ namespace TribunalDasAlmas.Core
             if (auditorManual == null)
             {
                 auditorManual = FindFirstObjectByType<AuditorManualUI>();
+            }
+
+            if (dayDirectiveMemo == null)
+            {
+                dayDirectiveMemo = FindFirstObjectByType<DayDirectiveMemoUI>();
             }
         }
     }

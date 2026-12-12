@@ -118,7 +118,12 @@ namespace TribunalDasAlmas.Mechanics
                 scaleLegendPlateText.text = "SOBE: ALTRUÍSMO | RETO: NEUTRO | CAI: CULPA";
             }
 
-            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
+            if (scaleLegendPlateText != null)
+            {
+                scaleLegendPlateText.gameObject.SetActive(false);
+            }
+
+            UpdateScaleResultText(isLocked ? "BLOQUEADA — DIA 2" : string.Empty, ColorCreamText);
         }
 
         private void OnEnable()
@@ -184,7 +189,7 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             ApplyLockedVisualState();
-            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
+            UpdateScaleResultText(isLocked ? "BLOQUEADA — DIA 2" : string.Empty, ColorCreamText);
         }
 
         /// <summary>
@@ -197,7 +202,7 @@ namespace TribunalDasAlmas.Mechanics
             _targetBeamAngle = neutralAngle;
             _activeTiltSpeed = smoothTiltSpeed;
             StopAllScaleParticles();
-            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
+            UpdateScaleResultText(isLocked ? "BLOQUEADA — DIA 2" : string.Empty, ColorCreamText);
         }
 
         /// <summary>
@@ -481,7 +486,6 @@ namespace TribunalDasAlmas.Mechanics
                 case KarmicWeightType.Neutral:
                     _targetBeamAngle = neutralAngle;
                     _activeTiltSpeed = smoothTiltSpeed;
-                    UpdateScaleResultText("RESULTADO: EQUILÍBRIO NEUTRO (0)", ColorCreamText);
                     break;
 
                 case KarmicWeightType.HeavyGuilt:
@@ -490,7 +494,6 @@ namespace TribunalDasAlmas.Mechanics
                     _activeTiltSpeed = abruptHeavyTiltSpeed;
                     PlayParticles(heavyGuiltSootParticles);
                     TriggerCameraShake(heavyGuiltShakePixels, heavyGuiltShakeDuration);
-                    UpdateScaleResultText("RESULTADO: CULPA GRAVE (+1)", ColorVioletResult);
                     break;
 
                 case KarmicWeightType.AltruisticLevitation:
@@ -498,9 +501,11 @@ namespace TribunalDasAlmas.Mechanics
                     _targetBeamAngle = altruisticLevitationAngle;
                     _activeTiltSpeed = smoothTiltSpeed;
                     PlayParticles(altruisticGoldParticles);
-                    UpdateScaleResultText("RESULTADO: SACRIFÍCIO ALTRUÍSTA (-1)", ColorGoldenGlow);
                     break;
             }
+
+            // Mantém a Balança 100% diegética (sem texto spoiler no prato)
+            UpdateScaleResultText(string.Empty, ColorCreamText);
 
             AudioManager.Instance?.PlayScaleResult(weight);
 
@@ -517,7 +522,7 @@ namespace TribunalDasAlmas.Mechanics
             _targetBeamAngle = neutralAngle;
             _activeTiltSpeed = smoothTiltSpeed;
             StopAllScaleParticles();
-            UpdateScaleResultText(isLocked ? "BLOQUEADA PELA DIRETORIA" : "AGUARDANDO RELÍQUIA...", ColorCreamText);
+            UpdateScaleResultText(isLocked ? "BLOQUEADA — DIA 2" : string.Empty, ColorCreamText);
         }
 
         private void UpdateScaleResultText(string message, Color color)

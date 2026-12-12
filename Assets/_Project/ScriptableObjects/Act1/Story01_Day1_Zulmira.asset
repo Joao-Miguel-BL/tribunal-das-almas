@@ -52,3 +52,5 @@ MonoBehaviour:
     pra merecer isso?!"
   lucidityExtraQuestion: 
   lucidityExtraAnswer: 
+  customPortrait: {fileID: 21300000, guid: 01e8ec9b71a55ac43ab415568dcc2328, type: 3}
+  modularPortraitSeed: 0

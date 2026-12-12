@@ -41,6 +41,7 @@ namespace TribunalDasAlmas.UI
 
         [Header("Referências (Opcional)")]
         [SerializeField] private TMP_FontAsset customFontAsset;
+        [SerializeField] private Sprite gameOverBackgroundSprite;
 
         private Canvas _canvas;
         private GameObject _root;
@@ -173,7 +174,90 @@ namespace TribunalDasAlmas.UI
             rootRect.anchorMax = Vector2.one;
             rootRect.offsetMin = Vector2.zero;
             rootRect.offsetMax = Vector2.zero;
-            _root.AddComponent<Image>().color = ColorBackdrop;
+            Image rootBgImg = _root.AddComponent<Image>();
+
+            if (gameOverBackgroundSprite != null)
+            {
+                rootBgImg.sprite = gameOverBackgroundSprite;
+                rootBgImg.preserveAspect = false;
+                rootBgImg.color = Color.white;
+
+                // Caixa metálica rebitada na parte inferior da arte (60% superiores preservados!)
+                GameObject bottomBox = new GameObject("GameOver_BottomMetallicBox");
+                bottomBox.transform.SetParent(_root.transform, false);
+                RectTransform bbRect = bottomBox.AddComponent<RectTransform>();
+                bbRect.anchorMin = new Vector2(0.035f, 0.045f);
+                bbRect.anchorMax = new Vector2(0.965f, 0.36f);
+                bbRect.offsetMin = Vector2.zero;
+                bbRect.offsetMax = Vector2.zero;
+
+                CreateText(
+                    "GameOverTitle",
+                    bottomBox.transform,
+                    new Vector2(0.02f, 0.77f),
+                    new Vector2(0.98f, 0.97f),
+                    "DEMISSÃO SUMÁRIA — AUTO DE EXPURGO FUNCIONAL",
+                    30f,
+                    FontStyles.Bold,
+                    TextAlignmentOptions.Center,
+                    new Color32(0xFF, 0x6B, 0x6B, 0xFF));
+
+                _narrativeText = CreateText(
+                    "NarrativeText",
+                    bottomBox.transform,
+                    new Vector2(0.02f, 0.05f),
+                    new Vector2(0.49f, 0.75f),
+                    string.Empty,
+                    18f,
+                    FontStyles.Normal,
+                    TextAlignmentOptions.TopLeft,
+                    ColorPaperCream);
+                _narrativeText.enableAutoSizing = true;
+                _narrativeText.fontSizeMin = 14f;
+                _narrativeText.fontSizeMax = 19f;
+
+                _statsText = CreateText(
+                    "StatsText",
+                    bottomBox.transform,
+                    new Vector2(0.51f, 0.05f),
+                    new Vector2(0.75f, 0.75f),
+                    string.Empty,
+                    18f,
+                    FontStyles.Normal,
+                    TextAlignmentOptions.TopLeft,
+                    ColorPaperCream);
+                _statsText.enableAutoSizing = true;
+                _statsText.fontSizeMin = 14f;
+                _statsText.fontSizeMax = 19f;
+
+                CreateButton(
+                    "Btn_ReiniciarDia",
+                    bottomBox.transform,
+                    new Vector2(0.77f, 0.42f),
+                    new Vector2(0.985f, 0.74f),
+                    "REINICIAR DIA ATUAL",
+                    ColorOlive,
+                    ColorGold,
+                    ColorPaperCream,
+                    19f,
+                    OnRestartDayClicked);
+
+                CreateButton(
+                    "Btn_VoltarMenu",
+                    bottomBox.transform,
+                    new Vector2(0.77f, 0.06f),
+                    new Vector2(0.985f, 0.38f),
+                    "VOLTAR AO MENU PRINCIPAL",
+                    ColorSteel,
+                    ColorCrimson,
+                    ColorPaperCream,
+                    18f,
+                    OnReturnToMenuClicked);
+
+                return;
+            }
+
+            rootBgImg.color = ColorBackdrop;
 
             GameObject borderObj = new GameObject("GameOver_Border");
             borderObj.transform.SetParent(_root.transform, false);

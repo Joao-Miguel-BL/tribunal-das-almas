@@ -1,0 +1,2249 @@
+fileFormatVersion: 2
+guid: 24152e591ad9a3f4f96b18b7913bc72c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5741337243434624540
+    second: portrait_helena_0
+  - first:
+      213: 4613485006703338035
+    second: portrait_helena_1
+  - first:
+      213: -1868371966436066781
+    second: portrait_helena_2
+  - first:
+      213: -1259698996803962498
+    second: portrait_helena_3
+  - first:
+      213: 5134167161215967167
+    second: portrait_helena_4
+  - first:
+      213: -3916337890940792690
+    second: portrait_helena_5
+  - first:
+      213: 3755358182596551242
+    second: portrait_helena_6
+  - first:
+      213: -1234682462579548142
+    second: portrait_helena_7
+  - first:
+      213: -1894976156746663800
+    second: portrait_helena_8
+  - first:
+      213: -4745656521121389675
+    second: portrait_helena_9
+  - first:
+      213: -3613897805268461049
+    second: portrait_helena_10
+  - first:
+      213: -7425018751138557917
+    second: portrait_helena_11
+  - first:
+      213: -1259095997854330371
+    second: portrait_helena_12
+  - first:
+      213: -1098401047804376711
+    second: portrait_helena_13
+  - first:
+      213: -8997750559110804113
+    second: portrait_helena_14
+  - first:
+      213: 3782019033326911717
+    second: portrait_helena_15
+  - first:
+      213: -9147484178333079080
+    second: portrait_helena_16
+  - first:
+      213: -9115986858221217224
+    second: portrait_helena_17
+  - first:
+      213: -3719860099808104200
+    second: portrait_helena_18
+  - first:
+      213: 5569374424582150493
+    second: portrait_helena_19
+  - first:
+      213: -5837057193019539994
+    second: portrait_helena_20
+  - first:
+      213: -4420653544710474134
+    second: portrait_helena_21
+  - first:
+      213: -1517333984634136409
+    second: portrait_helena_22
+  - first:
+      213: -4260456005288944428
+    second: portrait_helena_23
+  - first:
+      213: -1197104639165900349
+    second: portrait_helena_24
+  - first:
+      213: -206113633963917380
+    second: portrait_helena_25
+  - first:
+      213: -3224099329636149696
+    second: portrait_helena_26
+  - first:
+      213: -7846529129767981252
+    second: portrait_helena_27
+  - first:
+      213: 3454918239687359541
+    second: portrait_helena_28
+  - first:
+      213: -7982452484157903448
+    second: portrait_helena_29
+  - first:
+      213: 4467266607681554686
+    second: portrait_helena_30
+  - first:
+      213: 6112720950615127850
+    second: portrait_helena_31
+  - first:
+      213: 1919060738614404708
+    second: portrait_helena_32
+  - first:
+      213: -2199268678403433239
+    second: portrait_helena_33
+  - first:
+      213: -2571124146443660220
+    second: portrait_helena_34
+  - first:
+      213: 1139402179586336476
+    second: portrait_helena_35
+  - first:
+      213: -1054724753666459146
+    second: portrait_helena_36
+  - first:
+      213: -3563012500954765095
+    second: portrait_helena_37
+  - first:
+      213: 1208788908980297098
+    second: portrait_helena_38
+  - first:
+      213: 7152197698248150004
+    second: portrait_helena_39
+  - first:
+      213: 4469750661363033877
+    second: portrait_helena_40
+  - first:
+      213: 525503745244122538
+    second: portrait_helena_41
+  - first:
+      213: 3036827951308106632
+    second: portrait_helena_42
+  - first:
+      213: -8129515030421410954
+    second: portrait_helena_43
+  - first:
+      213: -6322598184092036879
+    second: portrait_helena_44
+  - first:
+      213: -7677941927244434069
+    second: portrait_helena_45
+  - first:
+      213: 4665373346507704079
+    second: portrait_helena_46
+  - first:
+      213: -7080990890020286350
+    second: portrait_helena_47
+  - first:
+      213: 2016354841290645109
+    second: portrait_helena_48
+  - first:
+      213: -5772179633326539609
+    second: portrait_helena_49
+  - first:
+      213: -4905772781620647463
+    second: portrait_helena_50
+  - first:
+      213: 860313963864388029
+    second: portrait_helena_51
+  - first:
+      213: 6817119077117722160
+    second: portrait_helena_52
+  - first:
+      213: 2390181474686611853
+    second: portrait_helena_53
+  - first:
+      213: -4118354780326095150
+    second: portrait_helena_54
+  - first:
+      213: 5119803887506919519
+    second: portrait_helena_55
+  - first:
+      213: -1061518546388285587
+    second: portrait_helena_56
+  - first:
+      213: 6843923128021947703
+    second: portrait_helena_57
+  - first:
+      213: -938334383475719508
+    second: portrait_helena_58
+  - first:
+      213: -7141019741972809668
+    second: portrait_helena_59
+  - first:
+      213: 8795681628252787483
+    second: portrait_helena_60
+  - first:
+      213: 148876162552227534
+    second: portrait_helena_61
+  - first:
+      213: 7395289434177665021
+    second: portrait_helena_62
+  - first:
+      213: 3041920814310566044
+    second: portrait_helena_63
+  - first:
+      213: -7499997060842614540
+    second: portrait_helena_64
+  - first:
+      213: 1346229900279507209
+    second: portrait_helena_65
+  - first:
+      213: 9156096864394325827
+    second: portrait_helena_66
+  - first:
+      213: -5773996700105625581
+    second: portrait_helena_67
+  - first:
+      213: 388732082320178233
+    second: portrait_helena_68
+  - first:
+      213: -6979906614820218021
+    second: portrait_helena_69
+  - first:
+      213: 8177137320380938250
+    second: portrait_helena_70
+  - first:
+      213: 2202346274171522534
+    second: portrait_helena_71
+  - first:
+      213: -48954453592477370
+    second: portrait_helena_72
+  - first:
+      213: 8802490150899034927
+    second: portrait_helena_73
+  - first:
+      213: -7565322822873982290
+    second: portrait_helena_74
+  - first:
+      213: 2765909682668680456
+    second: portrait_helena_75
+  - first:
+      213: 3138567042101169788
+    second: portrait_helena_76
+  - first:
+      213: -8231321735350376448
+    second: portrait_helena_77
+  - first:
+      213: -1133253672915621962
+    second: portrait_helena_78
+  - first:
+      213: 475113199726070184
+    second: portrait_helena_79
+  - first:
+      213: 4711860669487485416
+    second: portrait_helena_80
+  - first:
+      213: 5828890587082334030
+    second: portrait_helena_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portrait_helena_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9db5d223ca250b0800000000000000
+      internalID: -5741337243434624540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_1
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 2032
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332a4299b24660040800000000000000
+      internalID: 4613485006703338035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1839
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ab74878953216e0800000000000000
+      internalID: -1868371966436066781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_3
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1832
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e797593cf66a48ee0800000000000000
+      internalID: -1259698996803962498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1822
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfd0c5c4d9304740800000000000000
+      internalID: 5134167161215967167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_5
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1814
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e805216107f56a9c0800000000000000
+      internalID: -3916337890940792690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1789
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42260ece56bd1430800000000000000
+      internalID: 3755358182596551242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_7
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1792
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210aa8787d68ddee0800000000000000
+      internalID: -1234682462579548142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1774
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888b747b931b3b5e0800000000000000
+      internalID: -1894976156746663800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_9
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1779
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5932b80a98a042eb0800000000000000
+      internalID: -4745656521121389675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1760
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ad866e71bd8ddc0800000000000000
+      internalID: -3613897805268461049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1756
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32095c709c805f890800000000000000
+      internalID: -7425018751138557917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_12
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1763
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1d6c56cdac68ee0800000000000000
+      internalID: -1259095997854330371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1737
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97904bc0112b1c0f0800000000000000
+      internalID: -1098401047804376711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_14
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1752
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6dc0a2e981912380800000000000000
+      internalID: -8997750559110804113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_15
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1750
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e08737d54e6c7430800000000000000
+      internalID: 3782019033326911717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1732
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d963f1fa9b9d0180800000000000000
+      internalID: -9147484178333079080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_17
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1727
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a589240428d7180800000000000000
+      internalID: -9115986858221217224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1734
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0f9c8a2f6606cc0800000000000000
+      internalID: -3719860099808104200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1727
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d595d5608846a4d40800000000000000
+      internalID: 5569374424582150493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_20
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1716
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed7e64b86b9efea0800000000000000
+      internalID: -5837057193019539994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_21
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1717
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66f570d50fa6a2c0800000000000000
+      internalID: -4420653544710474134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_22
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1715
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a81148b7c851fae0800000000000000
+      internalID: -1517333984634136409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_23
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1710
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc929706d1dfd4c0800000000000000
+      internalID: -4260456005288944428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1715
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c95b875ca7036fe0800000000000000
+      internalID: -1197104639165900349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_25
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1599
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf3730fdbcb32df0800000000000000
+      internalID: -206113633963917380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1577
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0465670edb2b143d0800000000000000
+      internalID: -3224099329636149696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1545
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fac6444578b1390800000000000000
+      internalID: -7846529129767981252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_28
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1543
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c359485d552ff20800000000000000
+      internalID: 3454918239687359541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_29
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 848
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad655d22c1a83190800000000000000
+      internalID: -7982452484157903448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 307
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8c2d3af4beefd30800000000000000
+      internalID: 4467266607681554686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27b088615fb4d450800000000000000
+      internalID: 6112720950615127850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_32
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 293
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466a28bf29fd1aa10800000000000000
+      internalID: 1919060738614404708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_33
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 296
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecde1a0ac0aa71e0800000000000000
+      internalID: -2199268678403433239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_34
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 287
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444dbc11638815cd0800000000000000
+      internalID: -2571124146443660220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_35
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6ac8ade38ffcf00800000000000000
+      internalID: 1139402179586336476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_36
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 132
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f936e9bc6ddc51f0800000000000000
+      internalID: -1054724753666459146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_37
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8a05e0203ad8ec0800000000000000
+      internalID: -3563012500954765095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_38
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 108
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dd338bb1b76c010800000000000000
+      internalID: 1208788908980297098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_39
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb827f99e5b14360800000000000000
+      internalID: 7152197698248150004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_40
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 103
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5176c157b8eb70e30800000000000000
+      internalID: 4469750661363033877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_41
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 101
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadc96f3fd6fa4700800000000000000
+      internalID: 525503745244122538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_42
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 105
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b62b19eeaf42a20800000000000000
+      internalID: 3036827951308106632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_43
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 100
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b688fd6292e2f80800000000000000
+      internalID: -8129515030421410954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_44
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 90
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f01aab337e9148a0800000000000000
+      internalID: -6322598184092036879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_45
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 100
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6574842f78727590800000000000000
+      internalID: -7677941927244434069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_46
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 97
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07ca27275cbeb040800000000000000
+      internalID: 4665373346507704079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_47
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 97
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270509e5d444bbd90800000000000000
+      internalID: -7080990890020286350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_48
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 97
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e94488b088bfb10800000000000000
+      internalID: 2016354841290645109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_49
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 82
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acb3dfa43915efa0800000000000000
+      internalID: -5772179633326539609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_50
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 83
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9a8b2a5a13bebb0800000000000000
+      internalID: -4905772781620647463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_51
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 76
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1f173fdf270fb00800000000000000
+      internalID: 860313963864388029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_52
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 63
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ef3279ea54b9e50800000000000000
+      internalID: 6817119077117722160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_53
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 71
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d813a633361ab2120800000000000000
+      internalID: 2390181474686611853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_54
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 69
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d691a3b52aa8d6c0800000000000000
+      internalID: -4118354780326095150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_55
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 76
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50938282823d0740800000000000000
+      internalID: 5119803887506919519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_56
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 66
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d678908918ab441f0800000000000000
+      internalID: -1061518546388285587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_57
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 53
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73514d303df7afe50800000000000000
+      internalID: 6843923128021947703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_58
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 54
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2056889dd5af2f0800000000000000
+      internalID: -938334383475719508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_59
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 53
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38b8a1216006ec90800000000000000
+      internalID: -7141019741972809668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_60
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13df61e6d9801a70800000000000000
+      internalID: 8795681628252787483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_61
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 50
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6e270c41ae01200800000000000000
+      internalID: 148876162552227534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_62
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 56
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7fb57fe8851a660800000000000000
+      internalID: 7395289434177665021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_63
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 54
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9829d32dd2173a20800000000000000
+      internalID: 3041920814310566044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_64
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 50
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0900ce868aae790800000000000000
+      internalID: -7499997060842614540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_65
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9096b2036f4cea210800000000000000
+      internalID: 1346229900279507209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_66
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 39
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34faa4b469df01f70800000000000000
+      internalID: 9156096864394325827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_67
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3103debd794aedfa0800000000000000
+      internalID: -5773996700105625581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_68
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 40
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cfd7fe4cd056500800000000000000
+      internalID: 388732082320178233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_69
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 37
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bdd3a3ae3622f90800000000000000
+      internalID: -6979906614820218021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_70
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 0
+        width: 63
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0835ec81170b7170800000000000000
+      internalID: 8177137320380938250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_71
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed0660944e409e10800000000000000
+      internalID: 2202346274171522534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_72
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 22
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641727f0f24125ff0800000000000000
+      internalID: -48954453592477370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_73
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b2637972ab82a70800000000000000
+      internalID: 8802490150899034927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_74
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaad073b9f2920790800000000000000
+      internalID: -7565322822873982290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_75
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805b744b33c726620800000000000000
+      internalID: 2765909682668680456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_76
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 5
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e4030981e6e8b20800000000000000
+      internalID: 3138567042101169788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_77
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 6
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0082d7c3e7874cd80800000000000000
+      internalID: -8231321735350376448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_78
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 4
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b72579e9cfd540f0800000000000000
+      internalID: -1133253672915621962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_79
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 6
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a985c910f0f79600800000000000000
+      internalID: 475113199726070184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_80
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 0
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e19feb7054e36140800000000000000
+      internalID: 4711860669487485416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_helena_81
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 1
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f19ad2b1164e050800000000000000
+      internalID: 5828890587082334030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portrait_helena_0: -5741337243434624540
+      portrait_helena_1: 4613485006703338035
+      portrait_helena_10: -3613897805268461049
+      portrait_helena_11: -7425018751138557917
+      portrait_helena_12: -1259095997854330371
+      portrait_helena_13: -1098401047804376711
+      portrait_helena_14: -8997750559110804113
+      portrait_helena_15: 3782019033326911717
+      portrait_helena_16: -9147484178333079080
+      portrait_helena_17: -9115986858221217224
+      portrait_helena_18: -3719860099808104200
+      portrait_helena_19: 5569374424582150493
+      portrait_helena_2: -1868371966436066781
+      portrait_helena_20: -5837057193019539994
+      portrait_helena_21: -4420653544710474134
+      portrait_helena_22: -1517333984634136409
+      portrait_helena_23: -4260456005288944428
+      portrait_helena_24: -1197104639165900349
+      portrait_helena_25: -206113633963917380
+      portrait_helena_26: -3224099329636149696
+      portrait_helena_27: -7846529129767981252
+      portrait_helena_28: 3454918239687359541
+      portrait_helena_29: -7982452484157903448
+      portrait_helena_3: -1259698996803962498
+      portrait_helena_30: 4467266607681554686
+      portrait_helena_31: 6112720950615127850
+      portrait_helena_32: 1919060738614404708
+      portrait_helena_33: -2199268678403433239
+      portrait_helena_34: -2571124146443660220
+      portrait_helena_35: 1139402179586336476
+      portrait_helena_36: -1054724753666459146
+      portrait_helena_37: -3563012500954765095
+      portrait_helena_38: 1208788908980297098
+      portrait_helena_39: 7152197698248150004
+      portrait_helena_4: 5134167161215967167
+      portrait_helena_40: 4469750661363033877
+      portrait_helena_41: 525503745244122538
+      portrait_helena_42: 3036827951308106632
+      portrait_helena_43: -8129515030421410954
+      portrait_helena_44: -6322598184092036879
+      portrait_helena_45: -7677941927244434069
+      portrait_helena_46: 4665373346507704079
+      portrait_helena_47: -7080990890020286350
+      portrait_helena_48: 2016354841290645109
+      portrait_helena_49: -5772179633326539609
+      portrait_helena_5: -3916337890940792690
+      portrait_helena_50: -4905772781620647463
+      portrait_helena_51: 860313963864388029
+      portrait_helena_52: 6817119077117722160
+      portrait_helena_53: 2390181474686611853
+      portrait_helena_54: -4118354780326095150
+      portrait_helena_55: 5119803887506919519
+      portrait_helena_56: -1061518546388285587
+      portrait_helena_57: 6843923128021947703
+      portrait_helena_58: -938334383475719508
+      portrait_helena_59: -7141019741972809668
+      portrait_helena_6: 3755358182596551242
+      portrait_helena_60: 8795681628252787483
+      portrait_helena_61: 148876162552227534
+      portrait_helena_62: 7395289434177665021
+      portrait_helena_63: 3041920814310566044
+      portrait_helena_64: -7499997060842614540
+      portrait_helena_65: 1346229900279507209
+      portrait_helena_66: 9156096864394325827
+      portrait_helena_67: -5773996700105625581
+      portrait_helena_68: 388732082320178233
+      portrait_helena_69: -6979906614820218021
+      portrait_helena_7: -1234682462579548142
+      portrait_helena_70: 8177137320380938250
+      portrait_helena_71: 2202346274171522534
+      portrait_helena_72: -48954453592477370
+      portrait_helena_73: 8802490150899034927
+      portrait_helena_74: -7565322822873982290
+      portrait_helena_75: 2765909682668680456
+      portrait_helena_76: 3138567042101169788
+      portrait_helena_77: -8231321735350376448
+      portrait_helena_78: -1133253672915621962
+      portrait_helena_79: 475113199726070184
+      portrait_helena_8: -1894976156746663800
+      portrait_helena_80: 4711860669487485416
+      portrait_helena_81: 5828890587082334030
+      portrait_helena_9: -4745656521121389675
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

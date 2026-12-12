@@ -52,6 +52,7 @@ namespace TribunalDasAlmas.UI
 
         [Header("Referências (Opcional)")]
         [SerializeField] private TMP_FontAsset customFontAsset;
+        [SerializeField] private Sprite ledgerBackgroundSprite;
 
         private Canvas _canvas;
         private GameObject _root;
@@ -285,12 +286,19 @@ namespace TribunalDasAlmas.UI
                 _tonicText.text = "<b>Tônico de Esquecimento da Diretoria (GRÁTIS — 1x/dia)</b>\nRemove 1 Auto de Infração de Kael, mas reduz sua Lucidez (-1).";
             }
 
-            // 5. Resgatar Fragmento de 1968 — Lucidez (25 CR, até Nível 2)
+            // 5. Resgatar Fragmento de 1968 — Lucidez (25 CR, travado por dia: Nível 1 após Dia 1, Nível 2 após Dia 2)
+            int maxAllowedLucidity = _shiftManager.GetMaxAllowedLucidityForDay(_latestSummary.dayNumber);
             if (lucidity >= 2)
             {
                 _lucidityButton.interactable = false;
                 _lucidityImage.color = ColorDisabled;
                 _lucidityText.text = "<b>Fragmento de 1968 — Lucidez</b> — <color=#D4AF37>MÁXIMO (2/2)</color>";
+            }
+            else if (lucidity >= maxAllowedLucidity)
+            {
+                _lucidityButton.interactable = false;
+                _lucidityImage.color = ColorDisabled;
+                _lucidityText.text = "<b>Fragmento de 1968 — Lucidez</b>\n<color=#D4AF37><b>FRAGMENTO 2 LIBERADO APÓS O DIA 2</b></color>";
             }
             else if (balance < Act1ShiftManager.CostLucidityFragment)
             {
@@ -454,6 +462,93 @@ namespace TribunalDasAlmas.UI
             bgRect.offsetMin = Vector2.zero;
             bgRect.offsetMax = Vector2.zero;
             Image bgImg = _root.AddComponent<Image>();
+
+            if (ledgerBackgroundSprite != null)
+            {
+                bgImg.sprite = ledgerBackgroundSprite;
+                bgImg.preserveAspect = false;
+                bgImg.color = Color.white;
+
+                // Faixa discreta no topo escuro de madeira
+                GameObject topHeader = new GameObject("Ledger_Header");
+                topHeader.transform.SetParent(_root.transform, false);
+                RectTransform thRect = topHeader.AddComponent<RectTransform>();
+                thRect.anchorMin = new Vector2(0.06f, 0.91f);
+                thRect.anchorMax = new Vector2(0.94f, 0.985f);
+                thRect.offsetMin = Vector2.zero;
+                thRect.offsetMax = Vector2.zero;
+                topHeader.AddComponent<Image>().color = new Color(0.08f, 0.07f, 0.06f, 0.78f);
+
+                _headerTitleText = CreateText("HeaderTitle", topHeader.transform, new Vector2(0.02f, 0.05f), new Vector2(0.56f, 0.95f), "BALANCETE DO EXPEDIENTE — SETOR 7", 25f, FontStyles.Bold, TextAlignmentOptions.MidlineLeft, ColorGold);
+                _balanceHeaderBadge = CreateText("BalanceBadge", topHeader.transform, new Vector2(0.57f, 0.05f), new Vector2(0.98f, 0.95f), "SALDO: 0 CR", 21f, FontStyles.Bold, TextAlignmentOptions.MidlineRight, ColorPaperCream);
+
+                // Folha esquerda envelhecida (#1C2026 sobre a arte do papel)
+                GameObject artLeftCol = new GameObject("LeftSheet_Accounting");
+                artLeftCol.transform.SetParent(_root.transform, false);
+                RectTransform alRect = artLeftCol.AddComponent<RectTransform>();
+                alRect.anchorMin = new Vector2(0.105f, 0.095f);
+                alRect.anchorMax = new Vector2(0.455f, 0.785f);
+                alRect.offsetMin = Vector2.zero;
+                alRect.offsetMax = Vector2.zero;
+
+                _financialSummaryText = CreateText("FinancialSummary", artLeftCol.transform, new Vector2(0.03f, 0.03f), new Vector2(0.97f, 0.97f), string.Empty, 22f, FontStyles.Normal, TextAlignmentOptions.TopLeft, ColorInkDark);
+                _financialSummaryText.enableAutoSizing = true;
+                _financialSummaryText.fontSizeMin = 17f;
+                _financialSummaryText.fontSizeMax = 23f;
+
+                // Folha direita envelhecida: Requisições, Feedback e Botão Assinar
+                GameObject artRightCol = new GameObject("RightSheet_Store");
+                artRightCol.transform.SetParent(_root.transform, false);
+                RectTransform arRect = artRightCol.AddComponent<RectTransform>();
+                arRect.anchorMin = new Vector2(0.542f, 0.095f);
+                arRect.anchorMax = new Vector2(0.892f, 0.785f);
+                arRect.offsetMin = Vector2.zero;
+                arRect.offsetMax = Vector2.zero;
+
+                _storeTitleText = CreateText("StoreTitle", artRightCol.transform, new Vector2(0.02f, 0.91f), new Vector2(0.98f, 0.99f), "REQUISIÇÕES & MEMÓRIA", 21f, FontStyles.Bold, TextAlignmentOptions.MidlineLeft, ColorInkDark);
+
+                _storeListContainer = new GameObject("StoreButtonsList");
+                _storeListContainer.transform.SetParent(artRightCol.transform, false);
+                RectTransform artListRect = _storeListContainer.AddComponent<RectTransform>();
+                artListRect.anchorMin = new Vector2(0.02f, 0.19f);
+                artListRect.anchorMax = new Vector2(0.98f, 0.90f);
+                artListRect.offsetMin = Vector2.zero;
+                artListRect.offsetMax = Vector2.zero;
+
+                (_ampouleButton, _ampouleImage, _ampouleText) = CreateStoreRowButton("Btn_Ampoule", _storeListContainer.transform, new Vector2(0f, 0.81f), new Vector2(1f, 0.99f), OnBuyAmpouleClicked);
+                (_counterweightButton, _counterweightImage, _counterweightText) = CreateStoreRowButton("Btn_Counterweight", _storeListContainer.transform, new Vector2(0f, 0.61f), new Vector2(1f, 0.79f), OnBuyCounterweightClicked);
+                (_valveButton, _valveImage, _valveText) = CreateStoreRowButton("Btn_Valve", _storeListContainer.transform, new Vector2(0f, 0.41f), new Vector2(1f, 0.59f), OnBuyValveClicked);
+                (_tonicButton, _tonicImage, _tonicText) = CreateStoreRowButton("Btn_Tonic", _storeListContainer.transform, new Vector2(0f, 0.21f), new Vector2(1f, 0.39f), OnUseTonicClicked);
+                (_lucidityButton, _lucidityImage, _lucidityText) = CreateStoreRowButton("Btn_Lucidity", _storeListContainer.transform, new Vector2(0f, 0.01f), new Vector2(1f, 0.19f), OnBuyLucidityClicked);
+
+                _epilogueContainer = new GameObject("EpilogueSummary");
+                _epilogueContainer.transform.SetParent(artRightCol.transform, false);
+                RectTransform artEpiRect = _epilogueContainer.AddComponent<RectTransform>();
+                artEpiRect.anchorMin = new Vector2(0.02f, 0.19f);
+                artEpiRect.anchorMax = new Vector2(0.98f, 0.90f);
+                artEpiRect.offsetMin = Vector2.zero;
+                artEpiRect.offsetMax = Vector2.zero;
+                _epilogueText = CreateText("EpilogueText", _epilogueContainer.transform, new Vector2(0.03f, 0.03f), new Vector2(0.97f, 0.97f), string.Empty, 22f, FontStyles.Normal, TextAlignmentOptions.TopLeft, ColorInkDark);
+                _epilogueContainer.SetActive(false);
+
+                _feedbackText = CreateText("StoreFeedback", artRightCol.transform, new Vector2(0.02f, 0.12f), new Vector2(0.98f, 0.185f), string.Empty, 16f, FontStyles.Bold, TextAlignmentOptions.MidlineLeft, ColorInkDark);
+
+                var (artSignBtn, artSignImg, artSignTxt) = CreateStoreRowButton(
+                    "Button_SignAndContinue",
+                    artRightCol.transform,
+                    new Vector2(0.06f, 0.01f),
+                    new Vector2(0.94f, 0.11f),
+                    OnSignAndContinueClicked);
+                artSignImg.color = ColorOlive;
+                artSignTxt.alignment = TextAlignmentOptions.Center;
+                artSignTxt.fontSize = 21f;
+                _signAndContinueButton = artSignBtn;
+                _signAndContinueText = artSignTxt;
+
+                BuildMemoryModal(_root.transform);
+                return;
+            }
+
             bgImg.color = ColorBackdrop;
 
             // Moldura principal

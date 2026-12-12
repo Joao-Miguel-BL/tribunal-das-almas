@@ -255,7 +255,7 @@ namespace TribunalDasAlmas.Mechanics
             _isTimerPaused = true;
             SetSoulAnxietyState(false);
 
-            if (soulSilhouetteTransform != null)
+            if (soulSilhouetteTransform != null && soulSilhouetteTransform.GetComponent<ModularPortraitView>() == null)
             {
                 soulSilhouetteTransform.gameObject.SetActive(false);
             }
@@ -266,12 +266,15 @@ namespace TribunalDasAlmas.Mechanics
             _caseElapsedRealSeconds = 0f;
             SetSoulAnxietyState(false);
 
-            if (soulSilhouetteTransform != null)
+            bool hasModularPortrait = soulSilhouetteTransform != null &&
+                                      soulSilhouetteTransform.GetComponent<ModularPortraitView>() != null;
+
+            if (soulSilhouetteTransform != null && !hasModularPortrait)
             {
                 soulSilhouetteTransform.gameObject.SetActive(caseData != null);
             }
 
-            if (soulSilhouetteRenderer != null && caseData != null)
+            if (!hasModularPortrait && soulSilhouetteRenderer != null && caseData != null)
             {
                 Sprite chosen = ResolveSoulSilhouette(caseData);
                 if (chosen != null)

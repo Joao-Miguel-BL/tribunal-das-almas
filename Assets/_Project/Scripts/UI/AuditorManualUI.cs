@@ -351,14 +351,16 @@ namespace TribunalDasAlmas.UI
             bodyRect.offsetMax = Vector2.zero;
 
             string manualContent =
-                "<b>CRITÉRIOS DE JULGAMENTO</b>\n" +
-                "• <color=#9A7B16><b>REPOUSO ETERNO (#D4AF37):</b></color> Balança <b>SOBE / LEVITA (brilho dourado)</b> = sacrifício altruísta, <b>OU</b> quando a <b>Tinta Reveladora</b> expõe uma prova nobre que justifica o ato (<i>Regra de Isenção DD-013</i>).\n\n" +
-                "• <color=#2B5B84><b>REENCARNAÇÃO (#2B5B84):</b></color> Balança <b>EQUILIBRADA (reta)</b> = vida comum/neutra, sem culpa grave nem sacrifício extraordinário.\n\n" +
-                "• <color=#9E2A2B><b>EXPURGO (#9E2A2B):</b></color> Balança <b>AFUNDA (fuligem púrpura)</b> = culpa grave deliberada sem justificativa redentora.\n\n" +
+                "<b>DIA 1 — CRUZAMENTO DOCUMENTAL (CERTIDÃO × EXTRATO ANEXO)</b>\n" +
+                "• <color=#9A7B16><b>REPOUSO ETERNO (#D4AF37):</b></color> Sacrifício altruísta comprovado entre Certidão e Extrato, <b>OU</b> prova nobre exposta pela Tinta (<i>Isenção DD-013</i>).\n" +
+                "• <color=#2B5B84><b>REENCARNAÇÃO (#2B5B84):</b></color> Ficha coerente, vida comum/neutra, sem fraude nem heroísmo extraordinário.\n" +
+                "• <color=#9E2A2B><b>EXPURGO (#9E2A2B):</b></color> Contradição grave (datas, local, álibi falso) ou crime sem atenuante.\n\n" +
+                "<b>DIA 2+ — BALANÇA DO PESAR, TINTA & INTERFONE</b>\n" +
+                "• <b>Balança SOBE (Brilho Dourado):</b> Sacrifício altruísta -> <b>REPOUSO ETERNO</b>.\n" +
+                "• <b>Balança RETA (Equilíbrio):</b> Peso neutro -> <b>REENCARNAÇÃO</b>.\n" +
+                "• <b>Balança AFUNDA (Fuligem Púrpura):</b> Culpa grave -> <b>EXPURGO</b> (salvo Isenção DD-013 na tarja!).\n\n" +
                 "<b>CONTROLES E NORMAS DA DIRETORIA</b>\n" +
-                "• <b>Clique Esq.:</b> Arrasta documentos/relíquias e equipa ferramentas (Tinta / Carimbos / Alavanca).\n" +
-                "• <b>Clique Dir.:</b> Aplica zoom de leitura (1.35x) no documento.\n" +
-                "• <b>Interfone (Dia 2+):</b> Questiona a alma. A 2ª pergunta libera após usar a Balança ou a Tinta.\n" +
+                "• <b>Clique Esq. / Dir.:</b> Arrasta papéis/relíquias e aplica zoom (1.35x). <b>[M]</b> Manual | <b>[ESC]</b> Pausa.\n" +
                 "• <b>Tolerância Zero:</b> <b>3 Advertências do Inspetor Kael = Demissão Sumária.</b>";
 
             TextMeshProUGUI bodyTmp = bodyObj.AddComponent<TextMeshProUGUI>();

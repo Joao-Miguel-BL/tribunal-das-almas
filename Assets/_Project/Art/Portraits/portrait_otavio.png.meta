@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 2b874bd1e8abafd4087f25f0d9fa5cc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1781962852035861832
+    second: portrait_otavio_0
+  - first:
+      213: 4183467914378455700
+    second: portrait_otavio_1
+  - first:
+      213: -3541342900319816808
+    second: portrait_otavio_2
+  - first:
+      213: 3144781733448353954
+    second: portrait_otavio_3
+  - first:
+      213: 3175986984360313239
+    second: portrait_otavio_4
+  - first:
+      213: 2335635536457536120
+    second: portrait_otavio_5
+  - first:
+      213: 4395505086540260047
+    second: portrait_otavio_6
+  - first:
+      213: -4210415806595332510
+    second: portrait_otavio_7
+  - first:
+      213: -7800667101717413271
+    second: portrait_otavio_8
+  - first:
+      213: 4196006404007555577
+    second: portrait_otavio_9
+  - first:
+      213: -2587145112957141267
+    second: portrait_otavio_10
+  - first:
+      213: 781708875511961293
+    second: portrait_otavio_11
+  - first:
+      213: 5590054653675011408
+    second: portrait_otavio_12
+  - first:
+      213: 4014260990890945544
+    second: portrait_otavio_13
+  - first:
+      213: 4430133592354055318
+    second: portrait_otavio_14
+  - first:
+      213: -8156834559645965191
+    second: portrait_otavio_15
+  - first:
+      213: 2151369246151317684
+    second: portrait_otavio_16
+  - first:
+      213: 3056514230463339386
+    second: portrait_otavio_17
+  - first:
+      213: 1523958807560098990
+    second: portrait_otavio_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portrait_otavio_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2e5713a323547e0800000000000000
+      internalID: -1781962852035861832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2035
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49aa5c537e9ae0a30800000000000000
+      internalID: 4183467914378455700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_2
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2031
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893f59e156f9adec0800000000000000
+      internalID: -3541342900319816808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_3
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2038
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a88356235284ab20800000000000000
+      internalID: 3144781733448353954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2018
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7918f0ec55f531c20800000000000000
+      internalID: 3175986984360313239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2037
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872945b4528d96020800000000000000
+      internalID: 2335635536457536120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_6
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 2033
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2a7ab7698fffc30800000000000000
+      internalID: 4395505086540260047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_7
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2034
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2660233b1299195c0800000000000000
+      internalID: -4210415806595332510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_8
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 2040
+        width: 44
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962ce07c9967eb390800000000000000
+      internalID: -7800667101717413271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_9
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 2029
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f17222d7953b3a30800000000000000
+      internalID: 4196006404007555577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_10
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 2028
+        width: 64
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee3dcf1a3d981cd0800000000000000
+      internalID: -2587145112957141267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2026
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc619a2a41039da00800000000000000
+      internalID: 781708875511961293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 2016
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d7153171dd39d40800000000000000
+      internalID: 5590054653675011408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2013
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c23cd4a1585b730800000000000000
+      internalID: 4014260990890945544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_14
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 2015
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694e9c7c70ffa7d30800000000000000
+      internalID: 4430133592354055318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2000
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9742cac4f2a1dce80800000000000000
+      internalID: -8156834559645965191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 2004
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b89c815ee23bdd10800000000000000
+      internalID: 2151369246151317684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1993
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b91bd9f7bea6a20800000000000000
+      internalID: 3056514230463339386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_otavio_18
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1995
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea492f01670362510800000000000000
+      internalID: 1523958807560098990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portrait_otavio_0: -1781962852035861832
+      portrait_otavio_1: 4183467914378455700
+      portrait_otavio_10: -2587145112957141267
+      portrait_otavio_11: 781708875511961293
+      portrait_otavio_12: 5590054653675011408
+      portrait_otavio_13: 4014260990890945544
+      portrait_otavio_14: 4430133592354055318
+      portrait_otavio_15: -8156834559645965191
+      portrait_otavio_16: 2151369246151317684
+      portrait_otavio_17: 3056514230463339386
+      portrait_otavio_18: 1523958807560098990
+      portrait_otavio_2: -3541342900319816808
+      portrait_otavio_3: 3144781733448353954
+      portrait_otavio_4: 3175986984360313239
+      portrait_otavio_5: 2335635536457536120
+      portrait_otavio_6: 4395505086540260047
+      portrait_otavio_7: -4210415806595332510
+      portrait_otavio_8: -7800667101717413271
+      portrait_otavio_9: 4196006404007555577
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

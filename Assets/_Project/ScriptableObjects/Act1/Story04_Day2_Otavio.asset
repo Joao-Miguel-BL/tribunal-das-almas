@@ -56,3 +56,5 @@ MonoBehaviour:
     e os amigos de 1968!"
   lucidityExtraQuestion: 
   lucidityExtraAnswer: 
+  customPortrait: {fileID: 21300000, guid: 2b874bd1e8abafd4087f25f0d9fa5cc6, type: 3}
+  modularPortraitSeed: 0

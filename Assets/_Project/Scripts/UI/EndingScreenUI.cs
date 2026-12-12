@@ -53,9 +53,13 @@ namespace TribunalDasAlmas.UI
 
         [Header("Referências (Opcional)")]
         [SerializeField] private TMP_FontAsset customFontAsset;
+        [SerializeField] private Sprite bgEndingFreedom;
+        [SerializeField] private Sprite bgEndingAbyss;
+        [SerializeField] private Sprite bgEndingBureaucracy;
 
         private Canvas _canvas;
         private GameObject _root;
+        private Image _rootBgImage;
         private Image _outerBorderImage;
         private Image _badgeBgImage;
         private Image _headerDividerImage;
@@ -199,14 +203,35 @@ namespace TribunalDasAlmas.UI
                     break;
             }
 
-            _outerBorderImage.color = accent;
+            Sprite chosenBg = endingType switch
+            {
+                Act1EndingType.SaltoLivre => bgEndingFreedom,
+                Act1EndingType.SocioDoAbismo => bgEndingAbyss,
+                _ => bgEndingBureaucracy
+            };
+
+            if (_rootBgImage != null && chosenBg != null)
+            {
+                _rootBgImage.sprite = chosenBg;
+                _rootBgImage.preserveAspect = false;
+                _rootBgImage.color = Color.white;
+            }
+
+            if (_outerBorderImage != null)
+            {
+                _outerBorderImage.color = accent;
+            }
+            if (_headerDividerImage != null)
+            {
+                _headerDividerImage.color = accent;
+            }
+
             _badgeBgImage.color = badgeBg;
             _badgeText.color = badgeTextColor;
             _badgeText.text = badgeLabel;
             _titleText.color = accent;
             _titleText.text = title;
             _subtitleText.text = subtitle;
-            _headerDividerImage.color = accent;
             _epilogueText.text = epilogue;
         }
 
@@ -256,7 +281,76 @@ namespace TribunalDasAlmas.UI
             rootRect.anchorMax = Vector2.one;
             rootRect.offsetMin = Vector2.zero;
             rootRect.offsetMax = Vector2.zero;
-            _root.AddComponent<Image>().color = ColorBackdrop;
+            _rootBgImage = _root.AddComponent<Image>();
+
+            if (bgEndingFreedom != null || bgEndingAbyss != null || bgEndingBureaucracy != null)
+            {
+                _rootBgImage.color = Color.white;
+
+                // Todo o texto e controles acomodados na faixa metálica rebitada inferior (topo 60% ilustrado livre!)
+                GameObject bottomBox = new GameObject("Ending_BottomMetallicBox");
+                bottomBox.transform.SetParent(_root.transform, false);
+                RectTransform bbRect = bottomBox.AddComponent<RectTransform>();
+                bbRect.anchorMin = new Vector2(0.035f, 0.045f);
+                bbRect.anchorMax = new Vector2(0.965f, 0.365f);
+                bbRect.offsetMin = Vector2.zero;
+                bbRect.offsetMax = Vector2.zero;
+
+                GameObject badgeObjArt = new GameObject("Ending_Badge");
+                badgeObjArt.transform.SetParent(bottomBox.transform, false);
+                RectTransform baRect = badgeObjArt.AddComponent<RectTransform>();
+                baRect.anchorMin = new Vector2(0.015f, 0.77f);
+                baRect.anchorMax = new Vector2(0.24f, 0.95f);
+                baRect.offsetMin = Vector2.zero;
+                baRect.offsetMax = Vector2.zero;
+                _badgeBgImage = badgeObjArt.AddComponent<Image>();
+                _badgeBgImage.color = ColorGold;
+
+                _badgeText = CreateText("BadgeLabel", badgeObjArt.transform, Vector2.zero, Vector2.one, "FINAL 1 DE 3 DESBLOQUEADO", 15f, FontStyles.Bold, TextAlignmentOptions.Center, ColorVoidBg);
+
+                _titleText = CreateText("EndingTitle", bottomBox.transform, new Vector2(0.255f, 0.76f), new Vector2(0.62f, 0.96f), "O SALTO LIVRE", 32f, FontStyles.Bold, TextAlignmentOptions.MidlineLeft, ColorGold);
+                _subtitleText = CreateText("EndingSubtitle", bottomBox.transform, new Vector2(0.63f, 0.76f), new Vector2(0.985f, 0.96f), "FINAL CANÔNICO / HUMANISTA", 18f, FontStyles.Bold, TextAlignmentOptions.MidlineRight, ColorPaperCream);
+
+                _epilogueText = CreateText("EpilogueText", bottomBox.transform, new Vector2(0.015f, 0.04f), new Vector2(0.49f, 0.72f), string.Empty, 18f, FontStyles.Normal, TextAlignmentOptions.TopLeft, ColorPaperCream);
+                _epilogueText.enableAutoSizing = true;
+                _epilogueText.fontSizeMin = 14f;
+                _epilogueText.fontSizeMax = 19f;
+
+                _statsText = CreateText("StatsText", bottomBox.transform, new Vector2(0.505f, 0.04f), new Vector2(0.755f, 0.72f), string.Empty, 17f, FontStyles.Normal, TextAlignmentOptions.TopLeft, ColorPaperCream);
+                _statsText.enableAutoSizing = true;
+                _statsText.fontSizeMin = 13f;
+                _statsText.fontSizeMax = 18f;
+
+                CreateText("ActFooter", bottomBox.transform, new Vector2(0.77f, 0.56f), new Vector2(0.985f, 0.72f), "FIM DO ATO I — A HISTÓRIA CONTINUA NO ATO II", 14f, FontStyles.Bold, TextAlignmentOptions.Center, ColorGold);
+
+                CreateButton(
+                    "Btn_JogarNovamente",
+                    bottomBox.transform,
+                    new Vector2(0.77f, 0.30f),
+                    new Vector2(0.985f, 0.54f),
+                    "JOGAR NOVAMENTE\n(BUSCAR OUTRO FINAL)",
+                    ColorOlive,
+                    ColorGold,
+                    ColorPaperCream,
+                    15f,
+                    OnPlayAgainClicked);
+
+                CreateButton(
+                    "Btn_MenuPrincipal",
+                    bottomBox.transform,
+                    new Vector2(0.77f, 0.05f),
+                    new Vector2(0.985f, 0.27f),
+                    "MENU PRINCIPAL",
+                    ColorSteel,
+                    ColorGold,
+                    ColorPaperCream,
+                    18f,
+                    OnReturnToMenuClicked);
+
+                return;
+            }
+
+            _rootBgImage.color = ColorBackdrop;
 
             GameObject borderObj = new GameObject("Ending_Border");
             borderObj.transform.SetParent(_root.transform, false);

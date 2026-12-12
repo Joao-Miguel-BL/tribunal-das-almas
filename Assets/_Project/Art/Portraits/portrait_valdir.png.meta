@@ -1,0 +1,3783 @@
+fileFormatVersion: 2
+guid: 4fe22d1f308d07e4dbd940268ebdcd39
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6418745361520081549
+    second: portrait_valdir_0
+  - first:
+      213: -618766861132380883
+    second: portrait_valdir_1
+  - first:
+      213: 4807934459089226557
+    second: portrait_valdir_2
+  - first:
+      213: 6418773684813988752
+    second: portrait_valdir_3
+  - first:
+      213: 3645965343742218632
+    second: portrait_valdir_4
+  - first:
+      213: 7905573183949568490
+    second: portrait_valdir_5
+  - first:
+      213: 3012068398329923479
+    second: portrait_valdir_6
+  - first:
+      213: -8436025878678301225
+    second: portrait_valdir_7
+  - first:
+      213: -1588500782876940650
+    second: portrait_valdir_8
+  - first:
+      213: 5691280561682752212
+    second: portrait_valdir_9
+  - first:
+      213: -7907588675646568508
+    second: portrait_valdir_10
+  - first:
+      213: 4753818506502062990
+    second: portrait_valdir_11
+  - first:
+      213: 8281900812270776648
+    second: portrait_valdir_12
+  - first:
+      213: 5518864229008345987
+    second: portrait_valdir_13
+  - first:
+      213: 6663077074225782987
+    second: portrait_valdir_14
+  - first:
+      213: -8664925294349904637
+    second: portrait_valdir_15
+  - first:
+      213: 8724997484341626601
+    second: portrait_valdir_16
+  - first:
+      213: -7099805938969526956
+    second: portrait_valdir_17
+  - first:
+      213: -7198442736175625480
+    second: portrait_valdir_18
+  - first:
+      213: -1474973441389634480
+    second: portrait_valdir_19
+  - first:
+      213: 1353245826675901572
+    second: portrait_valdir_20
+  - first:
+      213: -4504219892629451297
+    second: portrait_valdir_21
+  - first:
+      213: 573357591805674020
+    second: portrait_valdir_22
+  - first:
+      213: -483034265972719748
+    second: portrait_valdir_23
+  - first:
+      213: -9196215916445005126
+    second: portrait_valdir_24
+  - first:
+      213: -784301075529506849
+    second: portrait_valdir_25
+  - first:
+      213: -8863832770397525474
+    second: portrait_valdir_26
+  - first:
+      213: -3710827450236817662
+    second: portrait_valdir_27
+  - first:
+      213: 7365973985979730330
+    second: portrait_valdir_28
+  - first:
+      213: -1303799805994326881
+    second: portrait_valdir_29
+  - first:
+      213: 4610429233622414220
+    second: portrait_valdir_30
+  - first:
+      213: 403952777967518685
+    second: portrait_valdir_31
+  - first:
+      213: -5226659462299458381
+    second: portrait_valdir_32
+  - first:
+      213: 4452292628943578032
+    second: portrait_valdir_33
+  - first:
+      213: -7995526291568269483
+    second: portrait_valdir_34
+  - first:
+      213: -975523298141193119
+    second: portrait_valdir_35
+  - first:
+      213: 6837491833527550168
+    second: portrait_valdir_36
+  - first:
+      213: -7215107592995618936
+    second: portrait_valdir_37
+  - first:
+      213: 1654819238881661678
+    second: portrait_valdir_38
+  - first:
+      213: 8957835653031323334
+    second: portrait_valdir_39
+  - first:
+      213: 1538794661278531382
+    second: portrait_valdir_40
+  - first:
+      213: -1615653544633237367
+    second: portrait_valdir_41
+  - first:
+      213: -6081582602373920934
+    second: portrait_valdir_42
+  - first:
+      213: -981204181113746633
+    second: portrait_valdir_43
+  - first:
+      213: 2742395834357485598
+    second: portrait_valdir_44
+  - first:
+      213: -5579713555609499569
+    second: portrait_valdir_45
+  - first:
+      213: -2291414307777838524
+    second: portrait_valdir_46
+  - first:
+      213: 8155611077149036841
+    second: portrait_valdir_47
+  - first:
+      213: -2656520872707791960
+    second: portrait_valdir_48
+  - first:
+      213: -1044937300393331162
+    second: portrait_valdir_49
+  - first:
+      213: -4087475547829085783
+    second: portrait_valdir_50
+  - first:
+      213: 8653823629117548459
+    second: portrait_valdir_51
+  - first:
+      213: 6160019086552336750
+    second: portrait_valdir_52
+  - first:
+      213: 3332608676368069190
+    second: portrait_valdir_53
+  - first:
+      213: 1305763884568971589
+    second: portrait_valdir_54
+  - first:
+      213: -5016603524427099918
+    second: portrait_valdir_55
+  - first:
+      213: -1031525465830828326
+    second: portrait_valdir_56
+  - first:
+      213: 2801029328377882241
+    second: portrait_valdir_57
+  - first:
+      213: 7060476931151076664
+    second: portrait_valdir_58
+  - first:
+      213: -7427517724681821674
+    second: portrait_valdir_59
+  - first:
+      213: -2302485416811018673
+    second: portrait_valdir_60
+  - first:
+      213: -964777572157586742
+    second: portrait_valdir_61
+  - first:
+      213: 1357381220803673264
+    second: portrait_valdir_62
+  - first:
+      213: -7782110122605892681
+    second: portrait_valdir_63
+  - first:
+      213: -7488055613600819799
+    second: portrait_valdir_64
+  - first:
+      213: 1602679124485895883
+    second: portrait_valdir_65
+  - first:
+      213: -320227224025134884
+    second: portrait_valdir_66
+  - first:
+      213: 5997483708311188657
+    second: portrait_valdir_67
+  - first:
+      213: -6763241436400452296
+    second: portrait_valdir_68
+  - first:
+      213: -7488849571329624395
+    second: portrait_valdir_69
+  - first:
+      213: -6681933011189266600
+    second: portrait_valdir_70
+  - first:
+      213: 4085898838771945061
+    second: portrait_valdir_71
+  - first:
+      213: 5329320711702338091
+    second: portrait_valdir_72
+  - first:
+      213: -2611655622490309477
+    second: portrait_valdir_73
+  - first:
+      213: 6129127277134138778
+    second: portrait_valdir_74
+  - first:
+      213: 6565657008443028268
+    second: portrait_valdir_75
+  - first:
+      213: 209677948742079609
+    second: portrait_valdir_76
+  - first:
+      213: -5492771695634229716
+    second: portrait_valdir_77
+  - first:
+      213: -4133926783517000820
+    second: portrait_valdir_78
+  - first:
+      213: 3178324470738401447
+    second: portrait_valdir_79
+  - first:
+      213: 3124171543147668921
+    second: portrait_valdir_80
+  - first:
+      213: 7734166779078197228
+    second: portrait_valdir_81
+  - first:
+      213: -1056635118695727638
+    second: portrait_valdir_82
+  - first:
+      213: -508899401269528994
+    second: portrait_valdir_83
+  - first:
+      213: -6682268167156240438
+    second: portrait_valdir_84
+  - first:
+      213: 4128669058593587763
+    second: portrait_valdir_85
+  - first:
+      213: -7349038210199124455
+    second: portrait_valdir_86
+  - first:
+      213: -392171499863679546
+    second: portrait_valdir_87
+  - first:
+      213: -8125032116661315569
+    second: portrait_valdir_88
+  - first:
+      213: -5801606858908637750
+    second: portrait_valdir_89
+  - first:
+      213: -3962410425870311858
+    second: portrait_valdir_90
+  - first:
+      213: -3664443347100015203
+    second: portrait_valdir_91
+  - first:
+      213: 3740345092391655834
+    second: portrait_valdir_92
+  - first:
+      213: 3220568939705813154
+    second: portrait_valdir_93
+  - first:
+      213: -7525439743481534680
+    second: portrait_valdir_94
+  - first:
+      213: -6100474681168231292
+    second: portrait_valdir_95
+  - first:
+      213: 2300034076199521716
+    second: portrait_valdir_96
+  - first:
+      213: 4185515167078120802
+    second: portrait_valdir_97
+  - first:
+      213: -2753219778078702543
+    second: portrait_valdir_98
+  - first:
+      213: 6796136600037224254
+    second: portrait_valdir_99
+  - first:
+      213: 3979333997413474790
+    second: portrait_valdir_100
+  - first:
+      213: 1757868069188941224
+    second: portrait_valdir_101
+  - first:
+      213: -4053443391124941496
+    second: portrait_valdir_102
+  - first:
+      213: -2507454555936798023
+    second: portrait_valdir_103
+  - first:
+      213: 4659753817761900642
+    second: portrait_valdir_104
+  - first:
+      213: 6563795857703543723
+    second: portrait_valdir_105
+  - first:
+      213: 1162491248878723933
+    second: portrait_valdir_106
+  - first:
+      213: 5581783007309372647
+    second: portrait_valdir_107
+  - first:
+      213: -5890599544812478728
+    second: portrait_valdir_108
+  - first:
+      213: 3346162266182956474
+    second: portrait_valdir_109
+  - first:
+      213: -1481035804557543736
+    second: portrait_valdir_110
+  - first:
+      213: -7200164370887173741
+    second: portrait_valdir_111
+  - first:
+      213: 8676406590553428452
+    second: portrait_valdir_112
+  - first:
+      213: -3278086679010094815
+    second: portrait_valdir_113
+  - first:
+      213: 8096051901323075975
+    second: portrait_valdir_114
+  - first:
+      213: -5137515874048813535
+    second: portrait_valdir_115
+  - first:
+      213: 3650048539028989462
+    second: portrait_valdir_116
+  - first:
+      213: 3142271297142981456
+    second: portrait_valdir_117
+  - first:
+      213: -1818173908444740728
+    second: portrait_valdir_118
+  - first:
+      213: 2335389111718049840
+    second: portrait_valdir_119
+  - first:
+      213: 280731034150580371
+    second: portrait_valdir_120
+  - first:
+      213: 4942758415246237375
+    second: portrait_valdir_121
+  - first:
+      213: 5479479987047102425
+    second: portrait_valdir_122
+  - first:
+      213: 1701251336383156974
+    second: portrait_valdir_123
+  - first:
+      213: -1665473179620768871
+    second: portrait_valdir_124
+  - first:
+      213: -5621922492028010522
+    second: portrait_valdir_125
+  - first:
+      213: 9203045284874378857
+    second: portrait_valdir_126
+  - first:
+      213: 6720278392152428062
+    second: portrait_valdir_127
+  - first:
+      213: -1820869169556278696
+    second: portrait_valdir_128
+  - first:
+      213: -8731944255782698006
+    second: portrait_valdir_129
+  - first:
+      213: -5824490614197118707
+    second: portrait_valdir_130
+  - first:
+      213: 1940100452279809963
+    second: portrait_valdir_131
+  - first:
+      213: 4671928577283476952
+    second: portrait_valdir_132
+  - first:
+      213: -1983131134461757651
+    second: portrait_valdir_133
+  - first:
+      213: 8591438877588363487
+    second: portrait_valdir_134
+  - first:
+      213: -6487624510443925212
+    second: portrait_valdir_135
+  - first:
+      213: -6873315444178895273
+    second: portrait_valdir_136
+  - first:
+      213: -7516131711075192715
+    second: portrait_valdir_137
+  - first:
+      213: -4378765256050364153
+    second: portrait_valdir_138
+  - first:
+      213: -7518702369676932626
+    second: portrait_valdir_139
+  - first:
+      213: -8069072133530359640
+    second: portrait_valdir_140
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portrait_valdir_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a3719f5e6f31950800000000000000
+      internalID: 6418745361520081549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1983
+        width: 29
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25cb6371d2b967f0800000000000000
+      internalID: -618766861132380883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2040
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b8f51cae639b240800000000000000
+      internalID: 4807934459089226557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_3
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2041
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09386f088a0141950800000000000000
+      internalID: 6418773684813988752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_4
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2032
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881d329b922199230800000000000000
+      internalID: 3645965343742218632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2040
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9fa2fdcec36bd60800000000000000
+      internalID: 7905573183949568490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_6
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2031
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79782a9ef340dc920800000000000000
+      internalID: 3012068398329923479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_7
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1926
+        width: 80
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d59069c8273dea80800000000000000
+      internalID: -8436025878678301225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_8
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1971
+        width: 42
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696a03744f284f9e0800000000000000
+      internalID: -1588500782876940650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_9
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 1795
+        width: 95
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2af24648d7bfe40800000000000000
+      internalID: 5691280561682752212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_10
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 2022
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c74f26eef9924290800000000000000
+      internalID: -7907588675646568508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_11
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 2040
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83cbbeaeb4f8f140800000000000000
+      internalID: 4753818506502062990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_12
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 2022
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8413b6cc8e83fe270800000000000000
+      internalID: 8281900812270776648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_13
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 1920
+        width: 38
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b07ada6c1f69c40800000000000000
+      internalID: 5518864229008345987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_14
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2024
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0e648eb41087c50800000000000000
+      internalID: 6663077074225782987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_15
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2031
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3051af08a5000c780800000000000000
+      internalID: -8664925294349904637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_16
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 2017
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e60c582cfa651970800000000000000
+      internalID: 8724997484341626601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_17
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2032
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d33896d1c687d90800000000000000
+      internalID: -7099805938969526956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_18
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 2032
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fac24e687ef91c90800000000000000
+      internalID: -7198442736175625480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_19
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 2020
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cd5d44877d78be0800000000000000
+      internalID: -1474973441389634480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_20
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 2030
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4840cc8d8e1b7c210800000000000000
+      internalID: 1353245826675901572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_21
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2016
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddc29d3fdbcd71c0800000000000000
+      internalID: -4504219892629451297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_22
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 2021
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422c9d421b9f4f700800000000000000
+      internalID: 573357591805674020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_23
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 2016
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fba52f4eaeb49f0800000000000000
+      internalID: -483034265972719748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_24
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 2006
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba808ef85a706080800000000000000
+      internalID: -9196215916445005126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_25
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 2015
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf5b14c35a9d15f0800000000000000
+      internalID: -784301075529506849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_26
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 2008
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a2df3de075df480800000000000000
+      internalID: -8863832770397525474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_27
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 1990
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fadd5481e708cc0800000000000000
+      internalID: -3710827450236817662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_28
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 2013
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99071b4052393660800000000000000
+      internalID: 7365973985979730330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_29
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2000
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f942c79fbf8f7ede0800000000000000
+      internalID: -1303799805994326881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_30
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1979
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83f32cf5f88bff30800000000000000
+      internalID: 4610429233622414220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_31
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1995
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd349cc49e02b9500800000000000000
+      internalID: 403952777967518685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_32
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 1988
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4e4bb39ec2777b0800000000000000
+      internalID: -5226659462299458381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_33
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 2009
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3a5488e88b9cd30800000000000000
+      internalID: 4452292628943578032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_34
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 1994
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557e6ce233f2a0190800000000000000
+      internalID: -7995526291568269483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_35
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 2008
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c3d289abe3672f0800000000000000
+      internalID: -975523298141193119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_36
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1995
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d04b049896a3ee50800000000000000
+      internalID: 6837491833527550168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_37
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1976
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fb5471fd9cedb90800000000000000
+      internalID: -7215107592995618936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_38
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 1946
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee21605845917f610800000000000000
+      internalID: 1654819238881661678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_39
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 2000
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6e247d010a05c70800000000000000
+      internalID: 8957835653031323334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_40
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 2001
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f36cf6795ea5510800000000000000
+      internalID: 1538794661278531382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_41
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 2008
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980090849ab0499e0800000000000000
+      internalID: -1615653544633237367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_42
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 1995
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a578e4148d0e99ba0800000000000000
+      internalID: -6081582602373920934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_43
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 1983
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b4694feff0262f0800000000000000
+      internalID: -981204181113746633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_44
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 1981
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1093644b72fe0620800000000000000
+      internalID: 2742395834357485598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1922
+        width: 17
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48c6717510e092b0800000000000000
+      internalID: -5579713555609499569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1312
+        width: 80
+        height: 661
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44287a7d3d24330e0800000000000000
+      internalID: -2291414307777838524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1960
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92195bb701d8e2170800000000000000
+      internalID: 8155611077149036841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_48
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1973
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a367d35754222bd0800000000000000
+      internalID: -2656520872707791960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_49
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1961
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626ff75cf03af71f0800000000000000
+      internalID: -1044937300393331162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_50
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1954
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a95d8745ae5647c0800000000000000
+      internalID: -4087475547829085783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_51
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1962
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7ee62adbe881870800000000000000
+      internalID: 8653823629117548459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_52
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1964
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e690497d8b8cc7550800000000000000
+      internalID: 6160019086552336750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_53
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 1965
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642bd4a2fedcf3e20800000000000000
+      internalID: 3332608676368069190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_54
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1942
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5498444b5510f1210800000000000000
+      internalID: 1305763884568971589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_55
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1970
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0dc837ca1716ab0800000000000000
+      internalID: -5016603524427099918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_56
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1867
+        width: 62
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad65268dd094fa1f0800000000000000
+      internalID: -1031525465830828326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_57
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 1934
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1862a6b65514fd620800000000000000
+      internalID: 2801029328377882241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_58
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1509
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d99126c5adbf160800000000000000
+      internalID: 7060476931151076664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_59
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1508
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6122c696bf72ce890800000000000000
+      internalID: -7427517724681821674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_60
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1509
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46467666bdeb00e0800000000000000
+      internalID: -2302485416811018673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_61
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1471
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac28844e8eb6c92f0800000000000000
+      internalID: -964777572157586742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_62
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 460
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcf9c2570366d210800000000000000
+      internalID: 1357381220803673264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_63
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 447
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbaa1b2314600490800000000000000
+      internalID: -7782110122605892681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_64
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 296
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a514f4c715151890800000000000000
+      internalID: -7488055613600819799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_65
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 228
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc67aef1c2cdd3610800000000000000
+      internalID: 1602679124485895883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_66
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8829059035e8bf0800000000000000
+      internalID: -320227224025134884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_67
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 119
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4b41c18a75b3350800000000000000
+      internalID: 5997483708311188657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_68
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 64
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83df52d2fb32422a0800000000000000
+      internalID: -6763241436400452296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_69
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 60
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6bf841ef2421890800000000000000
+      internalID: -7488849571329624395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_70
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 56
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8578b1724510543a0800000000000000
+      internalID: -6681933011189266600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_71
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 54
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ece29885704b830800000000000000
+      internalID: 4085898838771945061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_72
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 62
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a562b83fc85f940800000000000000
+      internalID: 5329320711702338091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_73
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 59
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c30d96c0981cbd0800000000000000
+      internalID: -2611655622490309477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_74
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dccb8f8c80f0550800000000000000
+      internalID: 6129127277134138778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_75
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 56
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23fc494346ed1b50800000000000000
+      internalID: 6565657008443028268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_76
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 42
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9741104cbfce8e200800000000000000
+      internalID: 209677948742079609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_77
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 39
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26d669ae31c5c3b0800000000000000
+      internalID: -5492771695634229716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_78
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 22
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bfefc2e7751a6c0800000000000000
+      internalID: -4133926783517000820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_79
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 35
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a83b43444dab1c20800000000000000
+      internalID: 3178324470738401447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_80
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 40
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b563b647794b5b20800000000000000
+      internalID: 3124171543147668921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_81
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef359c45b7455b60800000000000000
+      internalID: 7734166779078197228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_82
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 35
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed30f435f31651f0800000000000000
+      internalID: -1056635118695727638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_83
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 34
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56bbe8d0b600f8f0800000000000000
+      internalID: -508899401269528994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_84
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 42
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf60c29180d343a0800000000000000
+      internalID: -6682268167156240438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_85
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 30
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3320e9852aafb4930800000000000000
+      internalID: 4128669058593587763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_86
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 44
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9160f484fa8f20a90800000000000000
+      internalID: -7349038210199124455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_87
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 38
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdd793491abe8af0800000000000000
+      internalID: -392171499863679546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_88
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 32
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0813c196561e3f80800000000000000
+      internalID: -8125032116661315569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_89
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 36
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5e740dc4d8c7fa0800000000000000
+      internalID: -5801606858908637750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_90
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 42
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e12bf16b0b209c0800000000000000
+      internalID: -3962410425870311858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_91
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 31
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d956f8cd038452dc0800000000000000
+      internalID: -3664443347100015203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_92
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 44
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9951695b0068e330800000000000000
+      internalID: 3740345092391655834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_93
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 33
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a842d92362c1bc20800000000000000
+      internalID: 3220568939705813154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_94
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 40
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8272d2fbc64409790800000000000000
+      internalID: -7525439743481534680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_95
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 33
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48404b36992c65ba0800000000000000
+      internalID: -6100474681168231292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_96
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 31
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd8a236ecc5bef10800000000000000
+      internalID: 2300034076199521716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_97
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 31
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d73bf5edfe51a30800000000000000
+      internalID: 4185515167078120802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_98
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1340a03f2399ac9d0800000000000000
+      internalID: -2753219778078702543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_99
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 35
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fef32fa3ab05e50800000000000000
+      internalID: 6796136600037224254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_100
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 32
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1277eef2f693730800000000000000
+      internalID: 3979333997413474790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_101
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5320202b3356810800000000000000
+      internalID: 1757868069188941224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_102
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 24
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845d7da36b64fb7c0800000000000000
+      internalID: -4053443391124941496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_103
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 29
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bac3fecd5bb33dd0800000000000000
+      internalID: -2507454555936798023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_104
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 18
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268e778a865caa040800000000000000
+      internalID: 4659753817761900642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_105
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 12
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3a99c5e89471b50800000000000000
+      internalID: 6563795857703543723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_106
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 20
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53aae7b1aff12010800000000000000
+      internalID: 1162491248878723933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_107
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 0
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec9cf3521a767d40800000000000000
+      internalID: 5581783007309372647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_108
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fedf597ce2604ea0800000000000000
+      internalID: -5890599544812478728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_109
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 25
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5b6a43ad4ff6e20800000000000000
+      internalID: 3346162266182956474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_110
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 0
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c676b958cd427be0800000000000000
+      internalID: -1481035804557543736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_111
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39998dc17a0e31c90800000000000000
+      internalID: -7200164370887173741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_112
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 5
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e19bc413d9c86870800000000000000
+      internalID: 8676406590553428452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_113
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 0
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121d9a29885e182d0800000000000000
+      internalID: -3278086679010094815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_114
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 13
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781ec7d3f44fa5070800000000000000
+      internalID: 8096051901323075975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_115
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 5
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126d3634880e3b8b0800000000000000
+      internalID: -5137515874048813535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_116
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 14
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616a1c5bec397a230800000000000000
+      internalID: 3650048539028989462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_117
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 5
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0530d16a8179b9b20800000000000000
+      internalID: 3142271297142981456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_118
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 5
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883844f967c84c6e0800000000000000
+      internalID: -1818173908444740728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_119
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 10
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038f4401608f86020800000000000000
+      internalID: 2335389111718049840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_120
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39039ff536b55e300800000000000000
+      internalID: 280731034150580371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_121
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 3
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe135f3794389440800000000000000
+      internalID: 4942758415246237375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_122
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 0
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7fdc544060b0c40800000000000000
+      internalID: 5479479987047102425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_123
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 4
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2d6caa31f0c9710800000000000000
+      internalID: 1701251336383156974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_124
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 5
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99383c997fc03e8e0800000000000000
+      internalID: -1665473179620768871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_125
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 0
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef34eb974beaf1b0800000000000000
+      internalID: -5621922492028010522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_126
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 5
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e55c04de8c7bf70800000000000000
+      internalID: 9203045284874378857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_127
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e8af39799334d50800000000000000
+      internalID: 6720278392152428062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_128
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852332e3329fab6e0800000000000000
+      internalID: -1820869169556278696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_129
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 2
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae34f8396f6e1d680800000000000000
+      internalID: -8731944255782698006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_130
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 0
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d091f2755a04b2fa0800000000000000
+      internalID: -5824490614197118707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_131
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 6
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba776be051f9cea10800000000000000
+      internalID: 1940100452279809963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_132
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 4
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd4af0c94606d040800000000000000
+      internalID: 4671928577283476952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_133
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 0
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27b3638db08a74e0800000000000000
+      internalID: -1983131134461757651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_134
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd89228c32cea3770800000000000000
+      internalID: 8591438877588363487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_135
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4215fd271e357f5a0800000000000000
+      internalID: -6487624510443925212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_136
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 5
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75eb28815041d90a0800000000000000
+      internalID: -6873315444178895273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_137
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 0
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570705ce70651b790800000000000000
+      internalID: -7516131711075192715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_138
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 5
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701bb4603308b33c0800000000000000
+      internalID: -4378765256050364153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_139
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9c483d70438a790800000000000000
+      internalID: -7518702369676932626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portrait_valdir_140
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a86be575a5e40090800000000000000
+      internalID: -8069072133530359640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portrait_valdir_0: 6418745361520081549
+      portrait_valdir_1: -618766861132380883
+      portrait_valdir_10: -7907588675646568508
+      portrait_valdir_100: 3979333997413474790
+      portrait_valdir_101: 1757868069188941224
+      portrait_valdir_102: -4053443391124941496
+      portrait_valdir_103: -2507454555936798023
+      portrait_valdir_104: 4659753817761900642
+      portrait_valdir_105: 6563795857703543723
+      portrait_valdir_106: 1162491248878723933
+      portrait_valdir_107: 5581783007309372647
+      portrait_valdir_108: -5890599544812478728
+      portrait_valdir_109: 3346162266182956474
+      portrait_valdir_11: 4753818506502062990
+      portrait_valdir_110: -1481035804557543736
+      portrait_valdir_111: -7200164370887173741
+      portrait_valdir_112: 8676406590553428452
+      portrait_valdir_113: -3278086679010094815
+      portrait_valdir_114: 8096051901323075975
+      portrait_valdir_115: -5137515874048813535
+      portrait_valdir_116: 3650048539028989462
+      portrait_valdir_117: 3142271297142981456
+      portrait_valdir_118: -1818173908444740728
+      portrait_valdir_119: 2335389111718049840
+      portrait_valdir_12: 8281900812270776648
+      portrait_valdir_120: 280731034150580371
+      portrait_valdir_121: 4942758415246237375
+      portrait_valdir_122: 5479479987047102425
+      portrait_valdir_123: 1701251336383156974
+      portrait_valdir_124: -1665473179620768871
+      portrait_valdir_125: -5621922492028010522
+      portrait_valdir_126: 9203045284874378857
+      portrait_valdir_127: 6720278392152428062
+      portrait_valdir_128: -1820869169556278696
+      portrait_valdir_129: -8731944255782698006
+      portrait_valdir_13: 5518864229008345987
+      portrait_valdir_130: -5824490614197118707
+      portrait_valdir_131: 1940100452279809963
+      portrait_valdir_132: 4671928577283476952
+      portrait_valdir_133: -1983131134461757651
+      portrait_valdir_134: 8591438877588363487
+      portrait_valdir_135: -6487624510443925212
+      portrait_valdir_136: -6873315444178895273
+      portrait_valdir_137: -7516131711075192715
+      portrait_valdir_138: -4378765256050364153
+      portrait_valdir_139: -7518702369676932626
+      portrait_valdir_14: 6663077074225782987
+      portrait_valdir_140: -8069072133530359640
+      portrait_valdir_15: -8664925294349904637
+      portrait_valdir_16: 8724997484341626601
+      portrait_valdir_17: -7099805938969526956
+      portrait_valdir_18: -7198442736175625480
+      portrait_valdir_19: -1474973441389634480
+      portrait_valdir_2: 4807934459089226557
+      portrait_valdir_20: 1353245826675901572
+      portrait_valdir_21: -4504219892629451297
+      portrait_valdir_22: 573357591805674020
+      portrait_valdir_23: -483034265972719748
+      portrait_valdir_24: -9196215916445005126
+      portrait_valdir_25: -784301075529506849
+      portrait_valdir_26: -8863832770397525474
+      portrait_valdir_27: -3710827450236817662
+      portrait_valdir_28: 7365973985979730330
+      portrait_valdir_29: -1303799805994326881
+      portrait_valdir_3: 6418773684813988752
+      portrait_valdir_30: 4610429233622414220
+      portrait_valdir_31: 403952777967518685
+      portrait_valdir_32: -5226659462299458381
+      portrait_valdir_33: 4452292628943578032
+      portrait_valdir_34: -7995526291568269483
+      portrait_valdir_35: -975523298141193119
+      portrait_valdir_36: 6837491833527550168
+      portrait_valdir_37: -7215107592995618936
+      portrait_valdir_38: 1654819238881661678
+      portrait_valdir_39: 8957835653031323334
+      portrait_valdir_4: 3645965343742218632
+      portrait_valdir_40: 1538794661278531382
+      portrait_valdir_41: -1615653544633237367
+      portrait_valdir_42: -6081582602373920934
+      portrait_valdir_43: -981204181113746633
+      portrait_valdir_44: 2742395834357485598
+      portrait_valdir_45: -5579713555609499569
+      portrait_valdir_46: -2291414307777838524
+      portrait_valdir_47: 8155611077149036841
+      portrait_valdir_48: -2656520872707791960
+      portrait_valdir_49: -1044937300393331162
+      portrait_valdir_5: 7905573183949568490
+      portrait_valdir_50: -4087475547829085783
+      portrait_valdir_51: 8653823629117548459
+      portrait_valdir_52: 6160019086552336750
+      portrait_valdir_53: 3332608676368069190
+      portrait_valdir_54: 1305763884568971589
+      portrait_valdir_55: -5016603524427099918
+      portrait_valdir_56: -1031525465830828326
+      portrait_valdir_57: 2801029328377882241
+      portrait_valdir_58: 7060476931151076664
+      portrait_valdir_59: -7427517724681821674
+      portrait_valdir_6: 3012068398329923479
+      portrait_valdir_60: -2302485416811018673
+      portrait_valdir_61: -964777572157586742
+      portrait_valdir_62: 1357381220803673264
+      portrait_valdir_63: -7782110122605892681
+      portrait_valdir_64: -7488055613600819799
+      portrait_valdir_65: 1602679124485895883
+      portrait_valdir_66: -320227224025134884
+      portrait_valdir_67: 5997483708311188657
+      portrait_valdir_68: -6763241436400452296
+      portrait_valdir_69: -7488849571329624395
+      portrait_valdir_7: -8436025878678301225
+      portrait_valdir_70: -6681933011189266600
+      portrait_valdir_71: 4085898838771945061
+      portrait_valdir_72: 5329320711702338091
+      portrait_valdir_73: -2611655622490309477
+      portrait_valdir_74: 6129127277134138778
+      portrait_valdir_75: 6565657008443028268
+      portrait_valdir_76: 209677948742079609
+      portrait_valdir_77: -5492771695634229716
+      portrait_valdir_78: -4133926783517000820
+      portrait_valdir_79: 3178324470738401447
+      portrait_valdir_8: -1588500782876940650
+      portrait_valdir_80: 3124171543147668921
+      portrait_valdir_81: 7734166779078197228
+      portrait_valdir_82: -1056635118695727638
+      portrait_valdir_83: -508899401269528994
+      portrait_valdir_84: -6682268167156240438
+      portrait_valdir_85: 4128669058593587763
+      portrait_valdir_86: -7349038210199124455
+      portrait_valdir_87: -392171499863679546
+      portrait_valdir_88: -8125032116661315569
+      portrait_valdir_89: -5801606858908637750
+      portrait_valdir_9: 5691280561682752212
+      portrait_valdir_90: -3962410425870311858
+      portrait_valdir_91: -3664443347100015203
+      portrait_valdir_92: 3740345092391655834
+      portrait_valdir_93: 3220568939705813154
+      portrait_valdir_94: -7525439743481534680
+      portrait_valdir_95: -6100474681168231292
+      portrait_valdir_96: 2300034076199521716
+      portrait_valdir_97: 4185515167078120802
+      portrait_valdir_98: -2753219778078702543
+      portrait_valdir_99: 6796136600037224254
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

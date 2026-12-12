@@ -94,6 +94,10 @@ namespace TribunalDasAlmas.Core
         [TextArea(2, 5)]
         public string lucidityExtraAnswer;
 
+        [Header("Retrato da Alma (Bloco 5B)")]
+        public Sprite customPortrait;
+        public int modularPortraitSeed;
+
         /// <summary>
         /// Retorna a reação específica da alma para o veredito carimbado,
         /// com fallback automático para verdictReactionDialogue.

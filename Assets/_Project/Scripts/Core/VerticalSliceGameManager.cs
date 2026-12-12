@@ -533,8 +533,8 @@ namespace TribunalDasAlmas.Core
 
             spawned.Add((auxDoc, auxTargetPos));
 
-            // Se o caso possuir relíquia física (M2), instancia como objeto físico puro (sem cartão de papel atrás)
-            if (!string.IsNullOrWhiteSpace(caseData.relicName))
+            // Se o caso possuir relíquia física (M2) e o dia atual permitir relíquias, instancia o objeto puro
+            if (ShouldSpawnRelicsForCurrentCase() && !string.IsNullOrWhiteSpace(caseData.relicName))
             {
                 Vector3 relicTargetPos = new Vector3(
                     Mathf.Clamp(auxiliarySlipSpawnPos.x + 0.4f, deskBoundsMin.x, deskBoundsMax.x),
@@ -566,6 +566,8 @@ namespace TribunalDasAlmas.Core
 
             return spawned;
         }
+
+        protected virtual bool ShouldSpawnRelicsForCurrentCase() => true;
 
         private DraggableDocument CreatePhysicalRelicObject(
             SoulCaseData caseData,

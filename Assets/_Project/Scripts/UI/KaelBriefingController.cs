@@ -35,6 +35,8 @@ namespace TribunalDasAlmas.UI
         private GameObject _modalRoot;
         private Image _frameBorderImage;
         private Image _headerBarImage;
+        private Image _portraitFrameImage;
+        private Image _infractionVignetteImage;
         private TextMeshProUGUI _headerTitleText;
         private TextMeshProUGUI _subtitleTagText;
         private TextMeshProUGUI _bodyText;
@@ -42,6 +44,7 @@ namespace TribunalDasAlmas.UI
         private TextMeshProUGUI _actionButtonText;
         private Button _actionButton;
 
+        private Coroutine _vignetteFlashCoroutine;
         private bool _isModalOpen;
         private bool _awaitingConfirmation;
         private Action _pendingRestartAction;
@@ -130,6 +133,7 @@ namespace TribunalDasAlmas.UI
             _pendingRestartAction = null;
 
             AudioManager.Instance?.PlayKaelInfraction();
+            TriggerInfractionVignetteFlash();
             yield return WaitForButtonConfirmationRoutine();
         }
 
@@ -158,7 +162,43 @@ namespace TribunalDasAlmas.UI
             _pendingRestartAction = null;
 
             AudioManager.Instance?.PlayKaelInfraction();
+            TriggerInfractionVignetteFlash();
             yield return WaitForButtonConfirmationRoutine();
+        }
+
+        private void TriggerInfractionVignetteFlash()
+        {
+            if (_infractionVignetteImage == null || !gameObject.activeInHierarchy)
+            {
+                return;
+            }
+
+            if (_vignetteFlashCoroutine != null)
+            {
+                StopCoroutine(_vignetteFlashCoroutine);
+            }
+
+            _vignetteFlashCoroutine = StartCoroutine(FlashInfractionVignetteRoutine());
+        }
+
+        private IEnumerator FlashInfractionVignetteRoutine()
+        {
+            const float duration = 0.20f;
+            float elapsed = 0f;
+            _infractionVignetteImage.gameObject.SetActive(true);
+
+            while (elapsed < duration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                float t = Mathf.Clamp01(elapsed / duration);
+                float alpha = Mathf.Sin(t * Mathf.PI) * 0.52f;
+                _infractionVignetteImage.color = new Color(ColorCrimson.r, ColorCrimson.g, ColorCrimson.b, alpha);
+                yield return null;
+            }
+
+            _infractionVignetteImage.color = new Color(ColorCrimson.r, ColorCrimson.g, ColorCrimson.b, 0f);
+            _infractionVignetteImage.gameObject.SetActive(false);
+            _vignetteFlashCoroutine = null;
         }
 
         /// <summary>
@@ -236,11 +276,12 @@ namespace TribunalDasAlmas.UI
                 case 1:
                     return
                         "<b>Bem-vindo ao Setor de Triagem 7, Auditor 404.</b>\n\n" +
-                        "Sou o <b>Inspetor Kael (Conformidade 07-K)</b>. Sua função é simples: examinar a " +
-                        "certidão de cada alma na bancada, consultar o <b>Manual do Setor 7</b> (na borda " +
-                        "inferior da mesa ou tecla <b>M</b>), aplicar o carimbo correto e acionar a alavanca.\n\n" +
-                        "Começaremos devagar hoje para aferir sua aptidão. Aviso padrão da Diretoria: " +
-                        "<b>3 Autos de Infração resultam em demissão sumária</b>. Não teste minha paciência.";
+                        "Sou o <b>Inspetor Kael (Conformidade 07-K)</b>. Hoje a Diretoria liberou apenas os " +
+                        "documentos escritos: cruze a <b>Certidão de Passamento</b> com o <b>Extrato Anexo</b> " +
+                        "(busque contradições, sacrifícios comprovados ou vidas comuns) e consulte o " +
+                        "<b>Manual [M]</b> no canto superior esquerdo antes de carimbar.\n\n" +
+                        "A Balança, a Tinta e o Interfone só entram em operação amanhã. Lembre-se: " +
+                        "<b>3 Autos de Infração resultam em demissão sumária</b>.";
 
                 case 2:
                     string strikeCommentDay2 = currentStrikes == 0
@@ -251,9 +292,10 @@ namespace TribunalDasAlmas.UI
 
                     return
                         $"{strikeCommentDay2}\n\n" +
-                        "A partir deste expediente, libero o acesso à <b>Tinta Reveladora</b> (3 gotas/dia para " +
-                        "expor trechos tarjados) e ao <b>Interfone</b> no guichê para interrogar as almas.\n\n" +
-                        "Nem tudo o que está riscado nos papéis esconde culpa — leia as provas antes de julgar.";
+                        "A partir deste expediente, libero simultaneamente os três instrumentos avançados do Setor 7: " +
+                        "a <b>Balança do Pesar (com Relíquias físicas)</b>, a <b>Tinta Reveladora</b> (3 gotas/dia " +
+                        "para trechos tarjados) e o <b>Interfone</b> do guichê.\n\n" +
+                        "Nem tudo o que está riscado nos papéis esconde culpa — cruze Balança, Tinta e Manual [M] antes de julgar.";
 
                 case 3:
                 default:
@@ -463,6 +505,19 @@ namespace TribunalDasAlmas.UI
 
             _actionButtonText = btnTextObj.AddComponent<TextMeshProUGUI>();
             ConfigureTmp(_actionButtonText, "CIENTE / INICIAR EXPEDIENTE", 24f, FontStyles.Bold, TextAlignmentOptions.Center, Color.white);
+
+            // Vinheta rápida em Carmim (#9E2A2B) para flash de impacto nos Autos de Infração (0.2s)
+            GameObject vigObj = new GameObject("Kael_InfractionVignette");
+            vigObj.transform.SetParent(canvasObj.transform, false);
+            RectTransform vigRect = vigObj.AddComponent<RectTransform>();
+            vigRect.anchorMin = Vector2.zero;
+            vigRect.anchorMax = Vector2.one;
+            vigRect.offsetMin = Vector2.zero;
+            vigRect.offsetMax = Vector2.zero;
+            _infractionVignetteImage = vigObj.AddComponent<Image>();
+            _infractionVignetteImage.color = new Color(ColorCrimson.r, ColorCrimson.g, ColorCrimson.b, 0f);
+            _infractionVignetteImage.raycastTarget = false;
+            vigObj.SetActive(false);
         }
 
         private void BuildKaelSilhouettePortrait(Transform parent)
@@ -470,12 +525,12 @@ namespace TribunalDasAlmas.UI
             GameObject portraitFrame = new GameObject("Kael_PortraitFrame");
             portraitFrame.transform.SetParent(parent, false);
             RectTransform pfRect = portraitFrame.AddComponent<RectTransform>();
-            pfRect.anchorMin = new Vector2(0.04f, 0.25f);
-            pfRect.anchorMax = new Vector2(0.23f, 0.78f);
+            pfRect.anchorMin = new Vector2(0.04f, 0.23f);
+            pfRect.anchorMax = new Vector2(0.24f, 0.80f);
             pfRect.offsetMin = Vector2.zero;
             pfRect.offsetMax = Vector2.zero;
-            Image pfImg = portraitFrame.AddComponent<Image>();
-            pfImg.color = ColorSteelFrame;
+            _portraitFrameImage = portraitFrame.AddComponent<Image>();
+            _portraitFrameImage.color = kaelPortraitSprite != null ? ColorGold : ColorSteelFrame;
 
             GameObject portraitBg = new GameObject("PortraitBg");
             portraitBg.transform.SetParent(portraitFrame.transform, false);

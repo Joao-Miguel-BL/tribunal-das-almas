@@ -31,6 +31,7 @@ namespace TribunalDasAlmas.UI
         [SerializeField] private Act1ShiftManager shiftManager;
         [SerializeField] private AuditorManualUI auditorManual;
         [SerializeField] private TMP_FontAsset customFontAsset;
+        [SerializeField] private Sprite pauseBackgroundSprite;
 
         private Canvas _canvas;
         private GameObject _pauseRoot;
@@ -372,7 +373,76 @@ namespace TribunalDasAlmas.UI
             rootRect.anchorMax = Vector2.one;
             rootRect.offsetMin = Vector2.zero;
             rootRect.offsetMax = Vector2.zero;
-            _pauseRoot.AddComponent<Image>().color = ColorBackdrop;
+            Image rootBgImg = _pauseRoot.AddComponent<Image>();
+
+            if (pauseBackgroundSprite != null)
+            {
+                rootBgImg.sprite = pauseBackgroundSprite;
+                rootBgImg.preserveAspect = false;
+                rootBgImg.color = Color.white;
+
+                // Título alinhado exatamente dentro do pergaminho bege superior da placa metálica
+                CreateText(
+                    "HeaderTitle",
+                    _pauseRoot.transform,
+                    new Vector2(0.34f, 0.725f),
+                    new Vector2(0.66f, 0.82f),
+                    "EXPEDIENTE PAUSADO",
+                    28f,
+                    FontStyles.Bold,
+                    TextAlignmentOptions.Center,
+                    ColorVoidBg);
+
+                BuildAudioControlPanel(_pauseRoot.transform, new Vector2(0.32f, 0.455f), new Vector2(0.68f, 0.69f));
+
+                CreateButton(
+                    "Btn_Continuar",
+                    _pauseRoot.transform,
+                    new Vector2(0.32f, 0.365f),
+                    new Vector2(0.68f, 0.435f),
+                    "CONTINUAR EXPEDIENTE",
+                    ColorOlive,
+                    ColorPaperCream,
+                    20f,
+                    OnContinueClicked);
+
+                CreateButton(
+                    "Btn_ManualControles",
+                    _pauseRoot.transform,
+                    new Vector2(0.32f, 0.28f),
+                    new Vector2(0.68f, 0.35f),
+                    "MANUAL & CONTROLES",
+                    ColorSteelFrame,
+                    ColorPaperCream,
+                    19f,
+                    OnManualClicked);
+
+                CreateButton(
+                    "Btn_ReiniciarDia",
+                    _pauseRoot.transform,
+                    new Vector2(0.32f, 0.195f),
+                    new Vector2(0.68f, 0.265f),
+                    "REINICIAR DIA ATUAL",
+                    ColorMahogany,
+                    ColorPaperCream,
+                    19f,
+                    OnRestartCurrentDayClicked);
+
+                CreateButton(
+                    "Btn_VoltarMenu",
+                    _pauseRoot.transform,
+                    new Vector2(0.32f, 0.11f),
+                    new Vector2(0.68f, 0.18f),
+                    "VOLTAR AO MENU PRINCIPAL",
+                    ColorCrimson,
+                    Color.white,
+                    19f,
+                    OnReturnToMainMenuClicked);
+
+                return;
+            }
+
+            rootBgImg.color = ColorBackdrop;
 
             GameObject borderObj = new GameObject("Pause_Border");
             borderObj.transform.SetParent(_pauseRoot.transform, false);
@@ -405,7 +475,7 @@ namespace TribunalDasAlmas.UI
                 TextAlignmentOptions.Center,
                 ColorGold);
 
-            BuildAudioControlPanel(cardObj.transform);
+            BuildAudioControlPanel(cardObj.transform, new Vector2(0.10f, 0.59f), new Vector2(0.90f, 0.85f));
 
             CreateButton(
                 "Btn_Continuar",
@@ -452,13 +522,13 @@ namespace TribunalDasAlmas.UI
                 OnReturnToMainMenuClicked);
         }
 
-        private void BuildAudioControlPanel(Transform cardParent)
+        private void BuildAudioControlPanel(Transform cardParent, Vector2 anchorMin, Vector2 anchorMax)
         {
             GameObject audioFrame = new GameObject("AudioSettings_Frame");
             audioFrame.transform.SetParent(cardParent, false);
             RectTransform afRect = audioFrame.AddComponent<RectTransform>();
-            afRect.anchorMin = new Vector2(0.10f, 0.59f);
-            afRect.anchorMax = new Vector2(0.90f, 0.85f);
+            afRect.anchorMin = anchorMin;
+            afRect.anchorMax = anchorMax;
             afRect.offsetMin = Vector2.zero;
             afRect.offsetMax = Vector2.zero;
             audioFrame.AddComponent<Image>().color = ColorSteelFrame;
