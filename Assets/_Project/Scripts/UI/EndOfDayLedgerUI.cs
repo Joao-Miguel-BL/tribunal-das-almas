@@ -160,6 +160,14 @@ namespace TribunalDasAlmas.UI
             SetLedgerVisible(false);
         }
 
+        public void RefreshIfOpen()
+        {
+            if (_isOpen)
+            {
+                RefreshAllDisplays();
+            }
+        }
+
         private void SetLedgerVisible(bool visible)
         {
             _isOpen = visible;

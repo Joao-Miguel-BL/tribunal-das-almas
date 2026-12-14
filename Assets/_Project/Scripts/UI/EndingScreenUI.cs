@@ -27,6 +27,8 @@ namespace TribunalDasAlmas.UI
     public struct Act1EndingStats
     {
         public Act1EndingType endingType;
+        public int daysCompleted;
+        public int maxDays;
         public int totalSoulsProcessed;
         public int totalCorrectVerdicts;
         public int totalWrongVerdicts;
@@ -34,6 +36,8 @@ namespace TribunalDasAlmas.UI
         public int finalCredits;
         public int lucidityLevel;
         public int bribesAcceptedCount;
+        public string dominantStyleLabel;
+        public int keepsakesCollected;
     }
 
     /// <summary>
@@ -114,16 +118,19 @@ namespace TribunalDasAlmas.UI
             int accuracyPct = stats.totalSoulsProcessed > 0
                 ? Mathf.RoundToInt(100f * stats.totalCorrectVerdicts / stats.totalSoulsProcessed)
                 : 0;
+            int maxDays = stats.maxDays > 0 ? stats.maxDays : Act1UpgradeCatalog.MaxAct1Days;
+            int completedDays = stats.daysCompleted > 0 ? Mathf.Clamp(stats.daysCompleted, 1, maxDays) : maxDays;
+            string styleLabel = string.IsNullOrWhiteSpace(stats.dominantStyleLabel) ? "NEUTRO" : stats.dominantStyleLabel;
 
             _statsText.text =
-                "<b>RELATÓRIO DA JORNADA — ATO I (5 DIAS)</b>\n" +
+                "<b>RELATÓRIO DA JORNADA — ATO I</b>\n" +
                 "──────────────────────────────\n" +
-                $"• <b>Almas Julgadas:</b> {stats.totalSoulsProcessed}\n" +
-                $"• <b>Taxa de Acerto:</b> {accuracyPct}% ({stats.totalCorrectVerdicts}/{stats.totalSoulsProcessed})\n" +
-                $"• <b>Glosas / Multas Pagas:</b> {stats.totalWrongVerdicts} (-{stats.totalFinesPaid} CR)\n" +
+                $"• <b>Dias Concluídos:</b> {completedDays}/{maxDays}\n" +
+                $"• <b>Estilo Predominante:</b> {styleLabel}\n" +
                 $"• <b>Créditos Finais:</b> {stats.finalCredits} CR\n" +
-                $"• <b>Nível de Lucidez:</b> {stats.lucidityLevel}/2\n" +
-                $"• <b>Acordos Clandestinos:</b> {stats.bribesAcceptedCount}";
+                $"• <b>Lucidez Alcançada:</b> {stats.lucidityLevel}/2\n" +
+                $"• <b>Lembranças na Mesa:</b> {stats.keepsakesCollected}/3\n" +
+                $"• <b>Taxa de Acerto:</b> {accuracyPct}% ({stats.totalCorrectVerdicts}/{stats.totalSoulsProcessed})";
 
             _root.SetActive(true);
             IsEndingOpen = true;
@@ -167,26 +174,25 @@ namespace TribunalDasAlmas.UI
                     accent = ColorGold;
                     badgeBg = ColorGold;
                     badgeTextColor = ColorVoidBg;
-                    badgeLabel = "FINAL 1 DE 3 DESBLOQUEADO";
-                    title = "O SALTO LIVRE";
-                    subtitle = "FINAL CANÔNICO / HUMANISTA";
+                    badgeLabel = "FINAL VERDADEIRO — ATO I";
+                    title = "QUEBRA DO CICLO";
+                    subtitle = "CAMINHO LÚCIDO — GABRIEL LACERDA";
                     epilogue =
-                        "Ao revelar o próprio nome (<b>Gabriel Lacerda</b>) nos papéis do incêndio de 1968 " +
-                        "e conceder descanso à jornalista que silenciou em vida, o Auditor 404 estilhaça o vidro " +
-                        "aramado com a Balança do Pesar e salta no trem em movimento rumo à névoa livre, " +
-                        "rompendo a engrenagem do Setor 7.";
+                        "Ao reunir os vestígios de 1968, o Dossiê Nº 000 e as testemunhas salvas no guichê, <b>Gabriel Lacerda</b> " +
+                        "recusa o novo apagamento de memória imposto pelo Inspetor Kael, estilhaça a engrenagem do Setor 7 e expõe " +
+                        "o esquema do Tribunal diante das almas da estação.";
                     break;
 
                 case Act1EndingType.SocioDoAbismo:
                     accent = ColorVioletLight;
                     badgeBg = ColorVioletDark;
                     badgeTextColor = Color.white;
-                    badgeLabel = "FINAL 2 DE 3 DESBLOQUEADO";
+                    badgeLabel = "FINAL CLANDESTINO — ATO I";
                     title = "SÓCIO DO ABISMO";
-                    subtitle = "FINAL OPORTUNISTA / CORRUPÇÃO";
+                    subtitle = "PACTO COM VALTER SOMBRA";
                     epilogue =
                         "A comporta sob a bancada se abre em fumaça violácea. Valter Sombra recolhe os carimbos " +
-                        "adulterados e promove o Auditor 404 a operador clandestino nos dutos inferiores — " +
+                        "adulterados e promove Gabriel a operador clandestino nos dutos inferiores — " +
                         "rico em créditos, mas definitivamente refém do submundo.";
                     break;
 
@@ -194,13 +200,13 @@ namespace TribunalDasAlmas.UI
                     accent = ColorCrimson;
                     badgeBg = ColorCrimson;
                     badgeTextColor = Color.white;
-                    badgeLabel = "FINAL 3 DE 3 DESBLOQUEADO";
-                    title = "A ENGRENAGEM PERFEITA";
-                    subtitle = "FINAL BUROCRÁTICO / CONFORMIDADE";
+                    badgeLabel = "FINAL CORPORATIVO — ATO I";
+                    title = "ENGRENAGEM ETERNA";
+                    subtitle = "CONFORMIDADE ABSOLUTA — ESCRIVÃO MODELO";
                     epilogue =
                         "O Inspetor Kael registra 'Conformidade Exemplar' na ficha do guichê. As últimas " +
-                        "lembranças de <b>Gabriel Lacerda</b> se dissolvem sob a luz fluorescente, e o " +
-                        "Auditor 404 permanece eternamente no Setor 7 carimbando nomes sem rosto.";
+                        "lembranças de <b>Gabriel Lacerda</b> são arquivadas sob a luz fluorescente, e o " +
+                        "Auditor 404 aceita seu lugar eterno no Setor 7 como o escrivão modelo da máquina burocrática.";
                     break;
             }
 

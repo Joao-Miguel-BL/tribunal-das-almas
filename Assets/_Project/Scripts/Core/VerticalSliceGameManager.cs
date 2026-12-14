@@ -98,6 +98,8 @@ namespace TribunalDasAlmas.Core
         protected DraggableDocument _currentCertificateDocument;
         protected TextMeshPro _currentCertificateText;
         protected string _currentCertificateRawText;
+        protected TextMeshPro _currentSecondaryDocumentText;
+        protected string _currentSecondaryRawText;
         private float _slideSpeedMultiplier = 1.0f;
 
         protected Coroutine _transitionCoroutine;
@@ -343,6 +345,8 @@ namespace TribunalDasAlmas.Core
             _currentCertificateDocument = null;
             _currentCertificateText = null;
             _currentCertificateRawText = null;
+            _currentSecondaryDocumentText = null;
+            _currentSecondaryRawText = null;
 
             List<(DraggableDocument doc, Vector3 targetPos)> spawnedDocs = SpawnCaseDocuments(caseData, caseIndex);
 
@@ -411,6 +415,56 @@ namespace TribunalDasAlmas.Core
         /// Destaca em negrito/cor de alto contraste na Certidão atual a cláusula decisiva do caso
         /// (habilitado pelo upgrade Contrapeso de Latão Calibrado ao pesar a relíquia).
         /// </summary>
+        /// <summary>
+        /// Efeito ativo do Caminho Lúcido ("Instinto de Auditor"): destaca sutilmente em âmbar/carmim
+        /// o trecho suspeito ou contraditório na Certidão ou no Extrato Anexo.
+        /// </summary>
+        public bool HighlightSuspiciousClauseInDossier()
+        {
+            SoulCaseData activeCase = CurrentCase;
+            if (activeCase == null)
+            {
+                return false;
+            }
+
+            string clause = activeCase.decisiveClause;
+            if (string.IsNullOrWhiteSpace(clause))
+            {
+                return false;
+            }
+
+            if (TryApplyHighlightToDocument(_currentCertificateText, _currentCertificateRawText, clause, "#A93226"))
+            {
+                return true;
+            }
+
+            return TryApplyHighlightToDocument(_currentSecondaryDocumentText, _currentSecondaryRawText, clause, "#A93226");
+        }
+
+        private static bool TryApplyHighlightToDocument(
+            TextMeshPro tmp,
+            string rawText,
+            string clause,
+            string hexColor)
+        {
+            if (tmp == null || string.IsNullOrWhiteSpace(rawText) || string.IsNullOrWhiteSpace(clause))
+            {
+                return false;
+            }
+
+            int idx = rawText.IndexOf(clause, StringComparison.OrdinalIgnoreCase);
+            if (idx < 0)
+            {
+                return false;
+            }
+
+            string originalSlice = rawText.Substring(idx, clause.Length);
+            tmp.text = rawText.Substring(0, idx) +
+                       $"<color={hexColor}><b><u>{originalSlice}</u></b></color>" +
+                       rawText.Substring(idx + clause.Length);
+            return true;
+        }
+
         public void HighlightDecisiveClauseOnCurrentCertificate()
         {
             SoulCaseData activeCase = CurrentCase;
@@ -530,7 +584,10 @@ namespace TribunalDasAlmas.Core
                 auxBody,
                 auxTargetPos,
                 mimeographPaperSprite != null ? mimeographPaperSprite : _borderedMimeographSprite,
-                out _);
+                out TextMeshPro auxTmp);
+
+            _currentSecondaryDocumentText = auxTmp;
+            _currentSecondaryRawText = auxBody;
 
             spawned.Add((auxDoc, auxTargetPos));
 
@@ -1064,6 +1121,8 @@ namespace TribunalDasAlmas.Core
             _currentCertificateDocument = null;
             _currentCertificateText = null;
             _currentCertificateRawText = null;
+            _currentSecondaryDocumentText = null;
+            _currentSecondaryRawText = null;
 
             List<(DraggableDocument doc, Vector3 targetPos)> spawnedDocs = SpawnCaseDocuments(caseData, displayIndex);
 

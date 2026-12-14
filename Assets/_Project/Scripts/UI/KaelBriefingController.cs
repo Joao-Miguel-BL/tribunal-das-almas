@@ -81,7 +81,11 @@ namespace TribunalDasAlmas.UI
         /// Exibe o briefing diário do Inspetor Kael (Dias 1 a 5) e bloqueia o fluxo até o jogador clicar em
         /// "CIENTE / INICIAR EXPEDIENTE".
         /// </summary>
-        public IEnumerator ShowDayBriefingAndWaitRoutine(int dayNumber, int currentCredits, int totalCampaignErrors)
+        public IEnumerator ShowDayBriefingAndWaitRoutine(
+            int dayNumber,
+            int currentCredits,
+            int totalCampaignErrors,
+            AlignmentStance stance = AlignmentStance.Neutro)
         {
             BuildKaelCanvas();
             EnsureEventSystem();
@@ -89,7 +93,7 @@ namespace TribunalDasAlmas.UI
             Act1DayConfig dayCfg = Act1UpgradeCatalog.GetDayConfig(dayNumber);
             string header = $"INSPETOR KAEL — CONFORMIDADE 07-K  |  DIA {dayNumber}/{Act1UpgradeCatalog.MaxAct1Days}";
             string subtag = $"PAUTA: {dayCfg.Title}  |  SALDO ATUAL: {currentCredits} CR";
-            string body = BuildDayBriefingText(dayNumber, currentCredits, totalCampaignErrors);
+            string body = BuildDayBriefingText(dayNumber, currentCredits, totalCampaignErrors, stance);
 
             ConfigureModalStyle(isInfraction: false);
             _headerTitleText.text = header;
@@ -287,19 +291,31 @@ namespace TribunalDasAlmas.UI
             SetModalOpen(false);
         }
 
-        private static string BuildDayBriefingText(int dayNumber, int currentCredits, int totalCampaignErrors)
+        private static string BuildDayBriefingText(int dayNumber, int currentCredits, int totalCampaignErrors, AlignmentStance stance)
         {
+            string stanceComment = string.Empty;
+            if (dayNumber >= 2)
+            {
+                if (stance == AlignmentStance.Lucido)
+                {
+                    stanceComment = "\n\n<color=#FF9E9E><b>Kael observa seu olhar:</b> \"Notei sua hesitação e suas perguntas fora do roteiro. Curiosidade demais no Setor 7 tem consequências.\"</color>";
+                }
+                else if (stance == AlignmentStance.Corporativo)
+                {
+                    stanceComment = "\n\n<color=#D4AF37><b>Kael anota na prancheta:</b> \"Peça exemplar. A Diretoria aprecia eficiência fria sem perguntas desnecessárias.\"</color>";
+                }
+            }
+
             switch (dayNumber)
             {
                 case 1:
                     return
-                        "<b>Bem-vindo ao Setor de Triagem 7, Auditor 404.</b>\n\n" +
+                        "<b>Crachá entregue: ESCRIVÃO #07 — Auditor 404.</b>\n" +
+                        "<i>\"Você acordou nesta cadeira sem nome e sem passado. Não pergunte sobre quem ocupava esta mesa antes — cumpra a cota e pague sua permanência no Limbo.\"</i>\n\n" +
                         "Hoje você operará o <b>fluxo base</b>: cruze a <b>Certidão de Passamento</b> com o <b>Extrato Anexo</b>, " +
                         "carimbe e acione a alavanca. Consulte o <b>Manual [M]</b> no topo esquerdo sempre que precisar.\n\n" +
-                        $"<b>Economia e Lâmpadas de Glosa:</b> Cada acerto rende <b>+{Act1UpgradeCatalog.BaseCorrectRewardCredits} CR</b> " +
-                        "(e <b>RITMO x3+</b> dá <b>+5 CR</b> extras!). Erros acendem o painel de glosas e cobram multas progressivas " +
-                        "(0 / -5 / -10 / -20 / -30 CR). Ao fim de cada dia é descontada a <b>Taxa Diária de 20 CR</b> — " +
-                        "feche o dia no vermelho e será demitido por insolvência.";
+                        $"<b>Economia e Glosas:</b> +{Act1UpgradeCatalog.BaseCorrectRewardCredits} CR/acerto (+5 CR no <b>RITMO x3+</b>). " +
+                        "Multas progressivas nas 5 lâmpadas (0 / -5 / -10 / -20 / -30 CR) e <b>Taxa Diária de 20 CR</b> no fechamento.";
 
                 case 2:
                     return
@@ -308,31 +324,32 @@ namespace TribunalDasAlmas.UI
                             : $"Você fechou ontem com <b>{currentCredits} CR</b>. As Lâmpadas de Glosa zeraram para o novo turno.\n\n") +
                         "<b>Liberação do Dia 2/5 — BALANÇA DO PESAR & RELÍQUIAS:</b>\n" +
                         "A partir de hoje, toda alma com pendência traz uma relíquia física para aferição na Balança " +
-                        "(<b>SOBE Dourado</b> = Altruísmo | <b>RETO</b> = Neutro | <b>CAI Púrpura</b> = Culpa).\n\n" +
-                        "Tinta Reveladora e Interfone permanecem trancados pela Diretoria até os próximos expedientes.";
+                        "(<b>SOBE Dourado</b> = Altruísmo | <b>RETO</b> = Neutro | <b>CAI Púrpura</b> = Culpa)." +
+                        stanceComment;
 
                 case 3:
                     return
                         "<b>Liberação do Dia 3/5 — TINTA REVELADORA (3 gotas/dia):</b>\n" +
                         "Alguns dossiês chegam com trechos censurados sob tarja preta. Clique no frasco de Tinta e depois na tarja " +
                         "para expor provas ocultas — inclusive isenções pela <b>Regra DD-013</b>.\n\n" +
-                        "Atenção: figuras influentes ligadas ao <b>Arquivo Municipal de 1968</b> começaram a passar pela fila. " +
-                        "O Interfone ainda segue bloqueado hoje.";
+                        "Atenção: figuras influentes ligadas ao <b>Arquivo Municipal de 1968</b> começaram a passar pela fila." +
+                        stanceComment;
 
                 case 4:
                     return
                         "<b>Liberação do Dia 4/5 — INTERFONE & PORTARIA ESPECIAL 07-D:</b>\n" +
                         "O Interfone do guichê está operacional para interrogar almas (2ª pergunta abre após usar Balança ou Tinta).\n\n" +
                         "<color=#D4AF37><b>NOVA DIRETRIZ ATIVA:</b></color> A Diretoria promulgou a <b>Portaria 07-D</b> sobre " +
-                        "dossiês do incêndio de 1968. O adendo já foi anexado ao seu <b>Manual [M]</b> — leia antes de julgar.";
+                        "dossiês do incêndio de 1968. O adendo já foi anexado ao seu <b>Manual [M]</b>." +
+                        stanceComment;
 
                 case 5:
                 default:
                     return
                         $"<b>AUDITORIA GERAL — DIA 5/5 (SALDO ATUAL: {currentCredits} CR):</b>\n\n" +
-                        "Todas as ferramentas e a Portaria 07-D estão ativas. Hoje os registros finais do incêndio de 1968 " +
-                        "chegarão à sua mesa — e alguém na fila afirma saber quem era o Auditor 404 antes da amnésia.\n\n" +
-                        "Cumpra seu dever contábil ou descubra a verdade. Este é o último expediente do Ato I.";
+                        "Todas as ferramentas e a Portaria 07-D estão ativas. Hoje o último registro de 1968 chegará à sua mesa — " +
+                        "e o ciclo do Setor 7 se fecha ao término deste expediente." +
+                        stanceComment;
             }
         }
 

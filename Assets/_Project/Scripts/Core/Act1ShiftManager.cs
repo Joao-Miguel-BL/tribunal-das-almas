@@ -63,7 +63,7 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private BribeNoteController bribeNoteController;
         [SerializeField] private EndOfDayLedgerUI endOfDayLedger;
 
-        [Header("Fluxo Completo, Pausa, Game Over & Finais (Bloco 3 / 7B)")]
+        [Header("Fluxo Completo, Pausa, Game Over & Finais (Bloco 3 / 7B / 7C)")]
         [SerializeField] private bool startWithMainMenu = true;
         [SerializeField] private MainMenuUI mainMenuUI;
         [SerializeField] private PauseMenuUI pauseMenuUI;
@@ -72,6 +72,14 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private AuditorManualUI auditorManual;
         [SerializeField] private DayDirectiveMemoUI dayDirectiveMemo;
         [SerializeField] private ErrorLampsHUD errorLampsHUD;
+
+        [Header("Sistemas Narrativos, Lembranças, Eventos & Mostra (Bloco 7C)")]
+        [SerializeField] private Act1NarrativeBeatsController narrativeBeats;
+        [SerializeField] private AlignmentGameplayController alignmentController;
+        [SerializeField] private DeskKeepsakesController keepsakesController;
+        [SerializeField] private ShiftMicroEventController microEventController;
+        [SerializeField] private FirstCaseGuideController firstCaseGuide;
+        [SerializeField] private ShowcaseDebugOverlay showcaseOverlay;
 
         [Header("Casos Obrigatórios de História (Mapeados para 5 Dias)")]
         [SerializeField] private SoulCaseData day1Case1_Zulmira;
@@ -97,6 +105,9 @@ namespace TribunalDasAlmas.Core
             public int campaignTotalFines;
             public int currentStreak;
             public float sanityPercent;
+            public int lucidityScore;
+            public int corporateScore;
+            public int keepsakesMask;
             public int upgradeExpediente;
             public int upgradeDespacho;
             public int upgradeBalanca;
@@ -154,7 +165,11 @@ namespace TribunalDasAlmas.Core
         public int CurrentDay => _currentDay;
         public float ShiftDurationSeconds => shiftDurationSeconds;
         public float EffectiveShiftDurationSeconds =>
-            Mathf.Max(15f, shiftDurationSeconds + (GetUpgradeLevel(UpgradeLineId.Expediente) >= 1 ? 15f : 0f));
+            Mathf.Max(15f, shiftDurationSeconds
+                + (GetUpgradeLevel(UpgradeLineId.Expediente) >= 1 ? 15f : 0f)
+                + (keepsakesController != null ? keepsakesController.BonusShiftSeconds : 0f));
+        public string CurrentStanceLabel => alignmentController != null ? alignmentController.CurrentStanceLabel : "NEUTRO";
+        public int KeepsakesCount => keepsakesController != null ? keepsakesController.UnlockedCount : 0;
         public float RemainingTime => _remainingTime;
         public bool IsShiftTimeExpired => _isShiftTimeExpired;
         public bool IsIntercomUnlocked => _isIntercomUnlocked;
@@ -294,6 +309,21 @@ namespace TribunalDasAlmas.Core
             if (errorLampsHUD != null)
             {
                 errorLampsHUD.ResetForNewDay();
+            }
+
+            if (alignmentController != null)
+            {
+                alignmentController.ResetAlignment(subtitleUI);
+            }
+
+            if (keepsakesController != null)
+            {
+                keepsakesController.ResetAllKeepsakes();
+            }
+
+            if (firstCaseGuide != null)
+            {
+                firstCaseGuide.ResetForNewRun();
             }
 
             if (soulGenerator != null)
@@ -496,6 +526,21 @@ namespace TribunalDasAlmas.Core
                 errorLampsHUD.SetStreak(_currentStreak, 0);
             }
 
+            if (microEventController != null)
+            {
+                microEventController.ResetForNewDay(_currentDay);
+            }
+
+            if (alignmentController != null)
+            {
+                alignmentController.ApplyAtmosphereAndSpeed(subtitleUI);
+            }
+
+            if (_currentDay > 1 && firstCaseGuide != null)
+            {
+                firstCaseGuide.DisableGuidePermanently();
+            }
+
             if (shiftClock != null)
             {
                 shiftClock.SetExternalTimerPaused(true);
@@ -516,7 +561,8 @@ namespace TribunalDasAlmas.Core
 
             if (kaelBriefing != null)
             {
-                yield return kaelBriefing.ShowDayBriefingAndWaitRoutine(_currentDay, _totalCredits, _campaignErrorsTotal);
+                AlignmentStance stance = alignmentController != null ? alignmentController.CurrentStance : AlignmentStance.Neutro;
+                yield return kaelBriefing.ShowDayBriefingAndWaitRoutine(_currentDay, _totalCredits, _campaignErrorsTotal, stance);
             }
 
             AudioManager.Instance?.PlayShiftBell();
@@ -620,12 +666,16 @@ namespace TribunalDasAlmas.Core
             bool betrayedBribe = acceptedBribe && submittedVerdict == VerdictType.Expurgo;
             _hasAcceptedBribe = false;
 
-            // Impacto de sanidade em depoimentos pesados (Cabine & Sanidade Nv 1 reduz em 30%)
+            // Impacto de sanidade em depoimentos pesados (Cabine Nv 1 = -30%, Botão da Zulmira = -15%)
             if (completedCase.karmicWeight == KarmicWeightType.HeavyGuilt ||
                 completedCase.hasRedactedText ||
                 _currentDay >= 4)
             {
                 float sanityDrop = HasStabilizedLamp ? 8.4f : 12.0f;
+                if (keepsakesController != null)
+                {
+                    sanityDrop *= keepsakesController.SanityLossMultiplier;
+                }
                 _sanityPercent = Mathf.Max(10f, _sanityPercent - sanityDrop);
             }
 
@@ -636,9 +686,14 @@ namespace TribunalDasAlmas.Core
             _soulsProcessed++;
             _campaignSoulsProcessed++;
 
+            if (_currentDay == 1 && _soulsProcessed >= 1 && firstCaseGuide != null)
+            {
+                firstCaseGuide.DisableGuidePermanently();
+            }
+
             if (fulfilledBribe)
             {
-                // Acordo cumprido: +25 CR, limpa até 1 glosa do dia, sem multa, +1 bribe para final Sócio do Abismo
+                // Acordo cumprido: +35 CR, limpa até 1 glosa do dia, sem multa, sobe Conformidade Corporativa
                 _correctVerdicts++;
                 _campaignCorrectVerdicts++;
                 _correctVerdictsCount++;
@@ -649,6 +704,15 @@ namespace TribunalDasAlmas.Core
                 _dayBribeCredits += BribeRewardCredits;
                 _totalCredits += BribeRewardCredits;
                 _bribesAcceptedCount++;
+
+                if (alignmentController != null)
+                {
+                    alignmentController.RecordChoice(lucidityDelta: 0, corporateDelta: 2, subtitleUI);
+                    if (alignmentController.LucidityScore > 0)
+                    {
+                        alignmentController.SetScores(alignmentController.LucidityScore - 1, alignmentController.CorporateScore, subtitleUI);
+                    }
+                }
 
                 if (_dayErrors > 0)
                 {
@@ -696,6 +760,8 @@ namespace TribunalDasAlmas.Core
                     betrayedFine = RegisterDailyGlosaError();
                 }
 
+                alignmentController?.RecordChoice(lucidityDelta: 1, corporateDelta: 0, subtitleUI);
+
                 Debug.Log(
                     $"{Act1LogPrefix} [Dia {_currentDay}] Acordo traído com Expurgo para '{completedCase.soulName}'. " +
                     "Bônus clandestino cancelado.");
@@ -722,6 +788,7 @@ namespace TribunalDasAlmas.Core
             else if (isCorrect)
             {
                 (int baseReward, int streakBonus) = AwardLegalVerdictCreditsAndStreak(completedCase);
+                ProcessAlignmentAndKeepsakeOutcome(completedCase, submittedVerdict, isCorrect: true);
 
                 Debug.Log(
                     $"{Act1LogPrefix} [Dia {_currentDay}] Alma #{_soulsProcessed} despachada: '{completedCase.soulName}' | " +
@@ -750,6 +817,7 @@ namespace TribunalDasAlmas.Core
             else
             {
                 int fine = RegisterDailyGlosaError();
+                ProcessAlignmentAndKeepsakeOutcome(completedCase, submittedVerdict, isCorrect: false);
 
                 Debug.LogWarning(
                     $"{Act1LogPrefix} [Dia {_currentDay}] GLOSA #{_dayErrors} (-{fine} CR) em '{completedCase.soulName}' | " +
@@ -806,6 +874,11 @@ namespace TribunalDasAlmas.Core
                 ? completedCase.baseRewardCredits
                 : LegalVerdictRewardCredits;
 
+            if (alignmentController != null && alignmentController.CurrentStance == AlignmentStance.Corporativo)
+            {
+                baseReward += 5; // Bônus de Eficiência Corporativa
+            }
+
             int streakBonus = 0;
             if (_currentStreak >= Act1UpgradeCatalog.StreakThreshold)
             {
@@ -859,6 +932,115 @@ namespace TribunalDasAlmas.Core
             return fine;
         }
 
+        private void ProcessAlignmentAndKeepsakeOutcome(SoulCaseData completedCase, VerdictType submittedVerdict, bool isCorrect)
+        {
+            if (completedCase == null)
+            {
+                return;
+            }
+
+            if (IsStoryCaseMatch(completedCase, day1Case1_Zulmira, "Zulmira Tavares"))
+            {
+                if (isCorrect)
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 1, corporateDelta: 0, subtitleUI);
+                    keepsakesController?.UnlockKeepsake(KeepsakeId.ZulmiraButton);
+                }
+                else
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 0, corporateDelta: 2, subtitleUI);
+                }
+                return;
+            }
+
+            if (IsStoryCaseMatch(completedCase, day1Case2_Valdir, "Valdir Nogueira"))
+            {
+                if (isCorrect)
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 1, corporateDelta: 0, subtitleUI);
+                    keepsakesController?.UnlockKeepsake(KeepsakeId.ValdirHand);
+                }
+                else
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 0, corporateDelta: 2, subtitleUI);
+                }
+                return;
+            }
+
+            if (IsStoryCaseMatch(completedCase, day2Case1_Artur, "Artur Mendonça"))
+            {
+                alignmentController?.RecordChoice(
+                    lucidityDelta: isCorrect ? 1 : 0,
+                    corporateDelta: isCorrect ? 0 : 2,
+                    subtitleUI);
+                return;
+            }
+
+            if (IsStoryCaseMatch(completedCase, day2CaseMid_Otavio, "Otávio Magalhães"))
+            {
+                // Recusou o suborno e aplicou Expurgo
+                if (submittedVerdict == VerdictType.Expurgo)
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 2, corporateDelta: 0, subtitleUI);
+                }
+                else
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 0, corporateDelta: 2, subtitleUI);
+                }
+                return;
+            }
+
+            if (IsStoryCaseMatch(completedCase, day3Case2_Clara, "Clara Mendes"))
+            {
+                if (isCorrect)
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 1, corporateDelta: 0, subtitleUI);
+                    keepsakesController?.UnlockKeepsake(KeepsakeId.ClaraKeychain);
+                }
+                else
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 0, corporateDelta: 2, subtitleUI);
+                }
+                return;
+            }
+
+            if (IsHelenaCase(completedCase))
+            {
+                if (isCorrect)
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 2, corporateDelta: 0, subtitleUI);
+                }
+                else
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 0, corporateDelta: 2, subtitleUI);
+                }
+                return;
+            }
+
+            // Casos procedurais do catálogo
+            if (isCorrect)
+            {
+                bool mercyOrDd013 = completedCase.expectedVerdict == VerdictType.Repouso &&
+                                    (completedCase.karmicWeight == KarmicWeightType.HeavyGuilt || completedCase.hasRedactedText);
+                if (mercyOrDd013)
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 1, corporateDelta: 0, subtitleUI);
+                }
+                else if (completedCase.expectedVerdict == VerdictType.Expurgo)
+                {
+                    alignmentController?.RecordChoice(lucidityDelta: 0, corporateDelta: 1, subtitleUI);
+                }
+            }
+        }
+
+        private static bool IsStoryCaseMatch(SoulCaseData candidate, SoulCaseData referenceAsset, string nameFragment)
+        {
+            if (candidate == null) return false;
+            if (referenceAsset != null && candidate == referenceAsset) return true;
+            return !string.IsNullOrWhiteSpace(candidate.soulName) &&
+                   candidate.soulName.IndexOf(nameFragment, StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
         /// <summary>
         /// Reinicia o dia atual restaurando o snapshot salvo no início do expediente corrente.
         /// </summary>
@@ -880,6 +1062,14 @@ namespace TribunalDasAlmas.Core
                 _campaignTotalFines = _dayStartSnapshot.campaignTotalFines;
                 _currentStreak = _dayStartSnapshot.currentStreak;
                 _sanityPercent = _dayStartSnapshot.sanityPercent;
+                if (alignmentController != null)
+                {
+                    alignmentController.SetScores(_dayStartSnapshot.lucidityScore, _dayStartSnapshot.corporateScore, subtitleUI);
+                }
+                if (keepsakesController != null)
+                {
+                    keepsakesController.RestoreUnlockMask(_dayStartSnapshot.keepsakesMask);
+                }
                 _upgradeLevels[(int)UpgradeLineId.Expediente] = _dayStartSnapshot.upgradeExpediente;
                 _upgradeLevels[(int)UpgradeLineId.DespachoCarimbos] = _dayStartSnapshot.upgradeDespacho;
                 _upgradeLevels[(int)UpgradeLineId.BalancaPesar] = _dayStartSnapshot.upgradeBalanca;
@@ -974,6 +1164,9 @@ namespace TribunalDasAlmas.Core
                 campaignTotalFines = _campaignTotalFines,
                 currentStreak = _currentStreak,
                 sanityPercent = _sanityPercent,
+                lucidityScore = alignmentController != null ? alignmentController.LucidityScore : 0,
+                corporateScore = alignmentController != null ? alignmentController.CorporateScore : 0,
+                keepsakesMask = keepsakesController != null ? keepsakesController.GetUnlockMask() : 0,
                 upgradeExpediente = _upgradeLevels[(int)UpgradeLineId.Expediente],
                 upgradeDespacho = _upgradeLevels[(int)UpgradeLineId.DespachoCarimbos],
                 upgradeBalanca = _upgradeLevels[(int)UpgradeLineId.BalancaPesar],
@@ -1139,7 +1332,9 @@ namespace TribunalDasAlmas.Core
 
             if (revealingInk != null)
             {
-                revealingInk.SetMaxInkDrops(HasExpandedInkBottle ? 5 : RevealingInkController.MaxInkDrops, refillInkNow);
+                int inkMax = (HasExpandedInkBottle ? 5 : RevealingInkController.MaxInkDrops) +
+                             (keepsakesController != null ? keepsakesController.BonusInkCharges : 0);
+                revealingInk.SetMaxInkDrops(inkMax, refillInkNow);
             }
 
             if (shiftClock != null)
@@ -1166,6 +1361,7 @@ namespace TribunalDasAlmas.Core
 
             _totalCredits -= CostLucidityFragment;
             _lucidityLevel = Mathf.Clamp(_lucidityLevel + 1, 1, Act1UpgradeCatalog.MaxLucidityLevel);
+            alignmentController?.RecordChoice(lucidityDelta: 1, corporateDelta: 0, subtitleUI);
 
             recoveredMemoryText = _lucidityLevel == 1
                 ? "<b>Fragmento I — Dezembro de 1968:</b>\n" +
@@ -1620,17 +1816,43 @@ namespace TribunalDasAlmas.Core
         {
             if (_currentDay < MaxAct1Days)
             {
-                StartDay(_currentDay + 1);
+                int completedDay = _currentDay;
+                int nextDay = _currentDay + 1;
+                if (narrativeBeats != null)
+                {
+                    StartCoroutine(AdvanceDayWithInterludeRoutine(completedDay, nextDay));
+                }
+                else
+                {
+                    StartDay(nextDay);
+                }
                 return;
             }
 
             ShowAct1EndingScreen();
         }
 
+        private IEnumerator AdvanceDayWithInterludeRoutine(int completedDay, int nextDay)
+        {
+            yield return narrativeBeats.ShowTransitionInterludeIfNeededRoutine(completedDay, nextDay);
+            StartDay(nextDay);
+        }
+
         private Act1EndingType EvaluateAct1Ending()
         {
+            AlignmentStance stance = alignmentController != null ? alignmentController.CurrentStance : AlignmentStance.Neutro;
             bool helenaRepouso = _hasHelenaVerdict && _helenaVerdict == VerdictType.Repouso;
             bool truthOrLucidity = _helenaTruthRevealed || _lucidityLevel >= 1;
+
+            if (stance == AlignmentStance.Lucido)
+            {
+                return Act1EndingType.SaltoLivre;
+            }
+
+            if (stance == AlignmentStance.Corporativo)
+            {
+                return _bribesAcceptedCount >= 2 ? Act1EndingType.SocioDoAbismo : Act1EndingType.EngrenagemPerfeita;
+            }
 
             if (helenaRepouso && truthOrLucidity && _bribesAcceptedCount == 0)
             {
@@ -1647,26 +1869,33 @@ namespace TribunalDasAlmas.Core
 
         private void ShowAct1EndingScreen()
         {
+            ShowAct1EndingScreen(EvaluateAct1Ending());
+        }
+
+        private void ShowAct1EndingScreen(Act1EndingType ending)
+        {
             EnsureAct1OverlayUIsExist();
 
-            Act1EndingType ending = EvaluateAct1Ending();
             Act1EndingStats stats = new Act1EndingStats
             {
                 endingType = ending,
+                daysCompleted = _currentDay,
+                maxDays = MaxAct1Days,
                 totalSoulsProcessed = _campaignSoulsProcessed,
                 totalCorrectVerdicts = _campaignCorrectVerdicts,
                 totalWrongVerdicts = _campaignWrongVerdicts,
                 totalFinesPaid = _campaignTotalFines,
                 finalCredits = _totalCredits,
                 lucidityLevel = _lucidityLevel,
-                bribesAcceptedCount = _bribesAcceptedCount
+                bribesAcceptedCount = _bribesAcceptedCount,
+                dominantStyleLabel = CurrentStanceLabel,
+                keepsakesCollected = KeepsakesCount
             };
 
             Debug.Log(
                 $"{Act1LogPrefix} === DESFECHO DO ATO I: {ending} === " +
-                $"Almas: {_campaignSoulsProcessed} | Acertos: {_campaignCorrectVerdicts} | " +
-                $"HelenaVerdict: {(_hasHelenaVerdict ? _helenaVerdict.ToString() : "N/A")} | TruthRevealed: {_helenaTruthRevealed} | " +
-                $"Lucidez: {_lucidityLevel} | Subornos: {_bribesAcceptedCount}");
+                $"Dias: {_currentDay}/{MaxAct1Days} | Almas: {_campaignSoulsProcessed} | Acertos: {_campaignCorrectVerdicts} | " +
+                $"Postura: {CurrentStanceLabel} | Lembranças: {KeepsakesCount}/3 | Lucidez: {_lucidityLevel}");
 
             if (endingScreenUI != null)
             {
@@ -1677,6 +1906,86 @@ namespace TribunalDasAlmas.Core
                 ReturnToMainMenu();
             }
         }
+
+        #region API do Modo Mostra (Ctrl + Shift + D)
+
+        public void ShowcaseJumpToDay(int targetDay)
+        {
+            Time.timeScale = 1f;
+            int clamped = Mathf.Clamp(targetDay, 1, MaxAct1Days);
+
+            if (mainMenuUI != null) mainMenuUI.HideAll();
+            if (pauseMenuUI != null) pauseMenuUI.ForceClosePause();
+            if (gameOverUI != null) gameOverUI.HideGameOver();
+            if (endingScreenUI != null) endingScreenUI.HideEnding();
+            if (endOfDayLedger != null) endOfDayLedger.HideLedger();
+            if (kaelBriefing != null) kaelBriefing.CloseModal();
+            if (narrativeBeats != null) narrativeBeats.HideImmediate();
+
+            if (clamped > 1 && firstCaseGuide != null)
+            {
+                firstCaseGuide.DisableGuidePermanently();
+            }
+
+            StartDayInternal(clamped, captureSnapshot: true);
+        }
+
+        public void ShowcaseAddCredits(int delta)
+        {
+            _totalCredits += delta;
+            if (CurrentCase != null)
+            {
+                UpdateStatusBanner(BuildQuotaBannerText(CurrentCase));
+            }
+            if (endOfDayLedger != null)
+            {
+                endOfDayLedger.RefreshIfOpen();
+            }
+        }
+
+        public void ShowcaseForceAlignment(AlignmentStance stance)
+        {
+            ResolveAct1Dependencies();
+            EnsureAct1OverlayUIsExist();
+            alignmentController?.ForceStance(stance, subtitleUI);
+        }
+
+        public void ShowcaseTriggerEnding(int endingKind)
+        {
+            Time.timeScale = 1f;
+            StopAllShiftCoroutines();
+            if (mainMenuUI != null) mainMenuUI.HideAll();
+            if (pauseMenuUI != null) pauseMenuUI.ForceClosePause();
+            if (endOfDayLedger != null) endOfDayLedger.HideLedger();
+            if (kaelBriefing != null) kaelBriefing.CloseModal();
+            if (narrativeBeats != null) narrativeBeats.HideImmediate();
+
+            if (endingKind == 2)
+            {
+                _totalCredits = -DailyMaintenanceTax;
+                TriggerGameOver(
+                    "Demonstração do Final Ruim (Insolvência): saldo insuficiente após Taxa Diária de -20 CR.",
+                    isInsolvency: true);
+                return;
+            }
+
+            Act1EndingType targetEnding = endingKind == 0
+                ? Act1EndingType.SaltoLivre
+                : Act1EndingType.EngrenagemPerfeita;
+
+            if (endingKind == 0)
+            {
+                alignmentController?.ForceStance(AlignmentStance.Lucido, subtitleUI);
+            }
+            else
+            {
+                alignmentController?.ForceStance(AlignmentStance.Corporativo, subtitleUI);
+            }
+
+            ShowAct1EndingScreen(targetEnding);
+        }
+
+        #endregion
 
         private void HandleRelicWeighedForCounterweight(KarmicWeightType weight, DraggableDocument relic)
         {
@@ -1766,6 +2075,66 @@ namespace TribunalDasAlmas.Core
                     errorLampsHUD = lampsObj.AddComponent<ErrorLampsHUD>();
                 }
             }
+
+            if (narrativeBeats == null)
+            {
+                narrativeBeats = FindFirstObjectByType<Act1NarrativeBeatsController>();
+                if (narrativeBeats == null)
+                {
+                    GameObject loreObj = new GameObject("UI_LoreInterlude");
+                    narrativeBeats = loreObj.AddComponent<Act1NarrativeBeatsController>();
+                }
+            }
+
+            if (alignmentController == null)
+            {
+                alignmentController = FindFirstObjectByType<AlignmentGameplayController>();
+                if (alignmentController == null)
+                {
+                    GameObject alignObj = new GameObject("Act1_AlignmentSystem");
+                    alignmentController = alignObj.AddComponent<AlignmentGameplayController>();
+                }
+            }
+
+            if (keepsakesController == null)
+            {
+                keepsakesController = FindFirstObjectByType<DeskKeepsakesController>();
+                if (keepsakesController == null)
+                {
+                    GameObject ksObj = new GameObject("Desk_KeepsakesRow");
+                    keepsakesController = ksObj.AddComponent<DeskKeepsakesController>();
+                }
+            }
+
+            if (microEventController == null)
+            {
+                microEventController = FindFirstObjectByType<ShiftMicroEventController>();
+                if (microEventController == null)
+                {
+                    GameObject evtObj = new GameObject("Act1_MicroEvents");
+                    microEventController = evtObj.AddComponent<ShiftMicroEventController>();
+                }
+            }
+
+            if (firstCaseGuide == null)
+            {
+                firstCaseGuide = FindFirstObjectByType<FirstCaseGuideController>();
+                if (firstCaseGuide == null)
+                {
+                    GameObject guideObj = new GameObject("UI_FirstCaseGuide");
+                    firstCaseGuide = guideObj.AddComponent<FirstCaseGuideController>();
+                }
+            }
+
+            if (showcaseOverlay == null)
+            {
+                showcaseOverlay = FindFirstObjectByType<ShowcaseDebugOverlay>();
+                if (showcaseOverlay == null)
+                {
+                    GameObject scObj = new GameObject("UI_ShowcaseDebugOverlay");
+                    showcaseOverlay = scObj.AddComponent<ShowcaseDebugOverlay>();
+                }
+            }
         }
 
         private bool IsHelenaCase(SoulCaseData caseData)
@@ -1823,6 +2192,9 @@ namespace TribunalDasAlmas.Core
 
             RevealingInkController.OnEvidenceRevealed -= HandleEvidenceRevealed;
             RevealingInkController.OnEvidenceRevealed += HandleEvidenceRevealed;
+
+            OnCaseLoaded -= HandleCaseLoadedForAlignment;
+            OnCaseLoaded += HandleCaseLoadedForAlignment;
         }
 
         private void UnsubscribeToolLockCallbacks()
@@ -1839,6 +2211,12 @@ namespace TribunalDasAlmas.Core
             }
 
             RevealingInkController.OnEvidenceRevealed -= HandleEvidenceRevealed;
+            OnCaseLoaded -= HandleCaseLoadedForAlignment;
+        }
+
+        private void HandleCaseLoadedForAlignment(SoulCaseData caseData, int caseIndex)
+        {
+            alignmentController?.EvaluateAuditorInstinctOnCaseLoaded(caseData, this, subtitleUI);
         }
 
         private void ResolveAct1Dependencies()
@@ -1930,6 +2308,36 @@ namespace TribunalDasAlmas.Core
             if (pneumaticLever == null)
             {
                 pneumaticLever = FindFirstObjectByType<PneumaticLeverController>();
+            }
+
+            if (narrativeBeats == null)
+            {
+                narrativeBeats = FindFirstObjectByType<Act1NarrativeBeatsController>();
+            }
+
+            if (alignmentController == null)
+            {
+                alignmentController = FindFirstObjectByType<AlignmentGameplayController>();
+            }
+
+            if (keepsakesController == null)
+            {
+                keepsakesController = FindFirstObjectByType<DeskKeepsakesController>();
+            }
+
+            if (microEventController == null)
+            {
+                microEventController = FindFirstObjectByType<ShiftMicroEventController>();
+            }
+
+            if (firstCaseGuide == null)
+            {
+                firstCaseGuide = FindFirstObjectByType<FirstCaseGuideController>();
+            }
+
+            if (showcaseOverlay == null)
+            {
+                showcaseOverlay = FindFirstObjectByType<ShowcaseDebugOverlay>();
             }
         }
     }

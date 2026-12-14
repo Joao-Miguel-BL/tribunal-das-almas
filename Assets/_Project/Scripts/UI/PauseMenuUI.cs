@@ -84,7 +84,8 @@ namespace TribunalDasAlmas.UI
         {
             if (MainMenuUI.IsMenuOrTitleCardOpen ||
                 GameOverUI.IsGameOverOpen ||
-                EndingScreenUI.IsEndingOpen)
+                EndingScreenUI.IsEndingOpen ||
+                Act1NarrativeBeatsController.IsInterludeOpen)
             {
                 if (_isPaused)
                 {

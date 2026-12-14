@@ -54,6 +54,12 @@ namespace TribunalDasAlmas.UI
 
         private Coroutine _typingCoroutine;
         private bool _isSubscribed;
+        private bool _corporateFastMode;
+
+        public void SetCorporateFastMode(bool enabled)
+        {
+            _corporateFastMode = enabled;
+        }
 
         /// <summary>
         /// Calcula a duração mínima confortável de leitura em segundos: Mathf.Max(4.5f, text.Length * 0.065f).
@@ -125,8 +131,9 @@ namespace TribunalDasAlmas.UI
             }
 
             string trimmed = message.Trim();
-            float minDuration = Mathf.Max(minDisplayDurationSeconds, trimmed.Length * secondsPerCharacter);
-            float hideDelay = autoHideSeconds > 0f ? Mathf.Max(autoHideSeconds, minDuration) : minDuration;
+            float scaleDur = _corporateFastMode ? 0.55f : 1.0f;
+            float minDuration = Mathf.Max(minDisplayDurationSeconds * scaleDur, trimmed.Length * secondsPerCharacter * scaleDur);
+            float hideDelay = autoHideSeconds > 0f ? Mathf.Max(autoHideSeconds * scaleDur, minDuration) : minDuration;
 
             SetSkipHintVisible(false);
             SetVisible(true);
@@ -177,7 +184,7 @@ namespace TribunalDasAlmas.UI
             // Aguarda um frame antes de aceitar o clique/Espaço de pulo para evitar consumir o mesmo clique da alavanca
             yield return null;
 
-            float charsPerSec = Mathf.Max(15f, charactersPerSecond);
+            float charsPerSec = Mathf.Max(15f, charactersPerSecond) * (_corporateFastMode ? 1.75f : 1.0f);
             float visibleFloat = 0f;
 
             while (_dialogueBodyText.maxVisibleCharacters < totalVisibleChars)
@@ -207,7 +214,8 @@ namespace TribunalDasAlmas.UI
 
             _dialogueBodyText.maxVisibleCharacters = int.MaxValue;
 
-            float waitDuration = Mathf.Max(minDisplayDurationSeconds, trimmed.Length * secondsPerCharacter);
+            float scaleDur = _corporateFastMode ? 0.55f : 1.0f;
+            float waitDuration = Mathf.Max(minDisplayDurationSeconds * scaleDur, trimmed.Length * secondsPerCharacter * scaleDur);
             float elapsed = 0f;
             while (elapsed < waitDuration)
             {
@@ -268,7 +276,7 @@ namespace TribunalDasAlmas.UI
                 totalVisibleChars = fullText.Length;
             }
 
-            float charsPerSec = Mathf.Max(15f, charactersPerSecond);
+            float charsPerSec = Mathf.Max(15f, charactersPerSecond) * (_corporateFastMode ? 1.75f : 1.0f);
             float visibleFloat = 0f;
 
             while (_dialogueBodyText.maxVisibleCharacters < totalVisibleChars)
@@ -313,7 +321,8 @@ namespace TribunalDasAlmas.UI
             return PauseMenuUI.IsPaused ||
                    MainMenuUI.IsMenuOrTitleCardOpen ||
                    GameOverUI.IsGameOverOpen ||
-                   EndingScreenUI.IsEndingOpen;
+                   EndingScreenUI.IsEndingOpen ||
+                   Act1NarrativeBeatsController.IsInterludeOpen;
         }
 
         private void HandleCaseLoaded(SoulCaseData caseData, int caseIndex)

@@ -74,7 +74,8 @@ namespace TribunalDasAlmas.UI
         {
             bool hideDock = MainMenuUI.IsMenuOrTitleCardOpen ||
                             GameOverUI.IsGameOverOpen ||
-                            EndingScreenUI.IsEndingOpen;
+                            EndingScreenUI.IsEndingOpen ||
+                            Act1NarrativeBeatsController.IsInterludeOpen;
 
             if (_dockButtonObj != null)
             {
@@ -83,7 +84,8 @@ namespace TribunalDasAlmas.UI
 
             bool blockGameplayManual = hideDock ||
                                        KaelBriefingController.IsAnyModalOpen ||
-                                       EndOfDayLedgerUI.IsLedgerOpen;
+                                       EndOfDayLedgerUI.IsLedgerOpen ||
+                                       Act1NarrativeBeatsController.IsInterludeOpen;
 
             if (_tutorialHintObj != null && !_tutorialHintDismissed)
             {

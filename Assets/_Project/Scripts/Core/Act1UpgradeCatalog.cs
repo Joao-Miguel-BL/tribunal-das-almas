@@ -91,7 +91,7 @@ namespace TribunalDasAlmas.Core
         public const int StreakThreshold = 3;
         public const int BaseStreakBonusCredits = 5;
         public const int FastDryPadExtraStreakBonusCredits = 5;
-        public const int BribeRewardCredits = 25;
+        public const int BribeRewardCredits = 35;
         public const int LucidityFragmentCost = 25;
         public const int MaxLucidityLevel = 2;
 

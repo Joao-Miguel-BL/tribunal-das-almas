@@ -43,7 +43,8 @@ namespace TribunalDasAlmas.UI
                               PauseMenuUI.IsPaused ||
                               GameOverUI.IsGameOverOpen ||
                               EndingScreenUI.IsEndingOpen ||
-                              EndOfDayLedgerUI.IsLedgerOpen;
+                              EndOfDayLedgerUI.IsLedgerOpen ||
+                              Act1NarrativeBeatsController.IsInterludeOpen;
 
             if (_memoRoot.activeSelf == shouldHide)
             {
