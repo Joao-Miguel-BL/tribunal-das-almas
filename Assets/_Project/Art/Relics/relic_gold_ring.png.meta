@@ -1,0 +1,4407 @@
+fileFormatVersion: 2
+guid: dea39ed78b423dc429650a5f87970231
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7570197981589847822
+    second: relic_gold_ring_0
+  - first:
+      213: 6437739702093813646
+    second: relic_gold_ring_1
+  - first:
+      213: -4905525326321416956
+    second: relic_gold_ring_2
+  - first:
+      213: 3185753770015829059
+    second: relic_gold_ring_3
+  - first:
+      213: -5179632197884558170
+    second: relic_gold_ring_4
+  - first:
+      213: -4950550656819259181
+    second: relic_gold_ring_5
+  - first:
+      213: 3782392166309891791
+    second: relic_gold_ring_6
+  - first:
+      213: -7282253442010654485
+    second: relic_gold_ring_7
+  - first:
+      213: -8094702049901492232
+    second: relic_gold_ring_8
+  - first:
+      213: -7676914117643284875
+    second: relic_gold_ring_9
+  - first:
+      213: -9101168703222129031
+    second: relic_gold_ring_10
+  - first:
+      213: -8960724119182902786
+    second: relic_gold_ring_11
+  - first:
+      213: 98754536584269633
+    second: relic_gold_ring_12
+  - first:
+      213: 4815653957301578431
+    second: relic_gold_ring_13
+  - first:
+      213: -5106825068685820165
+    second: relic_gold_ring_14
+  - first:
+      213: 8272717436628075735
+    second: relic_gold_ring_15
+  - first:
+      213: 4494918256322707452
+    second: relic_gold_ring_16
+  - first:
+      213: 9034596885630984138
+    second: relic_gold_ring_17
+  - first:
+      213: 808205449286431677
+    second: relic_gold_ring_18
+  - first:
+      213: 4269372441572960202
+    second: relic_gold_ring_19
+  - first:
+      213: 5268967161923730331
+    second: relic_gold_ring_20
+  - first:
+      213: 384660708506956375
+    second: relic_gold_ring_21
+  - first:
+      213: 7613403809329042564
+    second: relic_gold_ring_22
+  - first:
+      213: -5980322035634259166
+    second: relic_gold_ring_23
+  - first:
+      213: 4147051504252202681
+    second: relic_gold_ring_24
+  - first:
+      213: -7839662505846711751
+    second: relic_gold_ring_25
+  - first:
+      213: -475523748667189612
+    second: relic_gold_ring_26
+  - first:
+      213: -8766270021978656204
+    second: relic_gold_ring_27
+  - first:
+      213: -7476712843949772852
+    second: relic_gold_ring_28
+  - first:
+      213: -6530910007209447579
+    second: relic_gold_ring_29
+  - first:
+      213: 5099009338709955405
+    second: relic_gold_ring_30
+  - first:
+      213: -3790886664973054738
+    second: relic_gold_ring_31
+  - first:
+      213: 6702963800697414631
+    second: relic_gold_ring_32
+  - first:
+      213: -1142336763112264977
+    second: relic_gold_ring_33
+  - first:
+      213: 8263871034527129786
+    second: relic_gold_ring_34
+  - first:
+      213: 3791179197448035627
+    second: relic_gold_ring_35
+  - first:
+      213: -6165884009700730447
+    second: relic_gold_ring_36
+  - first:
+      213: 1418083668507672447
+    second: relic_gold_ring_37
+  - first:
+      213: 9189763843593003902
+    second: relic_gold_ring_38
+  - first:
+      213: -9012636587560884231
+    second: relic_gold_ring_39
+  - first:
+      213: 293182515502798657
+    second: relic_gold_ring_40
+  - first:
+      213: 6453140981527869342
+    second: relic_gold_ring_41
+  - first:
+      213: -7890658577381841674
+    second: relic_gold_ring_42
+  - first:
+      213: 4863498219016277833
+    second: relic_gold_ring_43
+  - first:
+      213: 7379935696808409083
+    second: relic_gold_ring_44
+  - first:
+      213: 1189514826222831766
+    second: relic_gold_ring_45
+  - first:
+      213: 9097595387464654636
+    second: relic_gold_ring_46
+  - first:
+      213: 1381565647190768720
+    second: relic_gold_ring_47
+  - first:
+      213: -4532688557815835812
+    second: relic_gold_ring_48
+  - first:
+      213: 785240020679222042
+    second: relic_gold_ring_49
+  - first:
+      213: 7656504948547819199
+    second: relic_gold_ring_50
+  - first:
+      213: -2146422801579434304
+    second: relic_gold_ring_51
+  - first:
+      213: 3444685302163733399
+    second: relic_gold_ring_52
+  - first:
+      213: 6986504044365022784
+    second: relic_gold_ring_53
+  - first:
+      213: 8901228783896682711
+    second: relic_gold_ring_54
+  - first:
+      213: 2683178672443711520
+    second: relic_gold_ring_55
+  - first:
+      213: -5534821974984902172
+    second: relic_gold_ring_56
+  - first:
+      213: 8735147676596026594
+    second: relic_gold_ring_57
+  - first:
+      213: 525734318443438954
+    second: relic_gold_ring_58
+  - first:
+      213: 8829480045993204845
+    second: relic_gold_ring_59
+  - first:
+      213: 5378080743491053260
+    second: relic_gold_ring_60
+  - first:
+      213: -7939267417020732116
+    second: relic_gold_ring_61
+  - first:
+      213: 6025510962031064590
+    second: relic_gold_ring_62
+  - first:
+      213: 4137758428053728457
+    second: relic_gold_ring_63
+  - first:
+      213: 8945892619375916455
+    second: relic_gold_ring_64
+  - first:
+      213: 522353144710392839
+    second: relic_gold_ring_65
+  - first:
+      213: -8309429022642239578
+    second: relic_gold_ring_66
+  - first:
+      213: 8782412311593551971
+    second: relic_gold_ring_67
+  - first:
+      213: 775267698057082732
+    second: relic_gold_ring_68
+  - first:
+      213: -452918260003527243
+    second: relic_gold_ring_69
+  - first:
+      213: 3727261056732881585
+    second: relic_gold_ring_70
+  - first:
+      213: 2292365682062938230
+    second: relic_gold_ring_71
+  - first:
+      213: 7612487900876677502
+    second: relic_gold_ring_72
+  - first:
+      213: -2033554078191273105
+    second: relic_gold_ring_73
+  - first:
+      213: -8220744601590417272
+    second: relic_gold_ring_74
+  - first:
+      213: -2980048803857005266
+    second: relic_gold_ring_75
+  - first:
+      213: -115091151828479830
+    second: relic_gold_ring_76
+  - first:
+      213: -8379074635476356841
+    second: relic_gold_ring_77
+  - first:
+      213: 7107503305416722555
+    second: relic_gold_ring_78
+  - first:
+      213: 4657107694139511552
+    second: relic_gold_ring_79
+  - first:
+      213: 3417588286208970298
+    second: relic_gold_ring_80
+  - first:
+      213: 2609417651633828890
+    second: relic_gold_ring_81
+  - first:
+      213: -4315245687861252028
+    second: relic_gold_ring_82
+  - first:
+      213: 2802191101745000875
+    second: relic_gold_ring_83
+  - first:
+      213: -8474310621366193808
+    second: relic_gold_ring_84
+  - first:
+      213: -3096358825651148579
+    second: relic_gold_ring_85
+  - first:
+      213: 6604435795595772431
+    second: relic_gold_ring_86
+  - first:
+      213: -5780817511595518575
+    second: relic_gold_ring_87
+  - first:
+      213: -6175365072694566584
+    second: relic_gold_ring_88
+  - first:
+      213: 2744538267437612876
+    second: relic_gold_ring_89
+  - first:
+      213: -7868219489096798574
+    second: relic_gold_ring_90
+  - first:
+      213: 8536536248223925934
+    second: relic_gold_ring_91
+  - first:
+      213: -3919091155888002162
+    second: relic_gold_ring_92
+  - first:
+      213: 7269682553924384188
+    second: relic_gold_ring_93
+  - first:
+      213: -1323395969350933605
+    second: relic_gold_ring_94
+  - first:
+      213: -4060272888126235771
+    second: relic_gold_ring_95
+  - first:
+      213: 8244054821526541800
+    second: relic_gold_ring_96
+  - first:
+      213: 5013876984421900215
+    second: relic_gold_ring_97
+  - first:
+      213: 8522764873585294757
+    second: relic_gold_ring_98
+  - first:
+      213: -1931751147866935214
+    second: relic_gold_ring_99
+  - first:
+      213: -4118269136170625399
+    second: relic_gold_ring_100
+  - first:
+      213: -5091294938550145316
+    second: relic_gold_ring_101
+  - first:
+      213: -8443595564359770605
+    second: relic_gold_ring_102
+  - first:
+      213: -6390402974879310041
+    second: relic_gold_ring_103
+  - first:
+      213: -2959016355023281396
+    second: relic_gold_ring_104
+  - first:
+      213: -519224925338289499
+    second: relic_gold_ring_105
+  - first:
+      213: 1211630582516204888
+    second: relic_gold_ring_106
+  - first:
+      213: 1405152001747396550
+    second: relic_gold_ring_107
+  - first:
+      213: 856042310986574624
+    second: relic_gold_ring_108
+  - first:
+      213: -6756914188712755122
+    second: relic_gold_ring_109
+  - first:
+      213: 9178444406102348275
+    second: relic_gold_ring_110
+  - first:
+      213: -1453701640174019420
+    second: relic_gold_ring_111
+  - first:
+      213: 1944685307879993510
+    second: relic_gold_ring_112
+  - first:
+      213: 737931867246734841
+    second: relic_gold_ring_113
+  - first:
+      213: 5920016836274446104
+    second: relic_gold_ring_114
+  - first:
+      213: -2086158166211504976
+    second: relic_gold_ring_115
+  - first:
+      213: 6366418489685212549
+    second: relic_gold_ring_116
+  - first:
+      213: 6626130080458577997
+    second: relic_gold_ring_117
+  - first:
+      213: -7921184127238263898
+    second: relic_gold_ring_118
+  - first:
+      213: -5218423081820599149
+    second: relic_gold_ring_119
+  - first:
+      213: 4866309269225999104
+    second: relic_gold_ring_120
+  - first:
+      213: -1195725434410550150
+    second: relic_gold_ring_121
+  - first:
+      213: -26439325955556007
+    second: relic_gold_ring_122
+  - first:
+      213: 6717679742288579946
+    second: relic_gold_ring_123
+  - first:
+      213: -947871863039955720
+    second: relic_gold_ring_124
+  - first:
+      213: -61362534314303944
+    second: relic_gold_ring_125
+  - first:
+      213: 1147755587527337832
+    second: relic_gold_ring_126
+  - first:
+      213: -5542768301819998703
+    second: relic_gold_ring_127
+  - first:
+      213: -3302395594710445117
+    second: relic_gold_ring_128
+  - first:
+      213: 5072617544912434732
+    second: relic_gold_ring_129
+  - first:
+      213: -4080445593566930184
+    second: relic_gold_ring_130
+  - first:
+      213: -7555818702062281285
+    second: relic_gold_ring_131
+  - first:
+      213: 5219464462793455938
+    second: relic_gold_ring_132
+  - first:
+      213: -6662948953431005055
+    second: relic_gold_ring_133
+  - first:
+      213: -2065295637986021173
+    second: relic_gold_ring_134
+  - first:
+      213: -2203015039231255744
+    second: relic_gold_ring_135
+  - first:
+      213: 3526671368510604296
+    second: relic_gold_ring_136
+  - first:
+      213: 6941504200147503858
+    second: relic_gold_ring_137
+  - first:
+      213: 8282517743108805114
+    second: relic_gold_ring_138
+  - first:
+      213: 2069267532565354502
+    second: relic_gold_ring_139
+  - first:
+      213: 180623919638298746
+    second: relic_gold_ring_140
+  - first:
+      213: 8032485820419397238
+    second: relic_gold_ring_141
+  - first:
+      213: 4212311371348311448
+    second: relic_gold_ring_142
+  - first:
+      213: 1605538884175818854
+    second: relic_gold_ring_143
+  - first:
+      213: -4321090664184852367
+    second: relic_gold_ring_144
+  - first:
+      213: 8944156657538767339
+    second: relic_gold_ring_145
+  - first:
+      213: -8776320711819248229
+    second: relic_gold_ring_146
+  - first:
+      213: 3675962946592430711
+    second: relic_gold_ring_147
+  - first:
+      213: -6233737509255567763
+    second: relic_gold_ring_148
+  - first:
+      213: -5173968599933290499
+    second: relic_gold_ring_149
+  - first:
+      213: -4998953078022854131
+    second: relic_gold_ring_150
+  - first:
+      213: 9020485910212897290
+    second: relic_gold_ring_151
+  - first:
+      213: 4174907935693799737
+    second: relic_gold_ring_152
+  - first:
+      213: 970851356800720709
+    second: relic_gold_ring_153
+  - first:
+      213: -3596802719552076798
+    second: relic_gold_ring_154
+  - first:
+      213: -6879373957557927532
+    second: relic_gold_ring_155
+  - first:
+      213: 7590067709216145130
+    second: relic_gold_ring_156
+  - first:
+      213: -6829576235417363209
+    second: relic_gold_ring_157
+  - first:
+      213: 207793002800428960
+    second: relic_gold_ring_158
+  - first:
+      213: -4639573265514418908
+    second: relic_gold_ring_159
+  - first:
+      213: 8089032982570791417
+    second: relic_gold_ring_160
+  - first:
+      213: -5259892001565053813
+    second: relic_gold_ring_161
+  - first:
+      213: -59739067572896805
+    second: relic_gold_ring_162
+  - first:
+      213: -6516706401402443330
+    second: relic_gold_ring_163
+  - first:
+      213: 6192607982380397223
+    second: relic_gold_ring_164
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 750
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: relic_gold_ring_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1988
+        width: 364
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fba04a4febe0960800000000000000
+      internalID: 7570197981589847822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_1
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 2012
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e871bb38622775950800000000000000
+      internalID: 6437739702093813646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_2
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1733
+        width: 778
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4050eefc4b21cebb0800000000000000
+      internalID: -4905525326321416956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_3
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1936
+        width: 327
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ca7abcc22163c20800000000000000
+      internalID: 3185753770015829059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_4
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 1852
+        width: 122
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a44ae975ff3e18b0800000000000000
+      internalID: -5179632197884558170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_5
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 2021
+        width: 61
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d816b1286c1c4bb0800000000000000
+      internalID: -4950550656819259181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_6
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 2043
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce0f12a2a1cd7430800000000000000
+      internalID: 3782392166309891791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_7
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 2037
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8d698d31d30fa90800000000000000
+      internalID: -7282253442010654485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_8
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 2023
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7cef88f57d9af80800000000000000
+      internalID: -8094702049901492232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_9
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 1983
+        width: 18
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ec0b6b84f167590800000000000000
+      internalID: -7676914117643284875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_10
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 2032
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97eda83d84722b180800000000000000
+      internalID: -9101168703222129031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_11
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 2022
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9f3d9b3ec15a380800000000000000
+      internalID: -8960724119182902786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_12
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 2020
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f40115ab8de5100800000000000000
+      internalID: 98754536584269633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_13
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 2016
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba2a2e72c3a4d240800000000000000
+      internalID: 4815653957301578431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_14
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 2015
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfefbea38a9e029b0800000000000000
+      internalID: -5106825068685820165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_15
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 2016
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d485698da89ec270800000000000000
+      internalID: 8272717436628075735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_16
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 2013
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff788ac658216e30800000000000000
+      internalID: 4494918256322707452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_17
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2020
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf92e80006516d70800000000000000
+      internalID: 9034596885630984138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_18
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 2017
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3b046f292573b00800000000000000
+      internalID: 808205449286431677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_19
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 1992
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac76cc19d9bdf3b30800000000000000
+      internalID: 4269372441572960202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_20
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 2020
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b79a3b7b12f1940800000000000000
+      internalID: 5268967161923730331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_21
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 2009
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7527b9950e6965500800000000000000
+      internalID: 384660708506956375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_22
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 2016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484d9a25d6e38a960800000000000000
+      internalID: 7613403809329042564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_23
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 1991
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b349f2bc0a10da0800000000000000
+      internalID: -5980322035634259166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_24
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 2001
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bea3300f594d8930800000000000000
+      internalID: 4147051504252202681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_25
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 1884
+        width: 48
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ade0cbc7ce33390800000000000000
+      internalID: -7839662505846711751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_26
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 2008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4961e668ba99669f0800000000000000
+      internalID: -475523748667189612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_27
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 2002
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4327ec65cd3f75680800000000000000
+      internalID: -8766270021978656204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_28
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2000
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfe5c028416d3890800000000000000
+      internalID: -7476712843949772852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_29
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 1954
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fac3063fb8d55a0800000000000000
+      internalID: -6530910007209447579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 261
+        height: 1726
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43d4345af153c640800000000000000
+      internalID: 5099009338709955405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_31
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 0
+        width: 1801
+        height: 1736
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec0486c9a0146bc0800000000000000
+      internalID: -3790886664973054738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_32
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1715
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e32fda1016b50d50800000000000000
+      internalID: 6702963800697414631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_33
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1723
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feae2dc24ca9520f0800000000000000
+      internalID: -1142336763112264977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_34
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 1720
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab021aa0cea2fa270800000000000000
+      internalID: 8263871034527129786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_35
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1720
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d9dbfb469fc9430800000000000000
+      internalID: 3791179197448035627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_36
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1407
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9d68359216e6aa0800000000000000
+      internalID: -6165884009700730447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_37
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1157
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fbe2b459b0ea310800000000000000
+      internalID: 1418083668507672447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_38
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1158
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73e61bb689988f70800000000000000
+      internalID: 9189763843593003902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_39
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 1148
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7aebc46ceace280800000000000000
+      internalID: -9012636587560884231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_40
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 803
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14756eac1f7911400800000000000000
+      internalID: 293182515502798657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_41
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 719
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97fb7158892e8950800000000000000
+      internalID: 6453140981527869342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_42
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 713
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4244394dfbe7290800000000000000
+      internalID: -7890658577381841674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_43
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 709
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fc53ebcdd9e7340800000000000000
+      internalID: 4863498219016277833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_44
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 638
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf77d796a6cca6660800000000000000
+      internalID: 7379935696808409083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_45
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 300
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6988210ae61028010800000000000000
+      internalID: 1189514826222831766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_46
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 286
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f1014cdc6214e70800000000000000
+      internalID: 9097595387464654636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_47
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 299
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c30b2e2ae4c2310800000000000000
+      internalID: 1381565647190768720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_48
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 290
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53d8e995c7a811c0800000000000000
+      internalID: -4532688557815835812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_49
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 291
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13610073abb5ea00800000000000000
+      internalID: 785240020679222042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_50
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 293
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6963f4fae514a60800000000000000
+      internalID: 7656504948547819199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_51
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 282
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce1f0e85df5632e0800000000000000
+      internalID: -2146422801579434304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_52
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 297
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b7a76180bfdcf20800000000000000
+      internalID: 3444685302163733399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_53
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 286
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046053a896c05f060800000000000000
+      internalID: 6986504044365022784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_54
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 299
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0e4a01b64878b70800000000000000
+      internalID: 8901228783896682711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_55
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 290
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02069e759c09c3520800000000000000
+      internalID: 2683178672443711520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_56
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 288
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9bffd0dbc5033b0800000000000000
+      internalID: -5534821974984902172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_57
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 284
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecb514f78a793970800000000000000
+      internalID: 8735147676596026594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_58
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 291
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63ad01c398cb4700800000000000000
+      internalID: 525734318443438954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_59
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 289
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c13dc325d988a70800000000000000
+      internalID: 8829480045993204845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_60
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 269
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6272121f7c2aa40800000000000000
+      internalID: 5378080743491053260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_61
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 275
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d65a7295e02d190800000000000000
+      internalID: -7939267417020732116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_62
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 269
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e067512ab4aee9350800000000000000
+      internalID: 6025510962031064590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_63
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 274
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc65861e554c6930800000000000000
+      internalID: 4137758428053728457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_64
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 264
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5b0b0a0f1362c70800000000000000
+      internalID: 8945892619375916455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_65
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 276
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c65c5ea65cf3700800000000000000
+      internalID: 522353144710392839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_66
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 249
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a78613445afeac80800000000000000
+      internalID: -8309429022642239578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_67
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 271
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3680d87577561e970800000000000000
+      internalID: 8782412311593551971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_68
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 260
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67f6842ddd42ca00800000000000000
+      internalID: 775267698057082732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_69
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5a3300e39e6b9f0800000000000000
+      internalID: -452918260003527243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_70
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 269
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2e5b7ee24e9b330800000000000000
+      internalID: 3727261056732881585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_71
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 272
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67058ae317e10df10800000000000000
+      internalID: 2292365682062938230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_72
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 260
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71a6b4c96df4a960800000000000000
+      internalID: 7612487900876677502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_73
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 255
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bbcd1175d57c3e0800000000000000
+      internalID: -2033554078191273105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_74
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 260
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8883ef8175c0aed80800000000000000
+      internalID: -8220744601590417272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_75
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 252
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2586c0e66db4a6d0800000000000000
+      internalID: -2980048803857005266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_76
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 257
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0197a053d176ef0800000000000000
+      internalID: -115091151828479830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_77
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 250
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71132f5630c87bb80800000000000000
+      internalID: -8379074635476356841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_78
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 256
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78474f599ce2a260800000000000000
+      internalID: 7107503305416722555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_79
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 240
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0039cedf5ce51a040800000000000000
+      internalID: 4657107694139511552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_80
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 246
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e850c6076bd6f20800000000000000
+      internalID: 3417588286208970298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_81
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 237
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14b4446783863420800000000000000
+      internalID: 2609417651633828890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_82
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 247
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4407e78f8ea2d14c0800000000000000
+      internalID: -4315245687861252028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_83
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 245
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1754cd5f163e620800000000000000
+      internalID: 2802191101745000875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_84
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 247
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071f5218363356a80800000000000000
+      internalID: -8474310621366193808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_85
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 246
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8eae3ad068705d0800000000000000
+      internalID: -3096358825651148579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_86
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 240
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f024c524d5ba7ab50800000000000000
+      internalID: 6604435795595772431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_87
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 230
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195ddfde91966cfa0800000000000000
+      internalID: -5780817511595518575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_88
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 223
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841afa35f22bc4aa0800000000000000
+      internalID: -6175365072694566584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_89
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 238
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fb517530f861620800000000000000
+      internalID: 2744538267437612876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_90
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 235
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e6491ff087ec290800000000000000
+      internalID: -7868219489096798574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_91
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 207
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea602af3d7ed77670800000000000000
+      internalID: 8536536248223925934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_92
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 222
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8babe2ab579c99c0800000000000000
+      internalID: -3919091155888002162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_93
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 211
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5748034c913e460800000000000000
+      internalID: 7269682553924384188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_94
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 206
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9367a5a06a52ade0800000000000000
+      internalID: -1323395969350933605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_95
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 193
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b161c025307a7c0800000000000000
+      internalID: -4060272888126235771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_96
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 200
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e59fe96e24c86270800000000000000
+      internalID: 8244054821526541800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_97
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 206
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf59fb7d8ed49540800000000000000
+      internalID: 5013876984421900215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_98
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 187
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad7a3a3f71f64670800000000000000
+      internalID: 8522764873585294757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_99
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 208
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25030fcd09a0135e0800000000000000
+      internalID: -1931751147866935214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_100
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 194
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98658194a08f8d6c0800000000000000
+      internalID: -4118269136170625399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_101
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 189
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde69fc6a361859b0800000000000000
+      internalID: -5091294938550145316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_102
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 191
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e954ff19252da80800000000000000
+      internalID: -8443595564359770605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_103
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 199
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f18b62a5ab057a0800000000000000
+      internalID: -6390402974879310041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_104
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 195
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03244a7d467fe6d0800000000000000
+      internalID: -2959016355023281396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_105
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 175
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aabeae6ea75bc8f0800000000000000
+      internalID: -519224925338289499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_106
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 186
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855c0e5689390d010800000000000000
+      internalID: 1211630582516204888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_107
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 182
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7259ffc4a108310800000000000000
+      internalID: 1405152001747396550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_108
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 174
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b2f0342f541eb00800000000000000
+      internalID: 856042310986574624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_109
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 179
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40caf3585e9a32a0800000000000000
+      internalID: -6756914188712755122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_110
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 185
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1d660de82606f70800000000000000
+      internalID: 9178444406102348275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_111
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 185
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac56007f0a63dbe0800000000000000
+      internalID: -1453701640174019420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_112
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 174
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0bb10fbf8ecfa10800000000000000
+      internalID: 1944685307879993510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_113
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 176
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdaeaf9f19ad3a00800000000000000
+      internalID: 737931867246734841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_114
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 161
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f587e62ff182250800000000000000
+      internalID: 5920016836274446104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_115
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 149
+        width: 41
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4dea5633a7c03e0800000000000000
+      internalID: -2086158166211504976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_116
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 174
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d7a29b2ef0a5850800000000000000
+      internalID: 6366418489685212549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_117
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 160
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d489341933eb4fb50800000000000000
+      internalID: 6626130080458577997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_118
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 155
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab2087210d421290800000000000000
+      internalID: -7921184127238263898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_119
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 172
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c42600bdf6497b0800000000000000
+      internalID: -5218423081820599149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_120
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 174
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b086f5f7a988340800000000000000
+      internalID: 4866309269225999104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_121
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 173
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c3f097d0ee76fe0800000000000000
+      internalID: -1195725434410550150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_122
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 162
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d7158b29112aff0800000000000000
+      internalID: -26439325955556007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_123
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dc2f1422ef93d50800000000000000
+      internalID: 6717679742288579946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_124
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 165
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc6ae6009b78d2f0800000000000000
+      internalID: -947871863039955720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_125
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 166
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e9da3a91ff52ff0800000000000000
+      internalID: -61362534314303944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_126
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 161
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867698330a5adef00800000000000000
+      internalID: 1147755587527337832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_127
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 155
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e49b9a8912413b0800000000000000
+      internalID: -5542768301819998703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_128
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 162
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3187514b88b22d0800000000000000
+      internalID: -3302395594710445117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_129
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 146
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c267bedf7ce856640800000000000000
+      internalID: 5072617544912434732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_130
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 149
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa922e0a585f57c0800000000000000
+      internalID: -4080445593566930184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_131
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 159
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd13544ce6542790800000000000000
+      internalID: -7555818702062281285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_132
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 154
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249349666434f6840800000000000000
+      internalID: 5219464462793455938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_133
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 144
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1882f2a8a337883a0800000000000000
+      internalID: -6662948953431005055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_134
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 146
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0fda54f889653e0800000000000000
+      internalID: -2065295637986021173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_135
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 150
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b17cf6e715d61e0800000000000000
+      internalID: -2203015039231255744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_136
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 143
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8048d9face041f030800000000000000
+      internalID: 3526671368510604296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_137
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 144
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa8ca8da4d255060800000000000000
+      internalID: 6941504200147503858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_138
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1ded3310a61f270800000000000000
+      internalID: 8282517743108805114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_139
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6089ecf7bd387bc10800000000000000
+      internalID: 2069267532565354502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_140
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 137
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70caf77f74b18200800000000000000
+      internalID: 180623919638298746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_141
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 98
+        width: 24
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676d575bb4f197f60800000000000000
+      internalID: 8032485820419397238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_142
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 135
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dfd8cdfd2257a30800000000000000
+      internalID: 4212311371348311448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_143
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 135
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6607060db15084610800000000000000
+      internalID: 1605538884175818854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_144
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 128
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170510f5fe66804c0800000000000000
+      internalID: -4321090664184852367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_145
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 133
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be91b048717002c70800000000000000
+      internalID: 8944156657538767339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_146
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 130
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d3c11cfce343680800000000000000
+      internalID: -8776320711819248229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_147
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ad327e2d4a30330800000000000000
+      internalID: 3675962946592430711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_148
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 127
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d662bc953c05d79a0800000000000000
+      internalID: -6233737509255567763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_149
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 117
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df773f1a8fe5238b0800000000000000
+      internalID: -5173968599933290499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_150
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 128
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a2a9f39a620aab0800000000000000
+      internalID: -4998953078022854131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_151
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 119
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ae7ab84243f2d70800000000000000
+      internalID: 9020485910212897290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_152
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 127
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9310dfcd5a040f930800000000000000
+      internalID: 4174907935693799737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_153
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f10db4a28297d00800000000000000
+      internalID: 970851356800720709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_154
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 118
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20480f5bbf6951ec0800000000000000
+      internalID: -3596802719552076798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_155
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491cfa685dd8780a0800000000000000
+      internalID: -6879373957557927532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_156
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeebdfc1e56555960800000000000000
+      internalID: 7590067709216145130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_157
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 98
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc9f7939987831a0800000000000000
+      internalID: -6829576235417363209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_158
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a73bb692aa32e200800000000000000
+      internalID: 207793002800428960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_159
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 102
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d2d9f42bcec9fb0800000000000000
+      internalID: -4639573265514418908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_160
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 99
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1fc8ed3a4024070800000000000000
+      internalID: 8089032982570791417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_161
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 98
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cebc9b71c1107b0800000000000000
+      internalID: -5259892001565053813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_162
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 78
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbba1272a3cb2ff0800000000000000
+      internalID: -59739067572896805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_163
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 47
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9a4ee0e020095a0800000000000000
+      internalID: -6516706401402443330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_gold_ring_164
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 11
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2380f662090f550800000000000000
+      internalID: 6192607982380397223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      relic_gold_ring_0: 7570197981589847822
+      relic_gold_ring_1: 6437739702093813646
+      relic_gold_ring_10: -9101168703222129031
+      relic_gold_ring_100: -4118269136170625399
+      relic_gold_ring_101: -5091294938550145316
+      relic_gold_ring_102: -8443595564359770605
+      relic_gold_ring_103: -6390402974879310041
+      relic_gold_ring_104: -2959016355023281396
+      relic_gold_ring_105: -519224925338289499
+      relic_gold_ring_106: 1211630582516204888
+      relic_gold_ring_107: 1405152001747396550
+      relic_gold_ring_108: 856042310986574624
+      relic_gold_ring_109: -6756914188712755122
+      relic_gold_ring_11: -8960724119182902786
+      relic_gold_ring_110: 9178444406102348275
+      relic_gold_ring_111: -1453701640174019420
+      relic_gold_ring_112: 1944685307879993510
+      relic_gold_ring_113: 737931867246734841
+      relic_gold_ring_114: 5920016836274446104
+      relic_gold_ring_115: -2086158166211504976
+      relic_gold_ring_116: 6366418489685212549
+      relic_gold_ring_117: 6626130080458577997
+      relic_gold_ring_118: -7921184127238263898
+      relic_gold_ring_119: -5218423081820599149
+      relic_gold_ring_12: 98754536584269633
+      relic_gold_ring_120: 4866309269225999104
+      relic_gold_ring_121: -1195725434410550150
+      relic_gold_ring_122: -26439325955556007
+      relic_gold_ring_123: 6717679742288579946
+      relic_gold_ring_124: -947871863039955720
+      relic_gold_ring_125: -61362534314303944
+      relic_gold_ring_126: 1147755587527337832
+      relic_gold_ring_127: -5542768301819998703
+      relic_gold_ring_128: -3302395594710445117
+      relic_gold_ring_129: 5072617544912434732
+      relic_gold_ring_13: 4815653957301578431
+      relic_gold_ring_130: -4080445593566930184
+      relic_gold_ring_131: -7555818702062281285
+      relic_gold_ring_132: 5219464462793455938
+      relic_gold_ring_133: -6662948953431005055
+      relic_gold_ring_134: -2065295637986021173
+      relic_gold_ring_135: -2203015039231255744
+      relic_gold_ring_136: 3526671368510604296
+      relic_gold_ring_137: 6941504200147503858
+      relic_gold_ring_138: 8282517743108805114
+      relic_gold_ring_139: 2069267532565354502
+      relic_gold_ring_14: -5106825068685820165
+      relic_gold_ring_140: 180623919638298746
+      relic_gold_ring_141: 8032485820419397238
+      relic_gold_ring_142: 4212311371348311448
+      relic_gold_ring_143: 1605538884175818854
+      relic_gold_ring_144: -4321090664184852367
+      relic_gold_ring_145: 8944156657538767339
+      relic_gold_ring_146: -8776320711819248229
+      relic_gold_ring_147: 3675962946592430711
+      relic_gold_ring_148: -6233737509255567763
+      relic_gold_ring_149: -5173968599933290499
+      relic_gold_ring_15: 8272717436628075735
+      relic_gold_ring_150: -4998953078022854131
+      relic_gold_ring_151: 9020485910212897290
+      relic_gold_ring_152: 4174907935693799737
+      relic_gold_ring_153: 970851356800720709
+      relic_gold_ring_154: -3596802719552076798
+      relic_gold_ring_155: -6879373957557927532
+      relic_gold_ring_156: 7590067709216145130
+      relic_gold_ring_157: -6829576235417363209
+      relic_gold_ring_158: 207793002800428960
+      relic_gold_ring_159: -4639573265514418908
+      relic_gold_ring_16: 4494918256322707452
+      relic_gold_ring_160: 8089032982570791417
+      relic_gold_ring_161: -5259892001565053813
+      relic_gold_ring_162: -59739067572896805
+      relic_gold_ring_163: -6516706401402443330
+      relic_gold_ring_164: 6192607982380397223
+      relic_gold_ring_17: 9034596885630984138
+      relic_gold_ring_18: 808205449286431677
+      relic_gold_ring_19: 4269372441572960202
+      relic_gold_ring_2: -4905525326321416956
+      relic_gold_ring_20: 5268967161923730331
+      relic_gold_ring_21: 384660708506956375
+      relic_gold_ring_22: 7613403809329042564
+      relic_gold_ring_23: -5980322035634259166
+      relic_gold_ring_24: 4147051504252202681
+      relic_gold_ring_25: -7839662505846711751
+      relic_gold_ring_26: -475523748667189612
+      relic_gold_ring_27: -8766270021978656204
+      relic_gold_ring_28: -7476712843949772852
+      relic_gold_ring_29: -6530910007209447579
+      relic_gold_ring_3: 3185753770015829059
+      relic_gold_ring_30: 5099009338709955405
+      relic_gold_ring_31: -3790886664973054738
+      relic_gold_ring_32: 6702963800697414631
+      relic_gold_ring_33: -1142336763112264977
+      relic_gold_ring_34: 8263871034527129786
+      relic_gold_ring_35: 3791179197448035627
+      relic_gold_ring_36: -6165884009700730447
+      relic_gold_ring_37: 1418083668507672447
+      relic_gold_ring_38: 9189763843593003902
+      relic_gold_ring_39: -9012636587560884231
+      relic_gold_ring_4: -5179632197884558170
+      relic_gold_ring_40: 293182515502798657
+      relic_gold_ring_41: 6453140981527869342
+      relic_gold_ring_42: -7890658577381841674
+      relic_gold_ring_43: 4863498219016277833
+      relic_gold_ring_44: 7379935696808409083
+      relic_gold_ring_45: 1189514826222831766
+      relic_gold_ring_46: 9097595387464654636
+      relic_gold_ring_47: 1381565647190768720
+      relic_gold_ring_48: -4532688557815835812
+      relic_gold_ring_49: 785240020679222042
+      relic_gold_ring_5: -4950550656819259181
+      relic_gold_ring_50: 7656504948547819199
+      relic_gold_ring_51: -2146422801579434304
+      relic_gold_ring_52: 3444685302163733399
+      relic_gold_ring_53: 6986504044365022784
+      relic_gold_ring_54: 8901228783896682711
+      relic_gold_ring_55: 2683178672443711520
+      relic_gold_ring_56: -5534821974984902172
+      relic_gold_ring_57: 8735147676596026594
+      relic_gold_ring_58: 525734318443438954
+      relic_gold_ring_59: 8829480045993204845
+      relic_gold_ring_6: 3782392166309891791
+      relic_gold_ring_60: 5378080743491053260
+      relic_gold_ring_61: -7939267417020732116
+      relic_gold_ring_62: 6025510962031064590
+      relic_gold_ring_63: 4137758428053728457
+      relic_gold_ring_64: 8945892619375916455
+      relic_gold_ring_65: 522353144710392839
+      relic_gold_ring_66: -8309429022642239578
+      relic_gold_ring_67: 8782412311593551971
+      relic_gold_ring_68: 775267698057082732
+      relic_gold_ring_69: -452918260003527243
+      relic_gold_ring_7: -7282253442010654485
+      relic_gold_ring_70: 3727261056732881585
+      relic_gold_ring_71: 2292365682062938230
+      relic_gold_ring_72: 7612487900876677502
+      relic_gold_ring_73: -2033554078191273105
+      relic_gold_ring_74: -8220744601590417272
+      relic_gold_ring_75: -2980048803857005266
+      relic_gold_ring_76: -115091151828479830
+      relic_gold_ring_77: -8379074635476356841
+      relic_gold_ring_78: 7107503305416722555
+      relic_gold_ring_79: 4657107694139511552
+      relic_gold_ring_8: -8094702049901492232
+      relic_gold_ring_80: 3417588286208970298
+      relic_gold_ring_81: 2609417651633828890
+      relic_gold_ring_82: -4315245687861252028
+      relic_gold_ring_83: 2802191101745000875
+      relic_gold_ring_84: -8474310621366193808
+      relic_gold_ring_85: -3096358825651148579
+      relic_gold_ring_86: 6604435795595772431
+      relic_gold_ring_87: -5780817511595518575
+      relic_gold_ring_88: -6175365072694566584
+      relic_gold_ring_89: 2744538267437612876
+      relic_gold_ring_9: -7676914117643284875
+      relic_gold_ring_90: -7868219489096798574
+      relic_gold_ring_91: 8536536248223925934
+      relic_gold_ring_92: -3919091155888002162
+      relic_gold_ring_93: 7269682553924384188
+      relic_gold_ring_94: -1323395969350933605
+      relic_gold_ring_95: -4060272888126235771
+      relic_gold_ring_96: 8244054821526541800
+      relic_gold_ring_97: 5013876984421900215
+      relic_gold_ring_98: 8522764873585294757
+      relic_gold_ring_99: -1931751147866935214
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

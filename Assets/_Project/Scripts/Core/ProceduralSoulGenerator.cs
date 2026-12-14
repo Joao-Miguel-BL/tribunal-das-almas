@@ -159,6 +159,7 @@ namespace TribunalDasAlmas.Core
             runtimeCase.reactionOnExpurgo = FormatTemplate(chosenArchetype.reactionOnExpurgo, fullName, runtimeCase.occupation);
 
             runtimeCase.customPortrait = PickPortraitForGender(chosenGender);
+            runtimeCase.customRelicSprite = ResolveCatalogRelicSprite(runtimeCase.relicName);
             runtimeCase.modularPortraitSeed = GenerateUniqueVisualSeed();
 
             _spawnedRuntimeCases.Add(runtimeCase);
@@ -536,6 +537,46 @@ namespace TribunalDasAlmas.Core
             }
 
             return false;
+        }
+
+        private Sprite ResolveCatalogRelicSprite(string relicName)
+        {
+            if (catalog == null || string.IsNullOrWhiteSpace(relicName))
+            {
+                return null;
+            }
+
+            string n = relicName.ToLowerInvariant();
+            if (n.Contains("relógio") || n.Contains("relogio") || n.Contains("bolso"))
+            {
+                return catalog.relicPocketWatch != null ? catalog.relicPocketWatch : catalog.relicGenericLocket;
+            }
+
+            if (n.Contains("insulina") || n.Contains("frasco") || n.Contains("penicilina") ||
+                n.Contains("remédio") || n.Contains("remedio") || n.Contains("ampola"))
+            {
+                return catalog.relicInsulin != null ? catalog.relicInsulin : catalog.relicGenericLocket;
+            }
+
+            if (n.Contains("anel") || n.Contains("aliança") || n.Contains("alianca") ||
+                n.Contains("sinete") || n.Contains("ouro") || n.Contains("abotoadura"))
+            {
+                return catalog.relicGoldRing != null ? catalog.relicGoldRing : catalog.relicGenericLocket;
+            }
+
+            if (n.Contains("chave") || n.Contains("arquivo") || n.Contains("cofre") ||
+                n.Contains("crachá") || n.Contains("cracha"))
+            {
+                return catalog.relicArchiveKey != null ? catalog.relicArchiveKey : catalog.relicGenericLocket;
+            }
+
+            if (n.Contains("caderno") || n.Contains("diário") || n.Contains("diario") ||
+                n.Contains("livro") || n.Contains("bloco") || n.Contains("lauda") || n.Contains("queimad"))
+            {
+                return catalog.relicBurnedNotebook != null ? catalog.relicBurnedNotebook : catalog.relicGenericLocket;
+            }
+
+            return catalog.relicGenericLocket;
         }
 
         private static string FormatTemplate(string template, string fullName, string occupation)

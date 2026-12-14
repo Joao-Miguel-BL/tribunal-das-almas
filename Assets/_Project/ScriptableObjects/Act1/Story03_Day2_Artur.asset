@@ -21,6 +21,7 @@ MonoBehaviour:
   hiddenRedactedText: Insulina adquirida ilegalmente para a filha com a venda dos
     cabos de cobre.
   relicName: Alicate Isolado Queimado
+  customRelicSprite: {fileID: 21300000, guid: baf72c01af3af0d45b4e833d8a58348a, type: 3}
   karmicWeight: 1
   expectedVerdict: 0
   intercomQuestion1: O laudo acusa furto de cobre. O senhor confirma o crime?

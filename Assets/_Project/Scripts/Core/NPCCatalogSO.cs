@@ -112,5 +112,13 @@ namespace TribunalDasAlmas.Core
         [Header("Retratos Pixel Art dos NPCs Aleatórios (Bloco 6A)")]
         public List<Sprite> maleNpcPortraits = new List<Sprite>();
         public List<Sprite> femaleNpcPortraits = new List<Sprite>();
+
+        [Header("Sprites de Relíquias (Bloco 6B)")]
+        public Sprite relicPocketWatch;
+        public Sprite relicInsulin;
+        public Sprite relicGoldRing;
+        public Sprite relicArchiveKey;
+        public Sprite relicBurnedNotebook;
+        public Sprite relicGenericLocket;
     }
 }

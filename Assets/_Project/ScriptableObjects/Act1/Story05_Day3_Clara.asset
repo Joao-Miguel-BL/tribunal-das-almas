@@ -21,6 +21,7 @@ MonoBehaviour:
   hiddenRedactedText: "Salvou os prontu\xE1rios das v\xEDtimas do inc\xEAndio do
     Arquivo Municipal de 1968 e entregou c\xF3pias a Helena Vasconcellos."
   relicName: "Crach\xE1 da Santa Casa (1968)"
+  customRelicSprite: {fileID: 21300000, guid: 70f82df79a36c964e8c7035e9a2dad7e, type: 3}
   karmicWeight: -1
   expectedVerdict: 0
   intercomQuestion1: "Por que retirou os prontu\xE1rios da ala restrita em 1968?"

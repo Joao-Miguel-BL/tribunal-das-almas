@@ -1,0 +1,5915 @@
+fileFormatVersion: 2
+guid: a4710be9fea76c848a64e4a5ce535ed3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3935472793717072022
+    second: prop_intercom_0
+  - first:
+      213: -4842867766274163114
+    second: prop_intercom_1
+  - first:
+      213: 1672893693689495068
+    second: prop_intercom_2
+  - first:
+      213: -8378303544387331511
+    second: prop_intercom_3
+  - first:
+      213: 5988705844244230446
+    second: prop_intercom_4
+  - first:
+      213: -8560556357018450904
+    second: prop_intercom_5
+  - first:
+      213: 5577370344762750130
+    second: prop_intercom_6
+  - first:
+      213: -630171203234125642
+    second: prop_intercom_7
+  - first:
+      213: 113169104259970029
+    second: prop_intercom_8
+  - first:
+      213: 6719930128921114654
+    second: prop_intercom_9
+  - first:
+      213: 4512199933217645220
+    second: prop_intercom_10
+  - first:
+      213: 9171925453487192451
+    second: prop_intercom_11
+  - first:
+      213: 1581973544482201493
+    second: prop_intercom_12
+  - first:
+      213: -7121808681213949421
+    second: prop_intercom_13
+  - first:
+      213: 4040836679893937946
+    second: prop_intercom_14
+  - first:
+      213: 734262520040149093
+    second: prop_intercom_15
+  - first:
+      213: -8133811603046304610
+    second: prop_intercom_16
+  - first:
+      213: 1061871549252360782
+    second: prop_intercom_17
+  - first:
+      213: -263135381861141664
+    second: prop_intercom_18
+  - first:
+      213: 6267483670779217156
+    second: prop_intercom_19
+  - first:
+      213: 6449736059000110962
+    second: prop_intercom_20
+  - first:
+      213: -5039648912342961153
+    second: prop_intercom_21
+  - first:
+      213: 5499695495028739449
+    second: prop_intercom_22
+  - first:
+      213: 941384867289944444
+    second: prop_intercom_23
+  - first:
+      213: -3027181399543662497
+    second: prop_intercom_24
+  - first:
+      213: 8125741325831276602
+    second: prop_intercom_25
+  - first:
+      213: -2545378676985309072
+    second: prop_intercom_26
+  - first:
+      213: -4544034440683526750
+    second: prop_intercom_27
+  - first:
+      213: 4993676475349965875
+    second: prop_intercom_28
+  - first:
+      213: -3746333663332714397
+    second: prop_intercom_29
+  - first:
+      213: 4542123830076624498
+    second: prop_intercom_30
+  - first:
+      213: 324715188196599789
+    second: prop_intercom_31
+  - first:
+      213: 4405149336136532330
+    second: prop_intercom_32
+  - first:
+      213: 66571482901224891
+    second: prop_intercom_33
+  - first:
+      213: -5078607654818420794
+    second: prop_intercom_34
+  - first:
+      213: -4199285978003199438
+    second: prop_intercom_35
+  - first:
+      213: -7122261192710217638
+    second: prop_intercom_36
+  - first:
+      213: 6968920390689645690
+    second: prop_intercom_37
+  - first:
+      213: -7309991369389501129
+    second: prop_intercom_38
+  - first:
+      213: -8520967506777002031
+    second: prop_intercom_39
+  - first:
+      213: -8852745652599648519
+    second: prop_intercom_40
+  - first:
+      213: 1000238430882268568
+    second: prop_intercom_41
+  - first:
+      213: -4296282378747801359
+    second: prop_intercom_42
+  - first:
+      213: 995061480427563154
+    second: prop_intercom_43
+  - first:
+      213: -9028292973750300291
+    second: prop_intercom_44
+  - first:
+      213: -1078636764905477752
+    second: prop_intercom_45
+  - first:
+      213: 5848636279926681100
+    second: prop_intercom_46
+  - first:
+      213: 5355105265387043227
+    second: prop_intercom_47
+  - first:
+      213: 1528139591797301192
+    second: prop_intercom_48
+  - first:
+      213: 6687012651977568682
+    second: prop_intercom_49
+  - first:
+      213: 6697547500100213957
+    second: prop_intercom_50
+  - first:
+      213: -1611975373879133063
+    second: prop_intercom_51
+  - first:
+      213: -3050929296669395072
+    second: prop_intercom_52
+  - first:
+      213: 5223079104560089086
+    second: prop_intercom_53
+  - first:
+      213: 5634139651204687956
+    second: prop_intercom_54
+  - first:
+      213: -3889588169270651983
+    second: prop_intercom_55
+  - first:
+      213: -3225078699475859560
+    second: prop_intercom_56
+  - first:
+      213: -6486554412608187887
+    second: prop_intercom_57
+  - first:
+      213: 407523921291261477
+    second: prop_intercom_58
+  - first:
+      213: 8866764652627332427
+    second: prop_intercom_59
+  - first:
+      213: 173119505818192743
+    second: prop_intercom_60
+  - first:
+      213: 2342713753313736662
+    second: prop_intercom_61
+  - first:
+      213: -1743550069448302382
+    second: prop_intercom_62
+  - first:
+      213: 3645873919156360601
+    second: prop_intercom_63
+  - first:
+      213: -6612224113648369679
+    second: prop_intercom_64
+  - first:
+      213: 5494256079578288914
+    second: prop_intercom_65
+  - first:
+      213: -1889329522940060636
+    second: prop_intercom_66
+  - first:
+      213: -5718401727285931875
+    second: prop_intercom_67
+  - first:
+      213: 6378448997777251254
+    second: prop_intercom_68
+  - first:
+      213: 2912002023286217216
+    second: prop_intercom_69
+  - first:
+      213: -2452297567645543314
+    second: prop_intercom_70
+  - first:
+      213: -3989485558121156405
+    second: prop_intercom_71
+  - first:
+      213: -2448825084085949238
+    second: prop_intercom_72
+  - first:
+      213: -264374902786354314
+    second: prop_intercom_73
+  - first:
+      213: 4672916695029605120
+    second: prop_intercom_74
+  - first:
+      213: 6524168091187213494
+    second: prop_intercom_75
+  - first:
+      213: 3482055635541379285
+    second: prop_intercom_76
+  - first:
+      213: -2354113296807328965
+    second: prop_intercom_77
+  - first:
+      213: -6513772546612581849
+    second: prop_intercom_78
+  - first:
+      213: -3670016358079437945
+    second: prop_intercom_79
+  - first:
+      213: -560000671874038595
+    second: prop_intercom_80
+  - first:
+      213: 204374256786103027
+    second: prop_intercom_81
+  - first:
+      213: -6911502680604748006
+    second: prop_intercom_82
+  - first:
+      213: 2021044204812894512
+    second: prop_intercom_83
+  - first:
+      213: -3249021892768427184
+    second: prop_intercom_84
+  - first:
+      213: 6091116069192253157
+    second: prop_intercom_85
+  - first:
+      213: -8286480141491583514
+    second: prop_intercom_86
+  - first:
+      213: 7338014918919055105
+    second: prop_intercom_87
+  - first:
+      213: 2081730772271114502
+    second: prop_intercom_88
+  - first:
+      213: -2389794498634388519
+    second: prop_intercom_89
+  - first:
+      213: -4346251261523924991
+    second: prop_intercom_90
+  - first:
+      213: 7639647008505252013
+    second: prop_intercom_91
+  - first:
+      213: -467397715979005104
+    second: prop_intercom_92
+  - first:
+      213: 5087551136955286166
+    second: prop_intercom_93
+  - first:
+      213: 7539815715481981548
+    second: prop_intercom_94
+  - first:
+      213: 3313946112901641812
+    second: prop_intercom_95
+  - first:
+      213: -8134110364868644835
+    second: prop_intercom_96
+  - first:
+      213: -2528295737742398933
+    second: prop_intercom_97
+  - first:
+      213: 1885058903732807252
+    second: prop_intercom_98
+  - first:
+      213: 3162582194773829460
+    second: prop_intercom_99
+  - first:
+      213: 617597962145510632
+    second: prop_intercom_100
+  - first:
+      213: 3218582431847348424
+    second: prop_intercom_101
+  - first:
+      213: 9006839008153820998
+    second: prop_intercom_102
+  - first:
+      213: 798660765642565708
+    second: prop_intercom_103
+  - first:
+      213: 42622289174449817
+    second: prop_intercom_104
+  - first:
+      213: -8859872071204976703
+    second: prop_intercom_105
+  - first:
+      213: 7531401527923779389
+    second: prop_intercom_106
+  - first:
+      213: 1958921485111451728
+    second: prop_intercom_107
+  - first:
+      213: -3063639018044858545
+    second: prop_intercom_108
+  - first:
+      213: 3602055674728101232
+    second: prop_intercom_109
+  - first:
+      213: 1174362155055438023
+    second: prop_intercom_110
+  - first:
+      213: 8887176549129900346
+    second: prop_intercom_111
+  - first:
+      213: -4198455927996817265
+    second: prop_intercom_112
+  - first:
+      213: 3181793039481449105
+    second: prop_intercom_113
+  - first:
+      213: -260990358594311701
+    second: prop_intercom_114
+  - first:
+      213: -6193657538743160386
+    second: prop_intercom_115
+  - first:
+      213: 2059422812128102026
+    second: prop_intercom_116
+  - first:
+      213: -1010961433864128561
+    second: prop_intercom_117
+  - first:
+      213: 1698846294931440731
+    second: prop_intercom_118
+  - first:
+      213: 9194999453496756208
+    second: prop_intercom_119
+  - first:
+      213: 2204865531298474749
+    second: prop_intercom_120
+  - first:
+      213: 2357749137493436833
+    second: prop_intercom_121
+  - first:
+      213: -7904250139582717317
+    second: prop_intercom_122
+  - first:
+      213: -6497604172488052025
+    second: prop_intercom_123
+  - first:
+      213: -8306920858632805760
+    second: prop_intercom_124
+  - first:
+      213: 8284747809695040869
+    second: prop_intercom_125
+  - first:
+      213: 5385894387875689857
+    second: prop_intercom_126
+  - first:
+      213: -6135113987351285390
+    second: prop_intercom_127
+  - first:
+      213: 1562066136087815719
+    second: prop_intercom_128
+  - first:
+      213: 968449540905983422
+    second: prop_intercom_129
+  - first:
+      213: 6420222322796550682
+    second: prop_intercom_130
+  - first:
+      213: -6663326007615358942
+    second: prop_intercom_131
+  - first:
+      213: -7520436540923447846
+    second: prop_intercom_132
+  - first:
+      213: -8256760032726968723
+    second: prop_intercom_133
+  - first:
+      213: -1585581765058629078
+    second: prop_intercom_134
+  - first:
+      213: 119884798411645281
+    second: prop_intercom_135
+  - first:
+      213: 2954775351529470319
+    second: prop_intercom_136
+  - first:
+      213: -1525649745948444708
+    second: prop_intercom_137
+  - first:
+      213: 7359550826511071334
+    second: prop_intercom_138
+  - first:
+      213: -5447729018759595092
+    second: prop_intercom_139
+  - first:
+      213: -3231553450583591208
+    second: prop_intercom_140
+  - first:
+      213: 7013664825259447396
+    second: prop_intercom_141
+  - first:
+      213: 3503257467275524133
+    second: prop_intercom_142
+  - first:
+      213: -8784715155554344294
+    second: prop_intercom_143
+  - first:
+      213: 6005800339081977728
+    second: prop_intercom_144
+  - first:
+      213: 5396392639060231485
+    second: prop_intercom_145
+  - first:
+      213: -4002924346849028472
+    second: prop_intercom_146
+  - first:
+      213: -6763814195287985209
+    second: prop_intercom_147
+  - first:
+      213: 665038930252672951
+    second: prop_intercom_148
+  - first:
+      213: -5109491502841003984
+    second: prop_intercom_149
+  - first:
+      213: 5589667571467430169
+    second: prop_intercom_150
+  - first:
+      213: 4003635306910962542
+    second: prop_intercom_151
+  - first:
+      213: -4180668995032778174
+    second: prop_intercom_152
+  - first:
+      213: 4093547392413364650
+    second: prop_intercom_153
+  - first:
+      213: 1347261716028652326
+    second: prop_intercom_154
+  - first:
+      213: 7752383227508460700
+    second: prop_intercom_155
+  - first:
+      213: -239013096292197063
+    second: prop_intercom_156
+  - first:
+      213: 8489953166804912695
+    second: prop_intercom_157
+  - first:
+      213: 8478397342591003040
+    second: prop_intercom_158
+  - first:
+      213: 1407179324481062458
+    second: prop_intercom_159
+  - first:
+      213: -2096092219146152737
+    second: prop_intercom_160
+  - first:
+      213: 7888466016938425795
+    second: prop_intercom_161
+  - first:
+      213: 6805474611060427914
+    second: prop_intercom_162
+  - first:
+      213: 4590021309324942013
+    second: prop_intercom_163
+  - first:
+      213: 4028928757931107868
+    second: prop_intercom_164
+  - first:
+      213: 7329614857707380391
+    second: prop_intercom_165
+  - first:
+      213: -1090011924724971631
+    second: prop_intercom_166
+  - first:
+      213: -3871443593304695782
+    second: prop_intercom_167
+  - first:
+      213: 8299624693830970111
+    second: prop_intercom_168
+  - first:
+      213: 2984920228047797955
+    second: prop_intercom_169
+  - first:
+      213: 7839041289127591264
+    second: prop_intercom_170
+  - first:
+      213: -668794586754862954
+    second: prop_intercom_171
+  - first:
+      213: 2239344618176170477
+    second: prop_intercom_172
+  - first:
+      213: 9016635563844081758
+    second: prop_intercom_173
+  - first:
+      213: 8113889036365950014
+    second: prop_intercom_174
+  - first:
+      213: 9104570997213695825
+    second: prop_intercom_175
+  - first:
+      213: 2520701062322089279
+    second: prop_intercom_176
+  - first:
+      213: -6171763829770341486
+    second: prop_intercom_177
+  - first:
+      213: -6735312308319359847
+    second: prop_intercom_178
+  - first:
+      213: 797144143449508230
+    second: prop_intercom_179
+  - first:
+      213: 8971220500937696817
+    second: prop_intercom_180
+  - first:
+      213: 1346406245914918791
+    second: prop_intercom_181
+  - first:
+      213: -1775911939401312588
+    second: prop_intercom_182
+  - first:
+      213: -320374475076103958
+    second: prop_intercom_183
+  - first:
+      213: 8773225634571061197
+    second: prop_intercom_184
+  - first:
+      213: -7702422911014527810
+    second: prop_intercom_185
+  - first:
+      213: 3204144216908049575
+    second: prop_intercom_186
+  - first:
+      213: -8169351602714873123
+    second: prop_intercom_187
+  - first:
+      213: -4819778781550060294
+    second: prop_intercom_188
+  - first:
+      213: 1843991339125187804
+    second: prop_intercom_189
+  - first:
+      213: 973595142402241541
+    second: prop_intercom_190
+  - first:
+      213: -7334204147641990775
+    second: prop_intercom_191
+  - first:
+      213: 1585773596075291121
+    second: prop_intercom_192
+  - first:
+      213: -8852225240502272785
+    second: prop_intercom_193
+  - first:
+      213: 8979949616192581865
+    second: prop_intercom_194
+  - first:
+      213: -1394113484180941450
+    second: prop_intercom_195
+  - first:
+      213: -688083807913936891
+    second: prop_intercom_196
+  - first:
+      213: -6026424003906268460
+    second: prop_intercom_197
+  - first:
+      213: 4877678809460717292
+    second: prop_intercom_198
+  - first:
+      213: -1140265590342945860
+    second: prop_intercom_199
+  - first:
+      213: 869739178900605658
+    second: prop_intercom_200
+  - first:
+      213: -6718482542087890190
+    second: prop_intercom_201
+  - first:
+      213: -460433513264408219
+    second: prop_intercom_202
+  - first:
+      213: -7448440028070747241
+    second: prop_intercom_203
+  - first:
+      213: 2085670947351295656
+    second: prop_intercom_204
+  - first:
+      213: 7150851966170681863
+    second: prop_intercom_205
+  - first:
+      213: -5936682322143686802
+    second: prop_intercom_206
+  - first:
+      213: 6219827517566797221
+    second: prop_intercom_207
+  - first:
+      213: 8736399517160522126
+    second: prop_intercom_208
+  - first:
+      213: -6585954127709327220
+    second: prop_intercom_209
+  - first:
+      213: 8007390361547917453
+    second: prop_intercom_210
+  - first:
+      213: -7745067519808313968
+    second: prop_intercom_211
+  - first:
+      213: -6744163210056379482
+    second: prop_intercom_212
+  - first:
+      213: 8199073841113568575
+    second: prop_intercom_213
+  - first:
+      213: 7678716958950361038
+    second: prop_intercom_214
+  - first:
+      213: -6799104774084003686
+    second: prop_intercom_215
+  - first:
+      213: 7728917345438756550
+    second: prop_intercom_216
+  - first:
+      213: -7461573881705739707
+    second: prop_intercom_217
+  - first:
+      213: -568643505673894234
+    second: prop_intercom_218
+  - first:
+      213: -8303889561687620739
+    second: prop_intercom_219
+  - first:
+      213: -3448358673135750438
+    second: prop_intercom_220
+  - first:
+      213: 3695734963518875859
+    second: prop_intercom_221
+  - first:
+      213: 837383739524036903
+    second: prop_intercom_222
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 520
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop_intercom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 240
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f974b58546269c0800000000000000
+      internalID: -3935472793717072022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_1
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 0
+        width: 1827
+        height: 2047
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ef909dc6daaccb0800000000000000
+      internalID: -4842867766274163114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_2
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 2030
+        width: 62
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e7a5773ff473710800000000000000
+      internalID: 1672893693689495068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_3
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 2035
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a956801594abb80800000000000000
+      internalID: -8378303544387331511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_4
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 2035
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21bb7e5c382c1350800000000000000
+      internalID: 5988705844244230446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_5
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 2041
+        width: 88
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824043c595bc23980800000000000000
+      internalID: -8560556357018450904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_6
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 2032
+        width: 44
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4b16447ccc66d40800000000000000
+      internalID: 5577370344762750130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_7
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 2021
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8ac8321ae2147f0800000000000000
+      internalID: -630171203234125642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_8
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 2035
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3f6f263be029100800000000000000
+      internalID: 113169104259970029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_9
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 2041
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18b9c939dcf14d50800000000000000
+      internalID: 6719930128921114654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_10
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 2033
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2aafebeed8e9e30800000000000000
+      internalID: 4512199933217645220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_11
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 2032
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389b771ea99394f70800000000000000
+      internalID: 9171925453487192451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_12
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 2031
+        width: 45
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f5dea9e8c44f510800000000000000
+      internalID: 1581973544482201493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_13
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 2024
+        width: 52
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a03f5ccb04a2d90800000000000000
+      internalID: -7121808681213949421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_14
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 1953
+        width: 42
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f62741d8fe31830800000000000000
+      internalID: 4040836679893937946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_15
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1967
+        width: 32
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56050e62fdf903a00800000000000000
+      internalID: 734262520040149093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_16
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 2032
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94797a1175ee1f80800000000000000
+      internalID: -8133811603046304610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_17
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1894
+        width: 99
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ad74a4c868cbe00800000000000000
+      internalID: 1061871549252360782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_18
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 2035
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063745ca3c7295cf0800000000000000
+      internalID: -263135381861141664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_19
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 2016
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4054b5821339af650800000000000000
+      internalID: 6267483670779217156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_20
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 1811
+        width: 93
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fbab306c0128950800000000000000
+      internalID: 6449736059000110962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_21
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 2040
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff33d13f3029f0ab0800000000000000
+      internalID: -5039648912342961153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_22
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 2022
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d01020ae7d25c40800000000000000
+      internalID: 5499695495028739449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_23
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 2033
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71deb39c88701d00800000000000000
+      internalID: 941384867289944444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_24
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 2036
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58b7894e8a4df5d0800000000000000
+      internalID: -3027181399543662497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_25
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 2024
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3882ee0fae64c070800000000000000
+      internalID: 8125741325831276602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_26
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 2038
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078df6b449ffcacd0800000000000000
+      internalID: -2545378676985309072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_27
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 2009
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5eae360c850f0c0800000000000000
+      internalID: -4544034440683526750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_28
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 2030
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c9574fb4a1d4540800000000000000
+      internalID: 4993676475349965875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_29
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 2040
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36837f2d169520cc0800000000000000
+      internalID: -3746333663332714397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_30
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 1904
+        width: 52
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ecd89ee8dd80f30800000000000000
+      internalID: 4542123830076624498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_31
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 2031
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7e1a54ebe918400800000000000000
+      internalID: 324715188196599789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_32
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 2039
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6147f25bfb322d30800000000000000
+      internalID: 4405149336136532330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_33
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 2031
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd9f7639628ce000800000000000000
+      internalID: 66571482901224891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_34
+      rect:
+        serializedVersion: 2
+        x: 2013
+        y: 2018
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7e7fcde392589b0800000000000000
+      internalID: -5078607654818420794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_35
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 2028
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a27dad6a329b5c0800000000000000
+      internalID: -4199285978003199438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_36
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 2027
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5025fa3e25a82d90800000000000000
+      internalID: -7122261192710217638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_37
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 2021
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7468032c2496b060800000000000000
+      internalID: 6968920390689645690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_38
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 2020
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7351e5c5491bd8a90800000000000000
+      internalID: -7309991369389501129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_39
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 2013
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df29e7d2317fb980800000000000000
+      internalID: -8520967506777002031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_40
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 2018
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe0ae99bbab42580800000000000000
+      internalID: -8852745652599648519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_41
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 2019
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8958e6bad8f81ed00800000000000000
+      internalID: 1000238430882268568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_42
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 2019
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f097ff60f98064c0800000000000000
+      internalID: -4296282378747801359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_43
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 1696
+        width: 119
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2982f86f42b2fcd00800000000000000
+      internalID: 995061480427563154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_44
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 2016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d715573df5f05b280800000000000000
+      internalID: -9028292973750300291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_45
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 2020
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889e122c399e701f0800000000000000
+      internalID: -1078636764905477752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_46
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1999
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0eed7d85b78a2150800000000000000
+      internalID: 5848636279926681100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_47
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 2005
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99f736cdd7215a40800000000000000
+      internalID: 5355105265387043227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_48
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1996
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfd940ccda053510800000000000000
+      internalID: 1528139591797301192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_49
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1804
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa17aa1e39a0dcc50800000000000000
+      internalID: 6687012651977568682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_50
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1768
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc57c957f772fc50800000000000000
+      internalID: 6697547500100213957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_51
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1689
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cb14520fc11a9e0800000000000000
+      internalID: -1611975373879133063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_52
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1618
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087303d18fbe8a5d0800000000000000
+      internalID: -3050929296669395072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_53
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1596
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7c115c5ca1c7840800000000000000
+      internalID: 5223079104560089086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1454
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458affc692c703e40800000000000000
+      internalID: 5634139651204687956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_55
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1440
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b39f000b28650ac0800000000000000
+      internalID: -3889588169270651983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1306
+        width: 64
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897001192083e33d0800000000000000
+      internalID: -3225078699475859560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_57
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1438
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1121f3401212bf5a0800000000000000
+      internalID: -6486554412608187887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_58
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1439
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5263a06e8d0d7a500800000000000000
+      internalID: 407523921291261477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_59
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1410
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d87d239731d0b70800000000000000
+      internalID: 8866764652627332427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_60
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1407
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b0cf7f54b076200800000000000000
+      internalID: 173119505818192743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_61
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1402
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7ffa41fbdf28020800000000000000
+      internalID: 2342713753313736662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_62
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1380
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d02d66137aadc7e0800000000000000
+      internalID: -1743550069448302382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_63
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1368
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9951d27430fb89230800000000000000
+      internalID: 3645873919156360601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_64
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1367
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff77b2a339ac34a0800000000000000
+      internalID: -6612224113648369679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_65
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1365
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2135b486bc48f3c40800000000000000
+      internalID: 5494256079578288914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_66
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1364
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cdf791fc0c7c5e0800000000000000
+      internalID: -1889329522940060636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_67
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1345
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90542a2de724a0b0800000000000000
+      internalID: -5718401727285931875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_68
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1342
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb957aa19dc48850800000000000000
+      internalID: 6378448997777251254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_69
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1350
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a91376962896820800000000000000
+      internalID: 2912002023286217216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_70
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1344
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64dee4ea50b7fdd0800000000000000
+      internalID: -2452297567645543314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_71
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1349
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc033a7a50082a8c0800000000000000
+      internalID: -3989485558121156405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_72
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1349
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accadf97f86040ed0800000000000000
+      internalID: -2448825084085949238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_73
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1296
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67314e73d60c45cf0800000000000000
+      internalID: -264374902786354314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_74
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1313
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0036b38d9f889d040800000000000000
+      internalID: 4672916695029605120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_75
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1308
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4f62aff408a8a50800000000000000
+      internalID: 6524168091187213494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_76
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1318
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8479cd62fb25030800000000000000
+      internalID: 3482055635541379285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_77
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1328
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3386cedd62845fd0800000000000000
+      internalID: -2354113296807328965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_78
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1317
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a277b516e6a95a0800000000000000
+      internalID: -6513772546612581849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_79
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1317
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7836dc0219b711dc0800000000000000
+      internalID: -3670016358079437945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_80
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1312
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4c7fe1b5a7a38f0800000000000000
+      internalID: -560000671874038595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_81
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1304
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa58f0cd4516d200800000000000000
+      internalID: 204374256786103027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_82
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1303
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17d4624ee86510a0800000000000000
+      internalID: -6911502680604748006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_83
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1293
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0310c3f0ff03c0c10800000000000000
+      internalID: 2021044204812894512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_84
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1305
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05312167dc729e2d0800000000000000
+      internalID: -3249021892768427184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_85
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1301
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeb0e5facdf78450800000000000000
+      internalID: 6091116069192253157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_86
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1299
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5c0180732800d80800000000000000
+      internalID: -8286480141491583514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_87
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107efa6b0bdd5d560800000000000000
+      internalID: 7338014918919055105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_88
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1285
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609283f9b1bc3ec10800000000000000
+      internalID: 2081730772271114502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_89
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1269
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbe6bea09eb5ded0800000000000000
+      internalID: -2389794498634388519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_90
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1295
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108e54c41830fa3c0800000000000000
+      internalID: -4346251261523924991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_91
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1255
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8c4574a7a750a60800000000000000
+      internalID: 7639647008505252013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_92
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1286
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0531e32f0487389f0800000000000000
+      internalID: -467397715979005104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_93
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1287
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692cad6ddcc9a9640800000000000000
+      internalID: 5087551136955286166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_94
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1293
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c621631127ec2a860800000000000000
+      internalID: 7539815715481981548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_95
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1282
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456f9408e608dfd20800000000000000
+      internalID: 3313946112901641812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_96
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1282
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d107e2238b5dd1f80800000000000000
+      internalID: -8134110364868644835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_97
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1279
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2aeab80c60b9ecd0800000000000000
+      internalID: -2528295737742398933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_98
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1279
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4566ea1e513192a10800000000000000
+      internalID: 1885058903732807252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_99
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1282
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457287400cfb3eb20800000000000000
+      internalID: 3162582194773829460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_100
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1284
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e430bb0316229800800000000000000
+      internalID: 617597962145510632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_101
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1274
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8f2924ba3baac20800000000000000
+      internalID: 3218582431847348424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_102
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1285
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fd32e8b58befc70800000000000000
+      internalID: 9006839008153820998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_103
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1273
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48aa202cb9651b00800000000000000
+      internalID: 798660765642565708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_104
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1267
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ec1c50fbc679000800000000000000
+      internalID: 42622289174449817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_105
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1270
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c74c68fa496b0580800000000000000
+      internalID: -8859872071204976703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_106
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1257
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d372bbc59c9e48860800000000000000
+      internalID: 7531401527923779389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_107
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1248
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050e2fe36bc7f2b10800000000000000
+      internalID: 1958921485111451728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_108
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1261
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fd8618b84cb75d0800000000000000
+      internalID: -3063639018044858545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_109
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1258
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07539593d821df130800000000000000
+      internalID: 3602055674728101232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_110
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1263
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8ddb1782c2c4010800000000000000
+      internalID: 1174362155055438023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_111
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1255
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31d1133cf7955b70800000000000000
+      internalID: 8887176549129900346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_112
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1252
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80ed9ee3961cb5c0800000000000000
+      internalID: -4198455927996817265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_113
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1237
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a2a1b59eff72c20800000000000000
+      internalID: 3181793039481449105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_114
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1233
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be92f22d6a6c06cf0800000000000000
+      internalID: -260990358594311701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_115
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1222
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb13bcea845bb0aa0800000000000000
+      internalID: -6193657538743160386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_116
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1231
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a864b37e22a849c10800000000000000
+      internalID: 2059422812128102026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_117
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1237
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7b8e4aee758f1f0800000000000000
+      internalID: -1010961433864128561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_118
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1235
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54806154b3839710800000000000000
+      internalID: 1698846294931440731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_119
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1222
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7c59729433b9f70800000000000000
+      internalID: 9194999453496756208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_120
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1217
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa6c82d481499e10800000000000000
+      internalID: 2204865531298474749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_121
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1215
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9a7c1495868b020800000000000000
+      internalID: 2357749137493436833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_122
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1207
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72275660667e4290800000000000000
+      internalID: -7904250139582717317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_123
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1181
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2f0cf4e6fd3d5a0800000000000000
+      internalID: -6497604172488052025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_124
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1184
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082a8e3bd73e7bc80800000000000000
+      internalID: -8306920858632805760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_125
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 930
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565819a0d3659f270800000000000000
+      internalID: 8284747809695040869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_126
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 918
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185b91bf86a8eba40800000000000000
+      internalID: 5385894387875689857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_127
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 933
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271756f6552bbdaa0800000000000000
+      internalID: -6135113987351285390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_128
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 930
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7266e25efd29da510800000000000000
+      internalID: 1562066136087815719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_129
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 935
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd5794f9bf907d00800000000000000
+      internalID: 968449540905983422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_130
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 933
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a5251df26391950800000000000000
+      internalID: 6420222322796550682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_131
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 930
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228f675cc4c1783a0800000000000000
+      internalID: -6663326007615358942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 909
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5f36e9fca02a790800000000000000
+      internalID: -7520436540923447846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_133
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 913
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d669aa51f781a6d80800000000000000
+      internalID: -8256760032726968723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_134
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 914
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22f75319c1eef9e0800000000000000
+      internalID: -1585581765058629078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_135
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 911
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161ab47c69ae9a100800000000000000
+      internalID: 119884798411645281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_136
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f697ef2f688710920800000000000000
+      internalID: 2954775351529470319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_137
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 901
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7f319a3adc3dae0800000000000000
+      internalID: -1525649745948444708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_138
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 901
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668ff90fb70622660800000000000000
+      internalID: 7359550826511071334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_139
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 892
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab3f3c1257c564b0800000000000000
+      internalID: -5447729018759595092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_140
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 870
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6f64912473723d0800000000000000
+      internalID: -3231553450583591208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_141
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 870
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464dd33affa855160800000000000000
+      internalID: 7013664825259447396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_142
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 857
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52831bdfa121e9030800000000000000
+      internalID: 3503257467275524133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_143
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 854
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9261340c1c661680800000000000000
+      internalID: -8784715155554344294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_144
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 852
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fd6ea9693e85350800000000000000
+      internalID: 6005800339081977728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_145
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 828
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35c7bf8386d3ea40800000000000000
+      internalID: 5396392639060231485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_146
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 835
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8861d43d381c278c0800000000000000
+      internalID: -4002924346849028472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_147
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 840
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c37d1b53da1222a0800000000000000
+      internalID: -6763814195287985209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_148
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 816
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf248f2261ba3900800000000000000
+      internalID: 665038930252672951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_149
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 792
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0300946ac807719b0800000000000000
+      internalID: -5109491502841003984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_150
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 799
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91926d97a0d729d40800000000000000
+      internalID: 5589667571467430169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_151
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 783
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63d3a67915cf8730800000000000000
+      internalID: 4003635306910962542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_152
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 775
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24af49bf2b74bf5c0800000000000000
+      internalID: -4180668995032778174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_153
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 783
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa176043aa33fc830800000000000000
+      internalID: 4093547392413364650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_154
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 780
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bfe53846f62b210800000000000000
+      internalID: 1347261716028652326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_155
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 767
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c8656b87ff59b60800000000000000
+      internalID: 7752383227508460700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_156
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 768
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d56d2fadadeacf0800000000000000
+      internalID: -239013096292197063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_157
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 766
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a0c1b6c6f52d570800000000000000
+      internalID: 8489953166804912695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_158
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 768
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9a0cd667159a570800000000000000
+      internalID: 8478397342591003040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_159
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 766
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36c7fad32e478310800000000000000
+      internalID: 1407179324481062458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_160
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 772
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd455557b3f29e2e0800000000000000
+      internalID: -2096092219146152737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_161
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 745
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdfa5a2c06797d60800000000000000
+      internalID: 7888466016938425795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_162
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 738
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c42301a17e17e50800000000000000
+      internalID: 6805474611060427914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_163
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 739
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba59c5df0803bf30800000000000000
+      internalID: 4590021309324942013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_164
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 727
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16e6d1fb51a9e730800000000000000
+      internalID: 4028928757931107868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_165
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 710
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aed21e01e508b560800000000000000
+      internalID: 7329614857707380391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_166
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 702
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19704d9fdef7fd0f0800000000000000
+      internalID: -1090011924724971631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_167
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 466
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c9c1d409ed54ac0800000000000000
+      internalID: -3871443593304695782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_168
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 459
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaeadc8fa03e2370800000000000000
+      internalID: 8299624693830970111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_169
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 450
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cebaa3f1219c6920800000000000000
+      internalID: 2984920228047797955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_170
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 422
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06df11af48ed9cc60800000000000000
+      internalID: 7839041289127591264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_171
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 400
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690b5c4edd6f7b6f0800000000000000
+      internalID: -668794586754862954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_172
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 389
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9c210d010c31f10800000000000000
+      internalID: 2239344618176170477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_173
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 388
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58941ce546812d70800000000000000
+      internalID: 9016635563844081758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_174
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 340
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c678fd6135a9070800000000000000
+      internalID: 8113889036365950014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_175
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 325
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f0f39751fe95e70800000000000000
+      internalID: 9104570997213695825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_176
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 327
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d68acc2445bf220800000000000000
+      internalID: 2520701062322089279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_177
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 292
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2933fe80f7d795aa0800000000000000
+      internalID: -6171763829770341486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_178
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 135
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cee4b042d5782a0800000000000000
+      internalID: -6735312308319359847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_179
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 114
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68947110066001b00800000000000000
+      internalID: 797144143449508230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_180
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 89
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136e718938d208c70800000000000000
+      internalID: 8971220500937696817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_181
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 95
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f302bd8556fa210800000000000000
+      internalID: 1346406245914918791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_182
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 94
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b61c931081ba57e0800000000000000
+      internalID: -1775911939401312588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_183
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae09cf1cc1dcd8bf0800000000000000
+      internalID: -320374475076103958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_184
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc785fa6b32c0c970800000000000000
+      internalID: 8773225634571061197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_185
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 78
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc162feb2f7b1590800000000000000
+      internalID: -7702422911014527810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_186
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 84
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac2de16038677c20800000000000000
+      internalID: 3204144216908049575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_187
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 60
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd279ea1002a0ae80800000000000000
+      internalID: -8169351602714873123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_188
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 65
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc5eb50cb4bc1db0800000000000000
+      internalID: -4819778781550060294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_189
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 74
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd424716a5c279910800000000000000
+      internalID: 1843991339125187804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_190
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5047ee9af97e28d00800000000000000
+      internalID: 973595142402241541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_191
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 52
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9814a9d9f2ca73a90800000000000000
+      internalID: -7334204147641990775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_192
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 48
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1f2401facc10610800000000000000
+      internalID: 1585773596075291121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_193
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 56
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec7d1c7b04962580800000000000000
+      internalID: -8852225240502272785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_194
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 46
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0701e19903f9c70800000000000000
+      internalID: 8979949616192581865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_195
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 41
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67510d62c2d17ace0800000000000000
+      internalID: -1394113484180941450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_196
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 20
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508779d1c6f6376f0800000000000000
+      internalID: -688083807913936891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_197
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 33
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2974d3c47dd5ca0800000000000000
+      internalID: -6026424003906268460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_198
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce63b5eb80ff0b340800000000000000
+      internalID: 4877678809460717292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_199
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3f10aac76fc20f0800000000000000
+      internalID: -1140265590342945860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_200
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 34
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada4c95dc2fe11c00800000000000000
+      internalID: 869739178900605658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_201
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 38
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa103959b723c2a0800000000000000
+      internalID: -6718482542087890190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_202
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 25
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569903fb8263c99f0800000000000000
+      internalID: -460433513264408219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_203
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 17
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793ea0c0243d1a890800000000000000
+      internalID: -7448440028070747241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_204
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 10
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6f93f1daac1fc10800000000000000
+      internalID: 2085670947351295656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_205
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 9
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702d105f9fdec3360800000000000000
+      internalID: 7150851966170681863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_206
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 8
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fc844c1eaac9da0800000000000000
+      internalID: -5936682322143686802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_207
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 15
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5c4c45c24415650800000000000000
+      internalID: 6219827517566797221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_208
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 5
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e814f3cc21ded3970800000000000000
+      internalID: 8736399517160522126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_209
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 16
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c803ede5d9df994a0800000000000000
+      internalID: -6585954127709327220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_210
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 11
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8843fddb17ff1f60800000000000000
+      internalID: 8007390361547917453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_211
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095e868302ef38490800000000000000
+      internalID: -7745067519808313968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_212
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3d455ea4be762a0800000000000000
+      internalID: -6744163210056379482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_213
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3595cac736f8c170800000000000000
+      internalID: 8199073841113568575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_214
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7010df368409a60800000000000000
+      internalID: 7678716958950361038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_215
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a987f0e2b3ab4a1a0800000000000000
+      internalID: -6799104774084003686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_216
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 0
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce6b394061a24b60800000000000000
+      internalID: 7728917345438756550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_217
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 3
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ac893761a237890800000000000000
+      internalID: -7461573881705739707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_218
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 0
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a689709eb5cb18f0800000000000000
+      internalID: -568643505673894234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_219
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 5
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7309858078a2cc80800000000000000
+      internalID: -8303889561687620739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_220
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad23b959e08f420d0800000000000000
+      internalID: -3448358673135750438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_221
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8a8845e53e94330800000000000000
+      internalID: 3695734963518875859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_intercom_222
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 0
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729b40f031cfe9b00800000000000000
+      internalID: 837383739524036903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop_intercom_0: -3935472793717072022
+      prop_intercom_1: -4842867766274163114
+      prop_intercom_10: 4512199933217645220
+      prop_intercom_100: 617597962145510632
+      prop_intercom_101: 3218582431847348424
+      prop_intercom_102: 9006839008153820998
+      prop_intercom_103: 798660765642565708
+      prop_intercom_104: 42622289174449817
+      prop_intercom_105: -8859872071204976703
+      prop_intercom_106: 7531401527923779389
+      prop_intercom_107: 1958921485111451728
+      prop_intercom_108: -3063639018044858545
+      prop_intercom_109: 3602055674728101232
+      prop_intercom_11: 9171925453487192451
+      prop_intercom_110: 1174362155055438023
+      prop_intercom_111: 8887176549129900346
+      prop_intercom_112: -4198455927996817265
+      prop_intercom_113: 3181793039481449105
+      prop_intercom_114: -260990358594311701
+      prop_intercom_115: -6193657538743160386
+      prop_intercom_116: 2059422812128102026
+      prop_intercom_117: -1010961433864128561
+      prop_intercom_118: 1698846294931440731
+      prop_intercom_119: 9194999453496756208
+      prop_intercom_12: 1581973544482201493
+      prop_intercom_120: 2204865531298474749
+      prop_intercom_121: 2357749137493436833
+      prop_intercom_122: -7904250139582717317
+      prop_intercom_123: -6497604172488052025
+      prop_intercom_124: -8306920858632805760
+      prop_intercom_125: 8284747809695040869
+      prop_intercom_126: 5385894387875689857
+      prop_intercom_127: -6135113987351285390
+      prop_intercom_128: 1562066136087815719
+      prop_intercom_129: 968449540905983422
+      prop_intercom_13: -7121808681213949421
+      prop_intercom_130: 6420222322796550682
+      prop_intercom_131: -6663326007615358942
+      prop_intercom_132: -7520436540923447846
+      prop_intercom_133: -8256760032726968723
+      prop_intercom_134: -1585581765058629078
+      prop_intercom_135: 119884798411645281
+      prop_intercom_136: 2954775351529470319
+      prop_intercom_137: -1525649745948444708
+      prop_intercom_138: 7359550826511071334
+      prop_intercom_139: -5447729018759595092
+      prop_intercom_14: 4040836679893937946
+      prop_intercom_140: -3231553450583591208
+      prop_intercom_141: 7013664825259447396
+      prop_intercom_142: 3503257467275524133
+      prop_intercom_143: -8784715155554344294
+      prop_intercom_144: 6005800339081977728
+      prop_intercom_145: 5396392639060231485
+      prop_intercom_146: -4002924346849028472
+      prop_intercom_147: -6763814195287985209
+      prop_intercom_148: 665038930252672951
+      prop_intercom_149: -5109491502841003984
+      prop_intercom_15: 734262520040149093
+      prop_intercom_150: 5589667571467430169
+      prop_intercom_151: 4003635306910962542
+      prop_intercom_152: -4180668995032778174
+      prop_intercom_153: 4093547392413364650
+      prop_intercom_154: 1347261716028652326
+      prop_intercom_155: 7752383227508460700
+      prop_intercom_156: -239013096292197063
+      prop_intercom_157: 8489953166804912695
+      prop_intercom_158: 8478397342591003040
+      prop_intercom_159: 1407179324481062458
+      prop_intercom_16: -8133811603046304610
+      prop_intercom_160: -2096092219146152737
+      prop_intercom_161: 7888466016938425795
+      prop_intercom_162: 6805474611060427914
+      prop_intercom_163: 4590021309324942013
+      prop_intercom_164: 4028928757931107868
+      prop_intercom_165: 7329614857707380391
+      prop_intercom_166: -1090011924724971631
+      prop_intercom_167: -3871443593304695782
+      prop_intercom_168: 8299624693830970111
+      prop_intercom_169: 2984920228047797955
+      prop_intercom_17: 1061871549252360782
+      prop_intercom_170: 7839041289127591264
+      prop_intercom_171: -668794586754862954
+      prop_intercom_172: 2239344618176170477
+      prop_intercom_173: 9016635563844081758
+      prop_intercom_174: 8113889036365950014
+      prop_intercom_175: 9104570997213695825
+      prop_intercom_176: 2520701062322089279
+      prop_intercom_177: -6171763829770341486
+      prop_intercom_178: -6735312308319359847
+      prop_intercom_179: 797144143449508230
+      prop_intercom_18: -263135381861141664
+      prop_intercom_180: 8971220500937696817
+      prop_intercom_181: 1346406245914918791
+      prop_intercom_182: -1775911939401312588
+      prop_intercom_183: -320374475076103958
+      prop_intercom_184: 8773225634571061197
+      prop_intercom_185: -7702422911014527810
+      prop_intercom_186: 3204144216908049575
+      prop_intercom_187: -8169351602714873123
+      prop_intercom_188: -4819778781550060294
+      prop_intercom_189: 1843991339125187804
+      prop_intercom_19: 6267483670779217156
+      prop_intercom_190: 973595142402241541
+      prop_intercom_191: -7334204147641990775
+      prop_intercom_192: 1585773596075291121
+      prop_intercom_193: -8852225240502272785
+      prop_intercom_194: 8979949616192581865
+      prop_intercom_195: -1394113484180941450
+      prop_intercom_196: -688083807913936891
+      prop_intercom_197: -6026424003906268460
+      prop_intercom_198: 4877678809460717292
+      prop_intercom_199: -1140265590342945860
+      prop_intercom_2: 1672893693689495068
+      prop_intercom_20: 6449736059000110962
+      prop_intercom_200: 869739178900605658
+      prop_intercom_201: -6718482542087890190
+      prop_intercom_202: -460433513264408219
+      prop_intercom_203: -7448440028070747241
+      prop_intercom_204: 2085670947351295656
+      prop_intercom_205: 7150851966170681863
+      prop_intercom_206: -5936682322143686802
+      prop_intercom_207: 6219827517566797221
+      prop_intercom_208: 8736399517160522126
+      prop_intercom_209: -6585954127709327220
+      prop_intercom_21: -5039648912342961153
+      prop_intercom_210: 8007390361547917453
+      prop_intercom_211: -7745067519808313968
+      prop_intercom_212: -6744163210056379482
+      prop_intercom_213: 8199073841113568575
+      prop_intercom_214: 7678716958950361038
+      prop_intercom_215: -6799104774084003686
+      prop_intercom_216: 7728917345438756550
+      prop_intercom_217: -7461573881705739707
+      prop_intercom_218: -568643505673894234
+      prop_intercom_219: -8303889561687620739
+      prop_intercom_22: 5499695495028739449
+      prop_intercom_220: -3448358673135750438
+      prop_intercom_221: 3695734963518875859
+      prop_intercom_222: 837383739524036903
+      prop_intercom_23: 941384867289944444
+      prop_intercom_24: -3027181399543662497
+      prop_intercom_25: 8125741325831276602
+      prop_intercom_26: -2545378676985309072
+      prop_intercom_27: -4544034440683526750
+      prop_intercom_28: 4993676475349965875
+      prop_intercom_29: -3746333663332714397
+      prop_intercom_3: -8378303544387331511
+      prop_intercom_30: 4542123830076624498
+      prop_intercom_31: 324715188196599789
+      prop_intercom_32: 4405149336136532330
+      prop_intercom_33: 66571482901224891
+      prop_intercom_34: -5078607654818420794
+      prop_intercom_35: -4199285978003199438
+      prop_intercom_36: -7122261192710217638
+      prop_intercom_37: 6968920390689645690
+      prop_intercom_38: -7309991369389501129
+      prop_intercom_39: -8520967506777002031
+      prop_intercom_4: 5988705844244230446
+      prop_intercom_40: -8852745652599648519
+      prop_intercom_41: 1000238430882268568
+      prop_intercom_42: -4296282378747801359
+      prop_intercom_43: 995061480427563154
+      prop_intercom_44: -9028292973750300291
+      prop_intercom_45: -1078636764905477752
+      prop_intercom_46: 5848636279926681100
+      prop_intercom_47: 5355105265387043227
+      prop_intercom_48: 1528139591797301192
+      prop_intercom_49: 6687012651977568682
+      prop_intercom_5: -8560556357018450904
+      prop_intercom_50: 6697547500100213957
+      prop_intercom_51: -1611975373879133063
+      prop_intercom_52: -3050929296669395072
+      prop_intercom_53: 5223079104560089086
+      prop_intercom_54: 5634139651204687956
+      prop_intercom_55: -3889588169270651983
+      prop_intercom_56: -3225078699475859560
+      prop_intercom_57: -6486554412608187887
+      prop_intercom_58: 407523921291261477
+      prop_intercom_59: 8866764652627332427
+      prop_intercom_6: 5577370344762750130
+      prop_intercom_60: 173119505818192743
+      prop_intercom_61: 2342713753313736662
+      prop_intercom_62: -1743550069448302382
+      prop_intercom_63: 3645873919156360601
+      prop_intercom_64: -6612224113648369679
+      prop_intercom_65: 5494256079578288914
+      prop_intercom_66: -1889329522940060636
+      prop_intercom_67: -5718401727285931875
+      prop_intercom_68: 6378448997777251254
+      prop_intercom_69: 2912002023286217216
+      prop_intercom_7: -630171203234125642
+      prop_intercom_70: -2452297567645543314
+      prop_intercom_71: -3989485558121156405
+      prop_intercom_72: -2448825084085949238
+      prop_intercom_73: -264374902786354314
+      prop_intercom_74: 4672916695029605120
+      prop_intercom_75: 6524168091187213494
+      prop_intercom_76: 3482055635541379285
+      prop_intercom_77: -2354113296807328965
+      prop_intercom_78: -6513772546612581849
+      prop_intercom_79: -3670016358079437945
+      prop_intercom_8: 113169104259970029
+      prop_intercom_80: -560000671874038595
+      prop_intercom_81: 204374256786103027
+      prop_intercom_82: -6911502680604748006
+      prop_intercom_83: 2021044204812894512
+      prop_intercom_84: -3249021892768427184
+      prop_intercom_85: 6091116069192253157
+      prop_intercom_86: -8286480141491583514
+      prop_intercom_87: 7338014918919055105
+      prop_intercom_88: 2081730772271114502
+      prop_intercom_89: -2389794498634388519
+      prop_intercom_9: 6719930128921114654
+      prop_intercom_90: -4346251261523924991
+      prop_intercom_91: 7639647008505252013
+      prop_intercom_92: -467397715979005104
+      prop_intercom_93: 5087551136955286166
+      prop_intercom_94: 7539815715481981548
+      prop_intercom_95: 3313946112901641812
+      prop_intercom_96: -8134110364868644835
+      prop_intercom_97: -2528295737742398933
+      prop_intercom_98: 1885058903732807252
+      prop_intercom_99: 3162582194773829460
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -310,7 +310,8 @@ namespace TribunalDasAlmas.Mechanics
             string sealLabel,
             Vector2 localPosition,
             TMP_FontAsset fontAsset = null,
-            Sprite customSealSprite = null)
+            Sprite customSealSprite = null,
+            Vector2? explicitSealSize = null)
         {
             if (_appliedStampVisual != null)
             {
@@ -326,10 +327,14 @@ namespace TribunalDasAlmas.Mechanics
             GameObject stampObj = new GameObject($"AppliedStamp_{verdict}");
             stampObj.transform.SetParent(transform, false);
 
-            // Mantém o selo proporcional ao documento e dentro dos limites internos do papel
+            // Mantém o selo proporcional à base de borracha real do carimbo e dentro do papel
             Vector2 paperSize = _boxCollider != null ? _boxCollider.size : new Vector2(3.4f, 4.3f);
             float scaleFactor = Mathf.Clamp(paperSize.x / 3.4f, 0.85f, 2.5f);
-            Vector2 sealSize = new Vector2(1.75f * scaleFactor, 0.58f * scaleFactor);
+            Vector2 sealSize = explicitSealSize.HasValue
+                ? new Vector2(
+                    Mathf.Min(explicitSealSize.Value.x, paperSize.x * 0.85f),
+                    Mathf.Min(explicitSealSize.Value.y, paperSize.y * 0.45f))
+                : new Vector2(1.75f * scaleFactor, 0.58f * scaleFactor);
 
             Vector2 halfSize = paperSize * 0.5f;
             float marginX = sealSize.x * 0.52f;
@@ -359,17 +364,25 @@ namespace TribunalDasAlmas.Mechanics
             labelObj.transform.localPosition = new Vector3(0f, 0f, -0.005f);
 
             TextMeshPro tmp = labelObj.AddComponent<TextMeshPro>();
-            tmp.rectTransform.sizeDelta = sealSize * 0.94f;
+            tmp.rectTransform.sizeDelta = sealSize * 0.90f;
             tmp.text = sealLabel.ToUpperInvariant();
-            tmp.fontSize = 2.0f * scaleFactor;
+            float maxStampFont = Mathf.Clamp(sealSize.y * 3.8f, 1.8f, 3.2f);
+            tmp.fontSize = maxStampFont;
+            tmp.enableAutoSizing = true;
+            tmp.fontSizeMin = 1.0f;
+            tmp.fontSizeMax = maxStampFont;
             tmp.fontStyle = FontStyles.Bold;
             tmp.alignment = TextAlignmentOptions.Center;
             tmp.textWrappingMode = TextWrappingModes.NoWrap;
             tmp.color = new Color(sealColor.r, sealColor.g, sealColor.b, 0.96f);
 
-            if (fontAsset != null)
+            TMP_FontAsset resolvedFont = fontAsset != null
+                ? fontAsset
+                : Act1TypographyRuntime.DocumentFont;
+
+            if (resolvedFont != null)
             {
-                tmp.font = fontAsset;
+                tmp.font = resolvedFont;
             }
             else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
             {

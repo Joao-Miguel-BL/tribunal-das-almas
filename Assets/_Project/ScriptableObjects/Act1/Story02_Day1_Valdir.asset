@@ -20,6 +20,7 @@ MonoBehaviour:
   hasRedactedText: 0
   hiddenRedactedText: 
   relicName: "Rel\xF3gio de Bolso Derretido"
+  customRelicSprite: {fileID: 21300000, guid: 8e3f0f5e543053b489d71fa4a7ece70a, type: 3}
   karmicWeight: -1
   expectedVerdict: 0
   intercomQuestion1: "Por que o senhor n\xE3o saltou da cabine antes do impacto?"

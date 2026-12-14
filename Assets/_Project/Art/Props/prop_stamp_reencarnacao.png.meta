@@ -1,0 +1,2561 @@
+fileFormatVersion: 2
+guid: c18349d04e1cde344a5dbc813b2d84bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2872812357771950414
+    second: prop_stamp_reencarnacao_0
+  - first:
+      213: -1160198569374785240
+    second: prop_stamp_reencarnacao_1
+  - first:
+      213: -576902455883089653
+    second: prop_stamp_reencarnacao_2
+  - first:
+      213: -9148913679749922621
+    second: prop_stamp_reencarnacao_3
+  - first:
+      213: -603361923734097984
+    second: prop_stamp_reencarnacao_4
+  - first:
+      213: -7815262514193522578
+    second: prop_stamp_reencarnacao_5
+  - first:
+      213: -1387722715070213181
+    second: prop_stamp_reencarnacao_6
+  - first:
+      213: -3600163663711195992
+    second: prop_stamp_reencarnacao_7
+  - first:
+      213: -288323512764621808
+    second: prop_stamp_reencarnacao_8
+  - first:
+      213: 6564287428959918295
+    second: prop_stamp_reencarnacao_9
+  - first:
+      213: 2985283582205213002
+    second: prop_stamp_reencarnacao_10
+  - first:
+      213: 4092820659489634519
+    second: prop_stamp_reencarnacao_11
+  - first:
+      213: 697845191707026189
+    second: prop_stamp_reencarnacao_12
+  - first:
+      213: 4472001129130509490
+    second: prop_stamp_reencarnacao_13
+  - first:
+      213: -6435980450708462903
+    second: prop_stamp_reencarnacao_14
+  - first:
+      213: -4259238811552863193
+    second: prop_stamp_reencarnacao_15
+  - first:
+      213: 8615581140638222949
+    second: prop_stamp_reencarnacao_16
+  - first:
+      213: -7338267540337100969
+    second: prop_stamp_reencarnacao_17
+  - first:
+      213: -5031823044632725449
+    second: prop_stamp_reencarnacao_18
+  - first:
+      213: -4867447206335450547
+    second: prop_stamp_reencarnacao_19
+  - first:
+      213: -8669716700651525650
+    second: prop_stamp_reencarnacao_20
+  - first:
+      213: -1996867486844184471
+    second: prop_stamp_reencarnacao_21
+  - first:
+      213: -2038434986811310645
+    second: prop_stamp_reencarnacao_22
+  - first:
+      213: 1967988358193620446
+    second: prop_stamp_reencarnacao_23
+  - first:
+      213: 7038895185821319954
+    second: prop_stamp_reencarnacao_24
+  - first:
+      213: 1225508032154464948
+    second: prop_stamp_reencarnacao_25
+  - first:
+      213: 5161354237994764763
+    second: prop_stamp_reencarnacao_26
+  - first:
+      213: 6477280126390040090
+    second: prop_stamp_reencarnacao_27
+  - first:
+      213: 8591117925218098860
+    second: prop_stamp_reencarnacao_28
+  - first:
+      213: 5537632341719834866
+    second: prop_stamp_reencarnacao_29
+  - first:
+      213: 1595023475779143646
+    second: prop_stamp_reencarnacao_30
+  - first:
+      213: -4482738991649510081
+    second: prop_stamp_reencarnacao_31
+  - first:
+      213: 2527953478573983836
+    second: prop_stamp_reencarnacao_32
+  - first:
+      213: -3106021753068244712
+    second: prop_stamp_reencarnacao_33
+  - first:
+      213: -2571756691552634672
+    second: prop_stamp_reencarnacao_34
+  - first:
+      213: -1928464363030613990
+    second: prop_stamp_reencarnacao_35
+  - first:
+      213: -8370602823610063414
+    second: prop_stamp_reencarnacao_36
+  - first:
+      213: 1708285513906742742
+    second: prop_stamp_reencarnacao_37
+  - first:
+      213: -3996314423357699373
+    second: prop_stamp_reencarnacao_38
+  - first:
+      213: -3901529440583342375
+    second: prop_stamp_reencarnacao_39
+  - first:
+      213: -2206963653591086871
+    second: prop_stamp_reencarnacao_40
+  - first:
+      213: 2426757220370733081
+    second: prop_stamp_reencarnacao_41
+  - first:
+      213: -3206335373568725478
+    second: prop_stamp_reencarnacao_42
+  - first:
+      213: 2858497246798027321
+    second: prop_stamp_reencarnacao_43
+  - first:
+      213: 5483770049099514929
+    second: prop_stamp_reencarnacao_44
+  - first:
+      213: 8966125074950943144
+    second: prop_stamp_reencarnacao_45
+  - first:
+      213: 3461004906884748879
+    second: prop_stamp_reencarnacao_46
+  - first:
+      213: 5934913664828730806
+    second: prop_stamp_reencarnacao_47
+  - first:
+      213: -9056990238736376002
+    second: prop_stamp_reencarnacao_48
+  - first:
+      213: -1470564420776978055
+    second: prop_stamp_reencarnacao_49
+  - first:
+      213: -8602672776956787860
+    second: prop_stamp_reencarnacao_50
+  - first:
+      213: -7838648792295268540
+    second: prop_stamp_reencarnacao_51
+  - first:
+      213: 2043519259305912431
+    second: prop_stamp_reencarnacao_52
+  - first:
+      213: -290610493611195445
+    second: prop_stamp_reencarnacao_53
+  - first:
+      213: -7676858214229285278
+    second: prop_stamp_reencarnacao_54
+  - first:
+      213: -5005693366885347350
+    second: prop_stamp_reencarnacao_55
+  - first:
+      213: -4673670067543030701
+    second: prop_stamp_reencarnacao_56
+  - first:
+      213: 738446060511666573
+    second: prop_stamp_reencarnacao_57
+  - first:
+      213: -8461513570375901305
+    second: prop_stamp_reencarnacao_58
+  - first:
+      213: 6650732700448957942
+    second: prop_stamp_reencarnacao_59
+  - first:
+      213: 2906335960795913794
+    second: prop_stamp_reencarnacao_60
+  - first:
+      213: -6553305563222557513
+    second: prop_stamp_reencarnacao_61
+  - first:
+      213: -1418550168648430174
+    second: prop_stamp_reencarnacao_62
+  - first:
+      213: -8425619859426228843
+    second: prop_stamp_reencarnacao_63
+  - first:
+      213: -943098314207115843
+    second: prop_stamp_reencarnacao_64
+  - first:
+      213: -3216088625535593848
+    second: prop_stamp_reencarnacao_65
+  - first:
+      213: 3374349231541627163
+    second: prop_stamp_reencarnacao_66
+  - first:
+      213: 1464990363580312358
+    second: prop_stamp_reencarnacao_67
+  - first:
+      213: 638068858079694516
+    second: prop_stamp_reencarnacao_68
+  - first:
+      213: -1150417423282201080
+    second: prop_stamp_reencarnacao_69
+  - first:
+      213: -6824516739240611771
+    second: prop_stamp_reencarnacao_70
+  - first:
+      213: 9145571579603316271
+    second: prop_stamp_reencarnacao_71
+  - first:
+      213: 5477186644761650298
+    second: prop_stamp_reencarnacao_72
+  - first:
+      213: 4245106504627261700
+    second: prop_stamp_reencarnacao_73
+  - first:
+      213: 455526406715350567
+    second: prop_stamp_reencarnacao_74
+  - first:
+      213: 1527606239441234937
+    second: prop_stamp_reencarnacao_75
+  - first:
+      213: 7582279199733774857
+    second: prop_stamp_reencarnacao_76
+  - first:
+      213: 5065257624051552567
+    second: prop_stamp_reencarnacao_77
+  - first:
+      213: -5327853945010158582
+    second: prop_stamp_reencarnacao_78
+  - first:
+      213: -4632657814594297469
+    second: prop_stamp_reencarnacao_79
+  - first:
+      213: 2945665329529787380
+    second: prop_stamp_reencarnacao_80
+  - first:
+      213: -2742328425541018202
+    second: prop_stamp_reencarnacao_81
+  - first:
+      213: -7529384493946855952
+    second: prop_stamp_reencarnacao_82
+  - first:
+      213: 5347629939387104301
+    second: prop_stamp_reencarnacao_83
+  - first:
+      213: 3085374422896016281
+    second: prop_stamp_reencarnacao_84
+  - first:
+      213: -7458173853511172407
+    second: prop_stamp_reencarnacao_85
+  - first:
+      213: -5450577998807373802
+    second: prop_stamp_reencarnacao_86
+  - first:
+      213: -6581725833374238416
+    second: prop_stamp_reencarnacao_87
+  - first:
+      213: 5752863508951263135
+    second: prop_stamp_reencarnacao_88
+  - first:
+      213: -8960869662783453012
+    second: prop_stamp_reencarnacao_89
+  - first:
+      213: -6497530043978338858
+    second: prop_stamp_reencarnacao_90
+  - first:
+      213: 7998885018921752991
+    second: prop_stamp_reencarnacao_91
+  - first:
+      213: -6997633962767551156
+    second: prop_stamp_reencarnacao_92
+  - first:
+      213: 750988649916949746
+    second: prop_stamp_reencarnacao_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1360
+        width: 63
+        height: 688
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b686a4a168b128d0800000000000000
+      internalID: -2872812357771950414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 1868
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821ef735c8526efe0800000000000000
+      internalID: -1160198569374785240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1986
+        width: 79
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09b90fd54e6ef7f0800000000000000
+      internalID: -576902455883089653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_3
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1953
+        width: 76
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c04bc53b77880180800000000000000
+      internalID: -9148913679749922621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_4
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2004
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf25d0f68d60a7f0800000000000000
+      internalID: -603361923734097984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_5
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 2033
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60a11f762c9a8390800000000000000
+      internalID: -7815262514193522578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_6
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 2042
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3df790b81ddbce0800000000000000
+      internalID: -1387722715070213181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_7
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 2018
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aca93be836a90ec0800000000000000
+      internalID: -3600163663711195992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_8
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2000
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c9541fa4baffbf0800000000000000
+      internalID: -288323512764621808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_9
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1991
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8d7b633a8091b50800000000000000
+      internalID: 6564287428959918295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_10
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1985
+        width: 19
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49b52fe99bdd6920800000000000000
+      internalID: 2985283582205213002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 198
+        height: 1159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8724284be9cc830800000000000000
+      internalID: 4092820659489634519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1004
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0369e7218e3fa900800000000000000
+      internalID: 697845191707026189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_13
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1042
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b448f0555dbf0e30800000000000000
+      internalID: 4472001129130509490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_14
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1044
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2e92e11edcea6a0800000000000000
+      internalID: -6435980450708462903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_15
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1030
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ca5d70ed424e4c0800000000000000
+      internalID: -4259238811552863193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1041
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56acb4d6661b09770800000000000000
+      internalID: 8615581140638222949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_17
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1019
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7577d674d8c392a90800000000000000
+      internalID: -7338267540337100969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_18
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1029
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738ba04c99f5b2ab0800000000000000
+      internalID: -5031823044632725449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_19
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42786ffd8a537cb0800000000000000
+      internalID: -4867447206335450547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_20
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 208
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9e46a489afea780800000000000000
+      internalID: -8669716700651525650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_21
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968102fb993b944e0800000000000000
+      internalID: -1996867486844184471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_22
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 47
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd3269fd2606b3e0800000000000000
+      internalID: -2038434986811310645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_23
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 190
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed52c342cf2bf4b10800000000000000
+      internalID: 1967988358193620446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_24
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 183
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213461ab0ed2fa160800000000000000
+      internalID: 7038895185821319954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_25
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b274fdef01e10110800000000000000
+      internalID: 1225508032154464948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_26
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 191
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd982ab5550d0a740800000000000000
+      internalID: 5161354237994764763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_27
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 193
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16fc24f4fbe3e950800000000000000
+      internalID: 6477280126390040090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_28
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 193
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae9d1c3c38c93770800000000000000
+      internalID: 8591117925218098860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_29
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 131
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0ece0764f99dc40800000000000000
+      internalID: 5537632341719834866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_30
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 203
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed789328669a22610800000000000000
+      internalID: 1595023475779143646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_31
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 198
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d20fd33ac1ac1c0800000000000000
+      internalID: -4482738991649510081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_32
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 190
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c588d1b8b48151320800000000000000
+      internalID: 2527953478573983836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_33
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 201
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8113bb70ca135e4d0800000000000000
+      internalID: -3106021753068244712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_34
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 194
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8754f2ae84f4cd0800000000000000
+      internalID: -2571756691552634672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_35
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 179
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a107f8711e7bc35e0800000000000000
+      internalID: -1928464363030613990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_36
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 170
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac527dec415a5db80800000000000000
+      internalID: -8370602823610063414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_37
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 177
+        width: 69
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d56b5fbf9c05b710800000000000000
+      internalID: 1708285513906742742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_38
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 171
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da8ef0943d3a88c0800000000000000
+      internalID: -3996314423357699373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_39
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 158
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d62d4d15abfad9c0800000000000000
+      internalID: -3901529440583342375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_40
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 168
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e84183004a4f51e0800000000000000
+      internalID: -2206963653591086871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_41
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 121
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918df4c95d29da120800000000000000
+      internalID: 2426757220370733081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_42
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 173
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1eaaa337fec083d0800000000000000
+      internalID: -3206335373568725478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_43
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 132
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a14dad91c6ba720800000000000000
+      internalID: 2858497246798027321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_44
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 154
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134c08e2ec34a1c40800000000000000
+      internalID: 5483770049099514929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_45
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 153
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a17c2840431e6c70800000000000000
+      internalID: 8966125074950943144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_46
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 173
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46dfb820a5f70030800000000000000
+      internalID: 3461004906884748879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_47
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 170
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd6abc988c0d5250800000000000000
+      internalID: 5934913664828730806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_48
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 220
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f10f52d5b1f4280800000000000000
+      internalID: -9056990238736376002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_49
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 158
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97992406371879be0800000000000000
+      internalID: -1470564420776978055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_50
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 177
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63419230ba2d9880800000000000000
+      internalID: -8602672776956787860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_51
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 167
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f12305476873390800000000000000
+      internalID: -7838648792295268540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_52
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 218
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68299670f90c5c10800000000000000
+      internalID: 2043519259305912431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_53
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 166
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3cd48bb4b87fbf0800000000000000
+      internalID: -290610493611195445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_54
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 133
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266e2ddb022567590800000000000000
+      internalID: -7676858214229285278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_55
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 186
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef05447764388ab0800000000000000
+      internalID: -5005693366885347350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_56
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 170
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354c8b2f5d9c32fb0800000000000000
+      internalID: -4673670067543030701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_57
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 140
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81a59297cc7f3a00800000000000000
+      internalID: 738446060511666573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_58
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 191
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fd89f1d3aa29a80800000000000000
+      internalID: -8461513570375901305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_59
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 210
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5a55a67262c4c50800000000000000
+      internalID: 6650732700448957942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_60
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 176
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e1f2d6821655820800000000000000
+      internalID: 2906335960795913794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_61
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 182
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc3787af4bfd05a0800000000000000
+      internalID: -6553305563222557513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_62
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 214
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adc3ad232c405ce0800000000000000
+      internalID: -1418550168648430174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_63
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 144
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5954c62f06f221b80800000000000000
+      internalID: -8425619859426228843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_64
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 194
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db54a69741179e2f0800000000000000
+      internalID: -943098314207115843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_65
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 196
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882d6c44f682e53d0800000000000000
+      internalID: -3216088625535593848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_66
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 166
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19a62e7fb814de20800000000000000
+      internalID: 3374349231541627163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_67
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 195
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b239c49f0b45410800000000000000
+      internalID: 1464990363580312358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_68
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 159
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be441cee30ead800800000000000000
+      internalID: 638068858079694516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_69
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 176
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e18ddd275e800f0800000000000000
+      internalID: -1150417423282201080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_70
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 181
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5403bd9fe227a41a0800000000000000
+      internalID: -6824516739240611771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_71
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 191
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ee92675e89bee70800000000000000
+      internalID: 9145571579603316271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_72
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 194
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a742889eb30e20c40800000000000000
+      internalID: 5477186644761650298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_73
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 194
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401120adfd5a9ea30800000000000000
+      internalID: 4245106504627261700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_74
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 199
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e141a7ada525600800000000000000
+      internalID: 455526406715350567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_75
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 211
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fba09af7c5233510800000000000000
+      internalID: 1527606239441234937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_76
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 202
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90af6ff62caa93960800000000000000
+      internalID: 7582279199733774857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_77
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 208
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7319e61e8f86b4640800000000000000
+      internalID: 5065257624051552567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_78
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 211
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a048180b019af06b0800000000000000
+      internalID: -5327853945010158582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_79
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 200
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3816b23334e75bfb0800000000000000
+      internalID: -4632657814594297469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_80
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 228
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f39ec9a20b11e820800000000000000
+      internalID: 2945665329529787380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_81
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 225
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6addb2293da41f9d0800000000000000
+      internalID: -2742328425541018202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_82
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 207
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd96f4f1b0428790800000000000000
+      internalID: -7529384493946855952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_83
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 511
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c796fc819963a40800000000000000
+      internalID: 5347629939387104301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_84
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 573
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bfacbc0b371da20800000000000000
+      internalID: 3085374422896016281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_85
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 289
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce3c54356e3f7890800000000000000
+      internalID: -7458173853511172407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_86
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 550
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618e6804038ab54b0800000000000000
+      internalID: -5450577998807373802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_87
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 516
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03977bcd93309a4a0800000000000000
+      internalID: -6581725833374238416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_88
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 294
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97e854a1e646df40800000000000000
+      internalID: 5752863508951263135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_89
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 525
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8c737b48894a380800000000000000
+      internalID: -8960869662783453012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_90
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd2e33b9d224d5a0800000000000000
+      internalID: -6497530043978338858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_91
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 205
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9956087b8fb10f60800000000000000
+      internalID: 7998885018921752991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_92
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 175
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45f7056cf863ee90800000000000000
+      internalID: -6997633962767551156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_reencarnacao_93
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f466acb23c0c6a00800000000000000
+      internalID: 750988649916949746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop_stamp_reencarnacao_0: -2872812357771950414
+      prop_stamp_reencarnacao_1: -1160198569374785240
+      prop_stamp_reencarnacao_10: 2985283582205213002
+      prop_stamp_reencarnacao_11: 4092820659489634519
+      prop_stamp_reencarnacao_12: 697845191707026189
+      prop_stamp_reencarnacao_13: 4472001129130509490
+      prop_stamp_reencarnacao_14: -6435980450708462903
+      prop_stamp_reencarnacao_15: -4259238811552863193
+      prop_stamp_reencarnacao_16: 8615581140638222949
+      prop_stamp_reencarnacao_17: -7338267540337100969
+      prop_stamp_reencarnacao_18: -5031823044632725449
+      prop_stamp_reencarnacao_19: -4867447206335450547
+      prop_stamp_reencarnacao_2: -576902455883089653
+      prop_stamp_reencarnacao_20: -8669716700651525650
+      prop_stamp_reencarnacao_21: -1996867486844184471
+      prop_stamp_reencarnacao_22: -2038434986811310645
+      prop_stamp_reencarnacao_23: 1967988358193620446
+      prop_stamp_reencarnacao_24: 7038895185821319954
+      prop_stamp_reencarnacao_25: 1225508032154464948
+      prop_stamp_reencarnacao_26: 5161354237994764763
+      prop_stamp_reencarnacao_27: 6477280126390040090
+      prop_stamp_reencarnacao_28: 8591117925218098860
+      prop_stamp_reencarnacao_29: 5537632341719834866
+      prop_stamp_reencarnacao_3: -9148913679749922621
+      prop_stamp_reencarnacao_30: 1595023475779143646
+      prop_stamp_reencarnacao_31: -4482738991649510081
+      prop_stamp_reencarnacao_32: 2527953478573983836
+      prop_stamp_reencarnacao_33: -3106021753068244712
+      prop_stamp_reencarnacao_34: -2571756691552634672
+      prop_stamp_reencarnacao_35: -1928464363030613990
+      prop_stamp_reencarnacao_36: -8370602823610063414
+      prop_stamp_reencarnacao_37: 1708285513906742742
+      prop_stamp_reencarnacao_38: -3996314423357699373
+      prop_stamp_reencarnacao_39: -3901529440583342375
+      prop_stamp_reencarnacao_4: -603361923734097984
+      prop_stamp_reencarnacao_40: -2206963653591086871
+      prop_stamp_reencarnacao_41: 2426757220370733081
+      prop_stamp_reencarnacao_42: -3206335373568725478
+      prop_stamp_reencarnacao_43: 2858497246798027321
+      prop_stamp_reencarnacao_44: 5483770049099514929
+      prop_stamp_reencarnacao_45: 8966125074950943144
+      prop_stamp_reencarnacao_46: 3461004906884748879
+      prop_stamp_reencarnacao_47: 5934913664828730806
+      prop_stamp_reencarnacao_48: -9056990238736376002
+      prop_stamp_reencarnacao_49: -1470564420776978055
+      prop_stamp_reencarnacao_5: -7815262514193522578
+      prop_stamp_reencarnacao_50: -8602672776956787860
+      prop_stamp_reencarnacao_51: -7838648792295268540
+      prop_stamp_reencarnacao_52: 2043519259305912431
+      prop_stamp_reencarnacao_53: -290610493611195445
+      prop_stamp_reencarnacao_54: -7676858214229285278
+      prop_stamp_reencarnacao_55: -5005693366885347350
+      prop_stamp_reencarnacao_56: -4673670067543030701
+      prop_stamp_reencarnacao_57: 738446060511666573
+      prop_stamp_reencarnacao_58: -8461513570375901305
+      prop_stamp_reencarnacao_59: 6650732700448957942
+      prop_stamp_reencarnacao_6: -1387722715070213181
+      prop_stamp_reencarnacao_60: 2906335960795913794
+      prop_stamp_reencarnacao_61: -6553305563222557513
+      prop_stamp_reencarnacao_62: -1418550168648430174
+      prop_stamp_reencarnacao_63: -8425619859426228843
+      prop_stamp_reencarnacao_64: -943098314207115843
+      prop_stamp_reencarnacao_65: -3216088625535593848
+      prop_stamp_reencarnacao_66: 3374349231541627163
+      prop_stamp_reencarnacao_67: 1464990363580312358
+      prop_stamp_reencarnacao_68: 638068858079694516
+      prop_stamp_reencarnacao_69: -1150417423282201080
+      prop_stamp_reencarnacao_7: -3600163663711195992
+      prop_stamp_reencarnacao_70: -6824516739240611771
+      prop_stamp_reencarnacao_71: 9145571579603316271
+      prop_stamp_reencarnacao_72: 5477186644761650298
+      prop_stamp_reencarnacao_73: 4245106504627261700
+      prop_stamp_reencarnacao_74: 455526406715350567
+      prop_stamp_reencarnacao_75: 1527606239441234937
+      prop_stamp_reencarnacao_76: 7582279199733774857
+      prop_stamp_reencarnacao_77: 5065257624051552567
+      prop_stamp_reencarnacao_78: -5327853945010158582
+      prop_stamp_reencarnacao_79: -4632657814594297469
+      prop_stamp_reencarnacao_8: -288323512764621808
+      prop_stamp_reencarnacao_80: 2945665329529787380
+      prop_stamp_reencarnacao_81: -2742328425541018202
+      prop_stamp_reencarnacao_82: -7529384493946855952
+      prop_stamp_reencarnacao_83: 5347629939387104301
+      prop_stamp_reencarnacao_84: 3085374422896016281
+      prop_stamp_reencarnacao_85: -7458173853511172407
+      prop_stamp_reencarnacao_86: -5450577998807373802
+      prop_stamp_reencarnacao_87: -6581725833374238416
+      prop_stamp_reencarnacao_88: 5752863508951263135
+      prop_stamp_reencarnacao_89: -8960869662783453012
+      prop_stamp_reencarnacao_9: 6564287428959918295
+      prop_stamp_reencarnacao_90: -6497530043978338858
+      prop_stamp_reencarnacao_91: 7998885018921752991
+      prop_stamp_reencarnacao_92: -6997633962767551156
+      prop_stamp_reencarnacao_93: 750988649916949746
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

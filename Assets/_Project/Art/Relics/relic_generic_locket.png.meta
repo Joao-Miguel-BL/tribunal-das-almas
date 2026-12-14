@@ -1,0 +1,2171 @@
+fileFormatVersion: 2
+guid: 12838d280e8b52341b4f93547e3d25aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8238857944349187151
+    second: relic_generic_locket_0
+  - first:
+      213: -3594793366708034825
+    second: relic_generic_locket_1
+  - first:
+      213: 2002247925100741413
+    second: relic_generic_locket_2
+  - first:
+      213: 6893497652448693632
+    second: relic_generic_locket_3
+  - first:
+      213: 1013595163887559439
+    second: relic_generic_locket_4
+  - first:
+      213: -7874165799558573472
+    second: relic_generic_locket_5
+  - first:
+      213: 5717621029126771929
+    second: relic_generic_locket_6
+  - first:
+      213: -5645328530746807302
+    second: relic_generic_locket_7
+  - first:
+      213: -3251422960187073353
+    second: relic_generic_locket_8
+  - first:
+      213: 1633969354961487801
+    second: relic_generic_locket_9
+  - first:
+      213: 8934957247413909829
+    second: relic_generic_locket_10
+  - first:
+      213: 1524672528915417736
+    second: relic_generic_locket_11
+  - first:
+      213: 4195976947253651414
+    second: relic_generic_locket_12
+  - first:
+      213: -6395646809575629487
+    second: relic_generic_locket_13
+  - first:
+      213: 1273219044474474350
+    second: relic_generic_locket_14
+  - first:
+      213: -51578057361690430
+    second: relic_generic_locket_15
+  - first:
+      213: 4122604469627507142
+    second: relic_generic_locket_16
+  - first:
+      213: -1115839017538680830
+    second: relic_generic_locket_17
+  - first:
+      213: -152040665246976125
+    second: relic_generic_locket_18
+  - first:
+      213: -5338687335234272079
+    second: relic_generic_locket_19
+  - first:
+      213: 5472468167883330039
+    second: relic_generic_locket_20
+  - first:
+      213: -5147852270737640083
+    second: relic_generic_locket_21
+  - first:
+      213: 7914903092570554702
+    second: relic_generic_locket_22
+  - first:
+      213: 3492779171123063339
+    second: relic_generic_locket_23
+  - first:
+      213: 7806517785712704795
+    second: relic_generic_locket_24
+  - first:
+      213: 7562338636894450739
+    second: relic_generic_locket_25
+  - first:
+      213: -8677098348728382814
+    second: relic_generic_locket_26
+  - first:
+      213: -1979685327049977506
+    second: relic_generic_locket_27
+  - first:
+      213: 2374399338248694170
+    second: relic_generic_locket_28
+  - first:
+      213: -411788573416071895
+    second: relic_generic_locket_29
+  - first:
+      213: -8606490591289146936
+    second: relic_generic_locket_30
+  - first:
+      213: 1173156527630033433
+    second: relic_generic_locket_31
+  - first:
+      213: -1178265742451712160
+    second: relic_generic_locket_32
+  - first:
+      213: 3964880121518605647
+    second: relic_generic_locket_33
+  - first:
+      213: 2069894306773185753
+    second: relic_generic_locket_34
+  - first:
+      213: -1702941465984306137
+    second: relic_generic_locket_35
+  - first:
+      213: 7898044561803508928
+    second: relic_generic_locket_36
+  - first:
+      213: 5764985245394521340
+    second: relic_generic_locket_37
+  - first:
+      213: -5495555841878893211
+    second: relic_generic_locket_38
+  - first:
+      213: -5458680707515468516
+    second: relic_generic_locket_39
+  - first:
+      213: -6384150267746905292
+    second: relic_generic_locket_40
+  - first:
+      213: -4479309685383374566
+    second: relic_generic_locket_41
+  - first:
+      213: 7076329271608245172
+    second: relic_generic_locket_42
+  - first:
+      213: 5056122571668340129
+    second: relic_generic_locket_43
+  - first:
+      213: -8789670205444325079
+    second: relic_generic_locket_44
+  - first:
+      213: 7087559646919790612
+    second: relic_generic_locket_45
+  - first:
+      213: -3712002477993116325
+    second: relic_generic_locket_46
+  - first:
+      213: 223829799829738794
+    second: relic_generic_locket_47
+  - first:
+      213: 111780467251414653
+    second: relic_generic_locket_48
+  - first:
+      213: 3392483255410300766
+    second: relic_generic_locket_49
+  - first:
+      213: -246129074905498075
+    second: relic_generic_locket_50
+  - first:
+      213: -6229154894483527638
+    second: relic_generic_locket_51
+  - first:
+      213: 5131642358873455532
+    second: relic_generic_locket_52
+  - first:
+      213: 862632260412130259
+    second: relic_generic_locket_53
+  - first:
+      213: -3645176007167106307
+    second: relic_generic_locket_54
+  - first:
+      213: -2962230798732266928
+    second: relic_generic_locket_55
+  - first:
+      213: -4696877074416106653
+    second: relic_generic_locket_56
+  - first:
+      213: 5348649200069863534
+    second: relic_generic_locket_57
+  - first:
+      213: 7461355930386126239
+    second: relic_generic_locket_58
+  - first:
+      213: -6286417131091880294
+    second: relic_generic_locket_59
+  - first:
+      213: -4257240934816198588
+    second: relic_generic_locket_60
+  - first:
+      213: 3861598616804150360
+    second: relic_generic_locket_61
+  - first:
+      213: -984420183985957908
+    second: relic_generic_locket_62
+  - first:
+      213: 5548017280505781068
+    second: relic_generic_locket_63
+  - first:
+      213: 615145943531614063
+    second: relic_generic_locket_64
+  - first:
+      213: -3290760070311524813
+    second: relic_generic_locket_65
+  - first:
+      213: 14656164799883310
+    second: relic_generic_locket_66
+  - first:
+      213: 2395875462011110147
+    second: relic_generic_locket_67
+  - first:
+      213: 4138522148740917444
+    second: relic_generic_locket_68
+  - first:
+      213: -6326795007616101469
+    second: relic_generic_locket_69
+  - first:
+      213: -877757099262789812
+    second: relic_generic_locket_70
+  - first:
+      213: 1356444871117972634
+    second: relic_generic_locket_71
+  - first:
+      213: 8275853515089520277
+    second: relic_generic_locket_72
+  - first:
+      213: 2903394641051826976
+    second: relic_generic_locket_73
+  - first:
+      213: 9219610805976638902
+    second: relic_generic_locket_74
+  - first:
+      213: -253335634215638799
+    second: relic_generic_locket_75
+  - first:
+      213: 6609277565130351391
+    second: relic_generic_locket_76
+  - first:
+      213: 4870149559729457139
+    second: relic_generic_locket_77
+  - first:
+      213: -7991936153925554412
+    second: relic_generic_locket_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 750
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: relic_generic_locket_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1693
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c96d726ad465270800000000000000
+      internalID: 8238857944349187151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_1
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 2027
+        width: 71
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2ef60aa7abc1ec0800000000000000
+      internalID: -3594793366708034825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_2
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 2034
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52384e721e969cb10800000000000000
+      internalID: 2002247925100741413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_3
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 0
+        width: 507
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d8132779f9aaf50800000000000000
+      internalID: 6893497652448693632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_4
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 2036
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0362996e63011e00800000000000000
+      internalID: 1013595163887559439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_5
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 2020
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06218c6ace759b290800000000000000
+      internalID: -7874165799558573472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_6
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 952
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d497616802195f40800000000000000
+      internalID: 5717621029126771929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_7
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 933
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb657c8c93c7a1b0800000000000000
+      internalID: -5645328530746807302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_8
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 935
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc10836b00a0e2d0800000000000000
+      internalID: -3251422960187073353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_9
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 160
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b78a50a8760da610800000000000000
+      internalID: 1633969354961487801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_10
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 137
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549786fe6485ffb70800000000000000
+      internalID: 8934957247413909829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_11
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88accc44699b82510800000000000000
+      internalID: 1524672528915417736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_12
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 104
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d728c26dca1b3a30800000000000000
+      internalID: 4195976947253651414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_13
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 106
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d526ebc191e37a0800000000000000
+      internalID: -6395646809575629487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_14
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fc923a9f16ba110800000000000000
+      internalID: 1273219044474474350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_15
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c070c4b702c84ff0800000000000000
+      internalID: -51578057361690430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_16
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1d5913cee663930800000000000000
+      internalID: 4122604469627507142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_17
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 71
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2080615535eb380f0800000000000000
+      internalID: -1115839017538680830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_18
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 79
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3873a8c02d7d3edf0800000000000000
+      internalID: -152040665246976125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_19
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 68
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b40c78772c29e5b0800000000000000
+      internalID: -5338687335234272079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_20
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 66
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f19157edcc12fb40800000000000000
+      internalID: 5472468167883330039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_21
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 63
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65be7e52a72f88b0800000000000000
+      internalID: -5147852270737640083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_22
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 69
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e410f408d6267dd60800000000000000
+      internalID: 7914903092570554702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_23
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 68
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a6cad8628d87030800000000000000
+      internalID: 3492779171123063339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_24
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 68
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dbc2eb092565c60800000000000000
+      internalID: 7806517785712704795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_25
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3343e4b5ce2d2f860800000000000000
+      internalID: 7562338636894450739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_26
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 55
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa8aea6601c49780800000000000000
+      internalID: -8677098348728382814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_27
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 56
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5112221faeb684e0800000000000000
+      internalID: -1979685327049977506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_28
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 51
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a996c373e9f83f020800000000000000
+      internalID: 2374399338248694170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_29
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 40
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d58f66978094af0800000000000000
+      internalID: -411788573416071895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_30
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 52
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c10877086a9f8880800000000000000
+      internalID: -8606490591289146936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_31
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 42
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912a15f65a3e74010800000000000000
+      internalID: 1173156527630033433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_32
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 41
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f572acc85f5afe0800000000000000
+      internalID: -1178265742451712160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_33
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 39
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45cf14b675160730800000000000000
+      internalID: 3964880121518605647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_34
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 38
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4b1ddb7edb9bc10800000000000000
+      internalID: 2069894306773185753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_35
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 32
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724f8be52cfed58e0800000000000000
+      internalID: -1702941465984306137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_36
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 47
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccf08eeead7b9d60800000000000000
+      internalID: 7898044561803508928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_37
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 42
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfccb175987510050800000000000000
+      internalID: 5764985245394521340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_38
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 40
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d5c79141ddbb3b0800000000000000
+      internalID: -5495555841878893211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_39
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 38
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15334e51dede34b0800000000000000
+      internalID: -5458680707515468516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_40
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 33
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4331b3af721f667a0800000000000000
+      internalID: -6384150267746905292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_41
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 18
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19d1c3d29b46d1c0800000000000000
+      internalID: -4479309685383374566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_42
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 32
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb78e30bfb243260800000000000000
+      internalID: 7076329271608245172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_43
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 26
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad3021c0b4fa2640800000000000000
+      internalID: 5056122571668340129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_44
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 34
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92108af8481d40680800000000000000
+      internalID: -8789670205444325079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_45
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 27
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4101c0782f11c5260800000000000000
+      internalID: 7087559646919790612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_46
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 31
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5db9ddc9615c7cc0800000000000000
+      internalID: -3712002477993116325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_47
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 37
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a259ffc54043b1300800000000000000
+      internalID: 223829799829738794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_48
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 33
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7609532ebf1d8100800000000000000
+      internalID: 111780467251414653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_49
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 22
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e571131fb85841f20800000000000000
+      internalID: 3392483255410300766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_50
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ebc5119e2959cf0800000000000000
+      internalID: -246129074905498075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_51
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 31
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a286c6f70a89d89a0800000000000000
+      internalID: -6229154894483527638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_52
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 18
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabfffa6981473740800000000000000
+      internalID: 5131642358873455532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_53
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 27
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d348ad687fa8fb00800000000000000
+      internalID: 862632260412130259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_54
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 24
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df227050cbbb96dc0800000000000000
+      internalID: -3645176007167106307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_55
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 16
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05277da78ca04e6d0800000000000000
+      internalID: -2962230798732266928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_56
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 25
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36380c99f2751deb0800000000000000
+      internalID: -4696877074416106653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_57
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 27
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68675eeb183a3a40800000000000000
+      internalID: 5348649200069863534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_58
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 19
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f955b6dcfaf0c8760800000000000000
+      internalID: 7461355930386126239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_59
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9696571de822c8a0800000000000000
+      internalID: -6286417131091880294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_60
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 21
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4405705fced3be4c0800000000000000
+      internalID: -4257240934816198588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_61
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c40cb7b77279530800000000000000
+      internalID: 3861598616804150360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_62
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 14
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3dacfee03a652f0800000000000000
+      internalID: -984420183985957908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_63
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b964c62548efc40800000000000000
+      internalID: 5548017280505781068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_64
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 16
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f6939f9ff698800800000000000000
+      internalID: 615145943531614063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_65
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 0
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336ca08b62fd452d0800000000000000
+      internalID: -3290760070311524813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_66
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28aaa844b1143000800000000000000
+      internalID: 14656164799883310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_67
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 20
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3034f3fe90cdf3120800000000000000
+      internalID: 2395875462011110147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_68
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 5
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8e9caa7fbfe6930800000000000000
+      internalID: 4138522148740917444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_69
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 0
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3d35c1675b238a0800000000000000
+      internalID: -6326795007616101469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_70
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 4
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c473d5b919491d3f0800000000000000
+      internalID: -877757099262789812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_71
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 2
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94236c6c6f03d210800000000000000
+      internalID: 1356444871117972634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_72
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 4
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5962414bcecb9d270800000000000000
+      internalID: 8275853515089520277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_73
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 10
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bbaae0b0eea4820800000000000000
+      internalID: 2903394641051826976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_74
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 7
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b527913e23a2ff70800000000000000
+      internalID: 9219610805976638902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_75
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 2
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8e0a93598fb7cf0800000000000000
+      internalID: -253335634215638799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_76
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 0
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13ad839deed8bb50800000000000000
+      internalID: 6609277565130351391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_77
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f703bea83f369340800000000000000
+      internalID: 4870149559729457139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_generic_locket_78
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 0
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f6aad3960f61190800000000000000
+      internalID: -7991936153925554412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      relic_generic_locket_0: 8238857944349187151
+      relic_generic_locket_1: -3594793366708034825
+      relic_generic_locket_10: 8934957247413909829
+      relic_generic_locket_11: 1524672528915417736
+      relic_generic_locket_12: 4195976947253651414
+      relic_generic_locket_13: -6395646809575629487
+      relic_generic_locket_14: 1273219044474474350
+      relic_generic_locket_15: -51578057361690430
+      relic_generic_locket_16: 4122604469627507142
+      relic_generic_locket_17: -1115839017538680830
+      relic_generic_locket_18: -152040665246976125
+      relic_generic_locket_19: -5338687335234272079
+      relic_generic_locket_2: 2002247925100741413
+      relic_generic_locket_20: 5472468167883330039
+      relic_generic_locket_21: -5147852270737640083
+      relic_generic_locket_22: 7914903092570554702
+      relic_generic_locket_23: 3492779171123063339
+      relic_generic_locket_24: 7806517785712704795
+      relic_generic_locket_25: 7562338636894450739
+      relic_generic_locket_26: -8677098348728382814
+      relic_generic_locket_27: -1979685327049977506
+      relic_generic_locket_28: 2374399338248694170
+      relic_generic_locket_29: -411788573416071895
+      relic_generic_locket_3: 6893497652448693632
+      relic_generic_locket_30: -8606490591289146936
+      relic_generic_locket_31: 1173156527630033433
+      relic_generic_locket_32: -1178265742451712160
+      relic_generic_locket_33: 3964880121518605647
+      relic_generic_locket_34: 2069894306773185753
+      relic_generic_locket_35: -1702941465984306137
+      relic_generic_locket_36: 7898044561803508928
+      relic_generic_locket_37: 5764985245394521340
+      relic_generic_locket_38: -5495555841878893211
+      relic_generic_locket_39: -5458680707515468516
+      relic_generic_locket_4: 1013595163887559439
+      relic_generic_locket_40: -6384150267746905292
+      relic_generic_locket_41: -4479309685383374566
+      relic_generic_locket_42: 7076329271608245172
+      relic_generic_locket_43: 5056122571668340129
+      relic_generic_locket_44: -8789670205444325079
+      relic_generic_locket_45: 7087559646919790612
+      relic_generic_locket_46: -3712002477993116325
+      relic_generic_locket_47: 223829799829738794
+      relic_generic_locket_48: 111780467251414653
+      relic_generic_locket_49: 3392483255410300766
+      relic_generic_locket_5: -7874165799558573472
+      relic_generic_locket_50: -246129074905498075
+      relic_generic_locket_51: -6229154894483527638
+      relic_generic_locket_52: 5131642358873455532
+      relic_generic_locket_53: 862632260412130259
+      relic_generic_locket_54: -3645176007167106307
+      relic_generic_locket_55: -2962230798732266928
+      relic_generic_locket_56: -4696877074416106653
+      relic_generic_locket_57: 5348649200069863534
+      relic_generic_locket_58: 7461355930386126239
+      relic_generic_locket_59: -6286417131091880294
+      relic_generic_locket_6: 5717621029126771929
+      relic_generic_locket_60: -4257240934816198588
+      relic_generic_locket_61: 3861598616804150360
+      relic_generic_locket_62: -984420183985957908
+      relic_generic_locket_63: 5548017280505781068
+      relic_generic_locket_64: 615145943531614063
+      relic_generic_locket_65: -3290760070311524813
+      relic_generic_locket_66: 14656164799883310
+      relic_generic_locket_67: 2395875462011110147
+      relic_generic_locket_68: 4138522148740917444
+      relic_generic_locket_69: -6326795007616101469
+      relic_generic_locket_7: -5645328530746807302
+      relic_generic_locket_70: -877757099262789812
+      relic_generic_locket_71: 1356444871117972634
+      relic_generic_locket_72: 8275853515089520277
+      relic_generic_locket_73: 2903394641051826976
+      relic_generic_locket_74: 9219610805976638902
+      relic_generic_locket_75: -253335634215638799
+      relic_generic_locket_76: 6609277565130351391
+      relic_generic_locket_77: 4870149559729457139
+      relic_generic_locket_78: -7991936153925554412
+      relic_generic_locket_8: -3251422960187073353
+      relic_generic_locket_9: 1633969354961487801
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -21,6 +21,7 @@ MonoBehaviour:
   hiddenRedactedText: "Mandante do inc\xEAndio criminoso do Arquivo Municipal de
     1968 para destruir registros de v\xEDtimas e contratos il\xEDcitos."
   relicName: Abotoadura Chamuscada de 1968
+  customRelicSprite: {fileID: 21300000, guid: dea39ed78b423dc429650a5f87970231, type: 3}
   karmicWeight: 1
   expectedVerdict: 2
   intercomQuestion1: "O senhor esteve no Arquivo Municipal na noite do inc\xEAndio

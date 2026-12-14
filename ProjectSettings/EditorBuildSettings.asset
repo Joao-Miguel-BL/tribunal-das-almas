@@ -11,7 +11,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/Sandbox_VerticalSlice.unity
     guid: e28ca44bae2f4de47b3e3a77eac8bf4b
   m_configObjects:

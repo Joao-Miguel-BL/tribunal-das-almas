@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: 5d8396d3e22e6044796c8c51709a7ea8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8297562284179576650
+    second: prop_dispatch_lever_0
+  - first:
+      213: -2402247519146138279
+    second: prop_dispatch_lever_1
+  - first:
+      213: 6410028005175239846
+    second: prop_dispatch_lever_2
+  - first:
+      213: -115486719623468636
+    second: prop_dispatch_lever_3
+  - first:
+      213: -5981347608112834206
+    second: prop_dispatch_lever_4
+  - first:
+      213: 3207070445104486705
+    second: prop_dispatch_lever_5
+  - first:
+      213: -2612365938996630048
+    second: prop_dispatch_lever_6
+  - first:
+      213: -3620118712814758143
+    second: prop_dispatch_lever_7
+  - first:
+      213: -7597157932374155709
+    second: prop_dispatch_lever_8
+  - first:
+      213: 7169537317142237346
+    second: prop_dispatch_lever_9
+  - first:
+      213: -5459569642031990839
+    second: prop_dispatch_lever_10
+  - first:
+      213: -222589397059759615
+    second: prop_dispatch_lever_11
+  - first:
+      213: 6658472172436617981
+    second: prop_dispatch_lever_12
+  - first:
+      213: 3223397266363559270
+    second: prop_dispatch_lever_13
+  - first:
+      213: 7204906493051276149
+    second: prop_dispatch_lever_14
+  - first:
+      213: 2923901183116565539
+    second: prop_dispatch_lever_15
+  - first:
+      213: -1951394395877562131
+    second: prop_dispatch_lever_16
+  - first:
+      213: 7944934593848499356
+    second: prop_dispatch_lever_17
+  - first:
+      213: -4642061225728195418
+    second: prop_dispatch_lever_18
+  - first:
+      213: 543883839755150549
+    second: prop_dispatch_lever_19
+  - first:
+      213: -8225530112367688103
+    second: prop_dispatch_lever_20
+  - first:
+      213: 3185032751805739230
+    second: prop_dispatch_lever_21
+  - first:
+      213: 8747085157837989450
+    second: prop_dispatch_lever_22
+  - first:
+      213: 1602871605698866425
+    second: prop_dispatch_lever_23
+  - first:
+      213: 8459017297423972642
+    second: prop_dispatch_lever_24
+  - first:
+      213: -7214374190837720014
+    second: prop_dispatch_lever_25
+  - first:
+      213: 7214826858816404400
+    second: prop_dispatch_lever_26
+  - first:
+      213: 9030602977564968054
+    second: prop_dispatch_lever_27
+  - first:
+      213: 8892558815249920552
+    second: prop_dispatch_lever_28
+  - first:
+      213: 1309735187757638566
+    second: prop_dispatch_lever_29
+  - first:
+      213: 8386485646615667062
+    second: prop_dispatch_lever_30
+  - first:
+      213: 8778580208304621565
+    second: prop_dispatch_lever_31
+  - first:
+      213: -4196277483282605730
+    second: prop_dispatch_lever_32
+  - first:
+      213: 6219589241624759811
+    second: prop_dispatch_lever_33
+  - first:
+      213: 3544775004968143820
+    second: prop_dispatch_lever_34
+  - first:
+      213: -3760941768571120465
+    second: prop_dispatch_lever_35
+  - first:
+      213: -4539272825002536006
+    second: prop_dispatch_lever_36
+  - first:
+      213: 1821747118211944479
+    second: prop_dispatch_lever_37
+  - first:
+      213: 7932530138501854185
+    second: prop_dispatch_lever_38
+  - first:
+      213: 3446702838127433747
+    second: prop_dispatch_lever_39
+  - first:
+      213: 755371902856145933
+    second: prop_dispatch_lever_40
+  - first:
+      213: 3522850431676646222
+    second: prop_dispatch_lever_41
+  - first:
+      213: 8018708092153998252
+    second: prop_dispatch_lever_42
+  - first:
+      213: -8709984774627380009
+    second: prop_dispatch_lever_43
+  - first:
+      213: 6264068020808719654
+    second: prop_dispatch_lever_44
+  - first:
+      213: -1027674412915580542
+    second: prop_dispatch_lever_45
+  - first:
+      213: 1379536795151365014
+    second: prop_dispatch_lever_46
+  - first:
+      213: -2879847410516979483
+    second: prop_dispatch_lever_47
+  - first:
+      213: -6123560898477024443
+    second: prop_dispatch_lever_48
+  - first:
+      213: -2486170989019936435
+    second: prop_dispatch_lever_49
+  - first:
+      213: 3582243180691638538
+    second: prop_dispatch_lever_50
+  - first:
+      213: 4424260684956208691
+    second: prop_dispatch_lever_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 420
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop_dispatch_lever_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b82ccd901329dc80800000000000000
+      internalID: -8297562284179576650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 984
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9552bb6eb9089aed0800000000000000
+      internalID: -2402247519146138279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_2
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 954
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4a6c8428ef4f850800000000000000
+      internalID: 6410028005175239846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 944
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9619cb075b56ef0800000000000000
+      internalID: -115486719623468636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_4
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 935
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2695d4c7a0cfdfca0800000000000000
+      internalID: -5981347608112834206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_5
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 95
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1395b1af39dc18c20800000000000000
+      internalID: 3207070445104486705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_6
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 70
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eda6c6f4030fbbd0800000000000000
+      internalID: -2612365938996630048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_7
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 68
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1079eedf531c2cdc0800000000000000
+      internalID: -3620118712814758143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_8
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 74
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e1c4aac19719690800000000000000
+      internalID: -7597157932374155709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_9
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a09b2044305f7360800000000000000
+      internalID: 7169537317142237346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_10
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c73d2c2656bb34b0800000000000000
+      internalID: -5459569642031990839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_11
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 45
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1021c796f1439ecf0800000000000000
+      internalID: -222589397059759615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_12
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 56
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa78e8a925a76c50800000000000000
+      internalID: 6658472172436617981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_13
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 53
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66da0974cbecbbc20800000000000000
+      internalID: 3223397266363559270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_14
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 45
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b0a3e3848fcf360800000000000000
+      internalID: 7204906493051276149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_15
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cd10272a8c39820800000000000000
+      internalID: 2923901183116565539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_16
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 55
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8a709c2214be4e0800000000000000
+      internalID: -1951394395877562131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_17
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 54
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c5d064be3124e60800000000000000
+      internalID: 7944934593848499356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_18
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 54
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a44bdee8e5149fb0800000000000000
+      internalID: -4642061225728195418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_19
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 36
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d46eab78734c8700800000000000000
+      internalID: 543883839755150549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_20
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 49
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9568b0b81fb09dd80800000000000000
+      internalID: -8225530112367688103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_21
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 46
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0bd59a962833c20800000000000000
+      internalID: 3185032751805739230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_22
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 42
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4666056b93e36970800000000000000
+      internalID: 8747085157837989450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_23
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 43
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcad36ab3b8e3610800000000000000
+      internalID: 1602871605698866425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_24
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 43
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22937d90a67746570800000000000000
+      internalID: 8459017297423972642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_25
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 37
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c1f5695e461eb90800000000000000
+      internalID: -7214374190837720014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_26
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbf2b36dc6302460800000000000000
+      internalID: 7214826858816404400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_27
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 22
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6744859df85235d70800000000000000
+      internalID: 9030602977564968054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_28
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 41
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8227d3fa027b86b70800000000000000
+      internalID: 8892558815249920552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_29
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3af18c63d1d2210800000000000000
+      internalID: 1309735187757638566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_30
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 0
+        width: 70
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67160781348c26470800000000000000
+      internalID: 8386485646615667062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_31
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 36
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df785444038c3d970800000000000000
+      internalID: 8778580208304621565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_32
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 30
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5958fd9cd3d3c5c0800000000000000
+      internalID: -4196277483282605730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_33
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 30
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e82e3667b605650800000000000000
+      internalID: 6219589241624759811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_34
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 39
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb4fc30612913130800000000000000
+      internalID: 3544775004968143820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_35
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4936743637ecbc0800000000000000
+      internalID: -3760941768571120465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_36
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 31
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3d32f6a634101c0800000000000000
+      internalID: -4539272825002536006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_37
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f105d9b1a55284910800000000000000
+      internalID: 1821747118211944479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_38
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 14
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3bb73f122061e60800000000000000
+      internalID: 7932530138501854185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_39
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 20
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3189ae848f525df20800000000000000
+      internalID: 3446702838127433747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_40
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 24
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c2d075ebe9b7a00800000000000000
+      internalID: 755371902856145933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_41
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 16
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e430be08dcda3e030800000000000000
+      internalID: 3522850431676646222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_42
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 24
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caba36e568c284f60800000000000000
+      internalID: 8018708092153998252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_43
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 21
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d43645befaef1780800000000000000
+      internalID: -8709984774627380009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_44
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d103d2da07ee650800000000000000
+      internalID: 6264068020808719654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_45
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 4
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281a869f097fcb1f0800000000000000
+      internalID: -1027674412915580542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_46
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 4
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693f395f769152310800000000000000
+      internalID: 1379536795151365014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_47
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 9
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e09ec8c90ab808d0800000000000000
+      internalID: -2879847410516979483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_48
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 4
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b1ecd8ecdb40ba0800000000000000
+      internalID: -6123560898477024443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_49
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 2
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49c59468a85f7dd0800000000000000
+      internalID: -2486170989019936435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_50
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09c03c713fa6b130800000000000000
+      internalID: 3582243180691638538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_dispatch_lever_51
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 0
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e8a88f6a1266d30800000000000000
+      internalID: 4424260684956208691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop_dispatch_lever_0: -8297562284179576650
+      prop_dispatch_lever_1: -2402247519146138279
+      prop_dispatch_lever_10: -5459569642031990839
+      prop_dispatch_lever_11: -222589397059759615
+      prop_dispatch_lever_12: 6658472172436617981
+      prop_dispatch_lever_13: 3223397266363559270
+      prop_dispatch_lever_14: 7204906493051276149
+      prop_dispatch_lever_15: 2923901183116565539
+      prop_dispatch_lever_16: -1951394395877562131
+      prop_dispatch_lever_17: 7944934593848499356
+      prop_dispatch_lever_18: -4642061225728195418
+      prop_dispatch_lever_19: 543883839755150549
+      prop_dispatch_lever_2: 6410028005175239846
+      prop_dispatch_lever_20: -8225530112367688103
+      prop_dispatch_lever_21: 3185032751805739230
+      prop_dispatch_lever_22: 8747085157837989450
+      prop_dispatch_lever_23: 1602871605698866425
+      prop_dispatch_lever_24: 8459017297423972642
+      prop_dispatch_lever_25: -7214374190837720014
+      prop_dispatch_lever_26: 7214826858816404400
+      prop_dispatch_lever_27: 9030602977564968054
+      prop_dispatch_lever_28: 8892558815249920552
+      prop_dispatch_lever_29: 1309735187757638566
+      prop_dispatch_lever_3: -115486719623468636
+      prop_dispatch_lever_30: 8386485646615667062
+      prop_dispatch_lever_31: 8778580208304621565
+      prop_dispatch_lever_32: -4196277483282605730
+      prop_dispatch_lever_33: 6219589241624759811
+      prop_dispatch_lever_34: 3544775004968143820
+      prop_dispatch_lever_35: -3760941768571120465
+      prop_dispatch_lever_36: -4539272825002536006
+      prop_dispatch_lever_37: 1821747118211944479
+      prop_dispatch_lever_38: 7932530138501854185
+      prop_dispatch_lever_39: 3446702838127433747
+      prop_dispatch_lever_4: -5981347608112834206
+      prop_dispatch_lever_40: 755371902856145933
+      prop_dispatch_lever_41: 3522850431676646222
+      prop_dispatch_lever_42: 8018708092153998252
+      prop_dispatch_lever_43: -8709984774627380009
+      prop_dispatch_lever_44: 6264068020808719654
+      prop_dispatch_lever_45: -1027674412915580542
+      prop_dispatch_lever_46: 1379536795151365014
+      prop_dispatch_lever_47: -2879847410516979483
+      prop_dispatch_lever_48: -6123560898477024443
+      prop_dispatch_lever_49: -2486170989019936435
+      prop_dispatch_lever_5: 3207070445104486705
+      prop_dispatch_lever_50: 3582243180691638538
+      prop_dispatch_lever_51: 4424260684956208691
+      prop_dispatch_lever_6: -2612365938996630048
+      prop_dispatch_lever_7: -3620118712814758143
+      prop_dispatch_lever_8: -7597157932374155709
+      prop_dispatch_lever_9: 7169537317142237346
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

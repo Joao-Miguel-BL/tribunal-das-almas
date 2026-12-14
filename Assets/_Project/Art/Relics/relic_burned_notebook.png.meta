@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 0194bc1ee50a6074785db0d3178c2156
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2614008537265605301
+    second: relic_burned_notebook_0
+  - first:
+      213: 2638873217914103115
+    second: relic_burned_notebook_1
+  - first:
+      213: 5312686501774136476
+    second: relic_burned_notebook_2
+  - first:
+      213: 6797837333619724210
+    second: relic_burned_notebook_3
+  - first:
+      213: -773784236600031897
+    second: relic_burned_notebook_4
+  - first:
+      213: 9077140176694934985
+    second: relic_burned_notebook_5
+  - first:
+      213: -8358873913465774333
+    second: relic_burned_notebook_6
+  - first:
+      213: 8121108091558176096
+    second: relic_burned_notebook_7
+  - first:
+      213: -2486077933023125031
+    second: relic_burned_notebook_8
+  - first:
+      213: 4169493264439963208
+    second: relic_burned_notebook_9
+  - first:
+      213: 8151186921364921055
+    second: relic_burned_notebook_10
+  - first:
+      213: 2646923741837096397
+    second: relic_burned_notebook_11
+  - first:
+      213: 7098568129199377428
+    second: relic_burned_notebook_12
+  - first:
+      213: -2111921918017763661
+    second: relic_burned_notebook_13
+  - first:
+      213: 4221561919474648080
+    second: relic_burned_notebook_14
+  - first:
+      213: 2894560291908966760
+    second: relic_burned_notebook_15
+  - first:
+      213: 4720134068828087753
+    second: relic_burned_notebook_16
+  - first:
+      213: -1543329841807360469
+    second: relic_burned_notebook_17
+  - first:
+      213: -3393783445584911283
+    second: relic_burned_notebook_18
+  - first:
+      213: -6802097987344341130
+    second: relic_burned_notebook_19
+  - first:
+      213: 7003891879507568918
+    second: relic_burned_notebook_20
+  - first:
+      213: 2554200915867172711
+    second: relic_burned_notebook_21
+  - first:
+      213: -5886131119307096632
+    second: relic_burned_notebook_22
+  - first:
+      213: 4500768159385382541
+    second: relic_burned_notebook_23
+  - first:
+      213: 8347299717696803510
+    second: relic_burned_notebook_24
+  - first:
+      213: -4778011382060115777
+    second: relic_burned_notebook_25
+  - first:
+      213: -3765915988870555227
+    second: relic_burned_notebook_26
+  - first:
+      213: -8735450943071692512
+    second: relic_burned_notebook_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 750
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: relic_burned_notebook_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 5
+        width: 371
+        height: 2043
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba0e8f3ae2d64420800000000000000
+      internalID: 2614008537265605301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1984
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45ef09d5392f9420800000000000000
+      internalID: 2638873217914103115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_2
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1990
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94924db9347ab940800000000000000
+      internalID: 5312686501774136476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1942
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfca47d905c65e50800000000000000
+      internalID: 6797837333619724210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_4
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1993
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76588a42657f245f0800000000000000
+      internalID: -773784236600031897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_5
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 2026
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdf350e5ea78fd70800000000000000
+      internalID: 9077140176694934985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_6
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2025
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fd79186705ffb80800000000000000
+      internalID: -8358873913465774333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2017
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06520e328c8f3b070800000000000000
+      internalID: 8121108091558176096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_8
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2014
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1283eaa4daf7dd0800000000000000
+      internalID: -2486077933023125031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_9
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1994
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ee35878040dd930800000000000000
+      internalID: 4169493264439963208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_10
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1943
+        width: 32
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda14c17155de1170800000000000000
+      internalID: 8151186921364921055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_11
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2006
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc57fb38e13cbb420800000000000000
+      internalID: 2646923741837096397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_12
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 2021
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c86da8a1e238260800000000000000
+      internalID: 7098568129199377428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_13
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1970
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6803b7432f0b2e0800000000000000
+      internalID: -2111921918017763661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_14
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1991
+        width: 33
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0144a9fe230069a30800000000000000
+      internalID: 4221561919474648080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_15
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 2016
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8695f2cdf3b8b2820800000000000000
+      internalID: 2894560291908966760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_16
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 2016
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5a7b06de8418140800000000000000
+      internalID: 4720134068828087753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_17
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2027
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2effcf8fadf49ae0800000000000000
+      internalID: -1543329841807360469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_18
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2011
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d446f41ffebd6e0d0800000000000000
+      internalID: -3393783445584911283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_19
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1962
+        width: 121
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677e0f86be71a91a0800000000000000
+      internalID: -6802097987344341130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_20
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1825
+        width: 313
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619aa436e82d23160800000000000000
+      internalID: 7003891879507568918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_21
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1771
+        width: 455
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f7d334338527320800000000000000
+      internalID: 2554200915867172711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_22
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1660
+        width: 639
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdf35cdee2405ea0800000000000000
+      internalID: -5886131119307096632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_23
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 0
+        width: 1626
+        height: 1774
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eed8c7bc0f57e30800000000000000
+      internalID: 4500768159385382541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_24
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1768
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2590b0ed097d370800000000000000
+      internalID: 8347299717696803510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_25
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1680
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8988786f711bdb0800000000000000
+      internalID: -4778011382060115777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_26
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 1281
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9186d5c57ccbbc0800000000000000
+      internalID: -3765915988870555227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_burned_notebook_27
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1176
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0295c5156a175c680800000000000000
+      internalID: -8735450943071692512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      relic_burned_notebook_0: 2614008537265605301
+      relic_burned_notebook_1: 2638873217914103115
+      relic_burned_notebook_10: 8151186921364921055
+      relic_burned_notebook_11: 2646923741837096397
+      relic_burned_notebook_12: 7098568129199377428
+      relic_burned_notebook_13: -2111921918017763661
+      relic_burned_notebook_14: 4221561919474648080
+      relic_burned_notebook_15: 2894560291908966760
+      relic_burned_notebook_16: 4720134068828087753
+      relic_burned_notebook_17: -1543329841807360469
+      relic_burned_notebook_18: -3393783445584911283
+      relic_burned_notebook_19: -6802097987344341130
+      relic_burned_notebook_2: 5312686501774136476
+      relic_burned_notebook_20: 7003891879507568918
+      relic_burned_notebook_21: 2554200915867172711
+      relic_burned_notebook_22: -5886131119307096632
+      relic_burned_notebook_23: 4500768159385382541
+      relic_burned_notebook_24: 8347299717696803510
+      relic_burned_notebook_25: -4778011382060115777
+      relic_burned_notebook_26: -3765915988870555227
+      relic_burned_notebook_27: -8735450943071692512
+      relic_burned_notebook_3: 6797837333619724210
+      relic_burned_notebook_4: -773784236600031897
+      relic_burned_notebook_5: 9077140176694934985
+      relic_burned_notebook_6: -8358873913465774333
+      relic_burned_notebook_7: 8121108091558176096
+      relic_burned_notebook_8: -2486077933023125031
+      relic_burned_notebook_9: 4169493264439963208
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

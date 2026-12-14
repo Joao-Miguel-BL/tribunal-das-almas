@@ -62,7 +62,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: -5990140591609320021, guid: d0e7fb316ebf5e8428c45ac41330e73a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -108,8 +108,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Trecho oculto revelado pela Tinta Reveladora.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d0e7fb316ebf5e8428c45ac41330e73a, type: 2}
+  m_sharedMaterial: {fileID: -5990140591609320021, guid: d0e7fb316ebf5e8428c45ac41330e73a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -243,7 +243,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: -5990140591609320021, guid: d0e7fb316ebf5e8428c45ac41330e73a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -290,8 +290,8 @@ MonoBehaviour:
   m_text: "<b>CERTID\xC3O DE PASSAMENTO</b>\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nDocumento
     arrast\xE1vel (Zona C)\nClique Esq.: Arrastar\nClique Dir.: Zoom 1.35x"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d0e7fb316ebf5e8428c45ac41330e73a, type: 2}
+  m_sharedMaterial: {fileID: -5990140591609320021, guid: d0e7fb316ebf5e8428c45ac41330e73a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -819,6 +819,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.Mechanics.DraggableDocument
   isRelic: 0
   isDeathCertificate: 1
+  isBribeNote: 0
   targetCamera: {fileID: 0}
   sortingLayerName: 30_DraggableDocs
   dragOrderBoost: 500

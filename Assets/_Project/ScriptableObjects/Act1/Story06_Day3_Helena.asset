@@ -21,6 +21,7 @@ MonoBehaviour:
   hiddenRedactedText: "Testemunha-chave do inc\xEAndio de 1968: protegeu at\xE9 a
     morte o dossi\xEA original de Gabriel Lacerda."
   relicName: Chave do Cofre do Setor 7
+  customRelicSprite: {fileID: 21300000, guid: 0194bc1ee50a6074785db0d3178c2156, type: 3}
   karmicWeight: -1
   expectedVerdict: 0
   intercomQuestion1: "Por que a Diretoria selou toda a sua certid\xE3o sob tarja

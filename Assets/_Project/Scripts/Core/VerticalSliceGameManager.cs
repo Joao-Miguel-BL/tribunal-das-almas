@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using TribunalDasAlmas.Mechanics;
+using TribunalDasAlmas.UI;
 using UnityEngine;
 using UnityEngine.Rendering;
 #if UNITY_EDITOR
@@ -541,7 +542,9 @@ namespace TribunalDasAlmas.Core
                     Mathf.Clamp(deskBoundsMax.y - (relicItemSize.y * 0.65f), deskBoundsMin.y, deskBoundsMax.y),
                     0f);
 
-                Sprite relicIcon = ResolveRelicSprite(caseData.relicName);
+                Sprite relicIcon = caseData.customRelicSprite != null
+                    ? caseData.customRelicSprite
+                    : ResolveRelicSprite(caseData.relicName);
                 DraggableDocument relicItem;
 
                 if (relicIcon != null)
@@ -584,10 +587,10 @@ namespace TribunalDasAlmas.Core
                 targetDeskPosition.y,
                 targetDeskPosition.z);
 
-            // Escala o sprite recortado para tamanho manipulável bem visível na bancada (~2.35 unidades)
+            // Escala o sprite recortado para tamanho manipulável bem visível na bancada (~2.55 unidades)
             Vector2 rawBounds = relicIcon.bounds.size;
             float maxDim = Mathf.Max(0.1f, Mathf.Max(rawBounds.x, rawBounds.y));
-            float targetVisualSize = Mathf.Max(2.35f, relicItemSize.y * 1.08f);
+            float targetVisualSize = Mathf.Max(2.55f, relicItemSize.y * 1.15f);
             float visualScale = targetVisualSize / maxDim;
             Vector2 worldSpriteSize = new Vector2(rawBounds.x * visualScale, rawBounds.y * visualScale);
 
@@ -648,9 +651,12 @@ namespace TribunalDasAlmas.Core
             pillTmp.alignment = TextAlignmentOptions.Center;
             pillTmp.textWrappingMode = TextWrappingModes.Normal;
             pillTmp.color = ColorPaperCream;
-            if (customFontAsset != null)
+            TMP_FontAsset docFont = customFontAsset != null
+                ? customFontAsset
+                : Act1TypographyRuntime.DocumentFont;
+            if (docFont != null)
             {
-                pillTmp.font = customFontAsset;
+                pillTmp.font = docFont;
             }
             else if (pillTmp.font == null && TMP_Settings.defaultFontAsset != null)
             {
@@ -687,7 +693,7 @@ namespace TribunalDasAlmas.Core
                 return relicInsulinSprite != null ? relicInsulinSprite : relicGenericSprite;
             }
 
-            if (n.Contains("anel") || n.Contains("aliança") || n.Contains("alianca") || n.Contains("medalha") || n.Contains("broche") || n.Contains("ouro"))
+            if (n.Contains("anel") || n.Contains("aliança") || n.Contains("alianca") || n.Contains("sinete") || n.Contains("ouro") || n.Contains("abotoadura"))
             {
                 return relicGoldRingSprite != null ? relicGoldRingSprite : relicGenericSprite;
             }
@@ -697,9 +703,14 @@ namespace TribunalDasAlmas.Core
                 return relicArchiveKeySprite != null ? relicArchiveKeySprite : relicGenericSprite;
             }
 
-            if (n.Contains("caderno") || n.Contains("diário") || n.Contains("diario") || n.Contains("livro") || n.Contains("bloco") || n.Contains("lauda") || n.Contains("queimad"))
+            if (n.Contains("caderno") || n.Contains("diário") || n.Contains("diario") || n.Contains("livro") || n.Contains("bloco") || n.Contains("lauda") || n.Contains("queimad") || n.Contains("alicate"))
             {
                 return relicBurnedNotebookSprite != null ? relicBurnedNotebookSprite : relicGenericSprite;
+            }
+
+            if (n.Contains("medalhão") || n.Contains("medalhao") || n.Contains("medalha") || n.Contains("broche") || n.Contains("locket"))
+            {
+                return relicGenericSprite;
             }
 
             return relicGenericSprite;
@@ -950,9 +961,12 @@ namespace TribunalDasAlmas.Core
             float fontSize,
             TextAlignmentOptions alignment)
         {
-            if (customFontAsset != null)
+            TMP_FontAsset docFont = customFontAsset != null
+                ? customFontAsset
+                : Act1TypographyRuntime.DocumentFont;
+            if (docFont != null)
             {
-                tmp.font = customFontAsset;
+                tmp.font = docFont;
             }
             else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
             {

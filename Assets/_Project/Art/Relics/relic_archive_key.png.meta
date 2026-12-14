@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 70f82df79a36c964e8c7035e9a2dad7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3366991717749565428
+    second: relic_archive_key_0
+  - first:
+      213: -1830328123900208207
+    second: relic_archive_key_1
+  - first:
+      213: -7678616966548543712
+    second: relic_archive_key_2
+  - first:
+      213: -2975540353967600710
+    second: relic_archive_key_3
+  - first:
+      213: -2440007432593853040
+    second: relic_archive_key_4
+  - first:
+      213: 513871054013096344
+    second: relic_archive_key_5
+  - first:
+      213: 1686809382502607241
+    second: relic_archive_key_6
+  - first:
+      213: -4680423635485637039
+    second: relic_archive_key_7
+  - first:
+      213: -6723367949800296977
+    second: relic_archive_key_8
+  - first:
+      213: 144044392361385887
+    second: relic_archive_key_9
+  - first:
+      213: 5452534591834347283
+    second: relic_archive_key_10
+  - first:
+      213: 545057465469761968
+    second: relic_archive_key_11
+  - first:
+      213: -717282996745359807
+    second: relic_archive_key_12
+  - first:
+      213: 5520311130671344726
+    second: relic_archive_key_13
+  - first:
+      213: 1521823198129506218
+    second: relic_archive_key_14
+  - first:
+      213: -7682650631111253434
+    second: relic_archive_key_15
+  - first:
+      213: -3673073561673969735
+    second: relic_archive_key_16
+  - first:
+      213: -5805965615935484576
+    second: relic_archive_key_17
+  - first:
+      213: -6466012705093041250
+    second: relic_archive_key_18
+  - first:
+      213: 2132581765076681229
+    second: relic_archive_key_19
+  - first:
+      213: 5965029270151670585
+    second: relic_archive_key_20
+  - first:
+      213: -7856737745759474987
+    second: relic_archive_key_21
+  - first:
+      213: 5018821440764907790
+    second: relic_archive_key_22
+  - first:
+      213: 6488451459050483939
+    second: relic_archive_key_23
+  - first:
+      213: 8016340343445811146
+    second: relic_archive_key_24
+  - first:
+      213: -1600948064470532838
+    second: relic_archive_key_25
+  - first:
+      213: -3645880843805176995
+    second: relic_archive_key_26
+  - first:
+      213: -6126789940333793300
+    second: relic_archive_key_27
+  - first:
+      213: 1372985853190866673
+    second: relic_archive_key_28
+  - first:
+      213: -2425407934240499873
+    second: relic_archive_key_29
+  - first:
+      213: 8132402761501920222
+    second: relic_archive_key_30
+  - first:
+      213: -7385880313602259034
+    second: relic_archive_key_31
+  - first:
+      213: -5377684883542213643
+    second: relic_archive_key_32
+  - first:
+      213: -1235554041912890202
+    second: relic_archive_key_33
+  - first:
+      213: 2631109627967978179
+    second: relic_archive_key_34
+  - first:
+      213: 6905581658908373508
+    second: relic_archive_key_35
+  - first:
+      213: -6608362949040911092
+    second: relic_archive_key_36
+  - first:
+      213: 1688571620598663702
+    second: relic_archive_key_37
+  - first:
+      213: -214186762293300307
+    second: relic_archive_key_38
+  - first:
+      213: -991737438213181049
+    second: relic_archive_key_39
+  - first:
+      213: -1150544042615634778
+    second: relic_archive_key_40
+  - first:
+      213: 8365890646891267237
+    second: relic_archive_key_41
+  - first:
+      213: -2370337895557668310
+    second: relic_archive_key_42
+  - first:
+      213: -2926552253377665926
+    second: relic_archive_key_43
+  - first:
+      213: -2334398553030546263
+    second: relic_archive_key_44
+  - first:
+      213: -6470789191627804641
+    second: relic_archive_key_45
+  - first:
+      213: 1815663992370412207
+    second: relic_archive_key_46
+  - first:
+      213: -1700780548112892236
+    second: relic_archive_key_47
+  - first:
+      213: 3540688500628203120
+    second: relic_archive_key_48
+  - first:
+      213: 8925328558983069187
+    second: relic_archive_key_49
+  - first:
+      213: -2700923605585173313
+    second: relic_archive_key_50
+  - first:
+      213: 263253848523434816
+    second: relic_archive_key_51
+  - first:
+      213: 8230226348747661907
+    second: relic_archive_key_52
+  - first:
+      213: 8485984603196196443
+    second: relic_archive_key_53
+  - first:
+      213: 982601925886053172
+    second: relic_archive_key_54
+  - first:
+      213: -835814906270423260
+    second: relic_archive_key_55
+  - first:
+      213: -7630718310634355012
+    second: relic_archive_key_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 750
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: relic_archive_key_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08dadd2fda0641d0800000000000000
+      internalID: -3366991717749565428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_1
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 2043
+        width: 64
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb5580d44e5996e0800000000000000
+      internalID: -1830328123900208207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_2
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 2035
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027269e4d82107590800000000000000
+      internalID: -7678616966548543712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_3
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 2036
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbcbea20d1c4b6d0800000000000000
+      internalID: -2975540353967600710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_4
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 2038
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0953ee2fa2a532ed0800000000000000
+      internalID: -2440007432593853040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_5
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2041
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8916ec24003a12700800000000000000
+      internalID: 513871054013096344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_6
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 2038
+        width: 157
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9892ddf3230c86710800000000000000
+      internalID: 1686809382502607241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_7
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1878
+        width: 104
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1564980608bcb0fb0800000000000000
+      internalID: -4680423635485637039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_8
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1824
+        width: 102
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed28e9b87cc1b2a0800000000000000
+      internalID: -6723367949800296977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_9
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 1905
+        width: 50
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f56969c9fbff100800000000000000
+      internalID: 144044392361385887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_10
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 2032
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317d0df825b4bab40800000000000000
+      internalID: 5452534591834347283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_11
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 2026
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9ff7380ee609700800000000000000
+      internalID: 545057465469761968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_12
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 2019
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ea09f2ae2bb06f0800000000000000
+      internalID: -717282996745359807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_13
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 2019
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cec49b9b51c9c40800000000000000
+      internalID: 5520311130671344726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_14
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 2006
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7457fb22a9e1510800000000000000
+      internalID: 1521823198129506218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_15
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 1998
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642ee2794fdb16590800000000000000
+      internalID: -7682650631111253434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_16
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 1970
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf4b827e0f960dc0800000000000000
+      internalID: -3673073561673969735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_17
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1990
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d880c98011d6fa0800000000000000
+      internalID: -5805965615935484576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_18
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 1990
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9344cff3bb1446a0800000000000000
+      internalID: -6466012705093041250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_19
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 1974
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d020fd101d3789d10800000000000000
+      internalID: 2132581765076681229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_20
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 1972
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ba232648a08c250800000000000000
+      internalID: 5965029270151670585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_21
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 1974
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da6a92a5a247f290800000000000000
+      internalID: -7856737745759474987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_22
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1982
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0118ef628f66a540800000000000000
+      internalID: 5018821440764907790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_23
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 1967
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0b117893c9b0a50800000000000000
+      internalID: 6488451459050483939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_24
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 1946
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf68b9e113cf3f60800000000000000
+      internalID: 8016340343445811146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_25
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 1951
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d7261b73a48c9e0800000000000000
+      internalID: -1600948064470532838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_26
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 1938
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b479370ba376dc0800000000000000
+      internalID: -3645880843805176995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_27
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1938
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefa7f8a20549faa0800000000000000
+      internalID: -6126789940333793300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_28
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 1929
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6041deb53dd0310800000000000000
+      internalID: 1372985853190866673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1552
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f575e2c8558375ed0800000000000000
+      internalID: -2425407934240499873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_30
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1570
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb4ab969391cd070800000000000000
+      internalID: 8132402761501920222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_31
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1554
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7cf22acf4108990800000000000000
+      internalID: -7385880313602259034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_32
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1555
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb7a723710ae55b0800000000000000
+      internalID: -5377684883542213643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_33
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1559
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acebf6252e6adee0800000000000000
+      internalID: -1235554041912890202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1541
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca34243444938420800000000000000
+      internalID: 2631109627967978179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1539
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402bfa27eed85df50800000000000000
+      internalID: 6905581658908373508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_36
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1545
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d409319e06a44a0800000000000000
+      internalID: -6608362949040911092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_37
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1535
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ac69741f20f6710800000000000000
+      internalID: 1688571620598663702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1534
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3bae5464e070df0800000000000000
+      internalID: -214186762293300307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_39
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1519
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781f8dced04ac32f0800000000000000
+      internalID: -991737438213181049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_40
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1530
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a404710a427800f0800000000000000
+      internalID: -1150544042615634778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1521
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a487bd083d991470800000000000000
+      internalID: 8365890646891267237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_42
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1522
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2263a91e3eda1fd0800000000000000
+      internalID: -2370337895557668310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1521
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a742ec82b3cc267d0800000000000000
+      internalID: -2926552253377665926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_44
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1525
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acad6a52ec8a9fd0800000000000000
+      internalID: -2334398553030546263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1478
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10769093832336a0800000000000000
+      internalID: -6470789191627804641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_46
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1502
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faab4b008c8823910800000000000000
+      internalID: 1815663992370412207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_47
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1509
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be36d44a1d9568e0800000000000000
+      internalID: -1700780548112892236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_48
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1502
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07621449e6d032130800000000000000
+      internalID: 3540688500628203120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_49
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1503
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30eb5d539032ddb70800000000000000
+      internalID: 8925328558983069187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_50
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1497
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4e0a37a44648ad0800000000000000
+      internalID: -2700923605585173313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_51
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1498
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b6efefaf347a300800000000000000
+      internalID: 263253848523434816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_52
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1447
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3522a223243a73270800000000000000
+      internalID: 8230226348747661907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_53
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 451
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5681f2390644c570800000000000000
+      internalID: 8485984603196196443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_54
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 329
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b8d0cde37e2ad00800000000000000
+      internalID: 982601925886053172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_55
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 204
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42766c565c69664f0800000000000000
+      internalID: -835814906270423260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_archive_key_56
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 164
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb60291302e3a1690800000000000000
+      internalID: -7630718310634355012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      relic_archive_key_0: -3366991717749565428
+      relic_archive_key_1: -1830328123900208207
+      relic_archive_key_10: 5452534591834347283
+      relic_archive_key_11: 545057465469761968
+      relic_archive_key_12: -717282996745359807
+      relic_archive_key_13: 5520311130671344726
+      relic_archive_key_14: 1521823198129506218
+      relic_archive_key_15: -7682650631111253434
+      relic_archive_key_16: -3673073561673969735
+      relic_archive_key_17: -5805965615935484576
+      relic_archive_key_18: -6466012705093041250
+      relic_archive_key_19: 2132581765076681229
+      relic_archive_key_2: -7678616966548543712
+      relic_archive_key_20: 5965029270151670585
+      relic_archive_key_21: -7856737745759474987
+      relic_archive_key_22: 5018821440764907790
+      relic_archive_key_23: 6488451459050483939
+      relic_archive_key_24: 8016340343445811146
+      relic_archive_key_25: -1600948064470532838
+      relic_archive_key_26: -3645880843805176995
+      relic_archive_key_27: -6126789940333793300
+      relic_archive_key_28: 1372985853190866673
+      relic_archive_key_29: -2425407934240499873
+      relic_archive_key_3: -2975540353967600710
+      relic_archive_key_30: 8132402761501920222
+      relic_archive_key_31: -7385880313602259034
+      relic_archive_key_32: -5377684883542213643
+      relic_archive_key_33: -1235554041912890202
+      relic_archive_key_34: 2631109627967978179
+      relic_archive_key_35: 6905581658908373508
+      relic_archive_key_36: -6608362949040911092
+      relic_archive_key_37: 1688571620598663702
+      relic_archive_key_38: -214186762293300307
+      relic_archive_key_39: -991737438213181049
+      relic_archive_key_4: -2440007432593853040
+      relic_archive_key_40: -1150544042615634778
+      relic_archive_key_41: 8365890646891267237
+      relic_archive_key_42: -2370337895557668310
+      relic_archive_key_43: -2926552253377665926
+      relic_archive_key_44: -2334398553030546263
+      relic_archive_key_45: -6470789191627804641
+      relic_archive_key_46: 1815663992370412207
+      relic_archive_key_47: -1700780548112892236
+      relic_archive_key_48: 3540688500628203120
+      relic_archive_key_49: 8925328558983069187
+      relic_archive_key_5: 513871054013096344
+      relic_archive_key_50: -2700923605585173313
+      relic_archive_key_51: 263253848523434816
+      relic_archive_key_52: 8230226348747661907
+      relic_archive_key_53: 8485984603196196443
+      relic_archive_key_54: 982601925886053172
+      relic_archive_key_55: -835814906270423260
+      relic_archive_key_56: -7630718310634355012
+      relic_archive_key_6: 1686809382502607241
+      relic_archive_key_7: -4680423635485637039
+      relic_archive_key_8: -6723367949800296977
+      relic_archive_key_9: 144044392361385887
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

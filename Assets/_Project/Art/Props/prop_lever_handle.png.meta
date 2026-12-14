@@ -1,0 +1,2145 @@
+fileFormatVersion: 2
+guid: 1d73937569fb4b24e9353f8e36b2f90d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5689559372760875785
+    second: prop_lever_handle_0
+  - first:
+      213: -2974650206537866674
+    second: prop_lever_handle_1
+  - first:
+      213: -4047697946598344735
+    second: prop_lever_handle_2
+  - first:
+      213: 4923313218660986659
+    second: prop_lever_handle_3
+  - first:
+      213: -3839276310802219565
+    second: prop_lever_handle_4
+  - first:
+      213: 2349299383846580511
+    second: prop_lever_handle_5
+  - first:
+      213: 4184250654337465790
+    second: prop_lever_handle_6
+  - first:
+      213: 8966546113356595774
+    second: prop_lever_handle_7
+  - first:
+      213: 5057628102728805001
+    second: prop_lever_handle_8
+  - first:
+      213: -5319825040693591326
+    second: prop_lever_handle_9
+  - first:
+      213: -7413044130108647886
+    second: prop_lever_handle_10
+  - first:
+      213: -4222264085601245747
+    second: prop_lever_handle_11
+  - first:
+      213: 7603952276229219955
+    second: prop_lever_handle_12
+  - first:
+      213: -5828367318313733111
+    second: prop_lever_handle_13
+  - first:
+      213: -2963793857083902349
+    second: prop_lever_handle_14
+  - first:
+      213: -8475844981311925145
+    second: prop_lever_handle_15
+  - first:
+      213: 6177115352247116013
+    second: prop_lever_handle_16
+  - first:
+      213: -6346032072268043424
+    second: prop_lever_handle_17
+  - first:
+      213: 2746455107091718626
+    second: prop_lever_handle_18
+  - first:
+      213: 8102829581092744981
+    second: prop_lever_handle_19
+  - first:
+      213: -8172431744811475483
+    second: prop_lever_handle_20
+  - first:
+      213: -6230085217244666943
+    second: prop_lever_handle_21
+  - first:
+      213: 9063729410268409774
+    second: prop_lever_handle_22
+  - first:
+      213: -8714365773602482192
+    second: prop_lever_handle_23
+  - first:
+      213: 1628551480895923060
+    second: prop_lever_handle_24
+  - first:
+      213: -5423981654048551613
+    second: prop_lever_handle_25
+  - first:
+      213: -5396687243920024098
+    second: prop_lever_handle_26
+  - first:
+      213: -8512904998193383176
+    second: prop_lever_handle_27
+  - first:
+      213: -3251230734192743535
+    second: prop_lever_handle_28
+  - first:
+      213: -601526652406933758
+    second: prop_lever_handle_29
+  - first:
+      213: 675538163236443397
+    second: prop_lever_handle_30
+  - first:
+      213: 7282880381627509631
+    second: prop_lever_handle_31
+  - first:
+      213: 8777766886969785613
+    second: prop_lever_handle_32
+  - first:
+      213: -5167166736602647798
+    second: prop_lever_handle_33
+  - first:
+      213: 8548611303212559740
+    second: prop_lever_handle_34
+  - first:
+      213: -2756325965497692793
+    second: prop_lever_handle_35
+  - first:
+      213: 6331113224707654537
+    second: prop_lever_handle_36
+  - first:
+      213: 313271184031960033
+    second: prop_lever_handle_37
+  - first:
+      213: 9004597214875864784
+    second: prop_lever_handle_38
+  - first:
+      213: -5200397325418462525
+    second: prop_lever_handle_39
+  - first:
+      213: -6921978695002237728
+    second: prop_lever_handle_40
+  - first:
+      213: -5256183360912036334
+    second: prop_lever_handle_41
+  - first:
+      213: 7441557535068287285
+    second: prop_lever_handle_42
+  - first:
+      213: -26285178758598143
+    second: prop_lever_handle_43
+  - first:
+      213: 6580715031183199311
+    second: prop_lever_handle_44
+  - first:
+      213: -8838350741834951519
+    second: prop_lever_handle_45
+  - first:
+      213: -3682162046010146862
+    second: prop_lever_handle_46
+  - first:
+      213: 1590654999681096918
+    second: prop_lever_handle_47
+  - first:
+      213: -53556707452809799
+    second: prop_lever_handle_48
+  - first:
+      213: -5219903901702355816
+    second: prop_lever_handle_49
+  - first:
+      213: -589629933760353274
+    second: prop_lever_handle_50
+  - first:
+      213: 2942227230531858873
+    second: prop_lever_handle_51
+  - first:
+      213: 3378554301249210195
+    second: prop_lever_handle_52
+  - first:
+      213: 5827126274371577823
+    second: prop_lever_handle_53
+  - first:
+      213: -4156171380186646982
+    second: prop_lever_handle_54
+  - first:
+      213: -9098463909899070218
+    second: prop_lever_handle_55
+  - first:
+      213: 6212737219681667689
+    second: prop_lever_handle_56
+  - first:
+      213: 2706551369645076295
+    second: prop_lever_handle_57
+  - first:
+      213: 4249478724562756030
+    second: prop_lever_handle_58
+  - first:
+      213: -8420900272052530166
+    second: prop_lever_handle_59
+  - first:
+      213: 7082040568083381352
+    second: prop_lever_handle_60
+  - first:
+      213: 4926941579079942204
+    second: prop_lever_handle_61
+  - first:
+      213: 7819140741202082845
+    second: prop_lever_handle_62
+  - first:
+      213: 7843881640745927013
+    second: prop_lever_handle_63
+  - first:
+      213: -920254425382684073
+    second: prop_lever_handle_64
+  - first:
+      213: 1668497466167098971
+    second: prop_lever_handle_65
+  - first:
+      213: -426050294964153754
+    second: prop_lever_handle_66
+  - first:
+      213: 4413764548626013302
+    second: prop_lever_handle_67
+  - first:
+      213: -8073126556739453463
+    second: prop_lever_handle_68
+  - first:
+      213: 6628050363085872073
+    second: prop_lever_handle_69
+  - first:
+      213: -2207909799464382575
+    second: prop_lever_handle_70
+  - first:
+      213: -2667468084866813879
+    second: prop_lever_handle_71
+  - first:
+      213: 4420596544688573406
+    second: prop_lever_handle_72
+  - first:
+      213: 4503241507073558288
+    second: prop_lever_handle_73
+  - first:
+      213: -7255902719785399267
+    second: prop_lever_handle_74
+  - first:
+      213: -5342777839589308212
+    second: prop_lever_handle_75
+  - first:
+      213: -3141022821518461212
+    second: prop_lever_handle_76
+  - first:
+      213: -5010919479541530374
+    second: prop_lever_handle_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop_lever_handle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2042
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcf71225ef9a01b0800000000000000
+      internalID: -5689559372760875785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1381
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42a444c56be7b6d0800000000000000
+      internalID: -2974650206537866674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1381
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e77de6c920b3d7c0800000000000000
+      internalID: -4047697946598344735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1370
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fe54c994f135440800000000000000
+      internalID: 4923313218660986659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_4
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1350
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddbf04698628bac0800000000000000
+      internalID: -3839276310802219565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_5
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 581
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11383da7536a9020800000000000000
+      internalID: 2349299383846580511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_6
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 137
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdfafe0dc1711a30800000000000000
+      internalID: 4184250654337465790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_7
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 132
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3287ccee229f6c70800000000000000
+      internalID: 8966546113356595774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_8
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 117
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98aee2586fd403640800000000000000
+      internalID: 5057628102728805001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_9
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 127
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e20b36af4f2c26b0800000000000000
+      internalID: -5319825040693591326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_10
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2365490c3a39f1990800000000000000
+      internalID: -7413044130108647886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_11
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 104
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc529d54f218765c0800000000000000
+      internalID: -4222264085601245747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_12
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 95
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3766aa9ce4aa68960800000000000000
+      internalID: 7603952276229219955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_13
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904f963ddca7d1fa0800000000000000
+      internalID: -5828367318313733111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_14
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3767709903d7ed6d0800000000000000
+      internalID: -2963793857083902349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_15
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 95
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76410ad75efbf5a80800000000000000
+      internalID: -8475844981311925145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_16
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 96
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de02d436fa589b550800000000000000
+      internalID: 6177115352247116013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_17
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 99
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b2a37f37d5ee7a0800000000000000
+      internalID: -6346032072268043424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_18
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 85
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e162c95e5e5d1620800000000000000
+      internalID: 2746455107091718626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_19
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 74
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f6f88c298037070800000000000000
+      internalID: 8102829581092744981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_20
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 90
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd263a0a0b59e80800000000000000
+      internalID: -8172431744811475483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_21
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 82
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c328b9d08a4a89a0800000000000000
+      internalID: -6230085217244666943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_22
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 77
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf2f4f70e5d8cd70800000000000000
+      internalID: 9063729410268409774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_23
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 77
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f71a95ef7a501780800000000000000
+      internalID: -8714365773602482192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_24
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 82
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473ec3581f6c99610800000000000000
+      internalID: 1628551480895923060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_25
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 72
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d43325c652ab4b0800000000000000
+      internalID: -5423981654048551613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_26
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 61
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddd3466b8d1b15b0800000000000000
+      internalID: -5396687243920024098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_27
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 72
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f83908e1061cd980800000000000000
+      internalID: -8512904998193383176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_28
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19beb9d7fde41e2d0800000000000000
+      internalID: -3251230734192743535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_29
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 64
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207da5852b2f6a7f0800000000000000
+      internalID: -601526652406933758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_30
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 65
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5059deb516eff5900800000000000000
+      internalID: 675538163236443397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_31
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ba198ee1df11560800000000000000
+      internalID: 7282880381627509631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_32
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 49
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d35032a74e0d970800000000000000
+      internalID: 8777766886969785613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_33
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 46
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03b599da398a48b0800000000000000
+      internalID: -5167166736602647798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_34
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 51
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dafd210b4c2a670800000000000000
+      internalID: 8548611303212559740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_35
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 35
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d035553209fb9d0800000000000000
+      internalID: -2756325965497692793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_36
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 58
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9834a772fe1acd750800000000000000
+      internalID: 6331113224707654537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_37
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 54
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb479a6b76f85400800000000000000
+      internalID: 313271184031960033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_38
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 37
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dec5226571c6fc70800000000000000
+      internalID: 9004597214875864784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_39
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 42
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c28a877f2a74d7b0800000000000000
+      internalID: -5200397325418462525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_40
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 36
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4d1951d0130ff90800000000000000
+      internalID: -6921978695002237728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_41
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 41
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ee48ae4194e07b0800000000000000
+      internalID: -5256183360912036334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_42
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 45
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531706da629b54760800000000000000
+      internalID: 7441557535068287285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_43
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 47
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1027c39e4cd92aff0800000000000000
+      internalID: -26285178758598143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_44
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 32
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c8fb96475635b50800000000000000
+      internalID: 6580715031183199311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_45
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 35
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a41e90f3ded75580800000000000000
+      internalID: -8838350741834951519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_46
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 30
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfb32ac02556ecc0800000000000000
+      internalID: -3682162046010146862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_47
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 32
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcd0386b44231610800000000000000
+      internalID: 1590654999681096918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_48
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 36
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd8fe4557ab14ff0800000000000000
+      internalID: -53556707452809799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_49
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 33
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8940b51ce0d2f87b0800000000000000
+      internalID: -5219903901702355816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_50
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 27
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ce64103b631d7f0800000000000000
+      internalID: -589629933760353274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_51
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 33
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1355cd314e4d820800000000000000
+      internalID: 2942227230531858873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_52
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 33
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357c3549c3903ee20800000000000000
+      internalID: 3378554301249210195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_53
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 29
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7634d197c1ed050800000000000000
+      internalID: 5827126274371577823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_54
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 19
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36745a66205256c0800000000000000
+      internalID: -4156171380186646982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_55
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 18
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f411c89743cbb180800000000000000
+      internalID: -9098463909899070218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_56
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 17
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a49f5b593183650800000000000000
+      internalID: 6212737219681667689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_57
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 27
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74faa0a712a9f8520800000000000000
+      internalID: 2706551369645076295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_58
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1a422a26e29fa30800000000000000
+      internalID: 4249478724562756030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_59
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 21
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04915381d3f22b80800000000000000
+      internalID: -8420900272052530166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_60
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 9
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cf389df56784260800000000000000
+      internalID: 7082040568083381352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_61
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 4
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30892a1343006440800000000000000
+      internalID: 4926941579079942204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_62
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 2
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c7228931b238c60800000000000000
+      internalID: 7819140741202082845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_63
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 10
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5618ed82bc01bdc60800000000000000
+      internalID: 7843881640745927013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_64
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 0
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a7510d9799a33f0800000000000000
+      internalID: -920254425382684073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_65
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 0
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e778bfa91b72710800000000000000
+      internalID: 1668497466167098971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_66
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 0
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6621638938d561af0800000000000000
+      internalID: -426050294964153754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_67
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 10
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cd01bc877d04d30800000000000000
+      internalID: 4413764548626013302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_68
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 15
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edb5ce7b2e76ff80800000000000000
+      internalID: -8073126556739453463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_69
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 14
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbd12530b09bfb50800000000000000
+      internalID: 6628050363085872073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_70
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 2
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f42d24cbdeb51e0800000000000000
+      internalID: -2207909799464382575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_71
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 3
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94072dfd8ef3bfad0800000000000000
+      internalID: -2667468084866813879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_72
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 7
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb4b75d22d195d30800000000000000
+      internalID: 4420596544688573406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_73
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 2
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0170aee9a4abe7e30800000000000000
+      internalID: 4503241507073558288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_74
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 0
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c86667beadd4b90800000000000000
+      internalID: -7255902719785399267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_75
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc84375bcd3aad5b0800000000000000
+      internalID: -5342777839589308212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_76
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 2
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e63ffbb268d864d0800000000000000
+      internalID: -3141022821518461212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_lever_handle_77
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 0
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af087d74843a57ab0800000000000000
+      internalID: -5010919479541530374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop_lever_handle_0: -5689559372760875785
+      prop_lever_handle_1: -2974650206537866674
+      prop_lever_handle_10: -7413044130108647886
+      prop_lever_handle_11: -4222264085601245747
+      prop_lever_handle_12: 7603952276229219955
+      prop_lever_handle_13: -5828367318313733111
+      prop_lever_handle_14: -2963793857083902349
+      prop_lever_handle_15: -8475844981311925145
+      prop_lever_handle_16: 6177115352247116013
+      prop_lever_handle_17: -6346032072268043424
+      prop_lever_handle_18: 2746455107091718626
+      prop_lever_handle_19: 8102829581092744981
+      prop_lever_handle_2: -4047697946598344735
+      prop_lever_handle_20: -8172431744811475483
+      prop_lever_handle_21: -6230085217244666943
+      prop_lever_handle_22: 9063729410268409774
+      prop_lever_handle_23: -8714365773602482192
+      prop_lever_handle_24: 1628551480895923060
+      prop_lever_handle_25: -5423981654048551613
+      prop_lever_handle_26: -5396687243920024098
+      prop_lever_handle_27: -8512904998193383176
+      prop_lever_handle_28: -3251230734192743535
+      prop_lever_handle_29: -601526652406933758
+      prop_lever_handle_3: 4923313218660986659
+      prop_lever_handle_30: 675538163236443397
+      prop_lever_handle_31: 7282880381627509631
+      prop_lever_handle_32: 8777766886969785613
+      prop_lever_handle_33: -5167166736602647798
+      prop_lever_handle_34: 8548611303212559740
+      prop_lever_handle_35: -2756325965497692793
+      prop_lever_handle_36: 6331113224707654537
+      prop_lever_handle_37: 313271184031960033
+      prop_lever_handle_38: 9004597214875864784
+      prop_lever_handle_39: -5200397325418462525
+      prop_lever_handle_4: -3839276310802219565
+      prop_lever_handle_40: -6921978695002237728
+      prop_lever_handle_41: -5256183360912036334
+      prop_lever_handle_42: 7441557535068287285
+      prop_lever_handle_43: -26285178758598143
+      prop_lever_handle_44: 6580715031183199311
+      prop_lever_handle_45: -8838350741834951519
+      prop_lever_handle_46: -3682162046010146862
+      prop_lever_handle_47: 1590654999681096918
+      prop_lever_handle_48: -53556707452809799
+      prop_lever_handle_49: -5219903901702355816
+      prop_lever_handle_5: 2349299383846580511
+      prop_lever_handle_50: -589629933760353274
+      prop_lever_handle_51: 2942227230531858873
+      prop_lever_handle_52: 3378554301249210195
+      prop_lever_handle_53: 5827126274371577823
+      prop_lever_handle_54: -4156171380186646982
+      prop_lever_handle_55: -9098463909899070218
+      prop_lever_handle_56: 6212737219681667689
+      prop_lever_handle_57: 2706551369645076295
+      prop_lever_handle_58: 4249478724562756030
+      prop_lever_handle_59: -8420900272052530166
+      prop_lever_handle_6: 4184250654337465790
+      prop_lever_handle_60: 7082040568083381352
+      prop_lever_handle_61: 4926941579079942204
+      prop_lever_handle_62: 7819140741202082845
+      prop_lever_handle_63: 7843881640745927013
+      prop_lever_handle_64: -920254425382684073
+      prop_lever_handle_65: 1668497466167098971
+      prop_lever_handle_66: -426050294964153754
+      prop_lever_handle_67: 4413764548626013302
+      prop_lever_handle_68: -8073126556739453463
+      prop_lever_handle_69: 6628050363085872073
+      prop_lever_handle_7: 8966546113356595774
+      prop_lever_handle_70: -2207909799464382575
+      prop_lever_handle_71: -2667468084866813879
+      prop_lever_handle_72: 4420596544688573406
+      prop_lever_handle_73: 4503241507073558288
+      prop_lever_handle_74: -7255902719785399267
+      prop_lever_handle_75: -5342777839589308212
+      prop_lever_handle_76: -3141022821518461212
+      prop_lever_handle_77: -5010919479541530374
+      prop_lever_handle_8: 5057628102728805001
+      prop_lever_handle_9: -5319825040693591326
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

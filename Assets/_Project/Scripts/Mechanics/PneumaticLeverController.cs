@@ -33,6 +33,7 @@ namespace TribunalDasAlmas.Mechanics
         [Header("Referências")]
         [SerializeField] private VerticalSliceGameManager gameManager;
         [SerializeField] private Camera targetCamera;
+        [SerializeField] private Transform leverBaseTransform;
         [SerializeField] private Transform leverHandleTransform;
         [SerializeField] private AudioSource audioSource;
         [SerializeField] private AudioClip metallicJamClip;
@@ -42,6 +43,8 @@ namespace TribunalDasAlmas.Mechanics
         [Header("Curso da Alavanca")]
         [SerializeField] private float topLocalY = 0.65f;
         [SerializeField] private float bottomLocalY = -0.65f;
+        [SerializeField] private bool useUnifiedLeverSprite;
+        [SerializeField] private float unifiedPullTiltDegrees = -10f;
         [SerializeField] private float pullTriggerThreshold = 0.45f;
         [SerializeField] private float jamTravelDuration = 0.14f;
         [SerializeField] private float fullPullDuration = 0.22f;
@@ -61,6 +64,8 @@ namespace TribunalDasAlmas.Mechanics
 
         private AudioClip _proceduralJamClip;
         private AudioClip _proceduralDispatchClip;
+        private Vector3 _initialHandleScale = Vector3.one;
+        private bool _hasCachedHandleScale;
 
         public bool IsAnimating => _isAnimating;
 
@@ -77,6 +82,11 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             EnsureAudioAndVfx();
+            if (leverHandleTransform != null && !_hasCachedHandleScale)
+            {
+                _initialHandleScale = leverHandleTransform.localScale;
+                _hasCachedHandleScale = true;
+            }
             SetLeverProgress(0f);
         }
 
@@ -299,9 +309,28 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
+            if (!_hasCachedHandleScale)
+            {
+                _initialHandleScale = leverHandleTransform.localScale;
+                _hasCachedHandleScale = true;
+            }
+
             Vector3 localPos = leverHandleTransform.localPosition;
             localPos.y = Mathf.Lerp(topLocalY, bottomLocalY, _currentProgress);
             leverHandleTransform.localPosition = localPos;
+
+            if (useUnifiedLeverSprite)
+            {
+                float zTilt = Mathf.Lerp(0f, unifiedPullTiltDegrees, _currentProgress);
+                leverHandleTransform.localRotation = Quaternion.Euler(0f, 0f, zTilt);
+                float scaleY = Mathf.Lerp(1f, 0.93f, _currentProgress);
+                leverHandleTransform.localScale = new Vector3(_initialHandleScale.x, _initialHandleScale.y * scaleY, _initialHandleScale.z);
+            }
+            else
+            {
+                leverHandleTransform.localRotation = Quaternion.identity;
+                leverHandleTransform.localScale = _initialHandleScale;
+            }
         }
 
         private void BuildPlaceholderLever()

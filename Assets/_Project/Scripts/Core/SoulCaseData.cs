@@ -44,6 +44,7 @@ namespace TribunalDasAlmas.Core
 
         [Header("Relíquia e Balança Cármica")]
         public string relicName;
+        public Sprite customRelicSprite;
         public KarmicWeightType karmicWeight = KarmicWeightType.Neutral;
 
         [Header("Veredito Esperado")]

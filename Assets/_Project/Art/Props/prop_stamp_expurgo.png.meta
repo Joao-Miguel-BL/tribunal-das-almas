@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 8f7b79d8242368b48b9bb7d241faf774
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8655478145752760398
+    second: prop_stamp_expurgo_0
+  - first:
+      213: -5073887859950102089
+    second: prop_stamp_expurgo_1
+  - first:
+      213: 5401678167407435849
+    second: prop_stamp_expurgo_2
+  - first:
+      213: -8769532296143343240
+    second: prop_stamp_expurgo_3
+  - first:
+      213: -8742555302853361646
+    second: prop_stamp_expurgo_4
+  - first:
+      213: -5823862958025043519
+    second: prop_stamp_expurgo_5
+  - first:
+      213: 7962335352426400907
+    second: prop_stamp_expurgo_6
+  - first:
+      213: -7053357529967085396
+    second: prop_stamp_expurgo_7
+  - first:
+      213: -3000943050610781451
+    second: prop_stamp_expurgo_8
+  - first:
+      213: -2741134933405450402
+    second: prop_stamp_expurgo_9
+  - first:
+      213: -2287160102578793482
+    second: prop_stamp_expurgo_10
+  - first:
+      213: 4283437606422656979
+    second: prop_stamp_expurgo_11
+  - first:
+      213: 8062546717130628058
+    second: prop_stamp_expurgo_12
+  - first:
+      213: -96804023108015139
+    second: prop_stamp_expurgo_13
+  - first:
+      213: -8534991221764679082
+    second: prop_stamp_expurgo_14
+  - first:
+      213: 3517966067434833519
+    second: prop_stamp_expurgo_15
+  - first:
+      213: 1600209212015677459
+    second: prop_stamp_expurgo_16
+  - first:
+      213: -2951259354872585862
+    second: prop_stamp_expurgo_17
+  - first:
+      213: -8608742875357851520
+    second: prop_stamp_expurgo_18
+  - first:
+      213: -601167067478532103
+    second: prop_stamp_expurgo_19
+  - first:
+      213: -414673483769712205
+    second: prop_stamp_expurgo_20
+  - first:
+      213: 8835375881386364474
+    second: prop_stamp_expurgo_21
+  - first:
+      213: -6022541535318960209
+    second: prop_stamp_expurgo_22
+  - first:
+      213: -7670674330446605342
+    second: prop_stamp_expurgo_23
+  - first:
+      213: 3458026566437338913
+    second: prop_stamp_expurgo_24
+  - first:
+      213: -4009908545243327265
+    second: prop_stamp_expurgo_25
+  - first:
+      213: 5209089703649370259
+    second: prop_stamp_expurgo_26
+  - first:
+      213: 7881363200008457059
+    second: prop_stamp_expurgo_27
+  - first:
+      213: -6746465747550587913
+    second: prop_stamp_expurgo_28
+  - first:
+      213: -1005279712477439365
+    second: prop_stamp_expurgo_29
+  - first:
+      213: -8924153417957733925
+    second: prop_stamp_expurgo_30
+  - first:
+      213: -6040087721702915798
+    second: prop_stamp_expurgo_31
+  - first:
+      213: -7578945204732747215
+    second: prop_stamp_expurgo_32
+  - first:
+      213: -7275903481376834840
+    second: prop_stamp_expurgo_33
+  - first:
+      213: 8363363346800852123
+    second: prop_stamp_expurgo_34
+  - first:
+      213: 1669311491834292590
+    second: prop_stamp_expurgo_35
+  - first:
+      213: -4629969101273169118
+    second: prop_stamp_expurgo_36
+  - first:
+      213: 3198712088357242306
+    second: prop_stamp_expurgo_37
+  - first:
+      213: -2039332001108655571
+    second: prop_stamp_expurgo_38
+  - first:
+      213: 7260746418587876031
+    second: prop_stamp_expurgo_39
+  - first:
+      213: 4603216735441707704
+    second: prop_stamp_expurgo_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4000cec38f6e1870800000000000000
+      internalID: 8655478145752760398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 737
+        width: 235
+        height: 1311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9d18dbfdde599b0800000000000000
+      internalID: -5073887859950102089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1727
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940ad478cad96fa40800000000000000
+      internalID: 5401678167407435849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1808
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8717f02f6dc5c4680800000000000000
+      internalID: -8769532296143343240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1408
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210c738a5443ca680800000000000000
+      internalID: -8742555302853361646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1374
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c19c5eee7b7d2fa0800000000000000
+      internalID: -5823862958025043519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1807
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c09e711d5ef7e60800000000000000
+      internalID: 7962335352426400907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_7
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1727
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca83c7062b07d1e90800000000000000
+      internalID: -7053357529967085396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_8
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1382
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2da25f1328a56d0800000000000000
+      internalID: -3000943050610781451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_9
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1423
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f34fc1d4885f9d0800000000000000
+      internalID: -2741134933405450402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_10
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 108
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3585d21006240e0800000000000000
+      internalID: -2287160102578793482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_11
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d73f54fec3d17b30800000000000000
+      internalID: 4283437606422656979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_12
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 98
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb1093a58be3ef60800000000000000
+      internalID: 8062546717130628058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_13
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 82
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb61ddf04518aef0800000000000000
+      internalID: -96804023108015139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_14
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 99
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a93a144be9d8980800000000000000
+      internalID: -8534991221764679082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_15
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 98
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66c455df7352d030800000000000000
+      internalID: 3517966067434833519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_16
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 91
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3109080dcc5153610800000000000000
+      internalID: 1600209212015677459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_17
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 79
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7165c0d0450b07d0800000000000000
+      internalID: -2951259354872585862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_18
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 81
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080de9747f9978880800000000000000
+      internalID: -8608742875357851520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_19
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 84
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff574cbcb938a7f0800000000000000
+      internalID: -601167067478532103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_20
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 80
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1f12ed9a8ce3af0800000000000000
+      internalID: -414673483769712205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_21
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 62
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e86136d8f8d9a70800000000000000
+      internalID: 8835375881386364474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_22
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa71746e162ab6ca0800000000000000
+      internalID: -6022541535318960209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_23
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3d502665a4c8590800000000000000
+      internalID: -7670674330446605342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_24
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 63
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f7c5c37d06dff20800000000000000
+      internalID: 3458026566437338913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_25
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 69
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4d7fa6c61f958c0800000000000000
+      internalID: -4009908545243327265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_26
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3906a2d8c776a4840800000000000000
+      internalID: 5209089703649370259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_27
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 62
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b075ab21a306d60800000000000000
+      internalID: 7881363200008457059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_28
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f338eb952dbf52a0800000000000000
+      internalID: -6746465747550587913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_29
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a10ed7d678c02f0800000000000000
+      internalID: -1005279712477439365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_30
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 61
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd98a81afb9072480800000000000000
+      internalID: -8924153417957733925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_31
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 48
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2103b7083c4d2ca0800000000000000
+      internalID: -6040087721702915798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_32
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 48
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13221c3cd7d22d690800000000000000
+      internalID: -7578945204732747215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_33
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 38
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea7184455cc60b90800000000000000
+      internalID: -7275903481376834840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_34
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 52
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c369527a2a01470800000000000000
+      internalID: 8363363346800852123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_35
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 36
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69a24a15f59a2710800000000000000
+      internalID: 1669311491834292590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_36
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 41
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223049d02ab0fbfb0800000000000000
+      internalID: -4629969101273169118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_37
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5084562bb146c20800000000000000
+      internalID: 3198712088357242306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_38
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 35
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2205de8956d2b3e0800000000000000
+      internalID: -2039332001108655571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_39
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbabe1c066a53c460800000000000000
+      internalID: 7260746418587876031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_expurgo_40
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 18
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2e2246b39e1ef30800000000000000
+      internalID: 4603216735441707704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop_stamp_expurgo_0: 8655478145752760398
+      prop_stamp_expurgo_1: -5073887859950102089
+      prop_stamp_expurgo_10: -2287160102578793482
+      prop_stamp_expurgo_11: 4283437606422656979
+      prop_stamp_expurgo_12: 8062546717130628058
+      prop_stamp_expurgo_13: -96804023108015139
+      prop_stamp_expurgo_14: -8534991221764679082
+      prop_stamp_expurgo_15: 3517966067434833519
+      prop_stamp_expurgo_16: 1600209212015677459
+      prop_stamp_expurgo_17: -2951259354872585862
+      prop_stamp_expurgo_18: -8608742875357851520
+      prop_stamp_expurgo_19: -601167067478532103
+      prop_stamp_expurgo_2: 5401678167407435849
+      prop_stamp_expurgo_20: -414673483769712205
+      prop_stamp_expurgo_21: 8835375881386364474
+      prop_stamp_expurgo_22: -6022541535318960209
+      prop_stamp_expurgo_23: -7670674330446605342
+      prop_stamp_expurgo_24: 3458026566437338913
+      prop_stamp_expurgo_25: -4009908545243327265
+      prop_stamp_expurgo_26: 5209089703649370259
+      prop_stamp_expurgo_27: 7881363200008457059
+      prop_stamp_expurgo_28: -6746465747550587913
+      prop_stamp_expurgo_29: -1005279712477439365
+      prop_stamp_expurgo_3: -8769532296143343240
+      prop_stamp_expurgo_30: -8924153417957733925
+      prop_stamp_expurgo_31: -6040087721702915798
+      prop_stamp_expurgo_32: -7578945204732747215
+      prop_stamp_expurgo_33: -7275903481376834840
+      prop_stamp_expurgo_34: 8363363346800852123
+      prop_stamp_expurgo_35: 1669311491834292590
+      prop_stamp_expurgo_36: -4629969101273169118
+      prop_stamp_expurgo_37: 3198712088357242306
+      prop_stamp_expurgo_38: -2039332001108655571
+      prop_stamp_expurgo_39: 7260746418587876031
+      prop_stamp_expurgo_4: -8742555302853361646
+      prop_stamp_expurgo_40: 4603216735441707704
+      prop_stamp_expurgo_5: -5823862958025043519
+      prop_stamp_expurgo_6: 7962335352426400907
+      prop_stamp_expurgo_7: -7053357529967085396
+      prop_stamp_expurgo_8: -3000943050610781451
+      prop_stamp_expurgo_9: -2741134933405450402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

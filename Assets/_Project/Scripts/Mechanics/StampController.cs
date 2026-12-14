@@ -55,6 +55,11 @@ namespace TribunalDasAlmas.Mechanics
         [Header("Interação")]
         [SerializeField] private float dragThresholdPixels = 12f;
 
+        [Header("Calibração da Base de Borracha (Bloco 6C)")]
+        [SerializeField] private Vector2 calibratedStampMarkSize = new Vector2(1.50f, 0.52f);
+        [SerializeField] private Vector2 stampBaseOffsetFromCenter = new Vector2(0f, -0.78f);
+        [SerializeField] private bool useRubberBaseContactPoint = true;
+
         private readonly List<UnityEngine.Object> _generatedResources = new List<UnityEngine.Object>();
 
         private static StampController s_activeInstance;
@@ -87,6 +92,7 @@ namespace TribunalDasAlmas.Mechanics
                 BuildPlaceholderStamps();
             }
 
+            DetachAnyChildStampLabels();
             CacheRestingPositions();
         }
 
@@ -155,12 +161,16 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
-            // Acompanha o cursor enquanto o carimbo está equipado ou sendo arrastado
+            // Acompanha o cursor pela base inferior de borracha enquanto o carimbo está equipado ou sendo arrastado
             if (_selectedStamp != null && _selectedStamp.visualTransform != null)
             {
+                Vector3 offset = useRubberBaseContactPoint
+                    ? new Vector3(stampBaseOffsetFromCenter.x, stampBaseOffsetFromCenter.y, 0f)
+                    : Vector3.zero;
+
                 _selectedStamp.visualTransform.position = new Vector3(
-                    mouseWorldPos.x,
-                    mouseWorldPos.y,
+                    mouseWorldPos.x - offset.x,
+                    mouseWorldPos.y - offset.y,
                     transform.position.z - 0.15f);
             }
 
@@ -277,19 +287,22 @@ namespace TribunalDasAlmas.Mechanics
                 return false;
             }
 
-            if (!IsPointInsideZoneC(worldPoint))
+            Vector2 contactPoint = worldPoint;
+            if (!IsPointInsideZoneC(contactPoint))
             {
                 return false;
             }
 
-            DraggableDocument certificate = FindCertificateAtPoint(worldPoint);
+            DraggableDocument certificate = FindCertificateAtPoint(contactPoint);
             if (certificate == null)
             {
                 return false;
             }
 
-            Vector3 localPos3D = certificate.transform.InverseTransformPoint(new Vector3(worldPoint.x, worldPoint.y, certificate.transform.position.z));
-            TMP_FontAsset font = customFontAsset != null ? customFontAsset : gameManager.CustomFontAsset;
+            Vector3 localPos3D = certificate.transform.InverseTransformPoint(new Vector3(contactPoint.x, contactPoint.y, certificate.transform.position.z));
+            TMP_FontAsset font = customFontAsset != null
+                ? customFontAsset
+                : (Act1TypographyRuntime.DocumentFont != null ? Act1TypographyRuntime.DocumentFont : gameManager.CustomFontAsset);
 
             certificate.ApplyStampSeal(
                 slot.verdict,
@@ -297,7 +310,8 @@ namespace TribunalDasAlmas.Mechanics
                 slot.displayLabel,
                 new Vector2(localPos3D.x, localPos3D.y),
                 font,
-                stampSealSprite);
+                stampSealSprite,
+                useRubberBaseContactPoint ? calibratedStampMarkSize : (Vector2?)null);
 
             certificate.BringToFront();
             s_lastStampAppliedFrame = Time.frameCount;
@@ -502,6 +516,62 @@ namespace TribunalDasAlmas.Mechanics
             }
         }
 
+        private void DetachAnyChildStampLabels()
+        {
+            if (stampSlots == null)
+            {
+                return;
+            }
+
+            Transform staticLabelsRoot = transform.Find("Stamps_StaticLabels");
+            for (int i = 0; i < stampSlots.Count; i++)
+            {
+                StampSlot slot = stampSlots[i];
+                if (slot == null || slot.visualTransform == null)
+                {
+                    continue;
+                }
+
+                TMP_Text[] childTexts = slot.visualTransform.GetComponentsInChildren<TMP_Text>(true);
+                for (int t = 0; t < childTexts.Length; t++)
+                {
+                    TMP_Text label = childTexts[t];
+                    if (label == null)
+                    {
+                        continue;
+                    }
+
+                    if (staticLabelsRoot == null)
+                    {
+                        GameObject container = new GameObject("Stamps_StaticLabels");
+                        container.transform.SetParent(transform, false);
+                        staticLabelsRoot = container.transform;
+                    }
+
+                    label.transform.SetParent(staticLabelsRoot, true);
+                }
+
+                // Garante alinhamento estático da etiqueta logo abaixo da posição de repouso do carimbo
+                if (staticLabelsRoot != null)
+                {
+                    Transform staticLabel = staticLabelsRoot.Find($"StampLabel_{slot.verdict}");
+                    if (staticLabel != null)
+                    {
+                        float targetY = slot.visualTransform.localPosition.y - 0.92f;
+                        staticLabel.localRotation = Quaternion.identity;
+                        staticLabel.localScale = Vector3.one;
+                        staticLabel.localPosition = new Vector3(0f, targetY, -0.02f);
+                        if (staticLabel is RectTransform rt)
+                        {
+                            rt.anchorMin = new Vector2(0.5f, 0.5f);
+                            rt.anchorMax = new Vector2(0.5f, 0.5f);
+                            rt.anchoredPosition = new Vector2(0f, targetY);
+                        }
+                    }
+                }
+            }
+        }
+
         private static void SetStampSortingLayer(StampSlot slot, string layerName, int baseOrder)
         {
             if (slot?.visualTransform == null)
@@ -516,13 +586,6 @@ namespace TribunalDasAlmas.Mechanics
             {
                 sprites[i].sortingLayerName = resolvedLayer;
                 sprites[i].sortingOrder = baseOrder + i;
-            }
-
-            MeshRenderer[] meshes = slot.visualTransform.GetComponentsInChildren<MeshRenderer>(true);
-            for (int i = 0; i < meshes.Length; i++)
-            {
-                meshes[i].sortingLayerName = resolvedLayer;
-                meshes[i].sortingOrder = baseOrder + sprites.Length + i;
             }
         }
 

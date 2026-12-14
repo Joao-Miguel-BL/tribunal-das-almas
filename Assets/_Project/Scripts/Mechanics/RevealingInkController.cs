@@ -33,6 +33,7 @@ namespace TribunalDasAlmas.Mechanics
 
         [Header("Referências")]
         [SerializeField] private Camera targetCamera;
+        [SerializeField] private SpriteRenderer bottleSpriteRenderer;
         [SerializeField] private SpriteRenderer inkwellLiquidRenderer;
         [SerializeField] private TextMeshPro dropsCounterText;
         [SerializeField] private Transform cursorToolVisual;
@@ -348,6 +349,22 @@ namespace TribunalDasAlmas.Mechanics
 
         private void RefreshInkwellVisuals()
         {
+            if (bottleSpriteRenderer != null)
+            {
+                if (isLocked)
+                {
+                    bottleSpriteRenderer.color = new Color(0.50f, 0.50f, 0.55f, 1f);
+                }
+                else if (inkDrops <= 0)
+                {
+                    bottleSpriteRenderer.color = new Color(0.68f, 0.64f, 0.72f, 1f);
+                }
+                else
+                {
+                    bottleSpriteRenderer.color = Color.white;
+                }
+            }
+
             if (inkwellLiquidRenderer != null)
             {
                 if (isLocked)

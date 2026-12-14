@@ -1,0 +1,5473 @@
+fileFormatVersion: 2
+guid: 12890aafb3e6c994781a0b4158b85ab7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3548044937520909124
+    second: prop_ink_bottle_0
+  - first:
+      213: 1466409471541743310
+    second: prop_ink_bottle_1
+  - first:
+      213: -9026397071614508317
+    second: prop_ink_bottle_2
+  - first:
+      213: -3571512841788309436
+    second: prop_ink_bottle_3
+  - first:
+      213: -8967748016075782263
+    second: prop_ink_bottle_4
+  - first:
+      213: -7086795225581013000
+    second: prop_ink_bottle_5
+  - first:
+      213: -2492301840186258773
+    second: prop_ink_bottle_6
+  - first:
+      213: 1369665377079267136
+    second: prop_ink_bottle_7
+  - first:
+      213: -7431054528581697407
+    second: prop_ink_bottle_8
+  - first:
+      213: -4507782629931742121
+    second: prop_ink_bottle_9
+  - first:
+      213: -7874817613614653048
+    second: prop_ink_bottle_10
+  - first:
+      213: 1782729095966190721
+    second: prop_ink_bottle_11
+  - first:
+      213: 5087789974979448882
+    second: prop_ink_bottle_12
+  - first:
+      213: -1520179443133902071
+    second: prop_ink_bottle_13
+  - first:
+      213: -1478412559974820827
+    second: prop_ink_bottle_14
+  - first:
+      213: -6161514493999981364
+    second: prop_ink_bottle_15
+  - first:
+      213: 7711962503220297281
+    second: prop_ink_bottle_16
+  - first:
+      213: 2774474605940975108
+    second: prop_ink_bottle_17
+  - first:
+      213: -8770586785860621589
+    second: prop_ink_bottle_18
+  - first:
+      213: 5688895375277161258
+    second: prop_ink_bottle_19
+  - first:
+      213: 4400297613591653096
+    second: prop_ink_bottle_20
+  - first:
+      213: 112098761121477618
+    second: prop_ink_bottle_21
+  - first:
+      213: -5028234841734426895
+    second: prop_ink_bottle_22
+  - first:
+      213: -4608658848962733239
+    second: prop_ink_bottle_23
+  - first:
+      213: -6570597991824485819
+    second: prop_ink_bottle_24
+  - first:
+      213: 3374956632131434336
+    second: prop_ink_bottle_25
+  - first:
+      213: 5803600690109165714
+    second: prop_ink_bottle_26
+  - first:
+      213: -3603459886366593267
+    second: prop_ink_bottle_27
+  - first:
+      213: -6891892324431935641
+    second: prop_ink_bottle_28
+  - first:
+      213: -1544643887570657733
+    second: prop_ink_bottle_29
+  - first:
+      213: -911984499957521605
+    second: prop_ink_bottle_30
+  - first:
+      213: -4783843499411785452
+    second: prop_ink_bottle_31
+  - first:
+      213: 6983789469391173358
+    second: prop_ink_bottle_32
+  - first:
+      213: -3422854920410637811
+    second: prop_ink_bottle_33
+  - first:
+      213: -402293256613880531
+    second: prop_ink_bottle_34
+  - first:
+      213: -3621065496333636822
+    second: prop_ink_bottle_35
+  - first:
+      213: 8647948211271454732
+    second: prop_ink_bottle_36
+  - first:
+      213: 61092103488803752
+    second: prop_ink_bottle_37
+  - first:
+      213: 1192235665216830965
+    second: prop_ink_bottle_38
+  - first:
+      213: 4007651773927278203
+    second: prop_ink_bottle_39
+  - first:
+      213: 5329623390365605980
+    second: prop_ink_bottle_40
+  - first:
+      213: 6692098307864716503
+    second: prop_ink_bottle_41
+  - first:
+      213: -7782596342885813690
+    second: prop_ink_bottle_42
+  - first:
+      213: -6318995303651370590
+    second: prop_ink_bottle_43
+  - first:
+      213: 8183762872563952433
+    second: prop_ink_bottle_44
+  - first:
+      213: -7102098559387226149
+    second: prop_ink_bottle_45
+  - first:
+      213: 7084453085613061900
+    second: prop_ink_bottle_46
+  - first:
+      213: -7456703828380414665
+    second: prop_ink_bottle_47
+  - first:
+      213: -199025233896986906
+    second: prop_ink_bottle_48
+  - first:
+      213: -2613608386008075872
+    second: prop_ink_bottle_49
+  - first:
+      213: 2229414724492591328
+    second: prop_ink_bottle_50
+  - first:
+      213: 1491040110611286703
+    second: prop_ink_bottle_51
+  - first:
+      213: 7587138146962423323
+    second: prop_ink_bottle_52
+  - first:
+      213: 2097021144942949932
+    second: prop_ink_bottle_53
+  - first:
+      213: -1170750528007941143
+    second: prop_ink_bottle_54
+  - first:
+      213: -3811964248115886769
+    second: prop_ink_bottle_55
+  - first:
+      213: -7538936127575326407
+    second: prop_ink_bottle_56
+  - first:
+      213: -5419537684239971388
+    second: prop_ink_bottle_57
+  - first:
+      213: -7053419105782255471
+    second: prop_ink_bottle_58
+  - first:
+      213: 7157317015130106510
+    second: prop_ink_bottle_59
+  - first:
+      213: -7141207733370521485
+    second: prop_ink_bottle_60
+  - first:
+      213: -4373203994154330055
+    second: prop_ink_bottle_61
+  - first:
+      213: -2104878530414138561
+    second: prop_ink_bottle_62
+  - first:
+      213: -7114563431388947903
+    second: prop_ink_bottle_63
+  - first:
+      213: 8811855713728634420
+    second: prop_ink_bottle_64
+  - first:
+      213: -7674052857135566365
+    second: prop_ink_bottle_65
+  - first:
+      213: -3585621870647573196
+    second: prop_ink_bottle_66
+  - first:
+      213: 3558911194794610673
+    second: prop_ink_bottle_67
+  - first:
+      213: -478053171096554847
+    second: prop_ink_bottle_68
+  - first:
+      213: 7919002185511163820
+    second: prop_ink_bottle_69
+  - first:
+      213: 4246408002220486562
+    second: prop_ink_bottle_70
+  - first:
+      213: 8905558320380454374
+    second: prop_ink_bottle_71
+  - first:
+      213: 7888645837209231022
+    second: prop_ink_bottle_72
+  - first:
+      213: 7031807867129337667
+    second: prop_ink_bottle_73
+  - first:
+      213: -4622966449912397912
+    second: prop_ink_bottle_74
+  - first:
+      213: -6530958027143470351
+    second: prop_ink_bottle_75
+  - first:
+      213: -7669313675165819151
+    second: prop_ink_bottle_76
+  - first:
+      213: -6386409256431321492
+    second: prop_ink_bottle_77
+  - first:
+      213: -3569223389067811390
+    second: prop_ink_bottle_78
+  - first:
+      213: -3714976947703449133
+    second: prop_ink_bottle_79
+  - first:
+      213: 1588108672760859964
+    second: prop_ink_bottle_80
+  - first:
+      213: -6869726285126184274
+    second: prop_ink_bottle_81
+  - first:
+      213: 6037052876727376253
+    second: prop_ink_bottle_82
+  - first:
+      213: 786668357487473823
+    second: prop_ink_bottle_83
+  - first:
+      213: 6564753284594813836
+    second: prop_ink_bottle_84
+  - first:
+      213: 5054653006096104213
+    second: prop_ink_bottle_85
+  - first:
+      213: -4287547489133664562
+    second: prop_ink_bottle_86
+  - first:
+      213: 7000458892016845938
+    second: prop_ink_bottle_87
+  - first:
+      213: -1183605456837891502
+    second: prop_ink_bottle_88
+  - first:
+      213: 442427418851036141
+    second: prop_ink_bottle_89
+  - first:
+      213: -6461825478942662721
+    second: prop_ink_bottle_90
+  - first:
+      213: 3391442885217122839
+    second: prop_ink_bottle_91
+  - first:
+      213: 2420565760968851636
+    second: prop_ink_bottle_92
+  - first:
+      213: 945358481859699922
+    second: prop_ink_bottle_93
+  - first:
+      213: 3201096278751896237
+    second: prop_ink_bottle_94
+  - first:
+      213: -5617584448990395803
+    second: prop_ink_bottle_95
+  - first:
+      213: -8715064597841538332
+    second: prop_ink_bottle_96
+  - first:
+      213: 874489042938379476
+    second: prop_ink_bottle_97
+  - first:
+      213: 4232048030972854763
+    second: prop_ink_bottle_98
+  - first:
+      213: -2825144560479848841
+    second: prop_ink_bottle_99
+  - first:
+      213: -7227384529150074096
+    second: prop_ink_bottle_100
+  - first:
+      213: -8471451413644424715
+    second: prop_ink_bottle_101
+  - first:
+      213: -3211451376318031953
+    second: prop_ink_bottle_102
+  - first:
+      213: -2344418385118668134
+    second: prop_ink_bottle_103
+  - first:
+      213: 1268883596322634412
+    second: prop_ink_bottle_104
+  - first:
+      213: 2378152007667573065
+    second: prop_ink_bottle_105
+  - first:
+      213: -2415567333902492326
+    second: prop_ink_bottle_106
+  - first:
+      213: -1701655539598369212
+    second: prop_ink_bottle_107
+  - first:
+      213: 4631890446465407559
+    second: prop_ink_bottle_108
+  - first:
+      213: -670377068442134939
+    second: prop_ink_bottle_109
+  - first:
+      213: 916106270394174684
+    second: prop_ink_bottle_110
+  - first:
+      213: -6678277903621448958
+    second: prop_ink_bottle_111
+  - first:
+      213: 7098230653797139322
+    second: prop_ink_bottle_112
+  - first:
+      213: -642063584951512665
+    second: prop_ink_bottle_113
+  - first:
+      213: -4985244613414673546
+    second: prop_ink_bottle_114
+  - first:
+      213: -6896720710277555399
+    second: prop_ink_bottle_115
+  - first:
+      213: -4596053295760054311
+    second: prop_ink_bottle_116
+  - first:
+      213: 2374338769787882599
+    second: prop_ink_bottle_117
+  - first:
+      213: 6266612774046040958
+    second: prop_ink_bottle_118
+  - first:
+      213: 7434802538923496293
+    second: prop_ink_bottle_119
+  - first:
+      213: -8452679592778753054
+    second: prop_ink_bottle_120
+  - first:
+      213: 1270099120847521617
+    second: prop_ink_bottle_121
+  - first:
+      213: 3419025884536554012
+    second: prop_ink_bottle_122
+  - first:
+      213: 3215383453083618270
+    second: prop_ink_bottle_123
+  - first:
+      213: 8566728996180292252
+    second: prop_ink_bottle_124
+  - first:
+      213: -7770408241470198910
+    second: prop_ink_bottle_125
+  - first:
+      213: 618154143690671113
+    second: prop_ink_bottle_126
+  - first:
+      213: -2890387923087464007
+    second: prop_ink_bottle_127
+  - first:
+      213: 6261671196382444633
+    second: prop_ink_bottle_128
+  - first:
+      213: -1475323956516418744
+    second: prop_ink_bottle_129
+  - first:
+      213: -7914991395460009412
+    second: prop_ink_bottle_130
+  - first:
+      213: -763115111466450473
+    second: prop_ink_bottle_131
+  - first:
+      213: 4094180524859349096
+    second: prop_ink_bottle_132
+  - first:
+      213: 5177697258308770822
+    second: prop_ink_bottle_133
+  - first:
+      213: 5930185472988602348
+    second: prop_ink_bottle_134
+  - first:
+      213: 6515570840084282649
+    second: prop_ink_bottle_135
+  - first:
+      213: -9177492493809597637
+    second: prop_ink_bottle_136
+  - first:
+      213: 4007382303317025792
+    second: prop_ink_bottle_137
+  - first:
+      213: -8991317454164437999
+    second: prop_ink_bottle_138
+  - first:
+      213: -344318246608229838
+    second: prop_ink_bottle_139
+  - first:
+      213: 1215375295318964522
+    second: prop_ink_bottle_140
+  - first:
+      213: 8373271753576651213
+    second: prop_ink_bottle_141
+  - first:
+      213: 5235669557655240009
+    second: prop_ink_bottle_142
+  - first:
+      213: -612227095635752295
+    second: prop_ink_bottle_143
+  - first:
+      213: -708114228822960374
+    second: prop_ink_bottle_144
+  - first:
+      213: 5088556267090846101
+    second: prop_ink_bottle_145
+  - first:
+      213: 3371346852280411730
+    second: prop_ink_bottle_146
+  - first:
+      213: -5660341852242202757
+    second: prop_ink_bottle_147
+  - first:
+      213: 1284053428551921547
+    second: prop_ink_bottle_148
+  - first:
+      213: -3192849906556511147
+    second: prop_ink_bottle_149
+  - first:
+      213: 3017146362274852682
+    second: prop_ink_bottle_150
+  - first:
+      213: 1048117773521961569
+    second: prop_ink_bottle_151
+  - first:
+      213: 5396636774792974370
+    second: prop_ink_bottle_152
+  - first:
+      213: -1915787870151154
+    second: prop_ink_bottle_153
+  - first:
+      213: 3709194060401575587
+    second: prop_ink_bottle_154
+  - first:
+      213: -4881986337690929293
+    second: prop_ink_bottle_155
+  - first:
+      213: 8578003841125030115
+    second: prop_ink_bottle_156
+  - first:
+      213: -1410975993813283372
+    second: prop_ink_bottle_157
+  - first:
+      213: -7861257319728935375
+    second: prop_ink_bottle_158
+  - first:
+      213: 3922183396198664281
+    second: prop_ink_bottle_159
+  - first:
+      213: -2589293455276034419
+    second: prop_ink_bottle_160
+  - first:
+      213: 5284747327007214376
+    second: prop_ink_bottle_161
+  - first:
+      213: -3214699465417353167
+    second: prop_ink_bottle_162
+  - first:
+      213: -2784893512134505056
+    second: prop_ink_bottle_163
+  - first:
+      213: 508490180509092435
+    second: prop_ink_bottle_164
+  - first:
+      213: -7549807339556867295
+    second: prop_ink_bottle_165
+  - first:
+      213: 9062185905305184042
+    second: prop_ink_bottle_166
+  - first:
+      213: 6487755495901209413
+    second: prop_ink_bottle_167
+  - first:
+      213: -6743817592959730203
+    second: prop_ink_bottle_168
+  - first:
+      213: 7201581970154887002
+    second: prop_ink_bottle_169
+  - first:
+      213: -6938373106465931672
+    second: prop_ink_bottle_170
+  - first:
+      213: -7119868625058724258
+    second: prop_ink_bottle_171
+  - first:
+      213: 8904323498322675002
+    second: prop_ink_bottle_172
+  - first:
+      213: 8932747806073735264
+    second: prop_ink_bottle_173
+  - first:
+      213: 7936611927470040762
+    second: prop_ink_bottle_174
+  - first:
+      213: 7600734501856886367
+    second: prop_ink_bottle_175
+  - first:
+      213: 1309813328990850137
+    second: prop_ink_bottle_176
+  - first:
+      213: 8305157569574746380
+    second: prop_ink_bottle_177
+  - first:
+      213: 4018696482903226056
+    second: prop_ink_bottle_178
+  - first:
+      213: 7825348925797616093
+    second: prop_ink_bottle_179
+  - first:
+      213: -7723877510714286899
+    second: prop_ink_bottle_180
+  - first:
+      213: -1594409788825638214
+    second: prop_ink_bottle_181
+  - first:
+      213: -1157764117387920125
+    second: prop_ink_bottle_182
+  - first:
+      213: -4385020107187788547
+    second: prop_ink_bottle_183
+  - first:
+      213: 5635126872709180233
+    second: prop_ink_bottle_184
+  - first:
+      213: 2024176493393199273
+    second: prop_ink_bottle_185
+  - first:
+      213: 449573723848251299
+    second: prop_ink_bottle_186
+  - first:
+      213: 1215882689470447208
+    second: prop_ink_bottle_187
+  - first:
+      213: -777565008843911416
+    second: prop_ink_bottle_188
+  - first:
+      213: -5666633096783564052
+    second: prop_ink_bottle_189
+  - first:
+      213: -9060118179328752067
+    second: prop_ink_bottle_190
+  - first:
+      213: -8300497986542554199
+    second: prop_ink_bottle_191
+  - first:
+      213: -1189513303947379659
+    second: prop_ink_bottle_192
+  - first:
+      213: 8717435319531250454
+    second: prop_ink_bottle_193
+  - first:
+      213: -1418574114379131983
+    second: prop_ink_bottle_194
+  - first:
+      213: 4083735984490520714
+    second: prop_ink_bottle_195
+  - first:
+      213: -8770528155740764645
+    second: prop_ink_bottle_196
+  - first:
+      213: 1114955168885513487
+    second: prop_ink_bottle_197
+  - first:
+      213: 2643633216850393006
+    second: prop_ink_bottle_198
+  - first:
+      213: -196143462946953561
+    second: prop_ink_bottle_199
+  - first:
+      213: 1214706291914210246
+    second: prop_ink_bottle_200
+  - first:
+      213: -745328103928422658
+    second: prop_ink_bottle_201
+  - first:
+      213: -981656251407842648
+    second: prop_ink_bottle_202
+  - first:
+      213: -2560203194722014691
+    second: prop_ink_bottle_203
+  - first:
+      213: -5939413437856053670
+    second: prop_ink_bottle_204
+  - first:
+      213: -7494691389065621964
+    second: prop_ink_bottle_205
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 680
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop_ink_bottle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 341
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb471fb7defc2cec0800000000000000
+      internalID: -3548044937520909124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1992
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece838e15abb95410800000000000000
+      internalID: 1466409471541743310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2002
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e28ac0ffabcbb280800000000000000
+      internalID: -9026397071614508317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_3
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2006
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440467a3eff6f6ec0800000000000000
+      internalID: -3571512841788309436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_4
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 559
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987c69a41b82c8380800000000000000
+      internalID: -8967748016075782263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_5
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 710
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f73f4f2a45a6ad90800000000000000
+      internalID: -7086795225581013000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_6
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 512
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa45ae5ea0996dd0800000000000000
+      internalID: -2492301840186258773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_7
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 497
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f06f55767020310800000000000000
+      internalID: 1369665377079267136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_8
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 0
+        width: 1388
+        height: 2046
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180845517479fd890800000000000000
+      internalID: -7431054528581697407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_9
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 223
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c0e32d4932171c0800000000000000
+      internalID: -4507782629931742121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_10
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 210
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881628d5a1707b290800000000000000
+      internalID: -7874817613614653048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_11
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 246
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c61dfdaa68db810800000000000000
+      internalID: 1782729095966190721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_12
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 266
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2309176a6067b9640800000000000000
+      internalID: 5087789974979448882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_13
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 258
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9031729c9dc37eae0800000000000000
+      internalID: -1520179443133902071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_14
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52499331c9f9b7be0800000000000000
+      internalID: -1478412559974820827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_15
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 258
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccd5ba7637ed7aa0800000000000000
+      internalID: -6161514493999981364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_16
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 424
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ef3957905660b60800000000000000
+      internalID: 7711962503220297281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_17
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 47
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406247d44f9e08620800000000000000
+      internalID: 2774474605940975108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_18
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 36
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaea0d69cd984680800000000000000
+      internalID: -8770586785860621589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_19
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1919
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bf1c7e33403fe40800000000000000
+      internalID: 5688895375277161258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_20
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 98
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea2124ad5ff01d30800000000000000
+      internalID: 4400297613591653096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_21
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 96
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f33864ba314e8100800000000000000
+      internalID: 112098761121477618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_22
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1897
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe4d2b5d0f183ab0800000000000000
+      internalID: -5028234841734426895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_23
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 102
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b9d90d131ca00c0800000000000000
+      internalID: -4608658848962733239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_24
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 70
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542186f50fb80d4a0800000000000000
+      internalID: -6570597991824485819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_25
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 107
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067fa86fc2146de20800000000000000
+      internalID: 3374956632131434336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_26
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 115
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2903b2034188a8050800000000000000
+      internalID: 5803600690109165714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_27
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2038
+        width: 135
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fefb64350fdfdc0800000000000000
+      internalID: -3603459886366593267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_28
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 26
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7674efb12741b50a0800000000000000
+      internalID: -6891892324431935641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_29
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 35
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e5fd07192509ae0800000000000000
+      internalID: -1544643887570657733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_30
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33ae5fddeaf753f0800000000000000
+      internalID: -911984499957521605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_31
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 22
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419bf74eeaf5c9db0800000000000000
+      internalID: -4783843499411785452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_32
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6bc2d45876be060800000000000000
+      internalID: 6983789469391173358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_33
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 42
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ad93fb5939f70d0800000000000000
+      internalID: -3422854920410637811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_34
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 16
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d9eff1a64ca6af0800000000000000
+      internalID: -402293256613880531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_35
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 30
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b2c96cd146fbdc0800000000000000
+      internalID: -3621065496333636822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_36
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 38
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c005fc0541fa30870800000000000000
+      internalID: 8647948211271454732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_37
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 2
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a31807c1fa09d000800000000000000
+      internalID: 61092103488803752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_38
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 0
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdfcc1550cab8010800000000000000
+      internalID: 1192235665216830965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_39
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 50
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7646601e0a0e9730800000000000000
+      internalID: 4007651773927278203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_40
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 2017
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50ea596c30a6f940800000000000000
+      internalID: 5329623390365605980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_41
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 20
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4e44a64fb1fdc50800000000000000
+      internalID: 6692098307864716503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_42
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 2006
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64279003cd9aef390800000000000000
+      internalID: -7782596342885813690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_43
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 55
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a99f74304b6e48a0800000000000000
+      internalID: -6318995303651370590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_44
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 1983
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b643129f0929170800000000000000
+      internalID: 8183762872563952433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_45
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1993
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf29ef1df6407d90800000000000000
+      internalID: -7102098559387226149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_46
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 1987
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07f2ebdb88015260800000000000000
+      internalID: 7084453085613061900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_47
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d071a1067748890800000000000000
+      internalID: -7456703828380414665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_48
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 2024
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e62b30ba9bec3df0800000000000000
+      internalID: -199025233896986906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_49
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 99
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1b10a35099abbd0800000000000000
+      internalID: -2613608386008075872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_50
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 2015
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0086641e870fe10800000000000000
+      internalID: 2229414724492591328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_51
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1908
+        width: 34
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa48daa41d31b410800000000000000
+      internalID: 1491040110611286703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_52
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 2031
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1eb28f32fdea4960800000000000000
+      internalID: 7587138146962423323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_53
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 109
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26beceee9d1a1d10800000000000000
+      internalID: 2097021144942949932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_54
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2021
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e35c710998a0cfe0800000000000000
+      internalID: -1170750528007941143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_55
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 1982
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45409686be291bc0800000000000000
+      internalID: -3811964248115886769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_56
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 1959
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9318383f881506790800000000000000
+      internalID: -7538936127575326407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_57
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 2000
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb880ca03fe9c4b0800000000000000
+      internalID: -5419537684239971388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_58
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 1975
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19035e3a1b83d1e90800000000000000
+      internalID: -7053419105782255471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_59
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 587
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a60b777e5e35360800000000000000
+      internalID: 7157317015130106510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_60
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 2021
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3787d29f66555ec90800000000000000
+      internalID: -7141207733370521485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_61
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 580
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9389c1633224f43c0800000000000000
+      internalID: -4373203994154330055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_62
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 553
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ba153f028f9c2e0800000000000000
+      internalID: -2104878530414138561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_63
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 2016
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ad314f04ef34d90800000000000000
+      internalID: -7114563431388947903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_64
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 2025
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e9acc95100a4a70800000000000000
+      internalID: 8811855713728634420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_65
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 100
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1fcd6d599408590800000000000000
+      internalID: -7674052857135566365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_66
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1984
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4350e25f7ef4d3ec0800000000000000
+      internalID: -3585621870647573196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_67
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 5
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffc4e030eac36130800000000000000
+      internalID: 3558911194794610673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_68
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 1862
+        width: 39
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a27a097c2d9d59f0800000000000000
+      internalID: -478053171096554847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_69
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 232
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca75fe2f782f5ed60800000000000000
+      internalID: 7919002185511163820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_70
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 585
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af6abf54954eea30800000000000000
+      internalID: 4246408002220486562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_71
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 257
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e52dc4db16e69b70800000000000000
+      internalID: 8905558320380454374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_72
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1964
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae58b5d7991a7d60800000000000000
+      internalID: 7888645837209231022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_73
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 620
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3479a01cffff59160800000000000000
+      internalID: 7031807867129337667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_74
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 583
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af3c60e18ce7dfb0800000000000000
+      internalID: -4622966449912397912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_75
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 613
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2a02dd6406d55a0800000000000000
+      internalID: -6530958027143470351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_76
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 1991
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe12b0a8df119590800000000000000
+      internalID: -7669313675165819151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_77
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 2019
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ef4203e9aee57a0800000000000000
+      internalID: -6386409256431321492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_78
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 504
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5e89afc32977ec0800000000000000
+      internalID: -3569223389067811390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_79
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9fe5b1620c17cc0800000000000000
+      internalID: -3714976947703449133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_80
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 2005
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3dc0a87c681a0610800000000000000
+      internalID: 1588108672760859964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_81
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 609
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2d3ee4754d9a0a0800000000000000
+      internalID: -6869726285126184274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_82
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 156
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79d59f0b9be7c350800000000000000
+      internalID: 6037052876727376253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_83
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 130
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94b41404becaea00800000000000000
+      internalID: 786668357487473823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_84
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1972
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b4a5ea450ba1b50800000000000000
+      internalID: 6564753284594813836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_85
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1989
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bf73bd02cb52640800000000000000
+      internalID: 5054653006096104213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_86
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 533
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6e19866429f74c0800000000000000
+      internalID: -4287547489133664562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_87
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 154
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2748363b540a62160800000000000000
+      internalID: 7000458892016845938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_88
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 615
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25aa6f6ab1df29fe0800000000000000
+      internalID: -1183605456837891502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_89
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 609
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb4283b461d32600800000000000000
+      internalID: 442427418851036141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_90
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 557
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfdd0f86fbf256a0800000000000000
+      internalID: -6461825478942662721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_91
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 2040
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a7461e553d01f20800000000000000
+      internalID: 3391442885217122839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_92
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 527
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b085022cb3979120800000000000000
+      internalID: 2420565760968851636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_93
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 122
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d466a0d7869e1d00800000000000000
+      internalID: 945358481859699922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_94
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 618
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2e4dafa149c6c20800000000000000
+      internalID: 3201096278751896237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_95
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 603
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5624b26f4b45a02b0800000000000000
+      internalID: -5617584448990395803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_96
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 2018
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e292133ceedd0780800000000000000
+      internalID: -8715064597841538332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_97
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1999
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc305cb62fc22c00800000000000000
+      internalID: 874489042938379476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_98
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 544
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1478603414bba30800000000000000
+      internalID: 4232048030972854763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_99
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 525
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776b8719df11bc8d0800000000000000
+      internalID: -2825144560479848841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_100
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 563
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0132bd4201c23bb90800000000000000
+      internalID: -7227384529150074096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_101
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 650
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f94ebda2db5f6a80800000000000000
+      internalID: -8471451413644424715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_102
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 548
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7df1dfcf1ae63d0800000000000000
+      internalID: -3211451376318031953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_103
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 1960
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a5b1666e3f67fd0800000000000000
+      internalID: -2344418385118668134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_104
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 539
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa712478eafb9110800000000000000
+      internalID: 1268883596322634412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_105
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94168e6a6a4e00120800000000000000
+      internalID: 2378152007667573065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_106
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1836
+        width: 351
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d54bbde4e2a7ed0800000000000000
+      internalID: -2415567333902492326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_107
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 2034
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ed9207d418268e0800000000000000
+      internalID: -1701655539598369212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_108
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 618
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a981cf1d7c74040800000000000000
+      internalID: 4631890446465407559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_109
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 150
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56650f9ab9752b6f0800000000000000
+      internalID: -670377068442134939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_110
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 644
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc4a579cc9a6bc00800000000000000
+      internalID: 916106270394174684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_111
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 302
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b9d4331adf153a0800000000000000
+      internalID: -6678277903621448958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_112
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 159
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a730e5deb2bf18260800000000000000
+      internalID: 7098230653797139322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_113
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 129
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a150cf329ee617f0800000000000000
+      internalID: -642063584951512665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_114
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 177
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6732df2ef6ad0dab0800000000000000
+      internalID: -4985244613414673546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_115
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 658
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b93dced0de940a0800000000000000
+      internalID: -6896720710277555399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_116
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 651
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d76571e0e98730c0800000000000000
+      internalID: -4596053295760054311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_117
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c05a5088853f020800000000000000
+      internalID: 2374338769787882599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_118
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 147
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7380f5bd1b77f650800000000000000
+      internalID: 6266612774046040958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_119
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 496
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56315b39489bd2760800000000000000
+      internalID: 7434802538923496293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_120
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 97
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb9a30d1bc02ba80800000000000000
+      internalID: -8452679592778753054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_121
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 1986
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15707afcb6c40a110800000000000000
+      internalID: 1270099120847521617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_122
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12caad5de1d27f20800000000000000
+      internalID: 3419025884536554012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_123
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 91
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbc7b9f6365f9c20800000000000000
+      internalID: 3215383453083618270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_124
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 489
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c927d5032a223e670800000000000000
+      internalID: 8566728996180292252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_125
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 178
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ba66fafd6f92490800000000000000
+      internalID: -7770408241470198910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_126
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 656
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9044e172bef149800800000000000000
+      internalID: 618154143690671113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_127
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 204
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9ea457f7743e7d0800000000000000
+      internalID: -2890387923087464007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_128
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 164
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cbba007cce5e650800000000000000
+      internalID: 6261671196382444633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_129
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 138
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b073b9da8968be0800000000000000
+      internalID: -1475323956516418744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_130
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 526
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c323551e24d482290800000000000000
+      internalID: -7914991395460009412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_131
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 657
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d14f4a69ded865f0800000000000000
+      internalID: -763115111466450473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_132
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 519
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8685096de7371d830800000000000000
+      internalID: 4094180524859349096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_133
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 671
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c120c4930ead740800000000000000
+      internalID: 5177697258308770822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_134
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 547
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefdaa9a4404c4250800000000000000
+      internalID: 5930185472988602348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_135
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 1972
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91dfd187825fb6a50800000000000000
+      internalID: 6515570840084282649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_136
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 676
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b334aa9833ff2a080800000000000000
+      internalID: -9177492493809597637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_137
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 679
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004e56c09f41d9730800000000000000
+      internalID: 4007382303317025792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_138
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 661
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11452c9d96c683380800000000000000
+      internalID: -8991317454164437999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_139
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 163
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a2b35016cb83bf0800000000000000
+      internalID: -344318246608229838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_140
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 704
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29b54a4461edd010800000000000000
+      internalID: 1215375295318964522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_141
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 550
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc99fbfdb46d33470800000000000000
+      internalID: 8373271753576651213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_142
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 170
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dfd5119b5d8a840800000000000000
+      internalID: 5235669557655240009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_143
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 294
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a03c243bee087f0800000000000000
+      internalID: -612227095635752295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_144
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 133
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a079b925cd54c26f0800000000000000
+      internalID: -708114228822960374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_145
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 696
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591a98fe6fe2e9640800000000000000
+      internalID: 5088556267090846101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_146
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 662
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2562ec8991e69ce20800000000000000
+      internalID: 3371346852280411730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_147
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 203
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fa3dd331d6271b0800000000000000
+      internalID: -5660341852242202757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_148
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 610
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fa5714acfd1d110800000000000000
+      internalID: 1284053428551921547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_149
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 568
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c5f8a2de7b0b3d0800000000000000
+      internalID: -3192849906556511147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_150
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f21c681ae0fd920800000000000000
+      internalID: 3017146362274852682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_151
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 460
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162cc85df89ab8e00800000000000000
+      internalID: 1048117773521961569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_152
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 670
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2205857dd84b4ea40800000000000000
+      internalID: 5396636774792974370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_153
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 302
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ed880e99139fff0800000000000000
+      internalID: -1915787870151154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_154
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 544
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a689358854b97330800000000000000
+      internalID: 3709194060401575587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_155
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 678
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3773f9faa43bf3cb0800000000000000
+      internalID: -4881986337690929293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_156
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 461
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e891389b013b0770800000000000000
+      internalID: 8578003841125030115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_157
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 700
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddc72e2fc43b6ce0800000000000000
+      internalID: -1410975993813283372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_158
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 102
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e0e915e1437e290800000000000000
+      internalID: -7861257319728935375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_159
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 488
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9584b5aa4056e6630800000000000000
+      internalID: 3922183396198664281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_160
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 678
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d863703325bf01cd0800000000000000
+      internalID: -2589293455276034419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_161
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 129
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bc5f1b1b1375940800000000000000
+      internalID: 5284747327007214376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_162
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 196
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13819205ed71363d0800000000000000
+      internalID: -3214699465417353167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_163
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 128
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adceef0b121a59d0800000000000000
+      internalID: -2784893512134505056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_164
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 677
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ac40500258e0700800000000000000
+      internalID: 508490180509092435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_165
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 131
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123731ba932b93790800000000000000
+      internalID: -7549807339556867295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_166
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 97
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27644e311a53cd70800000000000000
+      internalID: 9062185905305184042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_167
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 0
+        width: 392
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543a7caff33290a50800000000000000
+      internalID: 6487755495901209413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_168
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 3
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edfa9521a52962a0800000000000000
+      internalID: -6743817592959730203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_169
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 960
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5790ff65a821f360800000000000000
+      internalID: 7201581970154887002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_170
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 837
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e79f5bb62f5bf90800000000000000
+      internalID: -6938373106465931672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_171
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 257
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e560deb4535213d90800000000000000
+      internalID: -7119868625058724258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_172
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 241
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35cfaa6b03829b70800000000000000
+      internalID: 8904323498322675002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_173
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 89
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068cc294dce77fb70800000000000000
+      internalID: 8932747806073735264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_174
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 1997
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6eaf08f72842e60800000000000000
+      internalID: 7936611927470040762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_175
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 2033
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e3c3f42cb3b7960800000000000000
+      internalID: 7600734501856886367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_176
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 2015
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c429478446d2210800000000000000
+      internalID: 1309813328990850137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_177
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 2026
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0936229ec8d14370800000000000000
+      internalID: 8305157569574746380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_178
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 2034
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6fe83c82745c730800000000000000
+      internalID: 4018696482903226056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_179
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 2003
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9c6a53369399c60800000000000000
+      internalID: 7825348925797616093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_180
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 1990
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc1f3da3564fc490800000000000000
+      internalID: -7723877510714286899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_181
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 2018
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba64ae9eb48fd9e0800000000000000
+      internalID: -1594409788825638214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_182
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 1962
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d36695babceefe0800000000000000
+      internalID: -1157764117387920125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_183
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 2028
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4602202774523c0800000000000000
+      internalID: -4385020107187788547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_184
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 2006
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ba618d80ef33e40800000000000000
+      internalID: 5635126872709180233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_185
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 2033
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0c563dbc1571c10800000000000000
+      internalID: 2024176493393199273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_186
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 2042
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7135e7be43d3600800000000000000
+      internalID: 449573723848251299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_187
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 2026
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ebe623ddeafd010800000000000000
+      internalID: 1215882689470447208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_188
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 1906
+        width: 41
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fc5128eb88535f0800000000000000
+      internalID: -777565008843911416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_189
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 2040
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce27eb9b8331c51b0800000000000000
+      internalID: -5666633096783564052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_190
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 2002
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d360d0ab48ef34280800000000000000
+      internalID: -9060118179328752067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_191
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 2009
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a339452f05becc80800000000000000
+      internalID: -8300497986542554199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_192
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 1990
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c7d9ec3fffd7fe0800000000000000
+      internalID: -1189513303947379659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_193
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 2035
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613aa157c3d8af870800000000000000
+      internalID: 8717435319531250454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_194
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1984
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b31ed0eb56305ce0800000000000000
+      internalID: -1418574114379131983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_195
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 2041
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80a908cd385ca830800000000000000
+      internalID: 4083735984490520714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_196
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 2010
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1682805c13d84680800000000000000
+      internalID: -8770528155740764645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_197
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 2028
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d18ed91dd197f00800000000000000
+      internalID: 1114955168885513487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_198
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 2034
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea77ac6776210b420800000000000000
+      internalID: 2643633216850393006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_199
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 2022
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a628064f88274df0800000000000000
+      internalID: -196143462946953561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_200
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 2034
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb7afbcfe08bd010800000000000000
+      internalID: 1214706291914210246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_201
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 1952
+        width: 33
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe1b34d90018a5f0800000000000000
+      internalID: -745328103928422658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_202
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2031
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a24b4327d47062f0800000000000000
+      internalID: -981656251407842648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_203
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1998
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a26c942c4587cd0800000000000000
+      internalID: -2560203194722014691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_204
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 2031
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56886652f6f29da0800000000000000
+      internalID: -5939413437856053670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_ink_bottle_205
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1982
+        width: 28
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e8095e3e18df790800000000000000
+      internalID: -7494691389065621964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop_ink_bottle_0: -3548044937520909124
+      prop_ink_bottle_1: 1466409471541743310
+      prop_ink_bottle_10: -7874817613614653048
+      prop_ink_bottle_100: -7227384529150074096
+      prop_ink_bottle_101: -8471451413644424715
+      prop_ink_bottle_102: -3211451376318031953
+      prop_ink_bottle_103: -2344418385118668134
+      prop_ink_bottle_104: 1268883596322634412
+      prop_ink_bottle_105: 2378152007667573065
+      prop_ink_bottle_106: -2415567333902492326
+      prop_ink_bottle_107: -1701655539598369212
+      prop_ink_bottle_108: 4631890446465407559
+      prop_ink_bottle_109: -670377068442134939
+      prop_ink_bottle_11: 1782729095966190721
+      prop_ink_bottle_110: 916106270394174684
+      prop_ink_bottle_111: -6678277903621448958
+      prop_ink_bottle_112: 7098230653797139322
+      prop_ink_bottle_113: -642063584951512665
+      prop_ink_bottle_114: -4985244613414673546
+      prop_ink_bottle_115: -6896720710277555399
+      prop_ink_bottle_116: -4596053295760054311
+      prop_ink_bottle_117: 2374338769787882599
+      prop_ink_bottle_118: 6266612774046040958
+      prop_ink_bottle_119: 7434802538923496293
+      prop_ink_bottle_12: 5087789974979448882
+      prop_ink_bottle_120: -8452679592778753054
+      prop_ink_bottle_121: 1270099120847521617
+      prop_ink_bottle_122: 3419025884536554012
+      prop_ink_bottle_123: 3215383453083618270
+      prop_ink_bottle_124: 8566728996180292252
+      prop_ink_bottle_125: -7770408241470198910
+      prop_ink_bottle_126: 618154143690671113
+      prop_ink_bottle_127: -2890387923087464007
+      prop_ink_bottle_128: 6261671196382444633
+      prop_ink_bottle_129: -1475323956516418744
+      prop_ink_bottle_13: -1520179443133902071
+      prop_ink_bottle_130: -7914991395460009412
+      prop_ink_bottle_131: -763115111466450473
+      prop_ink_bottle_132: 4094180524859349096
+      prop_ink_bottle_133: 5177697258308770822
+      prop_ink_bottle_134: 5930185472988602348
+      prop_ink_bottle_135: 6515570840084282649
+      prop_ink_bottle_136: -9177492493809597637
+      prop_ink_bottle_137: 4007382303317025792
+      prop_ink_bottle_138: -8991317454164437999
+      prop_ink_bottle_139: -344318246608229838
+      prop_ink_bottle_14: -1478412559974820827
+      prop_ink_bottle_140: 1215375295318964522
+      prop_ink_bottle_141: 8373271753576651213
+      prop_ink_bottle_142: 5235669557655240009
+      prop_ink_bottle_143: -612227095635752295
+      prop_ink_bottle_144: -708114228822960374
+      prop_ink_bottle_145: 5088556267090846101
+      prop_ink_bottle_146: 3371346852280411730
+      prop_ink_bottle_147: -5660341852242202757
+      prop_ink_bottle_148: 1284053428551921547
+      prop_ink_bottle_149: -3192849906556511147
+      prop_ink_bottle_15: -6161514493999981364
+      prop_ink_bottle_150: 3017146362274852682
+      prop_ink_bottle_151: 1048117773521961569
+      prop_ink_bottle_152: 5396636774792974370
+      prop_ink_bottle_153: -1915787870151154
+      prop_ink_bottle_154: 3709194060401575587
+      prop_ink_bottle_155: -4881986337690929293
+      prop_ink_bottle_156: 8578003841125030115
+      prop_ink_bottle_157: -1410975993813283372
+      prop_ink_bottle_158: -7861257319728935375
+      prop_ink_bottle_159: 3922183396198664281
+      prop_ink_bottle_16: 7711962503220297281
+      prop_ink_bottle_160: -2589293455276034419
+      prop_ink_bottle_161: 5284747327007214376
+      prop_ink_bottle_162: -3214699465417353167
+      prop_ink_bottle_163: -2784893512134505056
+      prop_ink_bottle_164: 508490180509092435
+      prop_ink_bottle_165: -7549807339556867295
+      prop_ink_bottle_166: 9062185905305184042
+      prop_ink_bottle_167: 6487755495901209413
+      prop_ink_bottle_168: -6743817592959730203
+      prop_ink_bottle_169: 7201581970154887002
+      prop_ink_bottle_17: 2774474605940975108
+      prop_ink_bottle_170: -6938373106465931672
+      prop_ink_bottle_171: -7119868625058724258
+      prop_ink_bottle_172: 8904323498322675002
+      prop_ink_bottle_173: 8932747806073735264
+      prop_ink_bottle_174: 7936611927470040762
+      prop_ink_bottle_175: 7600734501856886367
+      prop_ink_bottle_176: 1309813328990850137
+      prop_ink_bottle_177: 8305157569574746380
+      prop_ink_bottle_178: 4018696482903226056
+      prop_ink_bottle_179: 7825348925797616093
+      prop_ink_bottle_18: -8770586785860621589
+      prop_ink_bottle_180: -7723877510714286899
+      prop_ink_bottle_181: -1594409788825638214
+      prop_ink_bottle_182: -1157764117387920125
+      prop_ink_bottle_183: -4385020107187788547
+      prop_ink_bottle_184: 5635126872709180233
+      prop_ink_bottle_185: 2024176493393199273
+      prop_ink_bottle_186: 449573723848251299
+      prop_ink_bottle_187: 1215882689470447208
+      prop_ink_bottle_188: -777565008843911416
+      prop_ink_bottle_189: -5666633096783564052
+      prop_ink_bottle_19: 5688895375277161258
+      prop_ink_bottle_190: -9060118179328752067
+      prop_ink_bottle_191: -8300497986542554199
+      prop_ink_bottle_192: -1189513303947379659
+      prop_ink_bottle_193: 8717435319531250454
+      prop_ink_bottle_194: -1418574114379131983
+      prop_ink_bottle_195: 4083735984490520714
+      prop_ink_bottle_196: -8770528155740764645
+      prop_ink_bottle_197: 1114955168885513487
+      prop_ink_bottle_198: 2643633216850393006
+      prop_ink_bottle_199: -196143462946953561
+      prop_ink_bottle_2: -9026397071614508317
+      prop_ink_bottle_20: 4400297613591653096
+      prop_ink_bottle_200: 1214706291914210246
+      prop_ink_bottle_201: -745328103928422658
+      prop_ink_bottle_202: -981656251407842648
+      prop_ink_bottle_203: -2560203194722014691
+      prop_ink_bottle_204: -5939413437856053670
+      prop_ink_bottle_205: -7494691389065621964
+      prop_ink_bottle_21: 112098761121477618
+      prop_ink_bottle_22: -5028234841734426895
+      prop_ink_bottle_23: -4608658848962733239
+      prop_ink_bottle_24: -6570597991824485819
+      prop_ink_bottle_25: 3374956632131434336
+      prop_ink_bottle_26: 5803600690109165714
+      prop_ink_bottle_27: -3603459886366593267
+      prop_ink_bottle_28: -6891892324431935641
+      prop_ink_bottle_29: -1544643887570657733
+      prop_ink_bottle_3: -3571512841788309436
+      prop_ink_bottle_30: -911984499957521605
+      prop_ink_bottle_31: -4783843499411785452
+      prop_ink_bottle_32: 6983789469391173358
+      prop_ink_bottle_33: -3422854920410637811
+      prop_ink_bottle_34: -402293256613880531
+      prop_ink_bottle_35: -3621065496333636822
+      prop_ink_bottle_36: 8647948211271454732
+      prop_ink_bottle_37: 61092103488803752
+      prop_ink_bottle_38: 1192235665216830965
+      prop_ink_bottle_39: 4007651773927278203
+      prop_ink_bottle_4: -8967748016075782263
+      prop_ink_bottle_40: 5329623390365605980
+      prop_ink_bottle_41: 6692098307864716503
+      prop_ink_bottle_42: -7782596342885813690
+      prop_ink_bottle_43: -6318995303651370590
+      prop_ink_bottle_44: 8183762872563952433
+      prop_ink_bottle_45: -7102098559387226149
+      prop_ink_bottle_46: 7084453085613061900
+      prop_ink_bottle_47: -7456703828380414665
+      prop_ink_bottle_48: -199025233896986906
+      prop_ink_bottle_49: -2613608386008075872
+      prop_ink_bottle_5: -7086795225581013000
+      prop_ink_bottle_50: 2229414724492591328
+      prop_ink_bottle_51: 1491040110611286703
+      prop_ink_bottle_52: 7587138146962423323
+      prop_ink_bottle_53: 2097021144942949932
+      prop_ink_bottle_54: -1170750528007941143
+      prop_ink_bottle_55: -3811964248115886769
+      prop_ink_bottle_56: -7538936127575326407
+      prop_ink_bottle_57: -5419537684239971388
+      prop_ink_bottle_58: -7053419105782255471
+      prop_ink_bottle_59: 7157317015130106510
+      prop_ink_bottle_6: -2492301840186258773
+      prop_ink_bottle_60: -7141207733370521485
+      prop_ink_bottle_61: -4373203994154330055
+      prop_ink_bottle_62: -2104878530414138561
+      prop_ink_bottle_63: -7114563431388947903
+      prop_ink_bottle_64: 8811855713728634420
+      prop_ink_bottle_65: -7674052857135566365
+      prop_ink_bottle_66: -3585621870647573196
+      prop_ink_bottle_67: 3558911194794610673
+      prop_ink_bottle_68: -478053171096554847
+      prop_ink_bottle_69: 7919002185511163820
+      prop_ink_bottle_7: 1369665377079267136
+      prop_ink_bottle_70: 4246408002220486562
+      prop_ink_bottle_71: 8905558320380454374
+      prop_ink_bottle_72: 7888645837209231022
+      prop_ink_bottle_73: 7031807867129337667
+      prop_ink_bottle_74: -4622966449912397912
+      prop_ink_bottle_75: -6530958027143470351
+      prop_ink_bottle_76: -7669313675165819151
+      prop_ink_bottle_77: -6386409256431321492
+      prop_ink_bottle_78: -3569223389067811390
+      prop_ink_bottle_79: -3714976947703449133
+      prop_ink_bottle_8: -7431054528581697407
+      prop_ink_bottle_80: 1588108672760859964
+      prop_ink_bottle_81: -6869726285126184274
+      prop_ink_bottle_82: 6037052876727376253
+      prop_ink_bottle_83: 786668357487473823
+      prop_ink_bottle_84: 6564753284594813836
+      prop_ink_bottle_85: 5054653006096104213
+      prop_ink_bottle_86: -4287547489133664562
+      prop_ink_bottle_87: 7000458892016845938
+      prop_ink_bottle_88: -1183605456837891502
+      prop_ink_bottle_89: 442427418851036141
+      prop_ink_bottle_9: -4507782629931742121
+      prop_ink_bottle_90: -6461825478942662721
+      prop_ink_bottle_91: 3391442885217122839
+      prop_ink_bottle_92: 2420565760968851636
+      prop_ink_bottle_93: 945358481859699922
+      prop_ink_bottle_94: 3201096278751896237
+      prop_ink_bottle_95: -5617584448990395803
+      prop_ink_bottle_96: -8715064597841538332
+      prop_ink_bottle_97: 874489042938379476
+      prop_ink_bottle_98: 4232048030972854763
+      prop_ink_bottle_99: -2825144560479848841
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

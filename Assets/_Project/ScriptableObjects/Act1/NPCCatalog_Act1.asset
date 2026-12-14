@@ -756,3 +756,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7e62f80861df06146878466274b49390, type: 3}
   - {fileID: 21300000, guid: 86be59b617aa9db46b415ab209bbef56, type: 3}
   - {fileID: 21300000, guid: 1c39d8fbaf2db91409aa30c74a5d3a40, type: 3}
+  relicPocketWatch: {fileID: 21300000, guid: 8e3f0f5e543053b489d71fa4a7ece70a, type: 3}
+  relicInsulin: {fileID: 21300000, guid: baf72c01af3af0d45b4e833d8a58348a, type: 3}
+  relicGoldRing: {fileID: 21300000, guid: dea39ed78b423dc429650a5f87970231, type: 3}
+  relicArchiveKey: {fileID: 21300000, guid: 70f82df79a36c964e8c7035e9a2dad7e, type: 3}
+  relicBurnedNotebook: {fileID: 21300000, guid: 0194bc1ee50a6074785db0d3178c2156, type: 3}
+  relicGenericLocket: {fileID: 21300000, guid: 12838d280e8b52341b4f93547e3d25aa, type: 3}

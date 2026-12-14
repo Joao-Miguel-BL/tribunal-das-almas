@@ -1,0 +1,3653 @@
+fileFormatVersion: 2
+guid: 0247d4be067142e49abd22e4b1ac4823
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4447990238426622594
+    second: prop_stamp_repouso_0
+  - first:
+      213: 5050973370397932809
+    second: prop_stamp_repouso_1
+  - first:
+      213: -1142269802913569886
+    second: prop_stamp_repouso_2
+  - first:
+      213: -7751297703749369797
+    second: prop_stamp_repouso_3
+  - first:
+      213: -6371318531883951517
+    second: prop_stamp_repouso_4
+  - first:
+      213: -4364319336504912189
+    second: prop_stamp_repouso_5
+  - first:
+      213: 475108843139674991
+    second: prop_stamp_repouso_6
+  - first:
+      213: 2358990938719632073
+    second: prop_stamp_repouso_7
+  - first:
+      213: 8968963307636829785
+    second: prop_stamp_repouso_8
+  - first:
+      213: -8828075321864731761
+    second: prop_stamp_repouso_9
+  - first:
+      213: 7869771765152728898
+    second: prop_stamp_repouso_10
+  - first:
+      213: 8790791707445529894
+    second: prop_stamp_repouso_11
+  - first:
+      213: 4477477797474511068
+    second: prop_stamp_repouso_12
+  - first:
+      213: -1144268923156481382
+    second: prop_stamp_repouso_13
+  - first:
+      213: 3364800723712030555
+    second: prop_stamp_repouso_14
+  - first:
+      213: -8970918441473432685
+    second: prop_stamp_repouso_15
+  - first:
+      213: 7100198042107151185
+    second: prop_stamp_repouso_16
+  - first:
+      213: 1083439311902269696
+    second: prop_stamp_repouso_17
+  - first:
+      213: -1970033665947032233
+    second: prop_stamp_repouso_18
+  - first:
+      213: -280874381914242358
+    second: prop_stamp_repouso_19
+  - first:
+      213: -3907919635383240982
+    second: prop_stamp_repouso_20
+  - first:
+      213: 95073340302029941
+    second: prop_stamp_repouso_21
+  - first:
+      213: -3170887823038098795
+    second: prop_stamp_repouso_22
+  - first:
+      213: -2347791128912965210
+    second: prop_stamp_repouso_23
+  - first:
+      213: 2146780545354311557
+    second: prop_stamp_repouso_24
+  - first:
+      213: 5400400555406172932
+    second: prop_stamp_repouso_25
+  - first:
+      213: 2419854201076199258
+    second: prop_stamp_repouso_26
+  - first:
+      213: -3840466878389909642
+    second: prop_stamp_repouso_27
+  - first:
+      213: 50072345884224571
+    second: prop_stamp_repouso_28
+  - first:
+      213: 2976269404099853970
+    second: prop_stamp_repouso_29
+  - first:
+      213: -4345626019617743103
+    second: prop_stamp_repouso_30
+  - first:
+      213: -1186259400312288625
+    second: prop_stamp_repouso_31
+  - first:
+      213: -4184194624965259501
+    second: prop_stamp_repouso_32
+  - first:
+      213: 7709773003943934563
+    second: prop_stamp_repouso_33
+  - first:
+      213: -6566841708345526099
+    second: prop_stamp_repouso_34
+  - first:
+      213: -808598543926478284
+    second: prop_stamp_repouso_35
+  - first:
+      213: 5023163550119322302
+    second: prop_stamp_repouso_36
+  - first:
+      213: 7457200015721703993
+    second: prop_stamp_repouso_37
+  - first:
+      213: -5487656182488879759
+    second: prop_stamp_repouso_38
+  - first:
+      213: -5348218709795145498
+    second: prop_stamp_repouso_39
+  - first:
+      213: -8036635116950724297
+    second: prop_stamp_repouso_40
+  - first:
+      213: 8510391877964085803
+    second: prop_stamp_repouso_41
+  - first:
+      213: 8846793671500231009
+    second: prop_stamp_repouso_42
+  - first:
+      213: -1129575915794348902
+    second: prop_stamp_repouso_43
+  - first:
+      213: -3893897748474342361
+    second: prop_stamp_repouso_44
+  - first:
+      213: -5080632089218893723
+    second: prop_stamp_repouso_45
+  - first:
+      213: 5913156995570379129
+    second: prop_stamp_repouso_46
+  - first:
+      213: -5317264961246874510
+    second: prop_stamp_repouso_47
+  - first:
+      213: -2929059698753996900
+    second: prop_stamp_repouso_48
+  - first:
+      213: 4348134105815404530
+    second: prop_stamp_repouso_49
+  - first:
+      213: -6304069491847464383
+    second: prop_stamp_repouso_50
+  - first:
+      213: -6236651094576594518
+    second: prop_stamp_repouso_51
+  - first:
+      213: 2476406888451214474
+    second: prop_stamp_repouso_52
+  - first:
+      213: -9177673250528420460
+    second: prop_stamp_repouso_53
+  - first:
+      213: -5796008239724716806
+    second: prop_stamp_repouso_54
+  - first:
+      213: 8552149109795551239
+    second: prop_stamp_repouso_55
+  - first:
+      213: -185519165667453209
+    second: prop_stamp_repouso_56
+  - first:
+      213: -4549333632062663546
+    second: prop_stamp_repouso_57
+  - first:
+      213: 1439146232101270587
+    second: prop_stamp_repouso_58
+  - first:
+      213: -2635282224244508194
+    second: prop_stamp_repouso_59
+  - first:
+      213: 4924654383339473612
+    second: prop_stamp_repouso_60
+  - first:
+      213: 7670946148870782640
+    second: prop_stamp_repouso_61
+  - first:
+      213: -5302483049332725660
+    second: prop_stamp_repouso_62
+  - first:
+      213: 5302151624640304606
+    second: prop_stamp_repouso_63
+  - first:
+      213: -7385060390531337086
+    second: prop_stamp_repouso_64
+  - first:
+      213: -2333258277414852586
+    second: prop_stamp_repouso_65
+  - first:
+      213: 2895382848728216811
+    second: prop_stamp_repouso_66
+  - first:
+      213: 5758838354767995148
+    second: prop_stamp_repouso_67
+  - first:
+      213: -4506870087048856425
+    second: prop_stamp_repouso_68
+  - first:
+      213: -3060211597683439579
+    second: prop_stamp_repouso_69
+  - first:
+      213: -3317245791087308224
+    second: prop_stamp_repouso_70
+  - first:
+      213: 2077823720707257273
+    second: prop_stamp_repouso_71
+  - first:
+      213: 3299609763098947384
+    second: prop_stamp_repouso_72
+  - first:
+      213: -4909509979106302746
+    second: prop_stamp_repouso_73
+  - first:
+      213: -5417538897252031002
+    second: prop_stamp_repouso_74
+  - first:
+      213: -7834843259598440593
+    second: prop_stamp_repouso_75
+  - first:
+      213: -7740774420365311736
+    second: prop_stamp_repouso_76
+  - first:
+      213: 5250784565197029250
+    second: prop_stamp_repouso_77
+  - first:
+      213: -7994407869993789945
+    second: prop_stamp_repouso_78
+  - first:
+      213: 3908107630837994854
+    second: prop_stamp_repouso_79
+  - first:
+      213: -2882804581362906719
+    second: prop_stamp_repouso_80
+  - first:
+      213: -2763672099488146199
+    second: prop_stamp_repouso_81
+  - first:
+      213: -1641582781513887467
+    second: prop_stamp_repouso_82
+  - first:
+      213: 7584216008412982986
+    second: prop_stamp_repouso_83
+  - first:
+      213: -2284905321835225885
+    second: prop_stamp_repouso_84
+  - first:
+      213: 1709418485669830799
+    second: prop_stamp_repouso_85
+  - first:
+      213: -7347279124756638954
+    second: prop_stamp_repouso_86
+  - first:
+      213: -1788717874546320716
+    second: prop_stamp_repouso_87
+  - first:
+      213: -3396215149966576461
+    second: prop_stamp_repouso_88
+  - first:
+      213: -8398582243328085006
+    second: prop_stamp_repouso_89
+  - first:
+      213: 8649526068140290390
+    second: prop_stamp_repouso_90
+  - first:
+      213: 9101426395896780428
+    second: prop_stamp_repouso_91
+  - first:
+      213: 6384957978134523628
+    second: prop_stamp_repouso_92
+  - first:
+      213: -3143378571719899509
+    second: prop_stamp_repouso_93
+  - first:
+      213: -1941135578961210446
+    second: prop_stamp_repouso_94
+  - first:
+      213: -6680338292656430552
+    second: prop_stamp_repouso_95
+  - first:
+      213: -4692045855863832255
+    second: prop_stamp_repouso_96
+  - first:
+      213: 6122852413326890679
+    second: prop_stamp_repouso_97
+  - first:
+      213: -100851951149854883
+    second: prop_stamp_repouso_98
+  - first:
+      213: 7045136000687315568
+    second: prop_stamp_repouso_99
+  - first:
+      213: -262932835388484733
+    second: prop_stamp_repouso_100
+  - first:
+      213: -5416187078457311611
+    second: prop_stamp_repouso_101
+  - first:
+      213: -4045969837693671458
+    second: prop_stamp_repouso_102
+  - first:
+      213: 8416647694260328332
+    second: prop_stamp_repouso_103
+  - first:
+      213: 7074164019214549218
+    second: prop_stamp_repouso_104
+  - first:
+      213: -4325437822795866970
+    second: prop_stamp_repouso_105
+  - first:
+      213: -7725673716324865251
+    second: prop_stamp_repouso_106
+  - first:
+      213: -5958609543011297646
+    second: prop_stamp_repouso_107
+  - first:
+      213: 5310727262195991491
+    second: prop_stamp_repouso_108
+  - first:
+      213: 8329824268311640257
+    second: prop_stamp_repouso_109
+  - first:
+      213: 4527365872345643906
+    second: prop_stamp_repouso_110
+  - first:
+      213: 7864749037344138955
+    second: prop_stamp_repouso_111
+  - first:
+      213: 7071115919509039173
+    second: prop_stamp_repouso_112
+  - first:
+      213: 5687547062242547525
+    second: prop_stamp_repouso_113
+  - first:
+      213: 3586336271836800819
+    second: prop_stamp_repouso_114
+  - first:
+      213: 3360676741582746961
+    second: prop_stamp_repouso_115
+  - first:
+      213: -8911186698860238028
+    second: prop_stamp_repouso_116
+  - first:
+      213: -859206947924637659
+    second: prop_stamp_repouso_117
+  - first:
+      213: -4208356453867538741
+    second: prop_stamp_repouso_118
+  - first:
+      213: -707488115425674986
+    second: prop_stamp_repouso_119
+  - first:
+      213: 3773746954293027594
+    second: prop_stamp_repouso_120
+  - first:
+      213: 4994065409825845999
+    second: prop_stamp_repouso_121
+  - first:
+      213: 1161448726255589326
+    second: prop_stamp_repouso_122
+  - first:
+      213: 4514706120933180583
+    second: prop_stamp_repouso_123
+  - first:
+      213: 4075558987586087215
+    second: prop_stamp_repouso_124
+  - first:
+      213: -7676854687719496858
+    second: prop_stamp_repouso_125
+  - first:
+      213: -7748147632168792683
+    second: prop_stamp_repouso_126
+  - first:
+      213: -2057467816394768563
+    second: prop_stamp_repouso_127
+  - first:
+      213: -3030947669414526121
+    second: prop_stamp_repouso_128
+  - first:
+      213: 3921420807691589941
+    second: prop_stamp_repouso_129
+  - first:
+      213: 873843555102715677
+    second: prop_stamp_repouso_130
+  - first:
+      213: -2940113671083687876
+    second: prop_stamp_repouso_131
+  - first:
+      213: 1675847199408490836
+    second: prop_stamp_repouso_132
+  - first:
+      213: -4639618927504211655
+    second: prop_stamp_repouso_133
+  - first:
+      213: 5243875020944300783
+    second: prop_stamp_repouso_134
+  - first:
+      213: -7994449952896638205
+    second: prop_stamp_repouso_135
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop_stamp_repouso_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e751d22d1709542c0800000000000000
+      internalID: -4447990238426622594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_1
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 2040
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90db688e489a81640800000000000000
+      internalID: 5050973370397932809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_2
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 2032
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a36eaf8aa7d520f0800000000000000
+      internalID: -1142269802913569886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_3
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 2022
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30c7bb7ecbdd6490800000000000000
+      internalID: -7751297703749369797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1551
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a913c4d878497a0800000000000000
+      internalID: -6371318531883951517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_5
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1554
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c69145cfa2de63c0800000000000000
+      internalID: -4364319336504912189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1551
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63bcf0c9fce79600800000000000000
+      internalID: 475108843139674991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_7
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 1088
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cabfb2a2c1dcb020800000000000000
+      internalID: 2358990938719632073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_8
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 900
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ea433db98287c70800000000000000
+      internalID: 8968963307636829785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 805
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f834cd594406c7580800000000000000
+      internalID: -8828075321864731761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_10
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 536
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247c35d79bb073d60800000000000000
+      internalID: 7869771765152728898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_11
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d8db87b7a2ff970800000000000000
+      internalID: 8790791707445529894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_12
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 502
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8aa288552332e30800000000000000
+      internalID: 4477477797474511068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_13
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 380
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a3dbb1a7dbe10f0800000000000000
+      internalID: -1144268923156481382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_14
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 372
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5735d44e6c22be20800000000000000
+      internalID: 3364800723712030555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_15
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 334
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393a9fa1535e08380800000000000000
+      internalID: -8970918441473432685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_16
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 332
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15388b63088f88260800000000000000
+      internalID: 7100198042107151185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_17
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 322
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001e0a95056290f00800000000000000
+      internalID: 1083439311902269696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_18
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 288
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755aaa981d809a4e0800000000000000
+      internalID: -1970033665947032233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_19
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 281
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac28e7fdc322a1cf0800000000000000
+      internalID: -280874381914242358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_20
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 258
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae63532fbc744c9c0800000000000000
+      internalID: -3907919635383240982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_21
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 163
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574ff4403b4c15100800000000000000
+      internalID: 95073340302029941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_22
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 150
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592d335335ebef3d0800000000000000
+      internalID: -3170887823038098795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_23
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 131
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1545a4868fa6fd0800000000000000
+      internalID: -2347791128912965210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_24
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 133
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58720982885eacd10800000000000000
+      internalID: 2146780545354311557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_25
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 134
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403aecd41b312fa40800000000000000
+      internalID: 5400400555406172932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_26
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 131
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f226f239c059120800000000000000
+      internalID: 2419854201076199258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_27
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 139
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6778ae5c8bbe3bac0800000000000000
+      internalID: -3840466878389909642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_28
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 132
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cef758884e1b000800000000000000
+      internalID: 50072345884224571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_29
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 121
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e3c3b0145dd4920800000000000000
+      internalID: 2976269404099853970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_30
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 122
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f5df5c82c31b3c0800000000000000
+      internalID: -4345626019617743103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_31
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 120
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a0be84c5f898fe0800000000000000
+      internalID: -1186259400312288625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_32
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 115
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fc8db4821cee5c0800000000000000
+      internalID: -4184194624965259501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_33
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 126
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a79fee2bd9efa60800000000000000
+      internalID: 7709773003943934563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_34
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 119
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da878d54244edd4a0800000000000000
+      internalID: -6566841708345526099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_35
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 116
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a3d5f88e747c4f0800000000000000
+      internalID: -808598543926478284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_36
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 98
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb26d8d82acd5b540800000000000000
+      internalID: 5023163550119322302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_37
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 114
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a212487eb4d7760800000000000000
+      internalID: 7457200015721703993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_38
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 114
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d2641e6cde7d3b0800000000000000
+      internalID: -5487656182488879759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_39
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 107
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8ff856b6f47c5b0800000000000000
+      internalID: -5348218709795145498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_40
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 112
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731e8b8e0f2287090800000000000000
+      internalID: -8036635116950724297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_41
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 100
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a3b61b25cfa1670800000000000000
+      internalID: 8510391877964085803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_42
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 114
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161f1fec8ff16ca70800000000000000
+      internalID: 8846793671500231009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_43
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 112
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94cd3870b0f250f0800000000000000
+      internalID: -1129575915794348902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_44
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 99
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7245e76e0a816f9c0800000000000000
+      internalID: -3893897748474342361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_45
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 108
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56838af7808fd79b0800000000000000
+      internalID: -5080632089218893723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_46
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 98
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979a61e45f0cf0250800000000000000
+      internalID: 5913156995570379129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_47
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 114
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274bf3890b74536b0800000000000000
+      internalID: -5317264961246874510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_48
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 113
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97fad909b3e957d0800000000000000
+      internalID: -2929059698753996900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_49
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff43ec8eeca75c30800000000000000
+      internalID: 4348134105815404530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_50
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 106
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14afd0392327388a0800000000000000
+      internalID: -6304069491847464383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_51
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 111
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa106b76fd6f279a0800000000000000
+      internalID: -6236651094576594518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_52
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 99
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c0779c1f6fd5220800000000000000
+      internalID: 2476406888451214474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_53
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d16a5ddca52a080800000000000000
+      internalID: -9177673250528420460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_54
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 96
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc98fbe631709fa0800000000000000
+      internalID: -5796008239724716806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_55
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 94
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708798bdd465fa670800000000000000
+      internalID: 8552149109795551239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_56
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 101
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e65d5f3d47ec6df0800000000000000
+      internalID: -185519165667453209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_57
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 106
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684da204a258dd0c0800000000000000
+      internalID: -4549333632062663546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_58
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34fc388fdfd8f310800000000000000
+      internalID: 1439146232101270587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_59
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 98
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9310587c89d6bd0800000000000000
+      internalID: -2635282224244508194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_60
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 93
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca0588d113e75440800000000000000
+      internalID: 4924654383339473612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_61
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 101
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bef79641eca47a60800000000000000
+      internalID: 7670946148870782640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_62
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 95
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4682ef8a2cbc966b0800000000000000
+      internalID: -5302483049332725660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_63
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed512f38fc6059940800000000000000
+      internalID: 5302151624640304606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_64
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2847299d3bef28990800000000000000
+      internalID: -7385060390531337086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_65
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618a27575f99e9fd0800000000000000
+      internalID: -2333258277414852586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_66
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4343b4c577e2820800000000000000
+      internalID: 2895382848728216811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_67
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 87
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0167d6d8f08bef40800000000000000
+      internalID: 5758838354767995148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_68
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 97
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c7e94c8816471c0800000000000000
+      internalID: -4506870087048856425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_69
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 94
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5284c8ef3c1f785d0800000000000000
+      internalID: -3060211597683439579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_70
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 90
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042d49d4786c6f1d0800000000000000
+      internalID: -3317245791087308224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_71
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 89
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3f2aa4aa9e5dc10800000000000000
+      internalID: 2077823720707257273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_72
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 91
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f6ce2f8919acd20800000000000000
+      internalID: 3299609763098947384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_73
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 94
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4222a8faaeddbb0800000000000000
+      internalID: -4909509979106302746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_74
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 88
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e56e68831901d4b0800000000000000
+      internalID: -5417538897252031002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_75
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 98
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6775c0f09b054390800000000000000
+      internalID: -7834843259598440593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_76
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80102b35dae339490800000000000000
+      internalID: -7740774420365311736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_77
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 93
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f3ca00eb88ed840800000000000000
+      internalID: 5250784565197029250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_78
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 81
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706de6ff5682e0190800000000000000
+      internalID: -7994407869993789945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_79
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 78
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66597182f236c3630800000000000000
+      internalID: 3908107630837994854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_80
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 71
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9cefac1883ef7d0800000000000000
+      internalID: -2882804581362906719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_81
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 90
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecd95a3ed675a9d0800000000000000
+      internalID: -2763672099488146199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_82
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 72
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511977e582de739e0800000000000000
+      internalID: -1641582781513887467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_83
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 89
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace6949d64c804960800000000000000
+      internalID: 7584216008412982986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_84
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 86
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec9c9a37b26a40e0800000000000000
+      internalID: -2284905321835225885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_85
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 86
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8026da4e0319b710800000000000000
+      internalID: 1709418485669830799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_86
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 78
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613dc374098390a90800000000000000
+      internalID: -7347279124756638954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_87
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 78
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba5644f1923d27e0800000000000000
+      internalID: -1788717874546320716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_88
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 62
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b43175a0583ed0d0800000000000000
+      internalID: -3396215149966576461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_89
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 77
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3b68182fd327b80800000000000000
+      internalID: -8398582243328085006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_90
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651bbfeb12a490870800000000000000
+      internalID: 8649526068140290390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_91
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 77
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c869acce513ce4e70800000000000000
+      internalID: 9101426395896780428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_92
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 68
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee2180c37deb9850800000000000000
+      internalID: 6384957978134523628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_93
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 70
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b868f06e7d97064d0800000000000000
+      internalID: -3143378571719899509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_94
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 67
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3152bb973bf05e0800000000000000
+      internalID: -1941135578961210446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_95
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82226ce77bbaa43a0800000000000000
+      internalID: -6680338292656430552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_96
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1418463572182eeb0800000000000000
+      internalID: -4692045855863832255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_97
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b61e7464ddb8f450800000000000000
+      internalID: 6122852413326890679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_98
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 68
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fcecc4fa3b99ef0800000000000000
+      internalID: -100851951149854883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_99
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 67
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a984badd955c160800000000000000
+      internalID: 7045136000687315568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_100
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 65
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38312e2baffd95cf0800000000000000
+      internalID: -262932835388484733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_101
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 63
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ebd7f5c86d5d4b0800000000000000
+      internalID: -5416187078457311611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_102
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7e25c7ed3d9d7c0800000000000000
+      internalID: -4045969837693671458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_103
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 66
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c875fff0c70fdc470800000000000000
+      internalID: 8416647694260328332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_104
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 55
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e00228e1ba7c2260800000000000000
+      internalID: 7074164019214549218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_105
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 51
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac9632a735f8f3c0800000000000000
+      internalID: -4325437822795866970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_106
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 53
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b62e7ffa4e8c490800000000000000
+      internalID: -7725673716324865251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_107
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 48
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2961f81d034ce4da0800000000000000
+      internalID: -5958609543011297646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_108
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 56
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3cc2abe4e73b940800000000000000
+      internalID: 5310727262195991491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_109
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 55
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8b42ae90b799370800000000000000
+      internalID: 8329824268311640257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_110
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 36
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b736d164f64de30800000000000000
+      internalID: 4527365872345643906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_111
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 37
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc62e7a8493352d60800000000000000
+      internalID: 7864749037344138955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_112
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 46
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54822f3e676a12260800000000000000
+      internalID: 7071115919509039173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_113
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 37
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54798405be93eee40800000000000000
+      internalID: 5687547062242547525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_114
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 38
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3376ee786d935c130800000000000000
+      internalID: 3586336271836800819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_115
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 38
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155f4fad0b583ae20800000000000000
+      internalID: 3360676741582746961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_116
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 36
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bef3f29ea155480800000000000000
+      internalID: -8911186698860238028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_117
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 42
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528876845db7314f0800000000000000
+      internalID: -859206947924637659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_118
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 42
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6b00f1a1ae895c0800000000000000
+      internalID: -4208356453867538741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_119
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 33
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619fd35be4f7e26f0800000000000000
+      internalID: -707488115425674986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_120
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 32
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0329da5cda0f5430800000000000000
+      internalID: 3773746954293027594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_121
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe23cb1d70c7e4540800000000000000
+      internalID: 4994065409825845999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_122
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 34
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec75b41867b4e1010800000000000000
+      internalID: 1161448726255589326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_123
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 36
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4018b0c4577ae30800000000000000
+      internalID: 4514706120933180583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_124
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 37
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2928345e4b4f8830800000000000000
+      internalID: 4075558987586087215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_125
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 26
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663ef22d555567590800000000000000
+      internalID: -7676854687719496858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_126
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 33
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d8b4da7cc097490800000000000000
+      internalID: -7748147632168792683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_127
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 13
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fbdf20ce76273e0800000000000000
+      internalID: -2057467816394768563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_128
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 3
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753cfbf3729efe5d0800000000000000
+      internalID: -3030947669414526121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_129
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 17
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5395841b27fab6630800000000000000
+      internalID: 3921420807691589941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_130
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f69236514802c00800000000000000
+      internalID: 873843555102715677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_131
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 2
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3089cb813e9237d0800000000000000
+      internalID: -2940113671083687876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_132
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459839a162ec14710800000000000000
+      internalID: 1675847199408490836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_133
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 8
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931ceecca23cc9fb0800000000000000
+      internalID: -4639618927504211655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_134
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 8
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feadded5c8cf5c840800000000000000
+      internalID: 5243875020944300783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop_stamp_repouso_135
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30325fecf120e0190800000000000000
+      internalID: -7994449952896638205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop_stamp_repouso_0: -4447990238426622594
+      prop_stamp_repouso_1: 5050973370397932809
+      prop_stamp_repouso_10: 7869771765152728898
+      prop_stamp_repouso_100: -262932835388484733
+      prop_stamp_repouso_101: -5416187078457311611
+      prop_stamp_repouso_102: -4045969837693671458
+      prop_stamp_repouso_103: 8416647694260328332
+      prop_stamp_repouso_104: 7074164019214549218
+      prop_stamp_repouso_105: -4325437822795866970
+      prop_stamp_repouso_106: -7725673716324865251
+      prop_stamp_repouso_107: -5958609543011297646
+      prop_stamp_repouso_108: 5310727262195991491
+      prop_stamp_repouso_109: 8329824268311640257
+      prop_stamp_repouso_11: 8790791707445529894
+      prop_stamp_repouso_110: 4527365872345643906
+      prop_stamp_repouso_111: 7864749037344138955
+      prop_stamp_repouso_112: 7071115919509039173
+      prop_stamp_repouso_113: 5687547062242547525
+      prop_stamp_repouso_114: 3586336271836800819
+      prop_stamp_repouso_115: 3360676741582746961
+      prop_stamp_repouso_116: -8911186698860238028
+      prop_stamp_repouso_117: -859206947924637659
+      prop_stamp_repouso_118: -4208356453867538741
+      prop_stamp_repouso_119: -707488115425674986
+      prop_stamp_repouso_12: 4477477797474511068
+      prop_stamp_repouso_120: 3773746954293027594
+      prop_stamp_repouso_121: 4994065409825845999
+      prop_stamp_repouso_122: 1161448726255589326
+      prop_stamp_repouso_123: 4514706120933180583
+      prop_stamp_repouso_124: 4075558987586087215
+      prop_stamp_repouso_125: -7676854687719496858
+      prop_stamp_repouso_126: -7748147632168792683
+      prop_stamp_repouso_127: -2057467816394768563
+      prop_stamp_repouso_128: -3030947669414526121
+      prop_stamp_repouso_129: 3921420807691589941
+      prop_stamp_repouso_13: -1144268923156481382
+      prop_stamp_repouso_130: 873843555102715677
+      prop_stamp_repouso_131: -2940113671083687876
+      prop_stamp_repouso_132: 1675847199408490836
+      prop_stamp_repouso_133: -4639618927504211655
+      prop_stamp_repouso_134: 5243875020944300783
+      prop_stamp_repouso_135: -7994449952896638205
+      prop_stamp_repouso_14: 3364800723712030555
+      prop_stamp_repouso_15: -8970918441473432685
+      prop_stamp_repouso_16: 7100198042107151185
+      prop_stamp_repouso_17: 1083439311902269696
+      prop_stamp_repouso_18: -1970033665947032233
+      prop_stamp_repouso_19: -280874381914242358
+      prop_stamp_repouso_2: -1142269802913569886
+      prop_stamp_repouso_20: -3907919635383240982
+      prop_stamp_repouso_21: 95073340302029941
+      prop_stamp_repouso_22: -3170887823038098795
+      prop_stamp_repouso_23: -2347791128912965210
+      prop_stamp_repouso_24: 2146780545354311557
+      prop_stamp_repouso_25: 5400400555406172932
+      prop_stamp_repouso_26: 2419854201076199258
+      prop_stamp_repouso_27: -3840466878389909642
+      prop_stamp_repouso_28: 50072345884224571
+      prop_stamp_repouso_29: 2976269404099853970
+      prop_stamp_repouso_3: -7751297703749369797
+      prop_stamp_repouso_30: -4345626019617743103
+      prop_stamp_repouso_31: -1186259400312288625
+      prop_stamp_repouso_32: -4184194624965259501
+      prop_stamp_repouso_33: 7709773003943934563
+      prop_stamp_repouso_34: -6566841708345526099
+      prop_stamp_repouso_35: -808598543926478284
+      prop_stamp_repouso_36: 5023163550119322302
+      prop_stamp_repouso_37: 7457200015721703993
+      prop_stamp_repouso_38: -5487656182488879759
+      prop_stamp_repouso_39: -5348218709795145498
+      prop_stamp_repouso_4: -6371318531883951517
+      prop_stamp_repouso_40: -8036635116950724297
+      prop_stamp_repouso_41: 8510391877964085803
+      prop_stamp_repouso_42: 8846793671500231009
+      prop_stamp_repouso_43: -1129575915794348902
+      prop_stamp_repouso_44: -3893897748474342361
+      prop_stamp_repouso_45: -5080632089218893723
+      prop_stamp_repouso_46: 5913156995570379129
+      prop_stamp_repouso_47: -5317264961246874510
+      prop_stamp_repouso_48: -2929059698753996900
+      prop_stamp_repouso_49: 4348134105815404530
+      prop_stamp_repouso_5: -4364319336504912189
+      prop_stamp_repouso_50: -6304069491847464383
+      prop_stamp_repouso_51: -6236651094576594518
+      prop_stamp_repouso_52: 2476406888451214474
+      prop_stamp_repouso_53: -9177673250528420460
+      prop_stamp_repouso_54: -5796008239724716806
+      prop_stamp_repouso_55: 8552149109795551239
+      prop_stamp_repouso_56: -185519165667453209
+      prop_stamp_repouso_57: -4549333632062663546
+      prop_stamp_repouso_58: 1439146232101270587
+      prop_stamp_repouso_59: -2635282224244508194
+      prop_stamp_repouso_6: 475108843139674991
+      prop_stamp_repouso_60: 4924654383339473612
+      prop_stamp_repouso_61: 7670946148870782640
+      prop_stamp_repouso_62: -5302483049332725660
+      prop_stamp_repouso_63: 5302151624640304606
+      prop_stamp_repouso_64: -7385060390531337086
+      prop_stamp_repouso_65: -2333258277414852586
+      prop_stamp_repouso_66: 2895382848728216811
+      prop_stamp_repouso_67: 5758838354767995148
+      prop_stamp_repouso_68: -4506870087048856425
+      prop_stamp_repouso_69: -3060211597683439579
+      prop_stamp_repouso_7: 2358990938719632073
+      prop_stamp_repouso_70: -3317245791087308224
+      prop_stamp_repouso_71: 2077823720707257273
+      prop_stamp_repouso_72: 3299609763098947384
+      prop_stamp_repouso_73: -4909509979106302746
+      prop_stamp_repouso_74: -5417538897252031002
+      prop_stamp_repouso_75: -7834843259598440593
+      prop_stamp_repouso_76: -7740774420365311736
+      prop_stamp_repouso_77: 5250784565197029250
+      prop_stamp_repouso_78: -7994407869993789945
+      prop_stamp_repouso_79: 3908107630837994854
+      prop_stamp_repouso_8: 8968963307636829785
+      prop_stamp_repouso_80: -2882804581362906719
+      prop_stamp_repouso_81: -2763672099488146199
+      prop_stamp_repouso_82: -1641582781513887467
+      prop_stamp_repouso_83: 7584216008412982986
+      prop_stamp_repouso_84: -2284905321835225885
+      prop_stamp_repouso_85: 1709418485669830799
+      prop_stamp_repouso_86: -7347279124756638954
+      prop_stamp_repouso_87: -1788717874546320716
+      prop_stamp_repouso_88: -3396215149966576461
+      prop_stamp_repouso_89: -8398582243328085006
+      prop_stamp_repouso_9: -8828075321864731761
+      prop_stamp_repouso_90: 8649526068140290390
+      prop_stamp_repouso_91: 9101426395896780428
+      prop_stamp_repouso_92: 6384957978134523628
+      prop_stamp_repouso_93: -3143378571719899509
+      prop_stamp_repouso_94: -1941135578961210446
+      prop_stamp_repouso_95: -6680338292656430552
+      prop_stamp_repouso_96: -4692045855863832255
+      prop_stamp_repouso_97: 6122852413326890679
+      prop_stamp_repouso_98: -100851951149854883
+      prop_stamp_repouso_99: 7045136000687315568
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
