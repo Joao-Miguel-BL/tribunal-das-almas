@@ -198,7 +198,7 @@ namespace TribunalDasAlmas.Mechanics
             {
                 subtitleUI.ShowSubtitle(
                     DialogueSubtitleUI.SpeakerValterSombra,
-                    "Acordo selado, Auditor 404. Carimbe REPOUSO ETERNO para o doutor e eu deposito +25 CR e apago 1 advertência de Kael.");
+                    "Acordo selado, Auditor 404. Carimbe REPOUSO ETERNO e eu deposito +25 CR e garanto isenção de glosa neste dossiê.");
             }
         }
 
@@ -229,7 +229,7 @@ namespace TribunalDasAlmas.Mechanics
                 noteBodyText.text =
                     "<b>PROPOSTA CONFIDENCIAL</b>\n" +
                     "Carimbe <b>REPOUSO ETERNO</b>.\n" +
-                    "Retorno: <b>+25 CR</b> e <b>-1 Advertência</b>.\n" +
+                    "Retorno: <b>+25 CR</b> e <b>isenção de glosa</b>.\n" +
                     "<i>— V. Sombra</i>";
             }
 

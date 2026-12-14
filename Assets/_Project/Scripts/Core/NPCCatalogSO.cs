@@ -44,7 +44,7 @@ namespace TribunalDasAlmas.Core
         public string archetypeId;
         [Min(0.01f)]
         public float weight = 1f;
-        [Range(1, 3)]
+        [Range(1, 5)]
         public int minDayRequired = 1;
 
         [Header("Dados da Certidão (Documento 1)")]
@@ -65,7 +65,7 @@ namespace TribunalDasAlmas.Core
         public string relicName;
         public KarmicWeightType karmicWeight = KarmicWeightType.Neutral;
         public VerdictType expectedVerdict = VerdictType.Reencarnacao;
-        public int baseRewardCredits = 10;
+        public int baseRewardCredits = 15;
 
         [Header("Interfone (M5)")]
         public string intercomQ1;

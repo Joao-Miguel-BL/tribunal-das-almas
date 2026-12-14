@@ -17,10 +17,10 @@ MonoBehaviour:
   certificateSummary: "\xD3bito por descarga el\xE9trica em 18/05/1969 durante furto
     de cabos de cobre em subesta\xE7\xE3o desativada. Consta B.O. policial por furto
     qualificado."
-  hasRedactedText: 1
+  hasRedactedText: 0
   hiddenRedactedText: Insulina adquirida ilegalmente para a filha com a venda dos
     cabos de cobre.
-  relicName: Alicate Isolado Queimado
+  relicName: "Cartela de Insulina Pedi\xE1trica"
   customRelicSprite: {fileID: 21300000, guid: baf72c01af3af0d45b4e833d8a58348a, type: 3}
   karmicWeight: 1
   expectedVerdict: 0
@@ -33,26 +33,26 @@ MonoBehaviour:
   isOnboardingNoTimer: 0
   isStoryCase: 1
   storyDay: 2
-  openingDialogue: "Eu sei o que est\xE1 escrito a\xED em cima, inspetor... mas tem
-    uma linha riscada que explica tudo."
+  openingDialogue: "Eu sei que o B.O. me condena, inspetor... mas olhe o recibo da
+    farm\xE1cia junto com minha rel\xEDquia."
   inspectReactionDialogue: Eu carrego a culpa do roubo... mas a Clara precisava daquela
     insulina para viver.
-  verdictReactionDialogue: "Obrigado por olhar al\xE9m da tarja, senhor."
+  verdictReactionDialogue: "Obrigado por enxergar al\xE9m do B.O., senhor."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 10
+  baseRewardCredits: 15
   secondaryDocTitle: "RECEITU\xC1RIO & OCORR\xCANCIA POLICIAL"
-  secondaryDocBody: "<b>B.O. #904/69:</b> Apreendidos 4 kg de cobre e alicate.\n<b>Recibo
-    Anexo (Farm\xE1cia Central):</b> Compra urgente de insulina pedi\xE1trica no
-    mesmo dia.\n<b>Aten\xE7\xE3o:</b> Pese a rel\xEDquia e aplique a Tinta Reveladora
-    na tarja!"
+  secondaryDocBody: "<b>B.O. #904/69:</b> Apreendidos 4 kg de cobre em subesta\xE7\xE3o
+    desativada.\n<b>Recibo Anexo (Farm\xE1cia Central):</b> Compra urgente de insulina
+    pedi\xE1trica feita na mesma hora com o valor exato da sucata.\n<b>Rel\xEDquia:</b>
+    Cartela de Insulina Pedi\xE1trica (aplica Isen\xE7\xE3o DD-013 na Balan\xE7a)."
   decisiveClause: Consta B.O. policial por furto qualificado
-  reactionOnRepouso: "Obrigado por olhar al\xE9m da tarja e da culpa, inspetor...
+  reactionOnRepouso: "Obrigado por olhar al\xE9m da culpa na Balan\xE7a, inspetor...
     minha filha sobreviveu gra\xE7as \xE0quela noite."
   reactionOnReencarnacao: "Se eu voltar, juro que encontro um jeito honesto de cuidar
     da minha fam\xEDlia."
-  reactionOnExpurgo: "O senhor nem leu o que estava escondido?! Eu s\xF3 queria salvar
-    minha filha!"
+  reactionOnExpurgo: "O senhor n\xE3o viu o recibo da insulina da minha filha?! Eu
+    s\xF3 queria mant\xEA-la viva!"
   lucidityExtraQuestion: 
   lucidityExtraAnswer: 
   customPortrait: {fileID: 21300000, guid: 252006b528f622a4492f58c10992acff, type: 3}

@@ -32,10 +32,15 @@ namespace TribunalDasAlmas.UI
         private GameObject _dockButtonObj;
         private TextMeshProUGUI _dockButtonText;
         private GameObject _tutorialHintObj;
+        private TextMeshProUGUI _tutorialHintText;
+        private TextMeshProUGUI _bodyTmp;
+        private GameObject _specialDirectiveCardObj;
+        private RectTransform _bodyRectTransform;
         private float _tutorialHintRemaining = 5.0f;
         private bool _tutorialHintDismissed;
         private bool _isOpen;
         private bool _openedFromPause;
+        private int _currentDay = 1;
         private Action _onPauseManualClosed;
 
         public static bool IsManualOpen { get; private set; }
@@ -203,6 +208,31 @@ namespace TribunalDasAlmas.UI
             }
         }
 
+        /// <summary>
+        /// Atualiza o dia atual do expediente para liberar o Adendo Especial da Portaria 07-D a partir do Dia 4.
+        /// </summary>
+        public void SetCurrentDay(int dayNumber)
+        {
+            _currentDay = Mathf.Clamp(dayNumber, 1, Act1UpgradeCatalog.MaxAct1Days);
+            RefreshDirectiveAddendum();
+        }
+
+        private void RefreshDirectiveAddendum()
+        {
+            bool showAddendum = _currentDay >= 4;
+            if (_specialDirectiveCardObj != null)
+            {
+                _specialDirectiveCardObj.SetActive(showAddendum);
+            }
+
+            if (_bodyRectTransform != null)
+            {
+                _bodyRectTransform.anchorMin = showAddendum
+                    ? new Vector2(0.05f, 0.34f)
+                    : new Vector2(0.05f, 0.16f);
+            }
+        }
+
         private void DismissTutorialHint()
         {
             _tutorialHintDismissed = true;
@@ -339,35 +369,77 @@ namespace TribunalDasAlmas.UI
             titleRect.offsetMin = Vector2.zero;
             titleRect.offsetMax = Vector2.zero;
             TextMeshProUGUI titleTmp = titleObj.AddComponent<TextMeshProUGUI>();
-            ConfigureTmp(titleTmp, "MANUAL OFICIAL — SETOR DE TRIAGEM 7", 32f, FontStyles.Bold, TextAlignmentOptions.Center, ColorInkDark);
+            ConfigureTmp(titleTmp, "MANUAL OFICIAL — SETOR DE TRIAGEM 7", 32f, FontStyles.Bold, TextAlignmentOptions.Center, ColorInkDark, preferDocFont: true);
 
-            // Corpo das regras
+            // Corpo das regras (5 dias, multas progressivas, Ritmo e taxa diária)
             GameObject bodyObj = new GameObject("Manual_Body");
             bodyObj.transform.SetParent(cardObj.transform, false);
-            RectTransform bodyRect = bodyObj.AddComponent<RectTransform>();
-            bodyRect.anchorMin = new Vector2(0.05f, 0.16f);
-            bodyRect.anchorMax = new Vector2(0.95f, 0.84f);
-            bodyRect.offsetMin = Vector2.zero;
-            bodyRect.offsetMax = Vector2.zero;
+            _bodyRectTransform = bodyObj.AddComponent<RectTransform>();
+            _bodyRectTransform.anchorMin = new Vector2(0.05f, 0.16f);
+            _bodyRectTransform.anchorMax = new Vector2(0.95f, 0.84f);
+            _bodyRectTransform.offsetMin = Vector2.zero;
+            _bodyRectTransform.offsetMax = Vector2.zero;
 
             string manualContent =
-                "<b>DIA 1 — CRUZAMENTO DOCUMENTAL (CERTIDÃO × EXTRATO ANEXO)</b>\n" +
-                "• <color=#9A7B16><b>REPOUSO ETERNO (#D4AF37):</b></color> Sacrifício altruísta comprovado entre Certidão e Extrato, <b>OU</b> prova nobre exposta pela Tinta (<i>Isenção DD-013</i>).\n" +
-                "• <color=#2B5B84><b>REENCARNAÇÃO (#2B5B84):</b></color> Ficha coerente, vida comum/neutra, sem fraude nem heroísmo extraordinário.\n" +
-                "• <color=#9E2A2B><b>EXPURGO (#9E2A2B):</b></color> Contradição grave (datas, local, álibi falso) ou crime sem atenuante.\n\n" +
-                "<b>DIA 2+ — BALANÇA DO PESAR, TINTA & INTERFONE</b>\n" +
-                "• <b>Balança SOBE (Brilho Dourado):</b> Sacrifício altruísta -> <b>REPOUSO ETERNO</b>.\n" +
-                "• <b>Balança RETA (Equilíbrio):</b> Peso neutro -> <b>REENCARNAÇÃO</b>.\n" +
-                "• <b>Balança AFUNDA (Fuligem Púrpura):</b> Culpa grave -> <b>EXPURGO</b> (salvo Isenção DD-013 na tarja!).\n\n" +
-                "<b>CONTROLES E NORMAS DA DIRETORIA</b>\n" +
-                "• <b>Clique Esq. / Dir.:</b> Arrasta papéis/relíquias e aplica zoom (1.35x). <b>[M]</b> Manual | <b>[ESC]</b> Pausa.\n" +
-                "• <b>Tolerância Zero:</b> <b>3 Advertências do Inspetor Kael = Demissão Sumária.</b>";
+                "<b>VEREDITOS OFICIAIS (CRUZAMENTO & FERRAMENTAS)</b>\n" +
+                "• <color=#9A7B16><b>REPOUSO ETERNO (#D4AF37):</b></color> Sacrifício altruísta comprovado, Balança <b>SOBE (Dourado)</b>, ou prova nobre revelada na tarja (<i>Isenção DD-013</i>).\n" +
+                "• <color=#2B5B84><b>REENCARNAÇÃO (#2B5B84):</b></color> Ficha coerente, vida comum/neutra (Balança <b>RETA</b>), sem fraude nem heroísmo extraordinário.\n" +
+                "• <color=#9E2A2B><b>EXPURGO (#9E2A2B):</b></color> Contradição grave, fraude ou Balança <b>AFUNDA (Púrpura)</b> sem justificativa redentora.\n\n" +
+                "<b>CRONOGRAMA DE 5 DIAS</b>\n" +
+                "• <b>Dia 1:</b> Documentos + Carimbos.  <b>Dia 2:</b> Balança & Relíquias.  <b>Dia 3:</b> Tinta Reveladora.  <b>Dia 4:</b> Interfone + Portaria 07-D.  <b>Dia 5:</b> Auditoria Geral 1968.\n\n" +
+                "<b>ECONOMIA, RITMO & LÂMPADAS DE GLOSA</b>\n" +
+                "• <b>Recompensa:</b> +15 CR/acerto. <b>RITMO (x3+ seguidos):</b> +5 CR extras por acerto.  <b>Taxa Diária:</b> -20 CR no fechamento (Saldo < 0 = Demissão).\n" +
+                "• <b>Multas Diárias (zeram todo dia):</b> 1ª <b>0 CR (Advertência)</b> | 2ª <b>-5 CR</b> | 3ª <b>-10 CR</b> | 4ª <b>-20 CR</b> | 5ª+ <b>-30 CR</b>.\n" +
+                "• <b>Controles:</b> Clique Esq. arrasta/usa ferramentas | Clique Dir. zoom | <b>[M]</b> Manual | <b>[ESC]</b> Pausa.";
 
-            TextMeshProUGUI bodyTmp = bodyObj.AddComponent<TextMeshProUGUI>();
-            ConfigureTmp(bodyTmp, manualContent, 23f, FontStyles.Normal, TextAlignmentOptions.TopLeft, ColorInkDark);
-            bodyTmp.enableAutoSizing = true;
-            bodyTmp.fontSizeMin = 18f;
-            bodyTmp.fontSizeMax = 24f;
+            _bodyTmp = bodyObj.AddComponent<TextMeshProUGUI>();
+            ConfigureTmp(_bodyTmp, manualContent, 22f, FontStyles.Normal, TextAlignmentOptions.TopLeft, ColorInkDark, preferDocFont: true);
+            _bodyTmp.enableAutoSizing = true;
+            _bodyTmp.fontSizeMin = 15f;
+            _bodyTmp.fontSizeMax = 22f;
+
+            // Adendo destacado (Portaria 07-D — visível a partir do Dia 4)
+            _specialDirectiveCardObj = new GameObject("Manual_SpecialDirective_07D");
+            _specialDirectiveCardObj.transform.SetParent(cardObj.transform, false);
+            RectTransform sdRect = _specialDirectiveCardObj.AddComponent<RectTransform>();
+            sdRect.anchorMin = new Vector2(0.05f, 0.15f);
+            sdRect.anchorMax = new Vector2(0.95f, 0.32f);
+            sdRect.offsetMin = Vector2.zero;
+            sdRect.offsetMax = Vector2.zero;
+            _specialDirectiveCardObj.AddComponent<Image>().color = new Color32(0x9E, 0x2A, 0x2B, 0xFF);
+
+            GameObject sdInner = new GameObject("Inner");
+            sdInner.transform.SetParent(_specialDirectiveCardObj.transform, false);
+            RectTransform sdInnerRect = sdInner.AddComponent<RectTransform>();
+            sdInnerRect.anchorMin = Vector2.zero;
+            sdInnerRect.anchorMax = Vector2.one;
+            sdInnerRect.offsetMin = new Vector2(4f, 4f);
+            sdInnerRect.offsetMax = new Vector2(-4f, -4f);
+            sdInner.AddComponent<Image>().color = new Color32(0xEB, 0xDE, 0xB8, 0xFF);
+
+            GameObject sdTxtObj = new GameObject("DirectiveText");
+            sdTxtObj.transform.SetParent(sdInner.transform, false);
+            RectTransform sdTxtRect = sdTxtObj.AddComponent<RectTransform>();
+            sdTxtRect.anchorMin = new Vector2(0.02f, 0.08f);
+            sdTxtRect.anchorMax = new Vector2(0.98f, 0.92f);
+            sdTxtRect.offsetMin = Vector2.zero;
+            sdTxtRect.offsetMax = Vector2.zero;
+            TextMeshProUGUI sdTmp = sdTxtObj.AddComponent<TextMeshProUGUI>();
+            ConfigureTmp(
+                sdTmp,
+                "<color=#9E2A2B><b>ADENDO ATIVO (DIA 4+ — PORTARIA 07-D / ARQUIVO 1968):</b></color>\n" +
+                "Todo dossiê ligado ao incêndio do Arquivo Municipal de 1968 exige <b>Interfone + Tinta Reveladora</b> antes do despacho final. " +
+                "Testemunhas ou vítimas silenciadas em 1968 podem estar acobertadas por advertências administrativas falsas.",
+                18f,
+                FontStyles.Normal,
+                TextAlignmentOptions.MidlineLeft,
+                ColorInkDark,
+                preferDocFont: false);
+            sdTmp.enableAutoSizing = true;
+            sdTmp.fontSizeMin = 13f;
+            sdTmp.fontSizeMax = 18f;
+
+            RefreshDirectiveAddendum();
 
             // Botão Fechar
             GameObject closeObj = new GameObject("Button_CloseManual");
@@ -403,11 +475,18 @@ namespace TribunalDasAlmas.UI
             float fontSize,
             FontStyles style,
             TextAlignmentOptions alignment,
-            Color color)
+            Color color,
+            bool preferDocFont = false)
         {
-            if (customFontAsset != null)
+            TMP_FontAsset docFont = Act1TypographyRuntime.DocumentFont != null ? Act1TypographyRuntime.DocumentFont : customFontAsset;
+            TMP_FontAsset uiFont = Act1TypographyRuntime.UiFont != null ? Act1TypographyRuntime.UiFont : customFontAsset;
+            TMP_FontAsset chosen = preferDocFont
+                ? (docFont != null ? docFont : uiFont)
+                : (uiFont != null ? uiFont : docFont);
+
+            if (chosen != null)
             {
-                tmp.font = customFontAsset;
+                tmp.font = chosen;
             }
             else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
             {

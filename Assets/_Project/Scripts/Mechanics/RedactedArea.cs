@@ -60,6 +60,13 @@ namespace TribunalDasAlmas.Mechanics
 
         public bool EvidenceUnlocked => evidenceUnlocked;
         public bool IsDissolving => _isDissolving;
+        public static bool IsConcentratedFormulaEnabled { get; set; }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetStaticState()
+        {
+            IsConcentratedFormulaEnabled = false;
+        }
 
         public event Action<RedactedArea, string> OnAreaRevealed;
 
@@ -239,19 +246,20 @@ namespace TribunalDasAlmas.Mechanics
             SetHaloVisible(false);
             AudioManager.Instance?.PlayInkReveal();
 
+            bool instantHighlight = IsConcentratedFormulaEnabled;
             string revealedText = ResolveHiddenText();
             if (hiddenTextMesh != null)
             {
                 hiddenTextMesh.text = revealedText;
                 hiddenTextMesh.gameObject.SetActive(true);
-                SetTextAlpha(hiddenTextMesh, 0f);
+                SetTextAlpha(hiddenTextMesh, instantHighlight ? 1f : 0f);
             }
 
             Vector3 initialBarScale = redactionBarRenderer != null
                 ? redactionBarRenderer.transform.localScale
                 : Vector3.one;
 
-            float duration = Mathf.Max(0.05f, dissolveDuration);
+            float duration = instantHighlight ? 0.04f : Mathf.Max(0.05f, dissolveDuration);
             float elapsed = 0f;
 
             while (elapsed < duration)
@@ -277,7 +285,7 @@ namespace TribunalDasAlmas.Mechanics
                 // Aparição progressiva do texto oculto do ScriptableObject
                 if (hiddenTextMesh != null)
                 {
-                    float textFade = Mathf.Clamp01((t - 0.15f) / 0.85f);
+                    float textFade = instantHighlight ? 1f : Mathf.Clamp01((t - 0.15f) / 0.85f);
                     SetTextAlpha(hiddenTextMesh, Mathf.SmoothStep(0f, 1f, textFade));
                 }
 
@@ -291,7 +299,17 @@ namespace TribunalDasAlmas.Mechanics
 
             if (hiddenTextMesh != null)
             {
+                if (instantHighlight)
+                {
+                    hiddenTextMesh.color = new Color32(0x3D, 0x16, 0x52, 0xFF);
+                }
                 SetTextAlpha(hiddenTextMesh, 1f);
+            }
+
+            if (instantHighlight && violetHaloRenderer != null)
+            {
+                violetHaloRenderer.color = new Color(0.95f, 0.84f, 0.45f, 0.44f);
+                violetHaloRenderer.enabled = true;
             }
 
             if (_areaCollider != null)

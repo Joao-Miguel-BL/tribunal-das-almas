@@ -21,6 +21,8 @@ namespace TribunalDasAlmas.UI
 
         private Canvas _canvas;
         private GameObject _memoRoot;
+        private Image _borderImg;
+        private Image _pinImg;
         private TextMeshProUGUI _memoText;
         private int _currentDay = 1;
 
@@ -50,16 +52,26 @@ namespace TribunalDasAlmas.UI
         }
 
         /// <summary>
-        /// Atualiza o texto da diretriz para o dia especificado (1, 2 ou 3).
+        /// Atualiza o texto da diretriz para o dia especificado (1 a 5).
         /// </summary>
         public void SetDay(int dayNumber)
         {
-            _currentDay = Mathf.Clamp(dayNumber, 1, 3);
+            _currentDay = Mathf.Clamp(dayNumber, 1, 5);
             BuildCanvas();
 
             if (_memoText != null)
             {
                 _memoText.text = GetDirectiveText(_currentDay);
+            }
+
+            bool isSpecial = _currentDay >= 4;
+            if (_borderImg != null)
+            {
+                _borderImg.color = isSpecial ? ColorPinGold : ColorBorderMahogany;
+            }
+            if (_pinImg != null)
+            {
+                _pinImg.color = isSpecial ? new Color32(0x9E, 0x2A, 0x2B, 0xFF) : ColorPinGold;
             }
         }
 
@@ -67,9 +79,11 @@ namespace TribunalDasAlmas.UI
         {
             return day switch
             {
-                1 => "<b>DIRETRIZ DIA 1:</b> Cruze Certidão × Extrato Anexo. Contradição = Expurgo | Sacrifício comprovado = Repouso | Comum = Reencarnação.",
-                2 => "<b>DIRETRIZ DIA 2:</b> Balança, Relíquias, Tinta e Interfone ativos. Consulte o Manual [M] antes de carimbar.",
-                _ => "<b>DIRETRIZ DIA 3:</b> Auditoria 1968. Verifique tarjas com Tinta antes de despachar qualquer dossiê ligado ao incêndio."
+                1 => "<b>DIRETRIZ DIA 1/5:</b> Cruze Certidão × Extrato. Multas: 0/-5/-10/-20/-30 CR | Taxa: 20 CR.",
+                2 => "<b>DIRETRIZ DIA 2/5:</b> Balança & Relíquias liberadas! Tinta e Interfone continuam bloqueados.",
+                3 => "<b>DIRETRIZ DIA 3/5:</b> Tinta Reveladora (3 gotas) ativa para tarjas e Isenção DD-013.",
+                4 => "<color=#9E2A2B><b>PORTARIA 07-D (DIA 4/5):</b></color> Interfone ativo! Leia o novo Adendo no Manual [M].",
+                _ => "<color=#9E2A2B><b>AUDITORIA 1968 (DIA 5/5):</b></color> Todas as ferramentas ativas. Cheque Interfone + Tinta!"
             };
         }
 
@@ -99,9 +113,9 @@ namespace TribunalDasAlmas.UI
             borderRect.anchorMax = new Vector2(0.988f, 0.988f);
             borderRect.offsetMin = Vector2.zero;
             borderRect.offsetMax = Vector2.zero;
-            Image borderImg = _memoRoot.AddComponent<Image>();
-            borderImg.color = ColorBorderMahogany;
-            borderImg.raycastTarget = false;
+            _borderImg = _memoRoot.AddComponent<Image>();
+            _borderImg.color = ColorBorderMahogany;
+            _borderImg.raycastTarget = false;
 
             GameObject paperObj = new GameObject("Memo_CreamPaper");
             paperObj.transform.SetParent(_memoRoot.transform, false);
@@ -122,9 +136,9 @@ namespace TribunalDasAlmas.UI
             pinRect.anchorMax = new Vector2(0.024f, 0.92f);
             pinRect.offsetMin = Vector2.zero;
             pinRect.offsetMax = Vector2.zero;
-            Image pinImg = pinObj.AddComponent<Image>();
-            pinImg.color = ColorPinGold;
-            pinImg.raycastTarget = false;
+            _pinImg = pinObj.AddComponent<Image>();
+            _pinImg.color = ColorPinGold;
+            _pinImg.raycastTarget = false;
 
             GameObject textObj = new GameObject("Memo_Text");
             textObj.transform.SetParent(paperObj.transform, false);
@@ -135,9 +149,10 @@ namespace TribunalDasAlmas.UI
             textRect.offsetMax = Vector2.zero;
 
             _memoText = textObj.AddComponent<TextMeshProUGUI>();
-            if (customFontAsset != null)
+            TMP_FontAsset chosenFont = Act1TypographyRuntime.UiFont != null ? Act1TypographyRuntime.UiFont : customFontAsset;
+            if (chosenFont != null)
             {
-                _memoText.font = customFontAsset;
+                _memoText.font = chosenFont;
             }
             else if (_memoText.font == null && TMP_Settings.defaultFontAsset != null)
             {

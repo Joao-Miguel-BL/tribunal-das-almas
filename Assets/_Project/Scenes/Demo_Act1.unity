@@ -1380,6 +1380,52 @@ MeshRenderer:
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &131343294
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 131343296}
+  - component: {fileID: 131343295}
+  m_Layer: 0
+  m_Name: UI_ErrorLampsHUD
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &131343295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 131343294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44b2ff28ed01f344dbadf03ed85475fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TribunalDasAlmas.UI.ErrorLampsHUD
+  titleFontAsset: {fileID: 11400000, guid: d0e7fb316ebf5e8428c45ac41330e73a, type: 2}
+  uiFontAsset: {fileID: 11400000, guid: bf41d6bab0604054a83ba63b05eddc6e, type: 2}
+--- !u!4 &131343296
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 131343294}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &149009760
 GameObject:
   m_ObjectHideFlags: 0
@@ -6855,7 +6901,7 @@ MonoBehaviour:
   offscreenSlideOffsetX: 16
   bottomSlotExitY: -14.5
   autoEnsureEndScreen: 0
-  shiftDurationSeconds: 180
+  shiftDurationSeconds: 135
   betweenSoulsTransitionDelay: 0.38
   startingDay: 1
   demoSceneName: Demo_Act1
@@ -6863,6 +6909,7 @@ MonoBehaviour:
   subtitleUI: {fileID: 1295927460}
   weighingScale: {fileID: 219286856}
   revealingInk: {fileID: 1420338766}
+  pneumaticLever: {fileID: 1964056312}
   shiftClock: {fileID: 1024303144}
   kaelBriefing: {fileID: 253325387}
   intercomController: {fileID: 435293473}
@@ -6875,6 +6922,7 @@ MonoBehaviour:
   endingScreenUI: {fileID: 882876620}
   auditorManual: {fileID: 163045196}
   dayDirectiveMemo: {fileID: 971462350}
+  errorLampsHUD: {fileID: 131343295}
   day1Case1_Zulmira: {fileID: 11400000, guid: 2a1145a9e29c6ad4fa182adf4dc6b6d9, type: 2}
   day1Case2_Valdir: {fileID: 11400000, guid: 1e2920c19eabcfe46ad0aaadbeb08bbf, type: 2}
   day2Case1_Artur: {fileID: 11400000, guid: 9d17851e71d90164780156a6d8b849ad, type: 2}
@@ -12810,3 +12858,4 @@ SceneRoots:
   - {fileID: 929088045}
   - {fileID: 1251443490}
   - {fileID: 971462351}
+  - {fileID: 131343296}

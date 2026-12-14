@@ -59,6 +59,7 @@ namespace TribunalDasAlmas.Mechanics
         private bool _isSoulAnxious;
         private bool _useExternalClockControl;
         private bool _isShiftExpired;
+        private bool _hasStabilizedLamp;
 
         private Vector3 _silhouetteBaseLocalPos;
         private Quaternion _silhouetteBaseLocalRot = Quaternion.identity;
@@ -157,7 +158,8 @@ namespace TribunalDasAlmas.Mechanics
                     ApplyClockHandAngles(currentHours, currentMinutes);
                 }
 
-                _caseElapsedRealSeconds += Time.deltaTime;
+                float anxietyRate = _hasStabilizedLamp ? 0.70f : 1.0f;
+                _caseElapsedRealSeconds += Time.deltaTime * anxietyRate;
 
                 if (!_isSoulAnxious && _caseElapsedRealSeconds > anxietyThresholdSeconds)
                 {
@@ -206,6 +208,14 @@ namespace TribunalDasAlmas.Mechanics
         public void SetExternalTimerPaused(bool paused)
         {
             _isTimerPaused = paused;
+        }
+
+        /// <summary>
+        /// Cabine &amp; Sanidade Nv 1 ("Luminária Estabilizada"): reduz em 30% o desgaste/tremor de ansiedade.
+        /// </summary>
+        public void SetSanityLampUpgradeEnabled(bool enabled)
+        {
+            _hasStabilizedLamp = enabled;
         }
 
         private void UpdateClockTickAudio()
@@ -368,10 +378,11 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
+            float ampScale = _hasStabilizedLamp ? 0.70f : 1.0f;
             float t = Time.time * anxietyTremorFrequency;
-            float offsetX = (Mathf.PerlinNoise(t, 0.37f) - 0.5f) * 2f * anxietyTremorAmplitude;
-            float offsetY = (Mathf.PerlinNoise(0.73f, t * 0.85f) - 0.5f) * 2f * (anxietyTremorAmplitude * 0.6f);
-            float rotZ = Mathf.Sin(t * 0.9f) * anxietyRotationAmplitude;
+            float offsetX = (Mathf.PerlinNoise(t, 0.37f) - 0.5f) * 2f * anxietyTremorAmplitude * ampScale;
+            float offsetY = (Mathf.PerlinNoise(0.73f, t * 0.85f) - 0.5f) * 2f * (anxietyTremorAmplitude * 0.6f * ampScale);
+            float rotZ = Mathf.Sin(t * 0.9f) * anxietyRotationAmplitude * ampScale;
 
             soulSilhouetteTransform.localPosition = _silhouetteBaseLocalPos + new Vector3(offsetX, offsetY, 0f);
             soulSilhouetteTransform.localRotation = _silhouetteBaseLocalRot * Quaternion.Euler(0f, 0f, rotZ);

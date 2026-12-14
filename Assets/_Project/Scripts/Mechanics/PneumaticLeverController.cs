@@ -61,6 +61,7 @@ namespace TribunalDasAlmas.Mechanics
         private float _currentProgress; // 0 = topo, 1 = fundo
         private float _dragStartWorldY;
         private bool _hasMovedDuringDrag;
+        private float _speedMultiplier = 1f;
 
         private AudioClip _proceduralJamClip;
         private AudioClip _proceduralDispatchClip;
@@ -178,6 +179,14 @@ namespace TribunalDasAlmas.Mechanics
         }
 
         /// <summary>
+        /// Ajusta o multiplicador de velocidade da alavanca (ex.: Pistão Pneumático Lubrificado = 0.5f).
+        /// </summary>
+        public void SetSpeedMultiplier(float multiplier)
+        {
+            _speedMultiplier = Mathf.Clamp(multiplier, 0.25f, 2.0f);
+        }
+
+        /// <summary>
         /// Aciona programaticamente ou via input a verificação da alavanca pneumática.
         /// </summary>
         public void TriggerLeverAction()
@@ -265,7 +274,7 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             // Descida completa da alavanca
-            yield return AnimateProgressRoutine(_currentProgress, 1f, fullPullDuration);
+            yield return AnimateProgressRoutine(_currentProgress, 1f, fullPullDuration * _speedMultiplier);
 
             DeskJuiceController.Shake(0.06f, 0.12f);
             OnLeverDispatched?.Invoke();
@@ -273,8 +282,8 @@ namespace TribunalDasAlmas.Mechanics
             // Invoca a validação de conformidade e o recolhimento pela fresta inferior (Zona E) no GameManager
             gameManager.CompleteCurrentCase(gameManager.SelectedVerdict);
 
-            yield return new WaitForSeconds(0.15f);
-            yield return AnimateProgressRoutine(_currentProgress, 0f, returnDuration);
+            yield return new WaitForSeconds(0.15f * _speedMultiplier);
+            yield return AnimateProgressRoutine(_currentProgress, 0f, returnDuration * _speedMultiplier);
 
             _isAnimating = false;
         }
@@ -282,7 +291,7 @@ namespace TribunalDasAlmas.Mechanics
         private IEnumerator ReturnLeverToTopRoutine()
         {
             _isAnimating = true;
-            yield return AnimateProgressRoutine(_currentProgress, 0f, returnDuration * 0.7f);
+            yield return AnimateProgressRoutine(_currentProgress, 0f, returnDuration * 0.7f * _speedMultiplier);
             _isAnimating = false;
         }
 

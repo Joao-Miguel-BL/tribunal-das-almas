@@ -20,32 +20,33 @@ namespace TribunalDasAlmas.Core
         public int correctVerdicts;
         public int wrongVerdicts;
         public int earnedCredits;
+        public int finesDeducted;
+        public int streakBonusCredits;
+        public int bestStreak;
+        public float sanityPercent;
         public int kaelStrikes;
     }
 
     /// <summary>
-    /// Motor de Expediente por Tempo dos 3 Dias do Ato I ("O Setor de Triagem 7"),
+    /// Motor de Expediente por Tempo dos 5 Dias do Ato I ("O Setor de Triagem 7"),
     /// estilo Papers, Please, com trava de proteção de história no fim do expediente,
-    /// desbloqueio gradual de ferramentas e painel provisório de fechamento de dia.
-    /// Herda de VerticalSliceGameManager para reutilizar intactos todos os controladores 2D da Etapa 7.
+    /// desbloqueio escalonado de ferramentas, multas progressivas com Lâmpadas de Glosa,
+    /// Streak ("Ritmo"), Taxa Diária fixa de 20 CR e Upgrades Progressivos de 2 níveis.
     /// </summary>
     public class Act1ShiftManager : VerticalSliceGameManager
     {
         private const string Act1LogPrefix = "[Act1ShiftManager]";
         private const string LockedToolDiegeticMessage = "Ferramenta bloqueada pela Diretoria neste expediente";
-        private const int MaxAct1Days = 3;
+        private const int MaxAct1Days = Act1UpgradeCatalog.MaxAct1Days;
         private const string DefaultDemoSceneName = "Demo_Act1";
 
-        public const int LegalVerdictRewardCredits = 10;
-        public const int BribeRewardCredits = 25;
-        public const int DailyMaintenanceTax = 15;
-        public const int CostReinforcedAmpoule = 20;
-        public const int CostCalibratedCounterweight = 25;
-        public const int CostHighPressureValve = 20;
-        public const int CostLucidityFragment = 25;
+        public const int LegalVerdictRewardCredits = Act1UpgradeCatalog.BaseCorrectRewardCredits;
+        public const int BribeRewardCredits = Act1UpgradeCatalog.BribeRewardCredits;
+        public const int DailyMaintenanceTax = Act1UpgradeCatalog.DailyPermanenceTaxCredits;
+        public const int CostLucidityFragment = Act1UpgradeCatalog.LucidityFragmentCost;
 
         [Header("Configuração do Expediente (Estilo Papers, Please)")]
-        [SerializeField, Min(15f)] private float shiftDurationSeconds = 180f;
+        [SerializeField, Min(15f)] private float shiftDurationSeconds = Act1UpgradeCatalog.DefaultShiftDurationSeconds;
         [SerializeField, Range(0.25f, 0.55f)] private float betweenSoulsTransitionDelay = 0.38f;
         [SerializeField, Range(1, MaxAct1Days)] private int startingDay = 1;
         [SerializeField] private string demoSceneName = DefaultDemoSceneName;
@@ -55,13 +56,14 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private DialogueSubtitleUI subtitleUI;
         [SerializeField] private WeighingScaleController weighingScale;
         [SerializeField] private RevealingInkController revealingInk;
+        [SerializeField] private PneumaticLeverController pneumaticLever;
         [SerializeField] private ShiftClockController shiftClock;
         [SerializeField] private KaelBriefingController kaelBriefing;
         [SerializeField] private IntercomController intercomController;
         [SerializeField] private BribeNoteController bribeNoteController;
         [SerializeField] private EndOfDayLedgerUI endOfDayLedger;
 
-        [Header("Fluxo Completo, Pausa, Game Over & Finais (Bloco 3)")]
+        [Header("Fluxo Completo, Pausa, Game Over & Finais (Bloco 3 / 7B)")]
         [SerializeField] private bool startWithMainMenu = true;
         [SerializeField] private MainMenuUI mainMenuUI;
         [SerializeField] private PauseMenuUI pauseMenuUI;
@@ -69,16 +71,17 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private EndingScreenUI endingScreenUI;
         [SerializeField] private AuditorManualUI auditorManual;
         [SerializeField] private DayDirectiveMemoUI dayDirectiveMemo;
+        [SerializeField] private ErrorLampsHUD errorLampsHUD;
 
-        [Header("Casos Obrigatórios de História — Dia 1")]
+        [Header("Casos Obrigatórios de História (Mapeados para 5 Dias)")]
         [SerializeField] private SoulCaseData day1Case1_Zulmira;
         [SerializeField] private SoulCaseData day1Case2_Valdir;
 
-        [Header("Casos Obrigatórios de História — Dia 2")]
+        [Header("Casos Obrigatórios — Valdir/Artur (Dia 2), Otávio (Dia 3)")]
         [SerializeField] private SoulCaseData day2Case1_Artur;
         [SerializeField] private SoulCaseData day2CaseMid_Otavio;
 
-        [Header("Casos Obrigatórios de História — Dia 3")]
+        [Header("Casos Obrigatórios — Clara (Dia 4) e Helena (Dia 5)")]
         [SerializeField] private SoulCaseData day3Case2_Clara;
         [SerializeField] private SoulCaseData day3CaseFinal_Helena;
 
@@ -86,21 +89,26 @@ namespace TribunalDasAlmas.Core
         {
             public int dayNumber;
             public int totalCredits;
-            public int kaelStrikes;
             public int lucidityLevel;
             public int bribesAcceptedCount;
             public int campaignSoulsProcessed;
             public int campaignCorrectVerdicts;
             public int campaignWrongVerdicts;
-            public bool hasReinforcedInkAmpoule;
-            public bool hasCalibratedCounterweight;
-            public bool hasHighPressureValve;
+            public int campaignTotalFines;
+            public int currentStreak;
+            public float sanityPercent;
+            public int upgradeExpediente;
+            public int upgradeDespacho;
+            public int upgradeBalanca;
+            public int upgradeTinta;
+            public int upgradeCabine;
             public bool helenaTruthRevealed;
             public bool hasHelenaVerdict;
             public VerdictType helenaVerdict;
         }
 
         private readonly List<SoulCaseData> _pendingMandatoryStoryCases = new List<SoulCaseData>();
+        private readonly int[] _upgradeLevels = new int[5];
 
         private int _currentDay = 1;
         private float _remainingTime;
@@ -112,7 +120,7 @@ namespace TribunalDasAlmas.Core
         private Coroutine _dayStartCoroutine;
         private Coroutine _dispatchCoroutine;
 
-        // Métricas do dia atual e economia / progressão acumulada do Ato I
+        // Métricas do dia atual e economia / progressão acumulada do Ato I (Bloco 7B)
         private int _soulsProcessed;
         private int _correctVerdicts;
         private int _wrongVerdicts;
@@ -120,22 +128,23 @@ namespace TribunalDasAlmas.Core
         private int _totalCredits;
         private int _dayStartingCredits;
         private int _dayLegalCredits;
+        private int _dayStreakBonusCredits;
         private int _dayBribeCredits;
-        private bool _pendingTaxDefaultStrike;
-        private int _kaelStrikes;
-        private int _dayKaelStrikes;
+        private int _dayErrors;
+        private int _dayFinesTotal;
+        private int _currentStreak;
+        private int _bestStreakToday;
         private int _bribesAcceptedCount;
         private int _lucidityLevel;
-        private bool _hasReinforcedInkAmpoule;
-        private bool _hasCalibratedCounterweight;
-        private bool _hasHighPressureValve;
-        private bool _usedAmnesiaTonicToday;
+        private float _sanityPercent = 100f;
         private bool _hasAcceptedBribe;
         private bool _isIntercomUnlocked;
 
         private int _campaignSoulsProcessed;
         private int _campaignCorrectVerdicts;
         private int _campaignWrongVerdicts;
+        private int _campaignErrorsTotal;
+        private int _campaignTotalFines;
         private bool _helenaTruthRevealed;
         private bool _hasHelenaVerdict;
         private VerdictType _helenaVerdict;
@@ -144,6 +153,8 @@ namespace TribunalDasAlmas.Core
 
         public int CurrentDay => _currentDay;
         public float ShiftDurationSeconds => shiftDurationSeconds;
+        public float EffectiveShiftDurationSeconds =>
+            Mathf.Max(15f, shiftDurationSeconds + (GetUpgradeLevel(UpgradeLineId.Expediente) >= 1 ? 15f : 0f));
         public float RemainingTime => _remainingTime;
         public bool IsShiftTimeExpired => _isShiftTimeExpired;
         public bool IsIntercomUnlocked => _isIntercomUnlocked;
@@ -151,13 +162,22 @@ namespace TribunalDasAlmas.Core
         public int WrongVerdicts => _wrongVerdicts;
         public int EarnedCredits => _earnedCredits;
         public int TotalCredits => _totalCredits;
-        public int KaelStrikes => _kaelStrikes;
+        public int DayErrors => _dayErrors;
+        public int DayFinesTotal => _dayFinesTotal;
+        public int CurrentStreak => _currentStreak;
+        public int BestStreakToday => _bestStreakToday;
+        public float SanityPercent => _sanityPercent;
         public int BribesAcceptedCount => _bribesAcceptedCount;
         public int LucidityLevel => _lucidityLevel;
-        public bool HasReinforcedInkAmpoule => _hasReinforcedInkAmpoule;
-        public bool HasCalibratedCounterweight => _hasCalibratedCounterweight;
-        public bool HasHighPressureValve => _hasHighPressureValve;
-        public bool UsedAmnesiaTonicToday => _usedAmnesiaTonicToday;
+        public bool HasClockSlowdown => GetUpgradeLevel(UpgradeLineId.Expediente) >= 2;
+        public bool HasFastDryPad => GetUpgradeLevel(UpgradeLineId.DespachoCarimbos) >= 1;
+        public bool HasLubricatedPiston => GetUpgradeLevel(UpgradeLineId.DespachoCarimbos) >= 2;
+        public bool HasCalibratedPivot => GetUpgradeLevel(UpgradeLineId.BalancaPesar) >= 1;
+        public bool HasSensitivePans => GetUpgradeLevel(UpgradeLineId.BalancaPesar) >= 2;
+        public bool HasExpandedInkBottle => GetUpgradeLevel(UpgradeLineId.TintaReveladora) >= 1;
+        public bool HasConcentratedInk => GetUpgradeLevel(UpgradeLineId.TintaReveladora) >= 2;
+        public bool HasStabilizedLamp => GetUpgradeLevel(UpgradeLineId.CabineSanidade) >= 1;
+        public bool HasIntercomAmplifier => GetUpgradeLevel(UpgradeLineId.CabineSanidade) >= 2;
         public bool HasAcceptedBribe => _hasAcceptedBribe;
         public IReadOnlyList<SoulCaseData> PendingMandatoryStoryCases => _pendingMandatoryStoryCases;
 
@@ -244,27 +264,38 @@ namespace TribunalDasAlmas.Core
             _totalCredits = 0;
             _dayStartingCredits = 0;
             _dayLegalCredits = 0;
+            _dayStreakBonusCredits = 0;
             _dayBribeCredits = 0;
-            _pendingTaxDefaultStrike = false;
-            _kaelStrikes = 0;
+            _dayErrors = 0;
+            _dayFinesTotal = 0;
+            _currentStreak = 0;
+            _bestStreakToday = 0;
             _bribesAcceptedCount = 0;
             _lucidityLevel = 0;
-            _hasReinforcedInkAmpoule = false;
-            _hasCalibratedCounterweight = false;
-            _hasHighPressureValve = false;
-            _usedAmnesiaTonicToday = false;
+            _sanityPercent = 100f;
+
+            for (int i = 0; i < _upgradeLevels.Length; i++)
+            {
+                _upgradeLevels[i] = 0;
+            }
+
             _campaignSoulsProcessed = 0;
             _campaignCorrectVerdicts = 0;
             _campaignWrongVerdicts = 0;
+            _campaignErrorsTotal = 0;
+            _campaignTotalFines = 0;
             _helenaTruthRevealed = false;
             _hasHelenaVerdict = false;
             _helenaVerdict = VerdictType.Reencarnacao;
             _hasDayStartSnapshot = false;
-            SetSlideSpeedMultiplier(1.0f);
-            if (revealingInk != null)
+
+            ApplyAllUpgradesToMechanics(refillInkNow: true);
+
+            if (errorLampsHUD != null)
             {
-                revealingInk.SetMaxInkDrops(RevealingInkController.MaxInkDrops, refillNow: true);
+                errorLampsHUD.ResetForNewDay();
             }
+
             if (soulGenerator != null)
             {
                 soulGenerator.ResetRunPortraitDeck();
@@ -329,7 +360,12 @@ namespace TribunalDasAlmas.Core
                 return;
             }
 
-            _remainingTime = Mathf.Max(0f, _remainingTime - Time.deltaTime);
+            // Expediente Nv 2 (Relógio Descalibrado): relógio corre 50% mais devagar com o Manual aberto.
+            float clockDelta = (AuditorManualUI.IsManualOpen && HasClockSlowdown)
+                ? Time.deltaTime * 0.5f
+                : Time.deltaTime;
+
+            _remainingTime = Mathf.Max(0f, _remainingTime - clockDelta);
             UpdateClockVisuals();
 
             if (_remainingTime <= 0f)
@@ -405,7 +441,7 @@ namespace TribunalDasAlmas.Core
             _hasStampApplied = false;
             _hasAcceptedBribe = false;
 
-            // Reinicia métricas do expediente (mantém saldo, upgrades, lucidez e strikes acumulados!)
+            // Reinicia métricas do expediente (mantém saldo, upgrades e lucidez; zera erros diários nas 5 Lâmpadas!)
             _soulsSpawnedToday = 0;
             _soulsProcessed = 0;
             _correctVerdicts = 0;
@@ -413,12 +449,14 @@ namespace TribunalDasAlmas.Core
             _earnedCredits = 0;
             _dayStartingCredits = _totalCredits;
             _dayLegalCredits = 0;
+            _dayStreakBonusCredits = 0;
             _dayBribeCredits = 0;
-            _dayKaelStrikes = 0;
-            _usedAmnesiaTonicToday = false;
+            _dayErrors = 0;
+            _dayFinesTotal = 0;
+            _bestStreakToday = 0;
 
-            // Reinicia relógio do expediente (08:00 -> 18:00)
-            _remainingTime = Mathf.Max(15f, shiftDurationSeconds);
+            // Reinicia relógio do expediente (08:00 -> 18:00; 135s base ou 150s com Café da Repartição)
+            _remainingTime = EffectiveShiftDurationSeconds;
             _isShiftTimeExpired = false;
             _isShiftActive = true;
             _isPausedByModal = true;
@@ -430,7 +468,7 @@ namespace TribunalDasAlmas.Core
 
             PopulateMandatoryStoryCasesForDay(_currentDay);
             ConfigureDayToolUnlocks(_currentDay, soulNumberInDay: 1);
-            SetSlideSpeedMultiplier(_hasHighPressureValve ? 0.5f : 1.0f);
+            ApplyAllUpgradesToMechanics(refillInkNow: Act1UpgradeCatalog.GetDayConfig(_currentDay).UnlockInk);
 
             if (weighingScale != null)
             {
@@ -440,7 +478,6 @@ namespace TribunalDasAlmas.Core
             if (revealingInk != null)
             {
                 revealingInk.UnequipTool();
-                revealingInk.SetMaxInkDrops(_hasReinforcedInkAmpoule ? 4 : RevealingInkController.MaxInkDrops, refillNow: _currentDay >= 2);
             }
 
             if (subtitleUI != null)
@@ -453,6 +490,12 @@ namespace TribunalDasAlmas.Core
                 dayDirectiveMemo.SetDay(_currentDay);
             }
 
+            if (errorLampsHUD != null)
+            {
+                errorLampsHUD.ResetForNewDay();
+                errorLampsHUD.SetStreak(_currentStreak, 0);
+            }
+
             if (shiftClock != null)
             {
                 shiftClock.SetExternalTimerPaused(true);
@@ -462,7 +505,7 @@ namespace TribunalDasAlmas.Core
             UpdateStatusBanner($"DIA {_currentDay}/{MaxAct1Days}\nBRIEFING — INSPETOR KAEL");
             OnDayStarted?.Invoke(_currentDay);
 
-            Debug.Log($"{Act1LogPrefix} === INÍCIO DO DIA {_currentDay}/{MaxAct1Days} (Duração: {shiftDurationSeconds:0}s, Strikes acumulados: {_kaelStrikes}/3, Obrigatórios: {_pendingMandatoryStoryCases.Count}) ===");
+            Debug.Log($"{Act1LogPrefix} === INÍCIO DO DIA {_currentDay}/{MaxAct1Days} (Duração: {EffectiveShiftDurationSeconds:0}s, Saldo: {_totalCredits} CR, Glosas: 0/5, Obrigatórios: {_pendingMandatoryStoryCases.Count}) ===");
 
             _dayStartCoroutine = StartCoroutine(StartDayWithBriefingRoutine());
         }
@@ -471,32 +514,22 @@ namespace TribunalDasAlmas.Core
         {
             SetState(DeskState.LoadingCase);
 
-            if (_pendingTaxDefaultStrike)
-            {
-                _pendingTaxDefaultStrike = false;
-                _kaelStrikes++;
-
-                if (kaelBriefing != null)
-                {
-                    yield return kaelBriefing.ShowTaxDefaultInfractionAndWaitRoutine(_kaelStrikes, 3);
-                    if (_kaelStrikes >= 3)
-                    {
-                        _isShiftActive = false;
-                        _dayStartCoroutine = null;
-                        TriggerGameOver("Inadimplência na Taxa de Manutenção & Arquivo (3º Auto de Infração).");
-                        yield break;
-                    }
-                }
-            }
-
             if (kaelBriefing != null)
             {
-                yield return kaelBriefing.ShowDayBriefingAndWaitRoutine(_currentDay, _kaelStrikes);
+                yield return kaelBriefing.ShowDayBriefingAndWaitRoutine(_currentDay, _totalCredits, _campaignErrorsTotal);
             }
 
             AudioManager.Instance?.PlayShiftBell();
             _isPausedByModal = false;
             _dayStartCoroutine = null;
+
+            if (Act1UpgradeCatalog.GetDayConfig(_currentDay).ActivateSpecialDirective && _currentDay == 4 && subtitleUI != null)
+            {
+                subtitleUI.ShowSubtitle(
+                    DialogueSubtitleUI.SpeakerKael,
+                    "PORTARIA 07-D ATIVA: Interfone liberado e adendo especial de 1968 incluído no Manual [M].",
+                    5.5f);
+            }
 
             SoulCaseData firstCase = SelectNextCaseToSpawn();
             if (firstCase == null)
@@ -587,24 +620,53 @@ namespace TribunalDasAlmas.Core
             bool betrayedBribe = acceptedBribe && submittedVerdict == VerdictType.Expurgo;
             _hasAcceptedBribe = false;
 
+            // Impacto de sanidade em depoimentos pesados (Cabine & Sanidade Nv 1 reduz em 30%)
+            if (completedCase.karmicWeight == KarmicWeightType.HeavyGuilt ||
+                completedCase.hasRedactedText ||
+                _currentDay >= 4)
+            {
+                float sanityDrop = HasStabilizedLamp ? 8.4f : 12.0f;
+                _sanityPercent = Mathf.Max(10f, _sanityPercent - sanityDrop);
+            }
+
+            float effectiveTransitionDelay = HasLubricatedPiston
+                ? betweenSoulsTransitionDelay * 0.5f
+                : betweenSoulsTransitionDelay;
+
             _soulsProcessed++;
             _campaignSoulsProcessed++;
 
             if (fulfilledBribe)
             {
-                // Acordo cumprido: +25 CR, -1 advertência de Kael, sem Auto de Infração, +1 bribe para final Sócio do Abismo
+                // Acordo cumprido: +25 CR, limpa até 1 glosa do dia, sem multa, +1 bribe para final Sócio do Abismo
                 _correctVerdicts++;
                 _campaignCorrectVerdicts++;
                 _correctVerdictsCount++;
+                _currentStreak++;
+                _bestStreakToday = Mathf.Max(_bestStreakToday, _currentStreak);
+
                 _earnedCredits += BribeRewardCredits;
                 _dayBribeCredits += BribeRewardCredits;
                 _totalCredits += BribeRewardCredits;
-                _kaelStrikes = Mathf.Max(0, _kaelStrikes - 1);
                 _bribesAcceptedCount++;
+
+                if (_dayErrors > 0)
+                {
+                    _dayErrors = Mathf.Max(0, _dayErrors - 1);
+                    if (errorLampsHUD != null)
+                    {
+                        errorLampsHUD.SetErrorCountImmediate(_dayErrors);
+                    }
+                }
+
+                if (errorLampsHUD != null)
+                {
+                    errorLampsHUD.SetStreak(_currentStreak, 0);
+                }
 
                 Debug.Log(
                     $"{Act1LogPrefix} [Dia {_currentDay}] Suborno cumprido para '{completedCase.soulName}': " +
-                    $"+{BribeRewardCredits} CR | Strikes: {_kaelStrikes}/3 | Subornos aceitos: {_bribesAcceptedCount}.");
+                    $"+{BribeRewardCredits} CR | Glosas hoje: {_dayErrors}/5 | Subornos aceitos: {_bribesAcceptedCount}.");
 
                 InvokeCaseCompleted(completedCase, submittedVerdict, true);
 
@@ -618,28 +680,20 @@ namespace TribunalDasAlmas.Core
 
                     yield return subtitleUI.ShowSubtitleAndWaitRoutine(
                         DialogueSubtitleUI.SpeakerValterSombra,
-                        $"Excelente escolha, Auditor 404. +{BribeRewardCredits} CR depositados e 1 advertência apagada da ficha de Kael.");
+                        $"Excelente escolha, Auditor 404. +{BribeRewardCredits} CR depositados e ficha protegida de glosa.");
                 }
             }
             else if (betrayedBribe)
             {
-                // Traiu o suborno aceito (carimbou Expurgo): não ganha +25 CR nem remove strike
+                // Traiu o suborno aceito (carimbou Expurgo): não ganha +25 CR
+                int betrayedFine = 0;
                 if (isCorrect)
                 {
-                    _correctVerdicts++;
-                    _campaignCorrectVerdicts++;
-                    _correctVerdictsCount++;
-                    int reward = completedCase.baseRewardCredits > 0 ? completedCase.baseRewardCredits : LegalVerdictRewardCredits;
-                    _earnedCredits += reward;
-                    _dayLegalCredits += reward;
-                    _totalCredits += reward;
+                    AwardLegalVerdictCreditsAndStreak(completedCase);
                 }
                 else
                 {
-                    _wrongVerdicts++;
-                    _campaignWrongVerdicts++;
-                    _kaelStrikes++;
-                    _dayKaelStrikes++;
+                    betrayedFine = RegisterDailyGlosaError();
                 }
 
                 Debug.Log(
@@ -650,19 +704,12 @@ namespace TribunalDasAlmas.Core
 
                 if (!isCorrect && kaelBriefing != null)
                 {
-                    yield return kaelBriefing.ShowInfractionNoticeAndWaitRoutine(
+                    yield return kaelBriefing.ShowGlosaNoticeAndWaitRoutine(
                         completedCase,
                         submittedVerdict,
-                        _kaelStrikes,
-                        3);
-                }
-
-                if (_kaelStrikes >= 3)
-                {
-                    _isShiftActive = false;
-                    _dispatchCoroutine = null;
-                    TriggerGameOver($"3º Auto de Infração registrado após despachar '{completedCase.soulName}'.");
-                    yield break;
+                        _dayErrors,
+                        betrayedFine,
+                        _totalCredits);
                 }
 
                 if (subtitleUI != null)
@@ -674,17 +721,11 @@ namespace TribunalDasAlmas.Core
             }
             else if (isCorrect)
             {
-                _correctVerdicts++;
-                _campaignCorrectVerdicts++;
-                _correctVerdictsCount++;
-                int reward = completedCase.baseRewardCredits > 0 ? completedCase.baseRewardCredits : LegalVerdictRewardCredits;
-                _earnedCredits += reward;
-                _dayLegalCredits += reward;
-                _totalCredits += reward;
+                (int baseReward, int streakBonus) = AwardLegalVerdictCreditsAndStreak(completedCase);
 
                 Debug.Log(
                     $"{Act1LogPrefix} [Dia {_currentDay}] Alma #{_soulsProcessed} despachada: '{completedCase.soulName}' | " +
-                    $"Veredito: {submittedVerdict} (CORRETO) | Saldo atual: {_totalCredits} CR | Strikes: {_kaelStrikes}/3");
+                    $"Veredito: {submittedVerdict} (CORRETO +{baseReward} CR, Ritmo x{_currentStreak}: +{streakBonus} CR) | Saldo: {_totalCredits} CR");
 
                 InvokeCaseCompleted(completedCase, submittedVerdict, true);
 
@@ -698,42 +739,32 @@ namespace TribunalDasAlmas.Core
                     else
                     {
                         subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, reaction, 2.2f);
-                        yield return new WaitForSeconds(betweenSoulsTransitionDelay);
+                        yield return new WaitForSeconds(effectiveTransitionDelay);
                     }
                 }
                 else
                 {
-                    yield return new WaitForSeconds(betweenSoulsTransitionDelay);
+                    yield return new WaitForSeconds(effectiveTransitionDelay);
                 }
             }
             else
             {
-                _wrongVerdicts++;
-                _campaignWrongVerdicts++;
-                _kaelStrikes++;
-                _dayKaelStrikes++;
+                int fine = RegisterDailyGlosaError();
 
                 Debug.LogWarning(
-                    $"{Act1LogPrefix} [Dia {_currentDay}] INFRAÇÃO #{_kaelStrikes}/3 em '{completedCase.soulName}' | " +
-                    $"Submetido: {submittedVerdict} | Esperado: {completedCase.expectedVerdict}");
+                    $"{Act1LogPrefix} [Dia {_currentDay}] GLOSA #{_dayErrors} (-{fine} CR) em '{completedCase.soulName}' | " +
+                    $"Submetido: {submittedVerdict} | Esperado: {completedCase.expectedVerdict} | Saldo: {_totalCredits} CR");
 
                 InvokeCaseCompleted(completedCase, submittedVerdict, false);
 
                 if (kaelBriefing != null)
                 {
-                    yield return kaelBriefing.ShowInfractionNoticeAndWaitRoutine(
+                    yield return kaelBriefing.ShowGlosaNoticeAndWaitRoutine(
                         completedCase,
                         submittedVerdict,
-                        _kaelStrikes,
-                        3);
-                }
-
-                if (_kaelStrikes >= 3)
-                {
-                    _isShiftActive = false;
-                    _dispatchCoroutine = null;
-                    TriggerGameOver($"3º Auto de Infração registrado após despachar '{completedCase.soulName}' com '{submittedVerdict}'.");
-                    yield break;
+                        _dayErrors,
+                        fine,
+                        _totalCredits);
                 }
 
                 string wrongReaction = completedCase.GetVerdictReaction(submittedVerdict);
@@ -746,12 +777,12 @@ namespace TribunalDasAlmas.Core
                     else
                     {
                         subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, wrongReaction, 2.2f);
-                        yield return new WaitForSeconds(betweenSoulsTransitionDelay);
+                        yield return new WaitForSeconds(effectiveTransitionDelay);
                     }
                 }
                 else
                 {
-                    yield return new WaitForSeconds(betweenSoulsTransitionDelay);
+                    yield return new WaitForSeconds(effectiveTransitionDelay);
                 }
             }
 
@@ -763,9 +794,73 @@ namespace TribunalDasAlmas.Core
             AdvanceToNextCase();
         }
 
+        private (int baseReward, int streakBonus) AwardLegalVerdictCreditsAndStreak(SoulCaseData completedCase)
+        {
+            _correctVerdicts++;
+            _campaignCorrectVerdicts++;
+            _correctVerdictsCount++;
+            _currentStreak++;
+            _bestStreakToday = Mathf.Max(_bestStreakToday, _currentStreak);
+
+            int baseReward = completedCase.baseRewardCredits >= LegalVerdictRewardCredits
+                ? completedCase.baseRewardCredits
+                : LegalVerdictRewardCredits;
+
+            int streakBonus = 0;
+            if (_currentStreak >= Act1UpgradeCatalog.StreakThreshold)
+            {
+                streakBonus = Act1UpgradeCatalog.BaseStreakBonusCredits +
+                              (HasFastDryPad ? Act1UpgradeCatalog.FastDryPadExtraStreakBonusCredits : 0);
+            }
+
+            int totalGain = baseReward + streakBonus;
+            _dayLegalCredits += baseReward;
+            _dayStreakBonusCredits += streakBonus;
+            _earnedCredits += totalGain;
+            _totalCredits += totalGain;
+
+            if (errorLampsHUD != null)
+            {
+                errorLampsHUD.SetStreak(_currentStreak, streakBonus);
+            }
+
+            if (CurrentCase != null)
+            {
+                UpdateStatusBanner(BuildQuotaBannerText(CurrentCase));
+            }
+
+            return (baseReward, streakBonus);
+        }
+
+        private int RegisterDailyGlosaError()
+        {
+            _wrongVerdicts++;
+            _campaignWrongVerdicts++;
+            _dayErrors++;
+            _campaignErrorsTotal++;
+            _currentStreak = 0;
+
+            int fine = Act1UpgradeCatalog.GetProgressiveFineForError(_dayErrors);
+            _dayFinesTotal += fine;
+            _campaignTotalFines += fine;
+            _totalCredits -= fine;
+
+            if (errorLampsHUD != null)
+            {
+                errorLampsHUD.SetStreak(0, 0);
+                errorLampsHUD.RegisterError(_dayErrors, fine);
+            }
+
+            if (CurrentCase != null)
+            {
+                UpdateStatusBanner(BuildQuotaBannerText(CurrentCase));
+            }
+
+            return fine;
+        }
+
         /// <summary>
         /// Reinicia o dia atual restaurando o snapshot salvo no início do expediente corrente.
-        /// Quando acionado após Game Over, garante no máximo 2 strikes para permitir nova tentativa justa.
         /// </summary>
         public void RestartCurrentDay(bool fromGameOver)
         {
@@ -774,38 +869,35 @@ namespace TribunalDasAlmas.Core
 
             if (_hasDayStartSnapshot)
             {
-                _totalCredits = _dayStartSnapshot.totalCredits;
-                _kaelStrikes = fromGameOver
-                    ? Mathf.Min(_dayStartSnapshot.kaelStrikes, 2)
-                    : _dayStartSnapshot.kaelStrikes;
+                _totalCredits = fromGameOver
+                    ? Mathf.Max(0, _dayStartSnapshot.totalCredits)
+                    : _dayStartSnapshot.totalCredits;
                 _lucidityLevel = _dayStartSnapshot.lucidityLevel;
                 _bribesAcceptedCount = _dayStartSnapshot.bribesAcceptedCount;
                 _campaignSoulsProcessed = _dayStartSnapshot.campaignSoulsProcessed;
                 _campaignCorrectVerdicts = _dayStartSnapshot.campaignCorrectVerdicts;
                 _campaignWrongVerdicts = _dayStartSnapshot.campaignWrongVerdicts;
-                _hasReinforcedInkAmpoule = _dayStartSnapshot.hasReinforcedInkAmpoule;
-                _hasCalibratedCounterweight = _dayStartSnapshot.hasCalibratedCounterweight;
-                _hasHighPressureValve = _dayStartSnapshot.hasHighPressureValve;
+                _campaignTotalFines = _dayStartSnapshot.campaignTotalFines;
+                _currentStreak = _dayStartSnapshot.currentStreak;
+                _sanityPercent = _dayStartSnapshot.sanityPercent;
+                _upgradeLevels[(int)UpgradeLineId.Expediente] = _dayStartSnapshot.upgradeExpediente;
+                _upgradeLevels[(int)UpgradeLineId.DespachoCarimbos] = _dayStartSnapshot.upgradeDespacho;
+                _upgradeLevels[(int)UpgradeLineId.BalancaPesar] = _dayStartSnapshot.upgradeBalanca;
+                _upgradeLevels[(int)UpgradeLineId.TintaReveladora] = _dayStartSnapshot.upgradeTinta;
+                _upgradeLevels[(int)UpgradeLineId.CabineSanidade] = _dayStartSnapshot.upgradeCabine;
                 _helenaTruthRevealed = _dayStartSnapshot.helenaTruthRevealed;
                 _hasHelenaVerdict = _dayStartSnapshot.hasHelenaVerdict;
                 _helenaVerdict = _dayStartSnapshot.helenaVerdict;
-                _pendingTaxDefaultStrike = false;
 
-                SetSlideSpeedMultiplier(_hasHighPressureValve ? 0.5f : 1.0f);
-                if (revealingInk != null)
-                {
-                    revealingInk.SetMaxInkDrops(_hasReinforcedInkAmpoule ? 4 : RevealingInkController.MaxInkDrops, refillNow: true);
-                }
-
+                ApplyAllUpgradesToMechanics(refillInkNow: true);
                 StartDayInternal(_dayStartSnapshot.dayNumber, captureSnapshot: false);
             }
             else
             {
                 if (fromGameOver)
                 {
-                    _kaelStrikes = Mathf.Min(_kaelStrikes, 2);
+                    _totalCredits = Mathf.Max(0, _totalCredits);
                 }
-                _pendingTaxDefaultStrike = false;
                 StartDayInternal(_currentDay, captureSnapshot: false);
             }
         }
@@ -864,8 +956,8 @@ namespace TribunalDasAlmas.Core
         [ContextMenu("Debug/Forcar Game Over")]
         private void DebugForceGameOver()
         {
-            _kaelStrikes = 3;
-            TriggerGameOver("Demissão acionada manualmente via ContextMenu de Debug.");
+            _totalCredits = -20;
+            TriggerGameOver("Demissão por insolvência acionada manualmente via ContextMenu de Debug.", isInsolvency: true);
         }
 
         private void CaptureDayStartSnapshot(int dayNumber)
@@ -874,15 +966,19 @@ namespace TribunalDasAlmas.Core
             {
                 dayNumber = dayNumber,
                 totalCredits = _totalCredits,
-                kaelStrikes = _kaelStrikes,
                 lucidityLevel = _lucidityLevel,
                 bribesAcceptedCount = _bribesAcceptedCount,
                 campaignSoulsProcessed = _campaignSoulsProcessed,
                 campaignCorrectVerdicts = _campaignCorrectVerdicts,
                 campaignWrongVerdicts = _campaignWrongVerdicts,
-                hasReinforcedInkAmpoule = _hasReinforcedInkAmpoule,
-                hasCalibratedCounterweight = _hasCalibratedCounterweight,
-                hasHighPressureValve = _hasHighPressureValve,
+                campaignTotalFines = _campaignTotalFines,
+                currentStreak = _currentStreak,
+                sanityPercent = _sanityPercent,
+                upgradeExpediente = _upgradeLevels[(int)UpgradeLineId.Expediente],
+                upgradeDespacho = _upgradeLevels[(int)UpgradeLineId.DespachoCarimbos],
+                upgradeBalanca = _upgradeLevels[(int)UpgradeLineId.BalancaPesar],
+                upgradeTinta = _upgradeLevels[(int)UpgradeLineId.TintaReveladora],
+                upgradeCabine = _upgradeLevels[(int)UpgradeLineId.CabineSanidade],
                 helenaTruthRevealed = _helenaTruthRevealed,
                 hasHelenaVerdict = _hasHelenaVerdict,
                 helenaVerdict = _helenaVerdict
@@ -911,7 +1007,7 @@ namespace TribunalDasAlmas.Core
             }
         }
 
-        private void TriggerGameOver(string dismissalReason)
+        private void TriggerGameOver(string dismissalReason, bool isInsolvency = true)
         {
             Time.timeScale = 1f;
             _isShiftActive = false;
@@ -931,7 +1027,7 @@ namespace TribunalDasAlmas.Core
             }
 
             SetState(DeskState.ShiftCompleted);
-            UpdateStatusBanner($"DEMISSÃO SUMÁRIA — DIA {_currentDay}/{MaxAct1Days}\nSTRIKES: {_kaelStrikes}/3");
+            UpdateStatusBanner($"DEMISSÃO POR INSOLVÊNCIA — DIA {_currentDay}/{MaxAct1Days}\nSALDO: {_totalCredits} CR");
 
             EnsureAct1OverlayUIsExist();
 
@@ -942,7 +1038,10 @@ namespace TribunalDasAlmas.Core
                 totalSoulsProcessed = _campaignSoulsProcessed,
                 totalCorrectVerdicts = _campaignCorrectVerdicts,
                 currentCredits = _totalCredits,
-                kaelStrikes = _kaelStrikes,
+                dayFinesTotal = _dayFinesTotal,
+                dailyTax = DailyMaintenanceTax,
+                dayErrors = _dayErrors,
+                isInsolvency = isInsolvency,
                 dismissalReason = dismissalReason
             };
 
@@ -955,82 +1054,118 @@ namespace TribunalDasAlmas.Core
             }
             else if (kaelBriefing != null)
             {
-                kaelBriefing.ShowSummaryDismissal(_kaelStrikes, () => RestartCurrentDay(fromGameOver: true));
+                kaelBriefing.ShowSummaryDismissal(_dayErrors, () => RestartCurrentDay(fromGameOver: true));
             }
         }
 
-        #region Compras do Balancete (Créditos de Conformidade & Lucidez)
+        #region Compras Progressivas do Balancete (2 Níveis × 5 Linhas & Lucidez)
 
-        public bool TryBuyReinforcedAmpoule()
+        public int GetUpgradeLevel(UpgradeLineId lineId)
         {
-            if (_hasReinforcedInkAmpoule || _totalCredits < CostReinforcedAmpoule)
+            int idx = (int)lineId;
+            if (idx < 0 || idx >= _upgradeLevels.Length)
+            {
+                return 0;
+            }
+
+            return _upgradeLevels[idx];
+        }
+
+        public bool CanBuyUpgrade(
+            UpgradeLineId lineId,
+            int completedDay,
+            out UpgradeTierDef displayTier,
+            out string statusReason)
+        {
+            int currentLevel = GetUpgradeLevel(lineId);
+            if (currentLevel >= 2)
+            {
+                displayTier = Act1UpgradeCatalog.GetTier(lineId, 2);
+                statusReason = "MAX_LEVEL";
+                return false;
+            }
+
+            int nextLevel = currentLevel + 1;
+            displayTier = Act1UpgradeCatalog.GetTier(lineId, nextLevel);
+
+            if (completedDay < displayTier.UnlockAfterCompletedDay)
+            {
+                statusReason = $"LIBERA NO DIA {displayTier.UnlockAfterCompletedDay + 1}";
+                return false;
+            }
+
+            if (_totalCredits < displayTier.CostCredits)
+            {
+                statusReason = "CRÉDITOS INSUFICIENTES";
+                return false;
+            }
+
+            statusReason = "DISPONÍVEL";
+            return true;
+        }
+
+        public bool TryBuyUpgrade(UpgradeLineId lineId, int completedDay, out UpgradeTierDef purchasedTier)
+        {
+            if (!CanBuyUpgrade(lineId, completedDay, out purchasedTier, out _))
             {
                 return false;
             }
 
-            _totalCredits -= CostReinforcedAmpoule;
-            _hasReinforcedInkAmpoule = true;
+            _totalCredits -= purchasedTier.CostCredits;
+            _upgradeLevels[(int)lineId] = purchasedTier.Level;
+            ApplyAllUpgradesToMechanics(refillInkNow: lineId == UpgradeLineId.TintaReveladora && Act1UpgradeCatalog.GetDayConfig(_currentDay).UnlockInk);
+
+            Debug.Log($"{Act1LogPrefix} Upgrade adquirido: [{purchasedTier.LineTitle} Nv {purchasedTier.Level}] {purchasedTier.Name} (-{purchasedTier.CostCredits} CR). Saldo: {_totalCredits} CR.");
+            return true;
+        }
+
+        public void ApplyAllUpgradesToMechanics(bool refillInkNow = false)
+        {
+            float slideMult = HasLubricatedPiston ? 0.5f : 1.0f;
+            SetSlideSpeedMultiplier(slideMult);
+
+            if (pneumaticLever != null)
+            {
+                pneumaticLever.SetSpeedMultiplier(slideMult);
+            }
+
+            if (weighingScale != null)
+            {
+                weighingScale.SetCalibratedPivotEnabled(HasCalibratedPivot);
+                weighingScale.SetSensitivePansEnabled(HasSensitivePans);
+            }
+
+            RedactedArea.IsConcentratedFormulaEnabled = HasConcentratedInk;
+
             if (revealingInk != null)
             {
-                revealingInk.SetMaxInkDrops(4, refillNow: true);
+                revealingInk.SetMaxInkDrops(HasExpandedInkBottle ? 5 : RevealingInkController.MaxInkDrops, refillInkNow);
             }
-            return true;
-        }
 
-        public bool TryBuyCalibratedCounterweight()
-        {
-            if (_hasCalibratedCounterweight || _totalCredits < CostCalibratedCounterweight)
+            if (shiftClock != null)
             {
-                return false;
+                shiftClock.SetSanityLampUpgradeEnabled(HasStabilizedLamp);
             }
-
-            _totalCredits -= CostCalibratedCounterweight;
-            _hasCalibratedCounterweight = true;
-            return true;
-        }
-
-        public bool TryBuyHighPressureValve()
-        {
-            if (_hasHighPressureValve || _totalCredits < CostHighPressureValve)
-            {
-                return false;
-            }
-
-            _totalCredits -= CostHighPressureValve;
-            _hasHighPressureValve = true;
-            SetSlideSpeedMultiplier(0.5f);
-            return true;
-        }
-
-        public bool TryUseDirectorateTonic()
-        {
-            if (_usedAmnesiaTonicToday || _kaelStrikes <= 0)
-            {
-                return false;
-            }
-
-            _usedAmnesiaTonicToday = true;
-            _kaelStrikes = Mathf.Max(0, _kaelStrikes - 1);
-            _lucidityLevel--;
-            return true;
         }
 
         public int GetMaxAllowedLucidityForDay(int completedDay)
         {
-            return completedDay <= 1 ? 1 : 2;
+            return completedDay <= 1 ? 1 : Act1UpgradeCatalog.MaxLucidityLevel;
         }
 
         public bool TryBuyLucidityFragment(out string recoveredMemoryText)
         {
             int maxAllowed = GetMaxAllowedLucidityForDay(_currentDay);
-            if (_lucidityLevel >= maxAllowed || _lucidityLevel >= 2 || _totalCredits < CostLucidityFragment)
+            if (_lucidityLevel >= maxAllowed ||
+                _lucidityLevel >= Act1UpgradeCatalog.MaxLucidityLevel ||
+                _totalCredits < CostLucidityFragment)
             {
                 recoveredMemoryText = string.Empty;
                 return false;
             }
 
             _totalCredits -= CostLucidityFragment;
-            _lucidityLevel = Mathf.Clamp(_lucidityLevel + 1, 1, 2);
+            _lucidityLevel = Mathf.Clamp(_lucidityLevel + 1, 1, Act1UpgradeCatalog.MaxLucidityLevel);
 
             recoveredMemoryText = _lucidityLevel == 1
                 ? "<b>Fragmento I — Dezembro de 1968:</b>\n" +
@@ -1143,34 +1278,40 @@ namespace TribunalDasAlmas.Core
                 return _pendingMandatoryStoryCases.Count > 0 ? DequeueNextMandatoryCase() : null;
             }
 
-            float elapsedTime = shiftDurationSeconds - _remainingTime;
-            float elapsedRatio = shiftDurationSeconds > 0f ? elapsedTime / shiftDurationSeconds : 1f;
-            float remainingRatio = shiftDurationSeconds > 0f ? _remainingTime / shiftDurationSeconds : 0f;
+            float effectiveDuration = EffectiveShiftDurationSeconds;
+            float elapsedTime = effectiveDuration - _remainingTime;
+            float elapsedRatio = effectiveDuration > 0f ? elapsedTime / effectiveDuration : 1f;
+            float remainingRatio = effectiveDuration > 0f ? _remainingTime / effectiveDuration : 0f;
 
             switch (_currentDay)
             {
                 case 1:
-                    // Dia 1: 1ª alma = Dona Zulmira Tavares (onboarding 08:00); 2ª alma = Valdir Nogueira (libera Balança M2 e relógio)
+                    // Dia 1 (Base): 1ª alma = Zulmira Tavares (onboarding 08:00); demais = catálogo Dia 1
                     if (_soulsSpawnedToday == 0 && TryConsumeMandatoryCase(day1Case1_Zulmira, out SoulCaseData zulmira))
                     {
                         return zulmira;
                     }
 
-                    if (_soulsSpawnedToday == 1 && TryConsumeMandatoryCase(day1Case2_Valdir, out SoulCaseData valdir))
+                    return GenerateCatalogSoul(_currentDay);
+
+                case 2:
+                    // Dia 2 (Balança + Relíquias): 1ª alma = Valdir Nogueira; meio do dia = Artur Mendonça
+                    if (_soulsSpawnedToday == 0 && TryConsumeMandatoryCase(day1Case2_Valdir, out SoulCaseData valdir))
                     {
                         return valdir;
                     }
 
-                    return GenerateCatalogSoul(_currentDay);
-
-                case 2:
-                    // Dia 2: 1ª alma = Artur Mendonça; meio do dia (50% do tempo OU após 2ª alma) = Dr. Otávio Magalhães
-                    if (_soulsSpawnedToday == 0 && TryConsumeMandatoryCase(day2Case1_Artur, out SoulCaseData artur))
+                    bool triggerArtur = elapsedRatio >= 0.42f || _soulsProcessed >= 2;
+                    if (triggerArtur && TryConsumeMandatoryCase(day2Case1_Artur, out SoulCaseData artur))
                     {
                         return artur;
                     }
 
-                    bool triggerOtavio = elapsedRatio >= 0.50f || _soulsProcessed >= 2;
+                    return GenerateCatalogSoul(_currentDay);
+
+                case 3:
+                    // Dia 3 (Tinta Reveladora): meio do dia = Dr. Otávio Magalhães
+                    bool triggerOtavio = elapsedRatio >= 0.35f || _soulsProcessed >= 1;
                     if (triggerOtavio && TryConsumeMandatoryCase(day2CaseMid_Otavio, out SoulCaseData otavio))
                     {
                         return otavio;
@@ -1178,14 +1319,19 @@ namespace TribunalDasAlmas.Core
 
                     return GenerateCatalogSoul(_currentDay);
 
-                case 3:
-                    // Dia 3: 2ª alma = Clara Mendes; gatilho final (<= 35% tempo restante OU após 3ª alma) = Helena Vasconcellos
-                    if (_soulsSpawnedToday == 1 && TryConsumeMandatoryCase(day3Case2_Clara, out SoulCaseData clara))
+                case 4:
+                    // Dia 4 (Interfone + Portaria 07-D): 2ª alma ou meio do dia = Clara Mendes
+                    if ((_soulsSpawnedToday == 1 || elapsedRatio >= 0.35f) &&
+                        TryConsumeMandatoryCase(day3Case2_Clara, out SoulCaseData clara))
                     {
                         return clara;
                     }
 
-                    bool triggerHelena = remainingRatio <= 0.35f || _soulsProcessed >= 3;
+                    return GenerateCatalogSoul(_currentDay);
+
+                case 5:
+                    // Dia 5 (Auditoria Geral 1968): gatilho final = Helena Vasconcellos
+                    bool triggerHelena = remainingRatio <= 0.40f || _soulsProcessed >= 2;
                     if (triggerHelena && TryConsumeMandatoryCase(day3CaseFinal_Helena, out SoulCaseData helena))
                     {
                         return helena;
@@ -1217,16 +1363,22 @@ namespace TribunalDasAlmas.Core
             {
                 case 1:
                     AddMandatoryIfValid(day1Case1_Zulmira);
-                    AddMandatoryIfValid(day1Case2_Valdir);
                     break;
 
                 case 2:
+                    AddMandatoryIfValid(day1Case2_Valdir);
                     AddMandatoryIfValid(day2Case1_Artur);
-                    AddMandatoryIfValid(day2CaseMid_Otavio);
                     break;
 
                 case 3:
+                    AddMandatoryIfValid(day2CaseMid_Otavio);
+                    break;
+
+                case 4:
                     AddMandatoryIfValid(day3Case2_Clara);
+                    break;
+
+                case 5:
                     AddMandatoryIfValid(day3CaseFinal_Helena);
                     break;
             }
@@ -1282,19 +1434,22 @@ namespace TribunalDasAlmas.Core
 
         private void ConfigureDayToolUnlocks(int day, int soulNumberInDay)
         {
-            // Dia 1: puramente investigativo (documentos cruzados); Balança, Relíquias, Tinta e Interfone abrem juntos no Dia 2.
-            bool unlockScaleM2 = day >= 2;
-            bool unlockInkM3 = day >= 2;
-            _isIntercomUnlocked = day >= 2;
+            Act1DayConfig cfg = Act1UpgradeCatalog.GetDayConfig(day);
+            _isIntercomUnlocked = cfg.UnlockIntercom;
 
             if (weighingScale != null)
             {
-                weighingScale.SetLocked(!unlockScaleM2, LockedToolDiegeticMessage);
+                weighingScale.SetLocked(!cfg.UnlockScale, "Balança do Pesar bloqueada — liberação no Dia 2.");
             }
 
             if (revealingInk != null)
             {
-                revealingInk.SetLocked(!unlockInkM3, LockedToolDiegeticMessage);
+                revealingInk.SetLocked(!cfg.UnlockInk, "Tinta Reveladora bloqueada — liberação no Dia 3.");
+            }
+
+            if (auditorManual != null)
+            {
+                auditorManual.SetCurrentDay(day);
             }
         }
 
@@ -1338,8 +1493,9 @@ namespace TribunalDasAlmas.Core
                 return;
             }
 
-            float progress = shiftDurationSeconds > 0f
-                ? Mathf.Clamp01(1f - (_remainingTime / shiftDurationSeconds))
+            float effectiveDuration = EffectiveShiftDurationSeconds;
+            float progress = effectiveDuration > 0f
+                ? Mathf.Clamp01(1f - (_remainingTime / effectiveDuration))
                 : 1f;
 
             // Expediente de 08:00 às 18:00 (10 horas = 600 minutos)
@@ -1363,7 +1519,10 @@ namespace TribunalDasAlmas.Core
             }
             else
             {
-                statusTag = $"CRÉDITOS: {_earnedCredits}  |  STRIKES: {_kaelStrikes}";
+                string ritmoTag = _currentStreak >= Act1UpgradeCatalog.StreakThreshold
+                    ? $"  |  <color=#D4AF37>RITMO x{_currentStreak}</color>"
+                    : string.Empty;
+                statusTag = $"SALDO: {_totalCredits} CR  |  GLOSAS: {_dayErrors}/5{ritmoTag}";
             }
 
             string soulLabel = caseData != null ? caseData.soulName.ToUpperInvariant() : "AGUARDANDO";
@@ -1394,33 +1553,19 @@ namespace TribunalDasAlmas.Core
                 dayDirectiveMemo.SetDay(_currentDay);
             }
 
-            // Fechamento contábil com Taxa Obrigatória de Manutenção & Arquivo (-15 CR)
-            int grossBeforeTax = _dayStartingCredits + _dayLegalCredits + _dayBribeCredits;
-            bool taxDefaulted = grossBeforeTax < DailyMaintenanceTax;
-            if (taxDefaulted)
-            {
-                _totalCredits = 0;
-                _pendingTaxDefaultStrike = true;
+            // Fechamento contábil com Taxa Diária de Permanência fixa (-20 CR)
+            _totalCredits -= DailyMaintenanceTax;
+            bool isInsolvent = _totalCredits < 0;
 
-                // No fechamento do Dia 3, aplica imediatamente eventual 3º strike por inadimplência antes do desfecho.
-                if (_currentDay >= MaxAct1Days && (_kaelStrikes + 1) >= 3)
-                {
-                    _pendingTaxDefaultStrike = false;
-                    _kaelStrikes++;
-                    if (kaelBriefing != null)
-                    {
-                        yield return kaelBriefing.ShowTaxDefaultInfractionAndWaitRoutine(_kaelStrikes, 3);
-                    }
-
-                    TriggerGameOver("Inadimplência na Taxa de Manutenção & Arquivo no expediente final (3º Auto de Infração).");
-                    _transitionCoroutine = null;
-                    yield break;
-                }
-            }
-            else
+            if (isInsolvent)
             {
-                _totalCredits = grossBeforeTax - DailyMaintenanceTax;
-                _pendingTaxDefaultStrike = false;
+                string reason =
+                    $"Insolvência no fechamento do Dia {_currentDay}/{MaxAct1Days}: " +
+                    $"após multas de glosa (-{_dayFinesTotal} CR) e Taxa Diária (-{DailyMaintenanceTax} CR), " +
+                    $"seu saldo fechou em {_totalCredits} CR.";
+                TriggerGameOver(reason, isInsolvency: true);
+                _transitionCoroutine = null;
+                yield break;
             }
 
             DayShiftMetrics metrics = new DayShiftMetrics
@@ -1430,13 +1575,17 @@ namespace TribunalDasAlmas.Core
                 correctVerdicts = _correctVerdicts,
                 wrongVerdicts = _wrongVerdicts,
                 earnedCredits = _earnedCredits,
-                kaelStrikes = _kaelStrikes
+                finesDeducted = _dayFinesTotal,
+                streakBonusCredits = _dayStreakBonusCredits,
+                bestStreak = _bestStreakToday,
+                sanityPercent = _sanityPercent,
+                kaelStrikes = _dayErrors
             };
 
             Debug.Log(
-                $"{Act1LogPrefix} === DIA {_currentDay} CONCLUÍDO === " +
+                $"{Act1LogPrefix} === DIA {_currentDay}/{MaxAct1Days} CONCLUÍDO === " +
                 $"Processadas: {metrics.soulsProcessed} | Corretas: {metrics.correctVerdicts} | " +
-                $"Erradas: {metrics.wrongVerdicts} | Saldo pós-taxa: {_totalCredits} CR | Inadimplência: {taxDefaulted} | Strikes: {_kaelStrikes}/3");
+                $"Glosas: {_dayErrors} (-{_dayFinesTotal} CR) | Taxa: -{DailyMaintenanceTax} CR | Saldo final: {_totalCredits} CR");
 
             EndOfDayLedgerSummary summary = new EndOfDayLedgerSummary
             {
@@ -1447,11 +1596,15 @@ namespace TribunalDasAlmas.Core
                 correctVerdicts = _correctVerdicts,
                 wrongVerdicts = _wrongVerdicts,
                 legalCreditsEarned = _dayLegalCredits,
+                streakBonusEarned = _dayStreakBonusCredits,
                 bribeCreditsEarned = _dayBribeCredits,
+                finesDeducted = _dayFinesTotal,
                 maintenanceTax = DailyMaintenanceTax,
-                wasTaxDefaulted = taxDefaulted,
+                wasTaxDefaulted = false,
                 currentBalance = _totalCredits,
-                kaelStrikes = _kaelStrikes,
+                dayErrors = _dayErrors,
+                bestStreak = _bestStreakToday,
+                sanityPercent = _sanityPercent,
                 lucidityLevel = _lucidityLevel,
                 bribesAcceptedCount = _bribesAcceptedCount
             };
@@ -1502,10 +1655,11 @@ namespace TribunalDasAlmas.Core
                 endingType = ending,
                 totalSoulsProcessed = _campaignSoulsProcessed,
                 totalCorrectVerdicts = _campaignCorrectVerdicts,
+                totalWrongVerdicts = _campaignWrongVerdicts,
+                totalFinesPaid = _campaignTotalFines,
                 finalCredits = _totalCredits,
                 lucidityLevel = _lucidityLevel,
-                bribesAcceptedCount = _bribesAcceptedCount,
-                kaelStrikes = _kaelStrikes
+                bribesAcceptedCount = _bribesAcceptedCount
             };
 
             Debug.Log(
@@ -1526,7 +1680,7 @@ namespace TribunalDasAlmas.Core
 
         private void HandleRelicWeighedForCounterweight(KarmicWeightType weight, DraggableDocument relic)
         {
-            if (_hasCalibratedCounterweight)
+            if (HasSensitivePans)
             {
                 HighlightDecisiveClauseOnCurrentCertificate();
             }
@@ -1600,6 +1754,16 @@ namespace TribunalDasAlmas.Core
                 {
                     GameObject memoObj = new GameObject("UI_DayDirectiveMemo");
                     dayDirectiveMemo = memoObj.AddComponent<DayDirectiveMemoUI>();
+                }
+            }
+
+            if (errorLampsHUD == null)
+            {
+                errorLampsHUD = FindFirstObjectByType<ErrorLampsHUD>();
+                if (errorLampsHUD == null)
+                {
+                    GameObject lampsObj = new GameObject("UI_ErrorLampsHUD");
+                    errorLampsHUD = lampsObj.AddComponent<ErrorLampsHUD>();
                 }
             }
         }
@@ -1756,6 +1920,16 @@ namespace TribunalDasAlmas.Core
             if (dayDirectiveMemo == null)
             {
                 dayDirectiveMemo = FindFirstObjectByType<DayDirectiveMemoUI>();
+            }
+
+            if (errorLampsHUD == null)
+            {
+                errorLampsHUD = FindFirstObjectByType<ErrorLampsHUD>();
+            }
+
+            if (pneumaticLever == null)
+            {
+                pneumaticLever = FindFirstObjectByType<PneumaticLeverController>();
             }
         }
     }

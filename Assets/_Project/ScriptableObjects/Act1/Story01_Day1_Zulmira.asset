@@ -20,6 +20,7 @@ MonoBehaviour:
   hasRedactedText: 0
   hiddenRedactedText: 
   relicName: 
+  customRelicSprite: {fileID: 0}
   karmicWeight: 0
   expectedVerdict: 1
   intercomQuestion1: A senhora deixou algum assunto pendente em vida?
@@ -37,7 +38,7 @@ MonoBehaviour:
   verdictReactionDialogue: "Muito obrigada, meu jovem. Bom trabalho a\xED nessa mesa!"
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 10
+  baseRewardCredits: 15
   secondaryDocTitle: FICHA CADASTRAL & TESTEMUNHO
   secondaryDocBody: "<b>Registro Civil #007-A:</b> 50 anos como costureira aut\xF4noma;
     zero d\xE9bitos.\n<b>Depoimento Familiar:</b> \"Dormiu tranquila ap\xF3s terminar

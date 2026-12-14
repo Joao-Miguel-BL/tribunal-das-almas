@@ -20,7 +20,7 @@ namespace TribunalDasAlmas.Core
         private readonly HashSet<int> _usedVisualSeedsToday = new HashSet<int>();
         private readonly List<SoulCaseData> _spawnedRuntimeCases = new List<SoulCaseData>();
 
-        // Baralhos globais de retratos que persistem entre os Dias 1, 2 e 3 da mesma run
+        // Baralhos globais de retratos que persistem entre os Dias 1 a 5 da mesma run
         private readonly List<int> _usedMalePortraitIndices = new List<int>();
         private readonly List<int> _usedFemalePortraitIndices = new List<int>();
         private readonly Queue<int> _malePortraitQueue = new Queue<int>();
@@ -82,7 +82,7 @@ namespace TribunalDasAlmas.Core
         /// </summary>
         public SoulCaseData GenerateSoulForDay(int currentDay)
         {
-            int safeDay = Mathf.Clamp(currentDay, 1, 3);
+            int safeDay = Mathf.Clamp(currentDay, 1, Act1UpgradeCatalog.MaxAct1Days);
 
             if (catalog == null)
             {
@@ -146,7 +146,9 @@ namespace TribunalDasAlmas.Core
                 : "Que a sentença do Setor 7 se cumpra...";
             runtimeCase.hasBribeOffer = false;
             runtimeCase.bribeOfferText = string.Empty;
-            runtimeCase.baseRewardCredits = chosenArchetype.baseRewardCredits > 0 ? chosenArchetype.baseRewardCredits : 10;
+            runtimeCase.baseRewardCredits = chosenArchetype.baseRewardCredits >= Act1UpgradeCatalog.BaseCorrectRewardCredits
+                ? chosenArchetype.baseRewardCredits
+                : Act1UpgradeCatalog.BaseCorrectRewardCredits;
 
             runtimeCase.secondaryDocTitle = string.IsNullOrWhiteSpace(chosenArchetype.secondaryDocTitle)
                 ? "EXTRATO DE OCORRÊNCIAS"

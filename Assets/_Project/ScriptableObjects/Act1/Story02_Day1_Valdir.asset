@@ -31,7 +31,7 @@ MonoBehaviour:
     travou nos trilhos."
   isOnboardingNoTimer: 0
   isStoryCase: 1
-  storyDay: 1
+  storyDay: 2
   openingDialogue: "Eu n\xE3o tinha como parar os freios na descida... s\xF3 deu
     tempo de jogar a alavanca pro desvio vazio."
   inspectReactionDialogue: "Os cento e vinte passageiros sa\xEDram ilesos? Ent\xE3o
@@ -39,7 +39,7 @@ MonoBehaviour:
   verdictReactionDialogue: "Descanse o trem no p\xE1tio, finalmente."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 10
+  baseRewardCredits: 15
   secondaryDocTitle: "INQU\xC9RITO DA REDE FERROVI\xC1RIA \u2014 RAMAL SUL"
   secondaryDocBody: "<b>Caixa-preta & Man\xF4metro:</b> Freios rompidos na descida
     de 05:38. Trem 04 carregava <b>120 passageiros</b>.\n<b>Parecer do P\xE1tio:</b>

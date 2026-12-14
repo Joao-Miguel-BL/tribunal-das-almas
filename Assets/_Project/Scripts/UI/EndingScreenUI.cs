@@ -11,7 +11,7 @@ using UnityEngine.InputSystem.UI;
 namespace TribunalDasAlmas.UI
 {
     /// <summary>
-    /// Os 3 finais distintos avaliados ao encerramento do Dia 3 do Ato I.
+    /// Os 3 finais distintos avaliados ao encerramento do Dia 5 do Ato I.
     /// </summary>
     public enum Act1EndingType
     {
@@ -29,10 +29,11 @@ namespace TribunalDasAlmas.UI
         public Act1EndingType endingType;
         public int totalSoulsProcessed;
         public int totalCorrectVerdicts;
+        public int totalWrongVerdicts;
+        public int totalFinesPaid;
         public int finalCredits;
         public int lucidityLevel;
         public int bribesAcceptedCount;
-        public int kaelStrikes;
     }
 
     /// <summary>
@@ -115,14 +116,14 @@ namespace TribunalDasAlmas.UI
                 : 0;
 
             _statsText.text =
-                "<b>RELATÓRIO DA JORNADA — ATO I</b>\n" +
+                "<b>RELATÓRIO DA JORNADA — ATO I (5 DIAS)</b>\n" +
                 "──────────────────────────────\n" +
                 $"• <b>Almas Julgadas:</b> {stats.totalSoulsProcessed}\n" +
                 $"• <b>Taxa de Acerto:</b> {accuracyPct}% ({stats.totalCorrectVerdicts}/{stats.totalSoulsProcessed})\n" +
+                $"• <b>Glosas / Multas Pagas:</b> {stats.totalWrongVerdicts} (-{stats.totalFinesPaid} CR)\n" +
                 $"• <b>Créditos Finais:</b> {stats.finalCredits} CR\n" +
                 $"• <b>Nível de Lucidez:</b> {stats.lucidityLevel}/2\n" +
-                $"• <b>Acordos Clandestinos:</b> {stats.bribesAcceptedCount}\n" +
-                $"• <b>Advertências de Kael:</b> {stats.kaelStrikes}/3";
+                $"• <b>Acordos Clandestinos:</b> {stats.bribesAcceptedCount}";
 
             _root.SetActive(true);
             IsEndingOpen = true;
@@ -563,9 +564,16 @@ namespace TribunalDasAlmas.UI
             rect.offsetMax = Vector2.zero;
 
             TextMeshProUGUI tmp = obj.AddComponent<TextMeshProUGUI>();
-            if (customFontAsset != null)
+            bool isTitle = name.IndexOf("Title", StringComparison.OrdinalIgnoreCase) >= 0;
+            TMP_FontAsset docFont = Act1TypographyRuntime.DocumentFont != null ? Act1TypographyRuntime.DocumentFont : customFontAsset;
+            TMP_FontAsset uiFont = Act1TypographyRuntime.UiFont != null ? Act1TypographyRuntime.UiFont : customFontAsset;
+            TMP_FontAsset chosen = isTitle
+                ? (docFont != null ? docFont : uiFont)
+                : (uiFont != null ? uiFont : docFont);
+
+            if (chosen != null)
             {
-                tmp.font = customFontAsset;
+                tmp.font = chosen;
             }
             else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
             {

@@ -215,7 +215,7 @@ MonoBehaviour:
     relicName: 
     karmicWeight: 0
     expectedVerdict: 1
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "Ficou alguma pend\xEAncia na oficina?"
     intercomA1: "Nenhuma, inspetor. Deixei tudo quitado e as f\xF4rmas de madeira
       limpas."
@@ -247,7 +247,7 @@ MonoBehaviour:
     relicName: "Apito de Lat\xE3o Chamuscado"
     karmicWeight: -1
     expectedVerdict: 0
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Por que entrou depois do alarme?
     intercomA1: "Havia duas crian\xE7as chorando no andar de cima que ningu\xE9m
       tinha ouvido."
@@ -280,7 +280,7 @@ MonoBehaviour:
     relicName: Carimbo de Tesouraria
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "Onde estava \xE0s 14h de 12/06?"
     intercomA1: "Na minha sala, assinando processos! Foi um acidente est\xFApido."
     intercomQ2: "Por que o pr\xE9dio constava fechado?"
@@ -312,7 +312,7 @@ MonoBehaviour:
     relicName: Remo Partido
     karmicWeight: -1
     expectedVerdict: 0
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: O que fez com a carga paga?
     intercomA1: "Joguei tudo na \xE1gua. Madeira n\xE3o vale mais que seis vidas
       no telhado."
@@ -341,7 +341,7 @@ MonoBehaviour:
     relicName: Frasco Adulterado
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "Por que os frascos tinham a\xE7\xFAcar?"
     intercomA1: "O efeito placebo acalma o paciente! Nunca fiz mal a ningu\xE9m!"
     intercomQ2: "E as hipotecas das vi\xFAvas?"
@@ -370,7 +370,7 @@ MonoBehaviour:
     relicName: 
     karmicWeight: 0
     expectedVerdict: 1
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "Deixou algum recado \xE0s filhas?"
     intercomA1: "Apenas que n\xE3o deixem a t\xE1bua de lavar apodrecer no quintal."
     intercomQ2: "Est\xE1 em paz com a vida que levou?"
@@ -399,7 +399,7 @@ MonoBehaviour:
     relicName: "Tinteiro de Cart\xF3rio"
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "O nome na escritura 309-B \xE9 seu?"
     intercomA1: Eu apenas bati o carimbo que o mandante ordenou!
     intercomQ2: Recebeu pagamento extra fora do livro?
@@ -427,7 +427,7 @@ MonoBehaviour:
     relicName: 
     karmicWeight: 0
     expectedVerdict: 1
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Aconteceu algo estranho naquela noite?
     intercomA1: "S\xF3 a garoa fina e o apito do trem das quatro horas."
     intercomQ2: Sente falta da lanterna?
@@ -454,7 +454,7 @@ MonoBehaviour:
     relicName: Anel de Ouro com Rubi
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Para onde foi o dinheiro dos idosos?
     intercomA1: Investimentos de alto risco... qualquer um poderia ter errado!
     intercomQ2: "Por que comprou ouro no mesmo m\xEAs?"
@@ -467,7 +467,7 @@ MonoBehaviour:
     reactionOnExpurgo: "Voc\xEA n\xE3o entende nada de contabilidade! Isso \xE9 injusto!"
   - archetypeId: Day2_ClandestinePharmacist
     weight: 1.2
-    minDayRequired: 2
+    minDayRequired: 3
     occupation: "Farmac\xEAutico"
     certificateTemplate: "Cassado por violar o controle oficial de estoque de antibi\xF3ticos."
     hasRedactedText: 1
@@ -481,7 +481,7 @@ MonoBehaviour:
     relicName: "Frasco de Penicilina Sem R\xF3tulo"
     karmicWeight: 1
     expectedVerdict: 0
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Sabia que falsificar o livro era crime?
     intercomA1: Sabia. E carrego a culpa de ter falsificado os livros de entrada.
     intercomQ2: "Para quem entregou os antibi\xF3ticos?"
@@ -497,7 +497,7 @@ MonoBehaviour:
     reactionOnExpurgo: Salvei vidas com aqueles frascos e o senhor me condena?!
   - archetypeId: Day2_SilencedJournalist
     weight: 1.1
-    minDayRequired: 2
+    minDayRequired: 3
     occupation: Jornalista
     certificateTemplate: "Atropelado na sa\xEDda da gr\xE1fica; respondia a processo
       administrativo por desacato."
@@ -512,7 +512,7 @@ MonoBehaviour:
     relicName: Caderno de Notas Queimado
     karmicWeight: -1
     expectedVerdict: 0
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Por que estava sob processo?
     intercomA1: "Porque incomodei gente poderosa demais antes de fechar a edi\xE7\xE3o."
     intercomQ2: "Publicaria a mat\xE9ria mesmo amea\xE7ado?"
@@ -529,7 +529,7 @@ MonoBehaviour:
     reactionOnExpurgo: "Eles compraram at\xE9 o Al\xE9m?! Que tribunal \xE9 este?!"
   - archetypeId: Day2_ForgedPensionClerk
     weight: 1.1
-    minDayRequired: 2
+    minDayRequired: 3
     occupation: Chefe de Arquivo
     certificateTemplate: "Queda acidental em escadaria ap\xF3s aposentadoria.\nRecebeu
       medalha por 25 anos de servi\xE7o exemplar."
@@ -544,7 +544,7 @@ MonoBehaviour:
     relicName: Chave de Arquivo Enferrujada
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Por que havia pastas trancadas na sua gaveta?
     intercomA1: "Eram s\xF3 processos antigos fora do prazo regulamentar..."
     intercomQ2: Cobrou taxas por fora das requerentes?
@@ -570,7 +570,7 @@ MonoBehaviour:
     relicName: "Chave de Arquivo da Cl\xEDnica"
     karmicWeight: -1
     expectedVerdict: 0
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Por que foi sozinha na tempestade?
     intercomA1: "N\xE3o havia m\xE9dico na serra e a m\xE3e n\xE3o aguentaria at\xE9
       amanhecer."
@@ -599,7 +599,7 @@ MonoBehaviour:
     relicName: "Rel\xF3gio de Pulso Simples"
     karmicWeight: 0
     expectedVerdict: 1
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "Gostava das m\xE1quinas do correio?"
     intercomA1: O barulho das teclas me fazia companhia nos dias cinzentos.
     intercomQ2: Ficou algo por resolver?
@@ -627,7 +627,7 @@ MonoBehaviour:
     relicName: Caderno Queimado do Arquivo
     karmicWeight: 1
     expectedVerdict: 0
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: O que fazia no Arquivo de madrugada?
     intercomA1: Tentei tirar as caixas com nomes reais antes que os homens de terno
       jogassem gasolina!
@@ -657,7 +657,7 @@ MonoBehaviour:
     relicName: "Chave Mestra do Por\xE3o 1968"
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "Para que comprou seis gal\xF5es de querosene?"
     intercomA1: "Para limpeza de pe\xE7as pesadas! Eu s\xF3 cumpria ordem superior!"
     intercomQ2: Sabia que havia gente trancada no arquivo?
@@ -686,7 +686,7 @@ MonoBehaviour:
     relicName: Anel Dourado de Engenheiro
     karmicWeight: 1
     expectedVerdict: 2
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: "Assinou o alvar\xE1 mesmo com as vigas podres?"
     intercomA1: "A construtora garantiu que segurava at\xE9 a inaugura\xE7\xE3o!"
     intercomQ2: "Quantos oper\xE1rios dormiam no galp\xE3o?"
@@ -714,7 +714,7 @@ MonoBehaviour:
     relicName: "Crach\xE1 Met\xE1lico do Hospital"
     karmicWeight: 0
     expectedVerdict: 1
-    baseRewardCredits: 10
+    baseRewardCredits: 15
     intercomQ1: Trabalhou em dezembro de 1968?
     intercomA1: Sim, fiz algumas radiografias de queimados daquela noite triste.
     intercomQ2: "Reconheceu algu\xE9m do Arquivo Municipal?"

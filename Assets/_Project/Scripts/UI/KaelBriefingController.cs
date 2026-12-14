@@ -78,17 +78,18 @@ namespace TribunalDasAlmas.UI
         }
 
         /// <summary>
-        /// Exibe o briefing diário do Inspetor Kael e bloqueia o fluxo até o jogador clicar em
+        /// Exibe o briefing diário do Inspetor Kael (Dias 1 a 5) e bloqueia o fluxo até o jogador clicar em
         /// "CIENTE / INICIAR EXPEDIENTE".
         /// </summary>
-        public IEnumerator ShowDayBriefingAndWaitRoutine(int dayNumber, int currentStrikes)
+        public IEnumerator ShowDayBriefingAndWaitRoutine(int dayNumber, int currentCredits, int totalCampaignErrors)
         {
             BuildKaelCanvas();
             EnsureEventSystem();
 
-            string header = $"INSPETOR KAEL — CONFORMIDADE 07-K  |  DIA {dayNumber}/3";
-            string subtag = $"ADVERTÊNCIAS ACUMULADAS: {currentStrikes}/3";
-            string body = BuildDayBriefingText(dayNumber, currentStrikes);
+            Act1DayConfig dayCfg = Act1UpgradeCatalog.GetDayConfig(dayNumber);
+            string header = $"INSPETOR KAEL — CONFORMIDADE 07-K  |  DIA {dayNumber}/{Act1UpgradeCatalog.MaxAct1Days}";
+            string subtag = $"PAUTA: {dayCfg.Title}  |  SALDO ATUAL: {currentCredits} CR";
+            string body = BuildDayBriefingText(dayNumber, currentCredits, totalCampaignErrors);
 
             ConfigureModalStyle(isInfraction: false);
             _headerTitleText.text = header;
@@ -101,14 +102,15 @@ namespace TribunalDasAlmas.UI
         }
 
         /// <summary>
-        /// Exibe o cartão imediato de Auto de Infração (#X/3) em Carmim (#9E2A2B) explicando
-        /// objetivamente o veredito correto e o motivo, aguardando clique em "CIENTE".
+        /// Exibe o aviso imediato de Glosa Progressiva ao despachar veredito incorreto,
+        /// mostrando o valor exato da multa (0 / -5 / -10 / -20 / -30 CR) sem demissão instantânea.
         /// </summary>
-        public IEnumerator ShowInfractionNoticeAndWaitRoutine(
+        public IEnumerator ShowGlosaNoticeAndWaitRoutine(
             SoulCaseData caseData,
             VerdictType submittedVerdict,
-            int currentStrikes,
-            int maxStrikes = 3)
+            int dailyErrorNumber,
+            int fineCredits,
+            int remainingBalance)
         {
             BuildKaelCanvas();
             EnsureEventSystem();
@@ -118,23 +120,39 @@ namespace TribunalDasAlmas.UI
             string submittedLabel = FormatVerdictName(submittedVerdict);
             string reason = BuildObjectiveInfractionReason(caseData);
 
-            ConfigureModalStyle(isInfraction: true);
-            _headerTitleText.text = $"AUTO DE INFRAÇÃO — ({currentStrikes}/{maxStrikes})";
+            bool isWarningOnly = fineCredits <= 0;
+            ConfigureModalStyle(isInfraction: !isWarningOnly);
+            _headerTitleText.text = isWarningOnly
+                ? $"GLOSA #{dailyErrorNumber} — ADVERTÊNCIA OFICIAL (0 CR)"
+                : $"GLOSA #{dailyErrorNumber} — MULTA DE -{fineCredits} CR";
             _subtitleTagText.text = "ASSINADO: INSPETOR KAEL — CONFORMIDADE 07-K";
             _bodyText.text =
                 $"<b>Alma Julgada:</b> {soulName}\n" +
                 $"<b>Seu Carimbo:</b> {submittedLabel}   |   <b>Veredito Correto:</b> <color=#D4AF37>{expectedLabel}</color>\n\n" +
                 $"<b>Parecer da Auditoria:</b> {reason}\n\n" +
-                $"<b>Situação Funcional:</b> {currentStrikes} de {maxStrikes} Autos de Infração registrados. " +
-                (currentStrikes >= maxStrikes
-                    ? "<color=#FF9E9E>Limite atingido. Demissão sumária decretada.</color>"
-                    : "Mais desvios resultarão em desligamento imediato do Setor 7.");
+                (isWarningOnly
+                    ? "<b>Penalidade:</b> Primeira glosa do turno — <color=#D4AF37>0 CR</color>. Próximos erros hoje custarão -5, -10, -20 e -30 CR.\n"
+                    : $"<b>Multa Debita-se Já:</b> <color=#FF9E9E>-{fineCredits} CR</color>   |   <b>Saldo Atual:</b> {remainingBalance} CR\n") +
+                $"<i>Lembrete: ao fim do turno a Diretoria cobra a Taxa Diária fixa de {Act1UpgradeCatalog.DailyPermanenceTaxCredits} CR. Saldo negativo = Demissão.</i>";
             _actionButtonText.text = "CIENTE";
             _pendingRestartAction = null;
 
             AudioManager.Instance?.PlayKaelInfraction();
             TriggerInfractionVignetteFlash();
             yield return WaitForButtonConfirmationRoutine();
+        }
+
+        /// <summary>
+        /// Wrapper retrocompatível para chamadas legadas de Auto de Infração.
+        /// </summary>
+        public IEnumerator ShowInfractionNoticeAndWaitRoutine(
+            SoulCaseData caseData,
+            VerdictType submittedVerdict,
+            int currentErrors,
+            int ignoredMax = 5)
+        {
+            int fine = Act1UpgradeCatalog.GetProgressiveFineForError(currentErrors);
+            yield return ShowGlosaNoticeAndWaitRoutine(caseData, submittedVerdict, currentErrors, fine, 0);
         }
 
         /// <summary>
@@ -269,47 +287,52 @@ namespace TribunalDasAlmas.UI
             SetModalOpen(false);
         }
 
-        private static string BuildDayBriefingText(int dayNumber, int currentStrikes)
+        private static string BuildDayBriefingText(int dayNumber, int currentCredits, int totalCampaignErrors)
         {
             switch (dayNumber)
             {
                 case 1:
                     return
                         "<b>Bem-vindo ao Setor de Triagem 7, Auditor 404.</b>\n\n" +
-                        "Sou o <b>Inspetor Kael (Conformidade 07-K)</b>. Hoje a Diretoria liberou apenas os " +
-                        "documentos escritos: cruze a <b>Certidão de Passamento</b> com o <b>Extrato Anexo</b> " +
-                        "(busque contradições, sacrifícios comprovados ou vidas comuns) e consulte o " +
-                        "<b>Manual [M]</b> no canto superior esquerdo antes de carimbar.\n\n" +
-                        "A Balança, a Tinta e o Interfone só entram em operação amanhã. Lembre-se: " +
-                        "<b>3 Autos de Infração resultam em demissão sumária</b>.";
+                        "Hoje você operará o <b>fluxo base</b>: cruze a <b>Certidão de Passamento</b> com o <b>Extrato Anexo</b>, " +
+                        "carimbe e acione a alavanca. Consulte o <b>Manual [M]</b> no topo esquerdo sempre que precisar.\n\n" +
+                        $"<b>Economia e Lâmpadas de Glosa:</b> Cada acerto rende <b>+{Act1UpgradeCatalog.BaseCorrectRewardCredits} CR</b> " +
+                        "(e <b>RITMO x3+</b> dá <b>+5 CR</b> extras!). Erros acendem o painel de glosas e cobram multas progressivas " +
+                        "(0 / -5 / -10 / -20 / -30 CR). Ao fim de cada dia é descontada a <b>Taxa Diária de 20 CR</b> — " +
+                        "feche o dia no vermelho e será demitido por insolvência.";
 
                 case 2:
-                    string strikeCommentDay2 = currentStrikes == 0
-                        ? "Ontem você cumpriu o protocolo sem deslizes. Eficiência aceitável — não a transforme em complacência."
-                        : (currentStrikes == 1
-                            ? "Você já carrega <b>1 Auto de Infração</b> de ontem. A Diretoria tolera falhas iniciais apenas uma vez."
-                            : $"Você já acumula <b>{currentStrikes}/3 Autos de Infração</b>. Mais um erro e rebaixaremos seu registro ao nível de alma comum.");
-
                     return
-                        $"{strikeCommentDay2}\n\n" +
-                        "A partir deste expediente, libero simultaneamente os três instrumentos avançados do Setor 7: " +
-                        "a <b>Balança do Pesar (com Relíquias físicas)</b>, a <b>Tinta Reveladora</b> (3 gotas/dia " +
-                        "para trechos tarjados) e o <b>Interfone</b> do guichê.\n\n" +
-                        "Nem tudo o que está riscado nos papéis esconde culpa — cruze Balança, Tinta e Manual [M] antes de julgar.";
+                        (totalCampaignErrors == 0
+                            ? "Dia 1 sem glosas. Produtividade dentro do esperado.\n\n"
+                            : $"Você fechou ontem com <b>{currentCredits} CR</b>. As Lâmpadas de Glosa zeraram para o novo turno.\n\n") +
+                        "<b>Liberação do Dia 2/5 — BALANÇA DO PESAR & RELÍQUIAS:</b>\n" +
+                        "A partir de hoje, toda alma com pendência traz uma relíquia física para aferição na Balança " +
+                        "(<b>SOBE Dourado</b> = Altruísmo | <b>RETO</b> = Neutro | <b>CAI Púrpura</b> = Culpa).\n\n" +
+                        "Tinta Reveladora e Interfone permanecem trancados pela Diretoria até os próximos expedientes.";
 
                 case 3:
-                default:
-                    string strikeCommentDay3 = currentStrikes == 0
-                        ? "Zero infrações até aqui. Sua precisão chamou atenção lá em cima — o que torna hoje ainda mais delicado."
-                        : (currentStrikes == 1
-                            ? "Com <b>1 advertência</b> em sua ficha, exijo precisão absoluta neste último turno."
-                            : $"Você inicia o turno por um fio (<b>{currentStrikes}/3 advertências</b>). Qualquer desvio hoje encerrará sua existência funcional.");
-
                     return
-                        $"{strikeCommentDay3}\n\n" +
-                        "A Diretoria abriu uma <b>auditoria excepcional nos registros do Arquivo Municipal de 1968</b>. " +
-                        "O fluxo será mais intenso e nomes ligados àquele incêndio passarão pela sua janela.\n\n" +
-                        "Cumpra o protocolo. Ignore qualquer interferência externa.";
+                        "<b>Liberação do Dia 3/5 — TINTA REVELADORA (3 gotas/dia):</b>\n" +
+                        "Alguns dossiês chegam com trechos censurados sob tarja preta. Clique no frasco de Tinta e depois na tarja " +
+                        "para expor provas ocultas — inclusive isenções pela <b>Regra DD-013</b>.\n\n" +
+                        "Atenção: figuras influentes ligadas ao <b>Arquivo Municipal de 1968</b> começaram a passar pela fila. " +
+                        "O Interfone ainda segue bloqueado hoje.";
+
+                case 4:
+                    return
+                        "<b>Liberação do Dia 4/5 — INTERFONE & PORTARIA ESPECIAL 07-D:</b>\n" +
+                        "O Interfone do guichê está operacional para interrogar almas (2ª pergunta abre após usar Balança ou Tinta).\n\n" +
+                        "<color=#D4AF37><b>NOVA DIRETRIZ ATIVA:</b></color> A Diretoria promulgou a <b>Portaria 07-D</b> sobre " +
+                        "dossiês do incêndio de 1968. O adendo já foi anexado ao seu <b>Manual [M]</b> — leia antes de julgar.";
+
+                case 5:
+                default:
+                    return
+                        $"<b>AUDITORIA GERAL — DIA 5/5 (SALDO ATUAL: {currentCredits} CR):</b>\n\n" +
+                        "Todas as ferramentas e a Portaria 07-D estão ativas. Hoje os registros finais do incêndio de 1968 " +
+                        "chegarão à sua mesa — e alguém na fila afirma saber quem era o Auditor 404 antes da amnésia.\n\n" +
+                        "Cumpra seu dever contábil ou descubra a verdade. Este é o último expediente do Ato I.";
             }
         }
 
@@ -320,9 +343,11 @@ namespace TribunalDasAlmas.UI
                 return "O veredito carimbado divergiu das provas do dossiê.";
             }
 
-            if (caseData.hasRedactedText && caseData.karmicWeight == KarmicWeightType.HeavyGuilt && caseData.expectedVerdict == VerdictType.Repouso)
+            if (caseData.karmicWeight == KarmicWeightType.HeavyGuilt && caseData.expectedVerdict == VerdictType.Repouso)
             {
-                return "A Balança indicou culpa grave, porém a Tinta Reveladora expunha uma justificativa nobre sob a tarja (Regra de Isenção DD-013 -> Repouso Eterno).";
+                return caseData.hasRedactedText
+                    ? "A Balança indicou culpa grave, porém a Tinta Reveladora expunha uma justificativa nobre sob a tarja (Regra de Isenção DD-013 -> Repouso Eterno)."
+                    : "A Balança indicou culpa pelo furto, porém o Recibo Anexo no dossiê comprovava emergência médica pela vida da filha (Regra de Isenção DD-013 -> Repouso Eterno).";
             }
 
             if (caseData.hasRedactedText && caseData.expectedVerdict == VerdictType.Expurgo)
@@ -595,11 +620,18 @@ namespace TribunalDasAlmas.UI
             float fontSize,
             FontStyles style,
             TextAlignmentOptions alignment,
-            Color color)
+            Color color,
+            bool preferDocFont = false)
         {
-            if (customFontAsset != null)
+            TMP_FontAsset docFont = Act1TypographyRuntime.DocumentFont != null ? Act1TypographyRuntime.DocumentFont : customFontAsset;
+            TMP_FontAsset uiFont = Act1TypographyRuntime.UiFont != null ? Act1TypographyRuntime.UiFont : customFontAsset;
+            TMP_FontAsset chosen = preferDocFont
+                ? (docFont != null ? docFont : uiFont)
+                : (uiFont != null ? uiFont : docFont);
+
+            if (chosen != null)
             {
-                tmp.font = customFontAsset;
+                tmp.font = chosen;
             }
             else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
             {

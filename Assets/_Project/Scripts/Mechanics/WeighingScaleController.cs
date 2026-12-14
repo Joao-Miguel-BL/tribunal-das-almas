@@ -84,6 +84,9 @@ namespace TribunalDasAlmas.Mechanics
         private Coroutine _cameraShakeCoroutine;
         private Vector3 _cameraOriginalPosition;
         private bool _isShakingCamera;
+        private bool _hasCalibratedPivot;
+        private bool _hasSensitivePans;
+        private bool _isSensitivePulseActive;
 
         public DraggableDocument CurrentWeighedRelic => _weighedRelic;
         public float CurrentBeamAngle => _currentBeamAngle;
@@ -166,9 +169,35 @@ namespace TribunalDasAlmas.Mechanics
             UpdateWeighedRelicPosition();
             EvaluateDocumentsInPan();
 
+            if (_isSensitivePulseActive && scaleResultText != null && _weighedRelic != null)
+            {
+                float pulse = (Mathf.Sin(Time.unscaledTime * 5.2f) + 1f) * 0.5f;
+                scaleResultText.color = Color.Lerp(ColorGoldenGlow, ColorVioletResult, pulse);
+            }
+
             if (isLocked)
             {
                 CheckLockedScaleClick();
+            }
+        }
+
+        /// <summary>
+        /// Balança Nv 1 ("Pivô Calibrado"): estabiliza 2x mais rápido ao pousar relíquia.
+        /// </summary>
+        public void SetCalibratedPivotEnabled(bool enabled)
+        {
+            _hasCalibratedPivot = enabled;
+        }
+
+        /// <summary>
+        /// Balança Nv 2 ("Pratos Sensíveis"): destaca visualmente contradições entre relíquia e dossiê.
+        /// </summary>
+        public void SetSensitivePansEnabled(bool enabled)
+        {
+            _hasSensitivePans = enabled;
+            if (!enabled)
+            {
+                _isSensitivePulseActive = false;
             }
         }
 
@@ -201,6 +230,7 @@ namespace TribunalDasAlmas.Mechanics
             _documentsInPan.Clear();
             _targetBeamAngle = neutralAngle;
             _activeTiltSpeed = smoothTiltSpeed;
+            _isSensitivePulseActive = false;
             StopAllScaleParticles();
             UpdateScaleResultText(isLocked ? "BLOQUEADA — DIA 2" : string.Empty, ColorCreamText);
         }
@@ -470,9 +500,10 @@ namespace TribunalDasAlmas.Mechanics
             ResolveDependencies();
 
             KarmicWeightType weight = KarmicWeightType.Neutral;
-            if (gameManager != null && gameManager.CurrentCase != null)
+            SoulCaseData activeCase = gameManager != null ? gameManager.CurrentCase : null;
+            if (activeCase != null)
             {
-                weight = gameManager.CurrentCase.karmicWeight;
+                weight = activeCase.karmicWeight;
             }
             else
             {
@@ -480,18 +511,19 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             StopAllScaleParticles();
+            float speedMult = _hasCalibratedPivot ? 2.0f : 1.0f;
 
             switch (weight)
             {
                 case KarmicWeightType.Neutral:
                     _targetBeamAngle = neutralAngle;
-                    _activeTiltSpeed = smoothTiltSpeed;
+                    _activeTiltSpeed = smoothTiltSpeed * speedMult;
                     break;
 
                 case KarmicWeightType.HeavyGuilt:
                     // Inclinação brusca de -20 graus, partículas de fuligem púrpura (#6C3483) e screen-shake de 2px por 0.2s.
                     _targetBeamAngle = heavyGuiltAngle;
-                    _activeTiltSpeed = abruptHeavyTiltSpeed;
+                    _activeTiltSpeed = abruptHeavyTiltSpeed * speedMult;
                     PlayParticles(heavyGuiltSootParticles);
                     TriggerCameraShake(heavyGuiltShakePixels, heavyGuiltShakeDuration);
                     break;
@@ -499,13 +531,39 @@ namespace TribunalDasAlmas.Mechanics
                 case KarmicWeightType.AltruisticLevitation:
                     // Inclinação de +20 graus (prato sobe) e brilho com partículas douradas (#D4AF37).
                     _targetBeamAngle = altruisticLevitationAngle;
-                    _activeTiltSpeed = smoothTiltSpeed;
+                    _activeTiltSpeed = smoothTiltSpeed * speedMult;
                     PlayParticles(altruisticGoldParticles);
                     break;
             }
 
-            // Mantém a Balança 100% diegética (sem texto spoiler no prato)
-            UpdateScaleResultText(string.Empty, ColorCreamText);
+            if (_hasSensitivePans && activeCase != null)
+            {
+                bool hasContradiction =
+                    (weight == KarmicWeightType.HeavyGuilt && activeCase.expectedVerdict == VerdictType.Repouso) ||
+                    (weight == KarmicWeightType.HeavyGuilt && activeCase.hasRedactedText) ||
+                    (weight == KarmicWeightType.AltruisticLevitation && activeCase.hasRedactedText) ||
+                    (weight != KarmicWeightType.Neutral && !string.IsNullOrWhiteSpace(activeCase.decisiveClause));
+
+                if (hasContradiction)
+                {
+                    _isSensitivePulseActive = true;
+                    string label = (weight == KarmicWeightType.HeavyGuilt && activeCase.expectedVerdict == VerdictType.Repouso)
+                        ? "! ISENÇÃO / DIVERGÊNCIA NO DOSSIÊ !"
+                        : "! CONTRADIÇÃO DETECTADA NO DOSSIÊ !";
+                    UpdateScaleResultText(label, ColorGoldenGlow);
+                }
+                else
+                {
+                    _isSensitivePulseActive = false;
+                    UpdateScaleResultText("PESO COERENTE COM DOSSIÊ", ColorCreamText);
+                }
+            }
+            else
+            {
+                _isSensitivePulseActive = false;
+                // Mantém a Balança 100% diegética sem o upgrade de Pratos Sensíveis
+                UpdateScaleResultText(string.Empty, ColorCreamText);
+            }
 
             AudioManager.Instance?.PlayScaleResult(weight);
 
@@ -520,7 +578,8 @@ namespace TribunalDasAlmas.Mechanics
         {
             _weighedRelic = null;
             _targetBeamAngle = neutralAngle;
-            _activeTiltSpeed = smoothTiltSpeed;
+            _activeTiltSpeed = smoothTiltSpeed * (_hasCalibratedPivot ? 2.0f : 1.0f);
+            _isSensitivePulseActive = false;
             StopAllScaleParticles();
             UpdateScaleResultText(isLocked ? "BLOQUEADA — DIA 2" : string.Empty, ColorCreamText);
         }
@@ -590,10 +649,11 @@ namespace TribunalDasAlmas.Mechanics
 
             Vector3 anchorPos = leftPanAnchor.position;
             Vector3 desiredPos = new Vector3(anchorPos.x, anchorPos.y + 0.15f, _weighedRelic.transform.position.z);
+            float snapSpeed = _hasCalibratedPivot ? 28f : 14f;
             _weighedRelic.transform.position = Vector3.Lerp(
                 _weighedRelic.transform.position,
                 desiredPos,
-                1f - Mathf.Exp(-14f * Time.deltaTime));
+                1f - Mathf.Exp(-snapSpeed * Time.deltaTime));
         }
 
         private void TriggerCameraShake(float pixelAmplitude, float duration)

@@ -63,7 +63,7 @@ namespace TribunalDasAlmas.Core
 
         [Header("Demo Ato I — Narrativa e Economia (Opcional / Retrocompatível)")]
         public bool isStoryCase;
-        [Range(1, 3)]
+        [Range(1, 5)]
         public int storyDay = 1;
         [TextArea(2, 5)]
         public string openingDialogue;

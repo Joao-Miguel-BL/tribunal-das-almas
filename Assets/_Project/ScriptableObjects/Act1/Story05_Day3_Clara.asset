@@ -20,7 +20,7 @@ MonoBehaviour:
   hasRedactedText: 1
   hiddenRedactedText: "Salvou os prontu\xE1rios das v\xEDtimas do inc\xEAndio do
     Arquivo Municipal de 1968 e entregou c\xF3pias a Helena Vasconcellos."
-  relicName: "Crach\xE1 da Santa Casa (1968)"
+  relicName: Chave de Arquivo (1968)
   customRelicSprite: {fileID: 21300000, guid: 70f82df79a36c964e8c7035e9a2dad7e, type: 3}
   karmicWeight: -1
   expectedVerdict: 0
@@ -32,7 +32,7 @@ MonoBehaviour:
     esquecido."
   isOnboardingNoTimer: 0
   isStoryCase: 1
-  storyDay: 3
+  storyDay: 4
   openingDialogue: "Inspetor... o senhor tamb\xE9m viu os pap\xE9is de 1968 ontem?
     Preciso que leia o que esconderam na minha ficha."
   inspectReactionDialogue: "A Helena est\xE1 logo atr\xE1s na fila... N\xE3o deixe
@@ -40,7 +40,7 @@ MonoBehaviour:
   verdictReactionDialogue: "A verdade finalmente est\xE1 chegando \xE0 mesa certa."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 10
+  baseRewardCredits: 15
   secondaryDocTitle: "LIVRO DE PLANT\xC3O \u2014 SANTA CASA (1968)"
   secondaryDocBody: "<b>Registro 15/12/1968:</b> Fuma\xE7a t\xF3xica inalada ao resgatar
     fichas do Arquivo vizinho.\n<b>Anota\xE7\xE3o \xE0 margem:</b> \"Entreguei a

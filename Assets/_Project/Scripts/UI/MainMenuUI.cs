@@ -569,9 +569,9 @@ namespace TribunalDasAlmas.UI
                 "• <b>Tecla ESC:</b> Pausa o expediente e abre o Menu de Pausa.\n\n" +
                 "<b>RESUMO DAS FERRAMENTAS & VEREDITOS</b>\n" +
                 "• <b>Documentos (Zona C):</b> Leia a Certidão de Passamento (#DFD5C0) e o Extrato/Carta Anexa (#C8B99E).\n" +
-                "• <b>Balança do Pesar (M2):</b> Pese relíquias — <b>SOBE</b> (Dourado/Altruísmo) = Repouso; <b>RETO</b> = Reencarnação; <b>CAI</b> (Púrpura/Culpa) = Expurgo.\n" +
-                "• <b>Tinta Reveladora (M3, Dia 2+):</b> Dissolve tarjas pretas; prova nobre sob a tarja aplica <b>Isenção DD-013 (Repouso Eterno)</b>.\n" +
-                "• <b>Interfone (M5, Dia 2+):</b> Interroga a alma; <b>3 Autos de Infração</b> de Kael resultam em <b>Demissão Sumária</b>.";
+                "• <b>Balança do Pesar (M2, Dia 2+):</b> Pese relíquias — <b>SOBE</b> (Dourado/Altruísmo) = Repouso; <b>RETO</b> = Reencarnação; <b>CAI</b> (Púrpura/Culpa) = Expurgo.\n" +
+                "• <b>Tinta Reveladora (M3, Dia 3+):</b> Dissolve tarjas pretas; prova nobre sob a tarja aplica <b>Isenção DD-013 (Repouso Eterno)</b>.\n" +
+                "• <b>Interfone (M5, Dia 4+) & Economia:</b> Acertos rendem <b>+15 CR</b> (+5 CR em <b>RITMO x3+</b>); erros geram multas progressivas nas <b>Lâmpadas de Glosa</b>. Feche o dia abaixo da Taxa de <b>20 CR</b> = Demissão.";
 
             CreateText(
                 "ControlsBody",

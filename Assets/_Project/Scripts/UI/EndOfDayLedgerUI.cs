@@ -23,19 +23,23 @@ namespace TribunalDasAlmas.UI
         public int correctVerdicts;
         public int wrongVerdicts;
         public int legalCreditsEarned;
+        public int streakBonusEarned;
         public int bribeCreditsEarned;
+        public int finesDeducted;
         public int maintenanceTax;
         public bool wasTaxDefaulted;
         public int currentBalance;
-        public int kaelStrikes;
+        public int dayErrors;
+        public int bestStreak;
+        public float sanityPercent;
         public int lucidityLevel;
         public int bribesAcceptedCount;
     }
 
     /// <summary>
     /// Balancete de Fim de Dia estilo Papers, Please ("BALANCETE DO EXPEDIENTE — SETOR 7"),
-    /// exibindo resumo financeiro (com taxa obrigatória de 15 CR) e Loja de Requisições & Memória
-    /// (Créditos de Conformidade & Lucidez).
+    /// exibindo resumo financeiro detalhado (ganhos, bônus de ritmo, multas de glosa e Taxa Diária fixa de -20 CR)
+    /// e a Loja Progressiva de 2 Níveis por linha (sem tônico de esquecimento).
     /// </summary>
     public class EndOfDayLedgerUI : MonoBehaviour
     {
@@ -54,6 +58,14 @@ namespace TribunalDasAlmas.UI
         [SerializeField] private TMP_FontAsset customFontAsset;
         [SerializeField] private Sprite ledgerBackgroundSprite;
 
+        private struct ShopRowSlot
+        {
+            public Button Button;
+            public RectTransform Rect;
+            public Image BgImage;
+            public TextMeshProUGUI LabelText;
+        }
+
         private Canvas _canvas;
         private GameObject _root;
         private TextMeshProUGUI _headerTitleText;
@@ -65,25 +77,8 @@ namespace TribunalDasAlmas.UI
         private GameObject _epilogueContainer;
         private TextMeshProUGUI _epilogueText;
 
-        private Button _ampouleButton;
-        private Image _ampouleImage;
-        private TextMeshProUGUI _ampouleText;
-
-        private Button _counterweightButton;
-        private Image _counterweightImage;
-        private TextMeshProUGUI _counterweightText;
-
-        private Button _valveButton;
-        private Image _valveImage;
-        private TextMeshProUGUI _valveText;
-
-        private Button _tonicButton;
-        private Image _tonicImage;
-        private TextMeshProUGUI _tonicText;
-
-        private Button _lucidityButton;
-        private Image _lucidityImage;
-        private TextMeshProUGUI _lucidityText;
+        private readonly ShopRowSlot[] _upgradeSlots = new ShopRowSlot[5];
+        private ShopRowSlot _luciditySlot;
 
         private TextMeshProUGUI _feedbackText;
         private Button _signAndContinueButton;
@@ -184,35 +179,38 @@ namespace TribunalDasAlmas.UI
             }
 
             int currentBalance = _shiftManager.TotalCredits;
-            int currentStrikes = _shiftManager.KaelStrikes;
             int currentLucidity = _shiftManager.LucidityLevel;
             bool isFinalDay = _latestSummary.dayNumber >= _latestSummary.maxDays;
 
             _headerTitleText.text = $"BALANCETE DO EXPEDIENTE — SETOR 7  |  DIA {_latestSummary.dayNumber}/{_latestSummary.maxDays}";
-            _balanceHeaderBadge.text = $"SALDO: {currentBalance} CR  |  STRIKES: {currentStrikes}/3  |  LUCIDEZ: {currentLucidity}/2";
+            _balanceHeaderBadge.text = $"SALDO: {currentBalance} CR  |  GLOSAS: {_latestSummary.dayErrors}/5  |  LUCIDEZ: {currentLucidity}/2";
+
+            string streakLine = _latestSummary.streakBonusEarned > 0
+                ? $"<color=#7D5A08><b>Bônus de Ritmo (Streak):</b> +{_latestSummary.streakBonusEarned} CR</color>\n"
+                : "<b>Bônus de Ritmo (Streak):</b> +0 CR\n";
 
             string bribeLine = _latestSummary.bribeCreditsEarned > 0
                 ? $"<color=#6C3483><b>Pagamentos Clandestinos:</b> +{_latestSummary.bribeCreditsEarned} CR</color>\n"
                 : string.Empty;
 
-            string taxStatusLine = _latestSummary.wasTaxDefaulted
-                ? "<color=#9E2A2B><b>INADIMPLÊNCIA DE TAXA:</b> Saldo zerado! Kael aplicará +1 Auto de Infração amanhã.</color>\n"
-                : string.Empty;
+            string finesColor = _latestSummary.finesDeducted > 0 ? "#9E2A2B" : "#1C2026";
+            string finesLine = $"<color={finesColor}><b>Multas de Glosa ({_latestSummary.wrongVerdicts} erro(s)):</b> -{_latestSummary.finesDeducted} CR</color>\n";
 
             _financialSummaryText.text =
-                $"<b>RESUMO CONTÁBIL DO TURNO</b>\n" +
-                $"──────────────────────────────\n" +
+                "<b>RESUMO CONTÁBIL DO TURNO</b>\n" +
+                "──────────────────────────────\n" +
                 $"<b>Saldo Anterior:</b> {_latestSummary.previousBalance} CR\n" +
-                $"<b>Vereditos Corretos ({_latestSummary.correctVerdicts} × 10 CR):</b> +{_latestSummary.legalCreditsEarned} CR\n" +
+                $"<b>Ganhos do Turno ({_latestSummary.correctVerdicts} × {Act1UpgradeCatalog.BaseCorrectRewardCredits} CR):</b> +{_latestSummary.legalCreditsEarned} CR\n" +
+                streakLine +
                 bribeLine +
-                $"<color=#9E2A2B><b>Taxa Obrigatória (Manutenção & Arquivo):</b> -{_latestSummary.maintenanceTax} CR</color>\n" +
-                $"──────────────────────────────\n" +
-                $"<b>SALDO DISPONÍVEL ATUAL:</b> <color=#2B5B84><b>{currentBalance} CR</b></color>\n\n" +
-                taxStatusLine +
-                $"<b>Almas Julgadas Hoje:</b> {_latestSummary.soulsProcessed}  (Acertos: {_latestSummary.correctVerdicts} | Erros: {_latestSummary.wrongVerdicts})\n" +
-                $"<b>Autos de Infração (Kael):</b> {currentStrikes}/3\n" +
-                $"<b>Nível de Lucidez:</b> {currentLucidity}/2\n" +
-                $"<b>Acordos Clandestinos Cumpridos:</b> {_shiftManager.BribesAcceptedCount}";
+                finesLine +
+                $"<color=#9E2A2B><b>Taxa Diária de Permanência:</b> -{_latestSummary.maintenanceTax} CR</color>\n" +
+                "──────────────────────────────\n" +
+                $"<b>SALDO FINAL:</b> <color=#2B5B84><b>{currentBalance} CR</b></color>\n\n" +
+                $"<b>Almas Julgadas:</b> {_latestSummary.soulsProcessed}  (Acertos: {_latestSummary.correctVerdicts} | Erros: {_latestSummary.wrongVerdicts})\n" +
+                $"<b>Melhor Ritmo Hoje:</b> x{Mathf.Max(1, _latestSummary.bestStreak)}\n" +
+                $"<b>Sanidade Operacional:</b> {Mathf.RoundToInt(_latestSummary.sanityPercent)}%\n" +
+                $"<b>Nível de Lucidez:</b> {currentLucidity}/2  |  <b>Subornos:</b> {_shiftManager.BribesAcceptedCount}";
 
             _storeListContainer.SetActive(!isFinalDay);
             _epilogueContainer.SetActive(isFinalDay);
@@ -220,179 +218,140 @@ namespace TribunalDasAlmas.UI
             if (isFinalDay)
             {
                 _storeTitleText.text = "FECHAMENTO CONTÁBIL — FIM DO ATO I";
-                _epilogueText.text = BuildFinalAct1Assessment(currentBalance, currentStrikes, currentLucidity, _shiftManager.BribesAcceptedCount);
+                _epilogueText.text = BuildFinalAct1Assessment(
+                    currentBalance,
+                    _latestSummary.dayErrors,
+                    currentLucidity,
+                    _shiftManager.BribesAcceptedCount);
                 _signAndContinueText.text = "ASSINAR FOLHA E VER DESFECHO DO ATO I";
             }
             else
             {
-                _storeTitleText.text = "REQUISIÇÕES & MEMÓRIA (CRÉDITOS & LUCIDEZ)";
-                _signAndContinueText.text = "ASSINAR FOLHA E INICIAR PRÓXIMO DIA";
-                RefreshStoreButtons(currentBalance, currentStrikes, currentLucidity);
+                _storeTitleText.text = "REQUISIÇÕES (UPGRADES 2 NÍVEIS) & MEMÓRIA";
+                _signAndContinueText.text = $"ASSINAR FOLHA E INICIAR DIA {_latestSummary.dayNumber + 1}/{_latestSummary.maxDays}";
+                RefreshStoreButtons(currentBalance, currentLucidity);
             }
         }
 
-        private void RefreshStoreButtons(int balance, int strikes, int lucidity)
+        private void RefreshStoreButtons(int balance, int lucidity)
         {
-            // 1. Ampola Reforçada (20 CR)
-            ConfigureUpgradeButton(
-                _ampouleButton,
-                _ampouleImage,
-                _ampouleText,
-                owned: _shiftManager.HasReinforcedInkAmpoule,
-                canAfford: balance >= Act1ShiftManager.CostReinforcedAmpoule,
-                availableLabel: $"<b>Ampola Reforçada ({Act1ShiftManager.CostReinforcedAmpoule} CR)</b>\nTinta Reveladora sobe de 3 para 4 gotas permanentes por dia.",
-                ownedTag: "ADQUIRIDO",
-                accentColor: ColorViolet);
+            int completedDay = _latestSummary.dayNumber;
+            var activeRows = new System.Collections.Generic.List<RectTransform>();
 
-            // 2. Contrapeso de Latão Calibrado (25 CR)
-            ConfigureUpgradeButton(
-                _counterweightButton,
-                _counterweightImage,
-                _counterweightText,
-                owned: _shiftManager.HasCalibratedCounterweight,
-                canAfford: balance >= Act1ShiftManager.CostCalibratedCounterweight,
-                availableLabel: $"<b>Contrapeso de Latão Calibrado ({Act1ShiftManager.CostCalibratedCounterweight} CR)</b>\nAo pesar relíquia, destaca a cláusula decisiva na Certidão.",
-                ownedTag: "ADQUIRIDO",
-                accentColor: ColorOlive);
+            for (int i = 0; i < Act1UpgradeCatalog.OrderedLines.Length; i++)
+            {
+                UpgradeLineId lineId = Act1UpgradeCatalog.OrderedLines[i];
+                ShopRowSlot slot = _upgradeSlots[i];
+                bool lineUnlocked = Act1UpgradeCatalog.IsLineUnlockedAfterDay(lineId, completedDay);
 
-            // 3. Válvula Pneumática de Alta Pressão (20 CR)
-            ConfigureUpgradeButton(
-                _valveButton,
-                _valveImage,
-                _valveText,
-                owned: _shiftManager.HasHighPressureValve,
-                canAfford: balance >= Act1ShiftManager.CostHighPressureValve,
-                availableLabel: $"<b>Válvula Pneumática de Alta Pressão ({Act1ShiftManager.CostHighPressureValve} CR)</b>\nReduz pela metade o intervalo de despacho/chegada entre almas.",
-                ownedTag: "ADQUIRIDO",
-                accentColor: ColorOlive);
+                slot.Button.gameObject.SetActive(lineUnlocked);
+                if (!lineUnlocked)
+                {
+                    continue;
+                }
 
-            // 4. Tônico de Esquecimento da Diretoria (0 CR, 1x por dia, requer strikes > 0)
-            if (_shiftManager.UsedAmnesiaTonicToday)
-            {
-                _tonicButton.interactable = false;
-                _tonicImage.color = ColorDisabled;
-                _tonicText.text = "<b>Tônico de Esquecimento (0 CR)</b> — <color=#D4AF37>CONSUMIDO HOJE</color>";
-            }
-            else if (strikes <= 0)
-            {
-                _tonicButton.interactable = false;
-                _tonicImage.color = ColorDisabled;
-                _tonicText.text = "<b>Tônico de Esquecimento (0 CR)</b> — SEM INFRAÇÕES PARA REMOVER";
-            }
-            else
-            {
-                _tonicButton.interactable = true;
-                _tonicImage.color = ColorCrimson;
-                _tonicText.text = "<b>Tônico de Esquecimento da Diretoria (GRÁTIS — 1x/dia)</b>\nRemove 1 Auto de Infração de Kael, mas reduz sua Lucidez (-1).";
+                activeRows.Add(slot.Rect);
+                int currentLevel = _shiftManager.GetUpgradeLevel(lineId);
+                bool canBuy = _shiftManager.CanBuyUpgrade(lineId, completedDay, out UpgradeTierDef tier, out string reason);
+
+                string titlePrefix = $"<b>{tier.Name} — NV {tier.Level}/2</b> ({tier.LineTitle})";
+                if (currentLevel >= 2)
+                {
+                    slot.Button.interactable = false;
+                    slot.BgImage.color = ColorDisabled;
+                    slot.LabelText.text =
+                        $"{titlePrefix}\n{tier.EffectDescription}  <color=#D4AF37><b>[ADQUIRIDO]</b></color>";
+                }
+                else if (reason.StartsWith("LIBERA"))
+                {
+                    slot.Button.interactable = false;
+                    slot.BgImage.color = ColorDisabled;
+                    slot.LabelText.text =
+                        $"{titlePrefix} ({tier.CostCredits} CR)\n{tier.EffectDescription}  <color=#D4AF37><b>[{reason}]</b></color>";
+                }
+                else if (!canBuy)
+                {
+                    slot.Button.interactable = false;
+                    slot.BgImage.color = ColorDisabled;
+                    slot.LabelText.text =
+                        $"{titlePrefix} ({tier.CostCredits} CR)\n{tier.EffectDescription}  <color=#FF9E9E><b>[CRÉDITOS INSUFICIENTES]</b></color>";
+                }
+                else
+                {
+                    slot.Button.interactable = true;
+                    slot.BgImage.color = lineId == UpgradeLineId.CabineSanidade ? ColorViolet : ColorOlive;
+                    slot.LabelText.text =
+                        $"{titlePrefix} ({tier.CostCredits} CR)\n{tier.EffectDescription}  <color=#D4AF37><b>[COMPRAR]</b></color>";
+                }
             }
 
-            // 5. Resgatar Fragmento de 1968 — Lucidez (25 CR, travado por dia: Nível 1 após Dia 1, Nível 2 após Dia 2)
-            int maxAllowedLucidity = _shiftManager.GetMaxAllowedLucidityForDay(_latestSummary.dayNumber);
-            if (lucidity >= 2)
+            // Card de Fragmento de Lucidez (1968 — 100% narrativo, sem vínculo com erros)
+            _luciditySlot.Button.gameObject.SetActive(true);
+            activeRows.Add(_luciditySlot.Rect);
+
+            int maxAllowedLucidity = _shiftManager.GetMaxAllowedLucidityForDay(completedDay);
+            if (lucidity >= Act1UpgradeCatalog.MaxLucidityLevel)
             {
-                _lucidityButton.interactable = false;
-                _lucidityImage.color = ColorDisabled;
-                _lucidityText.text = "<b>Fragmento de 1968 — Lucidez</b> — <color=#D4AF37>MÁXIMO (2/2)</color>";
+                _luciditySlot.Button.interactable = false;
+                _luciditySlot.BgImage.color = ColorDisabled;
+                _luciditySlot.LabelText.text =
+                    "<b>Fragmento de 1968 — Memória</b>\nLembranças de Gabriel Lacerda completas.  <color=#D4AF37><b>[ADQUIRIDO (2/2)]</b></color>";
             }
             else if (lucidity >= maxAllowedLucidity)
             {
-                _lucidityButton.interactable = false;
-                _lucidityImage.color = ColorDisabled;
-                _lucidityText.text = "<b>Fragmento de 1968 — Lucidez</b>\n<color=#D4AF37><b>FRAGMENTO 2 LIBERADO APÓS O DIA 2</b></color>";
+                _luciditySlot.Button.interactable = false;
+                _luciditySlot.BgImage.color = ColorDisabled;
+                _luciditySlot.LabelText.text =
+                    "<b>Fragmento de 1968 — Memória</b>\nPróximo fragmento liberado após o Dia 2.  <color=#D4AF37><b>[BLOQUEADO]</b></color>";
             }
             else if (balance < Act1ShiftManager.CostLucidityFragment)
             {
-                _lucidityButton.interactable = false;
-                _lucidityImage.color = ColorDisabled;
-                _lucidityText.text = $"<b>Resgatar Fragmento de 1968 ({Act1ShiftManager.CostLucidityFragment} CR)</b> — <color=#FF9E9E>CR INSUFICIENTE</color>";
+                _luciditySlot.Button.interactable = false;
+                _luciditySlot.BgImage.color = ColorDisabled;
+                _luciditySlot.LabelText.text =
+                    $"<b>Fragmento de 1968 — NV {lucidity + 1}/2 ({Act1ShiftManager.CostLucidityFragment} CR)</b>\nRecupera memória de Gabriel Lacerda (narrativo).  <color=#FF9E9E><b>[CRÉDITOS INSUFICIENTES]</b></color>";
             }
             else
             {
-                int nextLevel = Mathf.Clamp(lucidity + 1, 1, 2);
-                _lucidityButton.interactable = true;
-                _lucidityImage.color = ColorViolet;
-                _lucidityText.text = $"<b>Resgatar Fragmento de 1968 ({Act1ShiftManager.CostLucidityFragment} CR) — Nível {nextLevel}/2</b>\nRecupera memória de Gabriel Lacerda e libera confronto extra no Dia 3.";
+                _luciditySlot.Button.interactable = true;
+                _luciditySlot.BgImage.color = ColorViolet;
+                _luciditySlot.LabelText.text =
+                    $"<b>Fragmento de 1968 — NV {lucidity + 1}/2 ({Act1ShiftManager.CostLucidityFragment} CR)</b>\nRecupera memória de Gabriel Lacerda (narrativo).  <color=#D4AF37><b>[COMPRAR]</b></color>";
+            }
+
+            // Distribui verticalmente apenas os cards visíveis neste dia sem sobreposição
+            int count = activeRows.Count;
+            const float gap = 0.016f;
+            float rowHeight = count > 0 ? (1f - gap * (count - 1)) / count : 0.16f;
+            for (int r = 0; r < count; r++)
+            {
+                float maxY = 1f - r * (rowHeight + gap);
+                float minY = Mathf.Max(0f, maxY - rowHeight);
+                activeRows[r].anchorMin = new Vector2(0f, minY);
+                activeRows[r].anchorMax = new Vector2(1f, maxY);
+                activeRows[r].offsetMin = Vector2.zero;
+                activeRows[r].offsetMax = Vector2.zero;
             }
         }
 
-        private static void ConfigureUpgradeButton(
-            Button btn,
-            Image img,
-            TextMeshProUGUI txt,
-            bool owned,
-            bool canAfford,
-            string availableLabel,
-            string ownedTag,
-            Color accentColor)
-        {
-            if (owned)
-            {
-                btn.interactable = false;
-                img.color = ColorDisabled;
-                txt.text = $"{availableLabel}\n<color=#D4AF37><b>[{ownedTag}]</b></color>";
-            }
-            else if (!canAfford)
-            {
-                btn.interactable = false;
-                img.color = ColorDisabled;
-                txt.text = $"{availableLabel}\n<color=#FF9E9E><b>[CR INSUFICIENTE]</b></color>";
-            }
-            else
-            {
-                btn.interactable = true;
-                img.color = accentColor;
-                txt.text = availableLabel;
-            }
-        }
-
-        private static string BuildFinalAct1Assessment(int balance, int strikes, int lucidity, int bribes)
+        private static string BuildFinalAct1Assessment(int balance, int dayErrors, int lucidity, int bribes)
         {
             return
-                "<b>EXPEDIENTE DO DIA 3 ENCERRADO.</b>\n\n" +
+                "<b>EXPEDIENTE DO DIA 5/5 ENCERRADO.</b>\n\n" +
                 "Os livros contábeis do Setor de Triagem 7 foram lacrados para apuração final do Ato I.\n\n" +
                 $"• <b>Saldo Final Apurado:</b> {balance} CR\n" +
-                $"• <b>Autos de Infração:</b> {strikes}/3\n" +
+                $"• <b>Glosas no Turno Final:</b> {dayErrors}/5\n" +
                 $"• <b>Lucidez Alcançada:</b> {lucidity}/2\n" +
                 $"• <b>Acordos Clandestinos:</b> {bribes}\n\n" +
                 "<i>Assine a folha final para conferir o desfecho das suas decisões no Setor 7.</i>";
         }
 
-        private void OnBuyAmpouleClicked()
+        private void OnBuyUpgradeClicked(UpgradeLineId lineId)
         {
             AudioManager.Instance?.PlayUIClick();
-            if (_shiftManager != null && _shiftManager.TryBuyReinforcedAmpoule())
+            if (_shiftManager != null && _shiftManager.TryBuyUpgrade(lineId, _latestSummary.dayNumber, out UpgradeTierDef tier))
             {
-                SetFeedback("Ampola Reforçada instalada: Tinta Reveladora agora possui 4 gotas diárias.", ColorViolet);
-                RefreshAllDisplays();
-            }
-        }
-
-        private void OnBuyCounterweightClicked()
-        {
-            AudioManager.Instance?.PlayUIClick();
-            if (_shiftManager != null && _shiftManager.TryBuyCalibratedCounterweight())
-            {
-                SetFeedback("Contrapeso de Latão calibrado: cláusulas decisivas serão destacadas ao pesar relíquias.", ColorOlive);
-                RefreshAllDisplays();
-            }
-        }
-
-        private void OnBuyValveClicked()
-        {
-            AudioManager.Instance?.PlayUIClick();
-            if (_shiftManager != null && _shiftManager.TryBuyHighPressureValve())
-            {
-                SetFeedback("Válvula de Alta Pressão instalada: despacho de documentos 2x mais rápido.", ColorOlive);
-                RefreshAllDisplays();
-            }
-        }
-
-        private void OnUseTonicClicked()
-        {
-            AudioManager.Instance?.PlayUIClick();
-            if (_shiftManager != null && _shiftManager.TryUseDirectorateTonic())
-            {
-                SetFeedback("Tônico consumido: -1 Advertência de Kael, porém sua Lucidez diminuiu (-1).", ColorCrimson);
+                SetFeedback($"[{tier.LineTitle} NV {tier.Level}] {tier.Name} instalado!", tier.LineId == UpgradeLineId.CabineSanidade ? ColorViolet : ColorOlive);
                 RefreshAllDisplays();
             }
         }
@@ -515,11 +474,7 @@ namespace TribunalDasAlmas.UI
                 artListRect.offsetMin = Vector2.zero;
                 artListRect.offsetMax = Vector2.zero;
 
-                (_ampouleButton, _ampouleImage, _ampouleText) = CreateStoreRowButton("Btn_Ampoule", _storeListContainer.transform, new Vector2(0f, 0.81f), new Vector2(1f, 0.99f), OnBuyAmpouleClicked);
-                (_counterweightButton, _counterweightImage, _counterweightText) = CreateStoreRowButton("Btn_Counterweight", _storeListContainer.transform, new Vector2(0f, 0.61f), new Vector2(1f, 0.79f), OnBuyCounterweightClicked);
-                (_valveButton, _valveImage, _valveText) = CreateStoreRowButton("Btn_Valve", _storeListContainer.transform, new Vector2(0f, 0.41f), new Vector2(1f, 0.59f), OnBuyValveClicked);
-                (_tonicButton, _tonicImage, _tonicText) = CreateStoreRowButton("Btn_Tonic", _storeListContainer.transform, new Vector2(0f, 0.21f), new Vector2(1f, 0.39f), OnUseTonicClicked);
-                (_lucidityButton, _lucidityImage, _lucidityText) = CreateStoreRowButton("Btn_Lucidity", _storeListContainer.transform, new Vector2(0f, 0.01f), new Vector2(1f, 0.19f), OnBuyLucidityClicked);
+                BuildStoreSlots(_storeListContainer.transform);
 
                 _epilogueContainer = new GameObject("EpilogueSummary");
                 _epilogueContainer.transform.SetParent(artRightCol.transform, false);
@@ -620,13 +575,9 @@ namespace TribunalDasAlmas.UI
             listRect.offsetMin = Vector2.zero;
             listRect.offsetMax = Vector2.zero;
 
-            (_ampouleButton, _ampouleImage, _ampouleText) = CreateStoreRowButton("Btn_Ampoule", _storeListContainer.transform, new Vector2(0f, 0.81f), new Vector2(1f, 0.99f), OnBuyAmpouleClicked);
-            (_counterweightButton, _counterweightImage, _counterweightText) = CreateStoreRowButton("Btn_Counterweight", _storeListContainer.transform, new Vector2(0f, 0.61f), new Vector2(1f, 0.79f), OnBuyCounterweightClicked);
-            (_valveButton, _valveImage, _valveText) = CreateStoreRowButton("Btn_Valve", _storeListContainer.transform, new Vector2(0f, 0.41f), new Vector2(1f, 0.59f), OnBuyValveClicked);
-            (_tonicButton, _tonicImage, _tonicText) = CreateStoreRowButton("Btn_Tonic", _storeListContainer.transform, new Vector2(0f, 0.21f), new Vector2(1f, 0.39f), OnUseTonicClicked);
-            (_lucidityButton, _lucidityImage, _lucidityText) = CreateStoreRowButton("Btn_Lucidity", _storeListContainer.transform, new Vector2(0f, 0.01f), new Vector2(1f, 0.19f), OnBuyLucidityClicked);
+            BuildStoreSlots(_storeListContainer.transform);
 
-            // Painel de epílogo (usado apenas no Dia 3)
+            // Painel de epílogo (usado apenas no Dia 5)
             _epilogueContainer = new GameObject("EpilogueSummary");
             _epilogueContainer.transform.SetParent(rightCol.transform, false);
             RectTransform epiRect = _epilogueContainer.AddComponent<RectTransform>();
@@ -705,6 +656,41 @@ namespace TribunalDasAlmas.UI
             _memoryModalRoot.SetActive(false);
         }
 
+        private void BuildStoreSlots(Transform container)
+        {
+            for (int i = 0; i < Act1UpgradeCatalog.OrderedLines.Length; i++)
+            {
+                UpgradeLineId lineId = Act1UpgradeCatalog.OrderedLines[i];
+                var (btn, img, txt) = CreateStoreRowButton(
+                    $"Btn_Upgrade_{lineId}",
+                    container,
+                    Vector2.zero,
+                    Vector2.one,
+                    () => OnBuyUpgradeClicked(lineId));
+                _upgradeSlots[i] = new ShopRowSlot
+                {
+                    Button = btn,
+                    Rect = btn.GetComponent<RectTransform>(),
+                    BgImage = img,
+                    LabelText = txt
+                };
+            }
+
+            var (lucBtn, lucImg, lucTxt) = CreateStoreRowButton(
+                "Btn_Lucidity",
+                container,
+                Vector2.zero,
+                Vector2.one,
+                OnBuyLucidityClicked);
+            _luciditySlot = new ShopRowSlot
+            {
+                Button = lucBtn,
+                Rect = lucBtn.GetComponent<RectTransform>(),
+                BgImage = lucImg,
+                LabelText = lucTxt
+            };
+        }
+
         private TextMeshProUGUI CreateText(
             string name,
             Transform parent,
@@ -760,10 +746,10 @@ namespace TribunalDasAlmas.UI
             txtRect.offsetMax = new Vector2(-16f, -6f);
 
             TextMeshProUGUI txt = txtObj.AddComponent<TextMeshProUGUI>();
-            ConfigureTmp(txt, string.Empty, 19f, FontStyles.Normal, TextAlignmentOptions.MidlineLeft, Color.white);
+            ConfigureTmp(txt, string.Empty, 17f, FontStyles.Normal, TextAlignmentOptions.MidlineLeft, Color.white, preferUiFont: true);
             txt.enableAutoSizing = true;
-            txt.fontSizeMin = 15f;
-            txt.fontSizeMax = 21f;
+            txt.fontSizeMin = 12f;
+            txt.fontSizeMax = 18f;
 
             return (btn, img, txt);
         }
@@ -774,11 +760,18 @@ namespace TribunalDasAlmas.UI
             float fontSize,
             FontStyles style,
             TextAlignmentOptions alignment,
-            Color color)
+            Color color,
+            bool preferUiFont = false)
         {
-            if (customFontAsset != null)
+            TMP_FontAsset docFont = Act1TypographyRuntime.DocumentFont != null ? Act1TypographyRuntime.DocumentFont : customFontAsset;
+            TMP_FontAsset uiFont = Act1TypographyRuntime.UiFont != null ? Act1TypographyRuntime.UiFont : customFontAsset;
+            TMP_FontAsset chosen = preferUiFont
+                ? (uiFont != null ? uiFont : docFont)
+                : (docFont != null ? docFont : uiFont);
+
+            if (chosen != null)
             {
-                tmp.font = customFontAsset;
+                tmp.font = chosen;
             }
             else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
             {

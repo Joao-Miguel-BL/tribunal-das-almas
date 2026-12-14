@@ -20,7 +20,7 @@ MonoBehaviour:
   hasRedactedText: 1
   hiddenRedactedText: "Testemunha-chave do inc\xEAndio de 1968: protegeu at\xE9 a
     morte o dossi\xEA original de Gabriel Lacerda."
-  relicName: Chave do Cofre do Setor 7
+  relicName: Caderno Queimado (1968)
   customRelicSprite: {fileID: 21300000, guid: 0194bc1ee50a6074785db0d3178c2156, type: 3}
   karmicWeight: -1
   expectedVerdict: 0
@@ -33,7 +33,7 @@ MonoBehaviour:
     que o Setor 7 nunca deixou voc\xEA sair."
   isOnboardingNoTimer: 0
   isStoryCase: 1
-  storyDay: 3
+  storyDay: 5
   openingDialogue: "Finalmente cheguei \xE0 sua janela... Antes de carimbar qualquer
     coisa, use a tinta nessa tarja."
   inspectReactionDialogue: "Gabriel Lacerda... Voc\xEA reconhece esse nome, n\xE3o
@@ -42,7 +42,7 @@ MonoBehaviour:
     404."
   hasBribeOffer: 0
   bribeOfferText: 
-  baseRewardCredits: 10
+  baseRewardCredits: 15
   secondaryDocTitle: "ATA SECRETA DO COFRE \u2014 SETOR 7"
   secondaryDocBody: "<b>Dossi\xEA #000-GL:</b> O inspetor que investigava os desvios
     de Dr. Ot\xE1vio desapareceu na mesma noite do inc\xEAndio.\n<b>Anota\xE7\xE3o

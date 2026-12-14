@@ -169,7 +169,7 @@ namespace TribunalDasAlmas.Mechanics
                 {
                     subtitleUI.ShowSubtitle(
                         DialogueSubtitleUI.SpeakerAuditor,
-                        "Ferramenta bloqueada pela Diretoria neste expediente");
+                        "Interfone bloqueado pela Diretoria — liberação prevista no Dia 4.");
                 }
                 return;
             }
@@ -267,7 +267,7 @@ namespace TribunalDasAlmas.Mechanics
 
             if (activeCase != null && subtitleUI != null && !string.IsNullOrWhiteSpace(activeCase.intercomAnswer1))
             {
-                subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, activeCase.intercomAnswer1);
+                subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, FormatIntercomAnswer(activeCase, activeCase.intercomAnswer1));
             }
         }
 
@@ -284,8 +284,43 @@ namespace TribunalDasAlmas.Mechanics
 
             if (activeCase != null && subtitleUI != null && !string.IsNullOrWhiteSpace(activeCase.intercomAnswer2))
             {
-                subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, activeCase.intercomAnswer2);
+                subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, FormatIntercomAnswer(activeCase, activeCase.intercomAnswer2));
             }
+        }
+
+        private string FormatIntercomAnswer(SoulCaseData activeCase, string rawAnswer)
+        {
+            if (shiftManager == null || !shiftManager.HasIntercomAmplifier || string.IsNullOrWhiteSpace(rawAnswer))
+            {
+                return rawAnswer;
+            }
+
+            bool isSuspicious = activeCase != null &&
+                                (activeCase.expectedVerdict == VerdictType.Expurgo ||
+                                 activeCase.karmicWeight == KarmicWeightType.HeavyGuilt ||
+                                 ContainsHesitationCue(rawAnswer));
+
+            if (!isSuspicious)
+            {
+                return $"<color=#D4AF37>[AMPLIFICADOR — VOZ ESTÁVEL]</color> {rawAnswer}";
+            }
+
+            return $"<color=#FF9E64>[AMPLIFICADOR — HESITAÇÃO/MENTIRA]</color> <color=#FFD166>{rawAnswer}</color>";
+        }
+
+        private static bool ContainsHesitationCue(string answer)
+        {
+            string lower = answer.ToLowerInvariant();
+            return lower.Contains("...") ||
+                   lower.Contains("nunca") ||
+                   lower.Contains("engano") ||
+                   lower.Contains("ordem") ||
+                   lower.Contains("intriga") ||
+                   lower.Contains("calúnia") ||
+                   lower.Contains("calunia") ||
+                   lower.Contains("acidente") ||
+                   lower.Contains("preço") ||
+                   lower.Contains("preco");
         }
 
         private void HandleCaseLoaded(SoulCaseData caseData, int caseIndex)

@@ -11,7 +11,7 @@ using UnityEngine.InputSystem.UI;
 namespace TribunalDasAlmas.UI
 {
     /// <summary>
-    /// Dados exibidos na tela de Demissão Sumária (Game Over) quando kaelStrikes >= 3.
+    /// Dados exibidos na tela de Demissão (Game Over) por insolvência contábil no Setor 7.
     /// </summary>
     [Serializable]
     public struct GameOverStats
@@ -21,7 +21,11 @@ namespace TribunalDasAlmas.UI
         public int totalSoulsProcessed;
         public int totalCorrectVerdicts;
         public int currentCredits;
+        public int dayFinesTotal;
+        public int dailyTax;
+        public int dayErrors;
         public int kaelStrikes;
+        public bool isInsolvency;
         public string dismissalReason;
     }
 
@@ -45,6 +49,7 @@ namespace TribunalDasAlmas.UI
 
         private Canvas _canvas;
         private GameObject _root;
+        private TextMeshProUGUI _titleText;
         private TextMeshProUGUI _narrativeText;
         private TextMeshProUGUI _statsText;
 
@@ -87,27 +92,34 @@ namespace TribunalDasAlmas.UI
             _onRestartDayCallback = onRestartDay;
             _onReturnToMenuCallback = onReturnToMenu;
 
-            int maxDays = stats.maxDays > 0 ? stats.maxDays : 3;
+            int maxDays = stats.maxDays > 0 ? stats.maxDays : Act1UpgradeCatalog.MaxAct1Days;
             int dayReached = Mathf.Clamp(stats.dayReached, 1, maxDays);
             string reasonLine = string.IsNullOrWhiteSpace(stats.dismissalReason)
                 ? string.Empty
                 : $"\n\n<color=#FF9E9E><b>Motivo Imediato:</b> {stats.dismissalReason}</color>";
 
+            if (_titleText != null)
+            {
+                _titleText.text = stats.isInsolvency
+                    ? "DEMISSÃO POR INSOLVÊNCIA — DÉFICIT NO SETOR 7"
+                    : "DEMISSÃO SUMÁRIA — AUTO DE EXPURGO FUNCIONAL";
+            }
+
             _narrativeText.text =
                 "<b>PARECER FINAL DO INSPETOR KAEL (CONFORMIDADE 07-K):</b>\n\n" +
-                "\"Auditor 404, você falhou reiteradamente em cumprir as diretrizes de pesagem, " +
-                "revelação documental e disciplina financeira do Setor de Triagem 7. " +
-                "Seu contrato foi revogado com efeito imediato e sua matrícula foi rebaixada à fila comum de almas.\"" +
+                (stats.isInsolvency
+                    ? $"\"Auditor 404, suas multas de glosa (-{stats.dayFinesTotal} CR) consumiram suas reservas e você não cobriu a Taxa Diária de {stats.dailyTax} CR. A Diretoria não sustenta funcionários deficitários. Sua matrícula foi encerrada.\""
+                    : "\"Auditor 404, você falhou reiteradamente em cumprir as diretrizes do Setor de Triagem 7. Seu contrato foi revogado com efeito imediato.\"") +
                 reasonLine;
 
             _statsText.text =
-                $"<b>REGISTRO DA TENTATIVA</b>\n" +
-                $"──────────────────────────────\n" +
+                "<b>REGISTRO DA TENTATIVA</b>\n" +
+                "──────────────────────────────\n" +
                 $"• <b>Dia Alcançado:</b> Dia {dayReached} de {maxDays}\n" +
                 $"• <b>Almas Julgadas:</b> {stats.totalSoulsProcessed}\n" +
                 $"• <b>Acertos:</b> {stats.totalCorrectVerdicts}\n" +
-                $"• <b>Créditos:</b> {stats.currentCredits} CR\n" +
-                $"• <b>Autos de Infração:</b> {stats.kaelStrikes}/3";
+                $"• <b>Glosas no Turno:</b> {stats.dayErrors} (-{stats.dayFinesTotal} CR)\n" +
+                $"• <b>Saldo Pós-Taxa:</b> {stats.currentCredits} CR";
 
             _root.SetActive(true);
             IsGameOverOpen = true;
@@ -191,12 +203,12 @@ namespace TribunalDasAlmas.UI
                 bbRect.offsetMin = Vector2.zero;
                 bbRect.offsetMax = Vector2.zero;
 
-                CreateText(
+                _titleText = CreateText(
                     "GameOverTitle",
                     bottomBox.transform,
                     new Vector2(0.02f, 0.77f),
                     new Vector2(0.98f, 0.97f),
-                    "DEMISSÃO SUMÁRIA — AUTO DE EXPURGO FUNCIONAL",
+                    "DEMISSÃO POR INSOLVÊNCIA — DÉFICIT NO SETOR 7",
                     30f,
                     FontStyles.Bold,
                     TextAlignmentOptions.Center,
@@ -290,12 +302,12 @@ namespace TribunalDasAlmas.UI
                 TextAlignmentOptions.Center,
                 ColorPaperCream);
 
-            CreateText(
+            _titleText = CreateText(
                 "GameOverTitle",
                 headerBar.transform,
                 new Vector2(0.04f, 0.06f),
                 new Vector2(0.96f, 0.64f),
-                "DEMISSÃO SUMÁRIA — AUTO DE EXPURGO FUNCIONAL",
+                "DEMISSÃO POR INSOLVÊNCIA — DÉFICIT NO SETOR 7",
                 32f,
                 FontStyles.Bold,
                 TextAlignmentOptions.Center,
@@ -434,9 +446,16 @@ namespace TribunalDasAlmas.UI
             rect.offsetMax = Vector2.zero;
 
             TextMeshProUGUI tmp = obj.AddComponent<TextMeshProUGUI>();
-            if (customFontAsset != null)
+            bool isTitle = name.IndexOf("Title", StringComparison.OrdinalIgnoreCase) >= 0;
+            TMP_FontAsset docFont = Act1TypographyRuntime.DocumentFont != null ? Act1TypographyRuntime.DocumentFont : customFontAsset;
+            TMP_FontAsset uiFont = Act1TypographyRuntime.UiFont != null ? Act1TypographyRuntime.UiFont : customFontAsset;
+            TMP_FontAsset chosen = isTitle
+                ? (docFont != null ? docFont : uiFont)
+                : (uiFont != null ? uiFont : docFont);
+
+            if (chosen != null)
             {
-                tmp.font = customFontAsset;
+                tmp.font = chosen;
             }
             else if (tmp.font == null && TMP_Settings.defaultFontAsset != null)
             {
