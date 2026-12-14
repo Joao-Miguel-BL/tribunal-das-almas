@@ -229,6 +229,11 @@ namespace TribunalDasAlmas.Core.Editor
                     Debug.Log($"{LogPrefix} Alavanca em 2 peças, carimbos e tipografia do Bloco 6C reaplicados automaticamente na cena.");
                 }
 
+                if (Act1EnvironmentUpgradeTool.TryApplyExistingBloco7AAssetsToOpenScene(scene))
+                {
+                    Debug.Log($"{LogPrefix} Mesa, cabine e Game Feel do Bloco 7A reaplicados automaticamente na cena.");
+                }
+
                 // 5. Salvar Assets/_Project/Scenes/Demo_Act1.unity e adicionar como cena principal (índice 0) das Build Settings
                 EditorSceneManager.MarkSceneDirty(scene);
                 bool saved = EditorSceneManager.SaveScene(scene, DemoScenePath);

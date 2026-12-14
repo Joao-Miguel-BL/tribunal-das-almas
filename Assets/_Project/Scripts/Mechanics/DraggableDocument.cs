@@ -45,6 +45,12 @@ namespace TribunalDasAlmas.Mechanics
         [SerializeField] private Vector2 deskBoundsMax = new Vector2(4.5f, 0.5f);
         [SerializeField] private float softClampDuration = 0.25f;
 
+        [Header("Game Feel Tátil (Bloco 7A)")]
+        [SerializeField] private float dragLiftScaleMultiplier = 1.04f;
+        [SerializeField] private float dragLiftDuration = 0.09f;
+        [SerializeField] private Vector2 dragShadowOffset = new Vector2(0.08f, -0.10f);
+        [SerializeField] private float dragShadowAlpha = 0.35f;
+
         private static int s_highestRestingOrder;
         private static DraggableDocument s_currentlyDragged;
 
@@ -82,6 +88,13 @@ namespace TribunalDasAlmas.Mechanics
         private float _dragStartUnscaledTime = -10f;
         private Texture2D _generatedStampTexture;
         private Sprite _generatedStampSprite;
+
+        private SpriteRenderer _dragShadowRenderer;
+        private float _currentShadowAlpha;
+        private float _targetShadowAlpha;
+        private Vector2 _currentShadowOffset = new Vector2(0.015f, -0.02f);
+        private Vector2 _targetShadowOffset = new Vector2(0.015f, -0.02f);
+        private Coroutine _stampPunchCoroutine;
 
         public bool IsRelic
         {
@@ -169,6 +182,7 @@ namespace TribunalDasAlmas.Mechanics
         private void Update()
         {
             UpdateZoomAnimation();
+            UpdateDragShadow();
             UpdateRejectionImpulse();
             UpdateSoftClampAnimation();
 
@@ -397,6 +411,15 @@ namespace TribunalDasAlmas.Mechanics
             }
 
             _appliedStampVisual = stampObj;
+
+            if (_stampPunchCoroutine != null)
+            {
+                StopCoroutine(_stampPunchCoroutine);
+            }
+            if (gameObject.activeInHierarchy)
+            {
+                _stampPunchCoroutine = StartCoroutine(AnimateStampPunchRoutine(stampObj.transform));
+            }
         }
 
         /// <summary>
@@ -510,6 +533,12 @@ namespace TribunalDasAlmas.Mechanics
             _restingOrder = s_highestRestingOrder;
             _sortingGroup.sortingOrder = _restingOrder + dragOrderBoost;
 
+            // Levantamento (+4%) + sombra projetada sutil
+            EnsureDragShadow();
+            _targetShadowAlpha = dragShadowAlpha;
+            _targetShadowOffset = dragShadowOffset;
+            StartZoomTransition(ComputeDesiredScale(), dragLiftDuration);
+
             AudioManager.Instance?.PlayPaperPickup();
             OnDragStarted?.Invoke(this);
         }
@@ -527,6 +556,10 @@ namespace TribunalDasAlmas.Mechanics
             {
                 _sortingGroup.sortingOrder = _restingOrder;
             }
+
+            _targetShadowAlpha = 0f;
+            _targetShadowOffset = new Vector2(0.015f, -0.02f);
+            StartZoomTransition(ComputeDesiredScale(), dragLiftDuration);
 
             // Evita disparo duplicado de soltar papel em cliques rápidos menores que 80ms
             if (Time.unscaledTime - _dragStartUnscaledTime >= 0.08f)
@@ -551,25 +584,35 @@ namespace TribunalDasAlmas.Mechanics
                 BringToFront();
             }
 
-            float targetMultiplier = _isZoomed ? zoomedScaleMultiplier : normalScaleMultiplier;
-            StartZoomTransition(_baseScale * targetMultiplier);
+            StartZoomTransition(ComputeDesiredScale(), zoomDuration);
         }
 
-        private void StartZoomTransition(Vector3 targetScale)
+        private Vector3 ComputeDesiredScale()
         {
+            float zoomMult = _isZoomed ? zoomedScaleMultiplier : normalScaleMultiplier;
+            float liftMult = _isDragging ? dragLiftScaleMultiplier : 1.0f;
+            return _baseScale * (zoomMult * liftMult);
+        }
+
+        private void StartZoomTransition(Vector3 targetScale, float durationOverride = -1f)
+        {
+            float effectiveDuration = durationOverride >= 0f ? durationOverride : zoomDuration;
             _zoomStartScale = transform.localScale;
             _zoomTargetScale = targetScale;
             _zoomElapsed = 0f;
 
-            if (zoomDuration <= 0f)
+            if (effectiveDuration <= 0f)
             {
                 transform.localScale = _zoomTargetScale;
                 _isZoomAnimating = false;
                 return;
             }
 
+            _activeZoomDuration = effectiveDuration;
             _isZoomAnimating = true;
         }
+
+        private float _activeZoomDuration;
 
         private void UpdateZoomAnimation()
         {
@@ -578,8 +621,9 @@ namespace TribunalDasAlmas.Mechanics
                 return;
             }
 
+            float dur = _activeZoomDuration > 0f ? _activeZoomDuration : Mathf.Max(0.01f, zoomDuration);
             _zoomElapsed += Time.deltaTime;
-            float t = Mathf.Clamp01(_zoomElapsed / zoomDuration);
+            float t = Mathf.Clamp01(_zoomElapsed / dur);
             transform.localScale = Vector3.Lerp(_zoomStartScale, _zoomTargetScale, t);
 
             if (t >= 1f)
@@ -587,6 +631,117 @@ namespace TribunalDasAlmas.Mechanics
                 transform.localScale = _zoomTargetScale;
                 _isZoomAnimating = false;
             }
+        }
+
+        private void EnsureDragShadow()
+        {
+            if (_dragShadowRenderer != null)
+            {
+                return;
+            }
+
+            SpriteRenderer sourceSr = null;
+            Transform relicVisual = transform.Find("Relic_SpriteVisual");
+            if (relicVisual != null)
+            {
+                sourceSr = relicVisual.GetComponent<SpriteRenderer>();
+            }
+            if (sourceSr == null)
+            {
+                sourceSr = GetComponent<SpriteRenderer>();
+            }
+            if (sourceSr == null || sourceSr.sprite == null)
+            {
+                return;
+            }
+
+            GameObject shadowObj = new GameObject("DragShadow_Visual");
+            shadowObj.transform.SetParent(transform, false);
+            shadowObj.transform.localPosition = new Vector3(_currentShadowOffset.x, _currentShadowOffset.y, 0.01f);
+            shadowObj.transform.localRotation = sourceSr.transform.localRotation;
+            shadowObj.transform.localScale = sourceSr.transform == transform ? Vector3.one : sourceSr.transform.localScale;
+
+            _dragShadowRenderer = shadowObj.AddComponent<SpriteRenderer>();
+            _dragShadowRenderer.sprite = sourceSr.sprite;
+            _dragShadowRenderer.drawMode = sourceSr.drawMode;
+            if (sourceSr.drawMode != SpriteDrawMode.Simple)
+            {
+                _dragShadowRenderer.size = sourceSr.size;
+            }
+            _dragShadowRenderer.color = new Color(0f, 0f, 0f, 0f);
+            _dragShadowRenderer.sortingLayerName = sourceSr.sortingLayerName;
+            _dragShadowRenderer.sortingOrder = Mathf.Max(-9, sourceSr.sortingOrder - 1);
+            _dragShadowRenderer.enabled = false;
+        }
+
+        private void UpdateDragShadow()
+        {
+            if (_dragShadowRenderer == null)
+            {
+                return;
+            }
+
+            bool needsUpdate = Mathf.Abs(_currentShadowAlpha - _targetShadowAlpha) > 0.002f ||
+                               (_currentShadowOffset - _targetShadowOffset).sqrMagnitude > 0.00001f;
+
+            if (!needsUpdate)
+            {
+                if (_targetShadowAlpha <= 0.001f && _dragShadowRenderer.enabled)
+                {
+                    _dragShadowRenderer.enabled = false;
+                }
+                return;
+            }
+
+            float lerpFactor = 1f - Mathf.Exp(-18f * Time.unscaledDeltaTime);
+            _currentShadowAlpha = Mathf.Lerp(_currentShadowAlpha, _targetShadowAlpha, lerpFactor);
+            _currentShadowOffset = Vector2.Lerp(_currentShadowOffset, _targetShadowOffset, lerpFactor);
+
+            if (Mathf.Abs(_currentShadowAlpha - _targetShadowAlpha) <= 0.005f)
+            {
+                _currentShadowAlpha = _targetShadowAlpha;
+                _currentShadowOffset = _targetShadowOffset;
+            }
+
+            _dragShadowRenderer.enabled = _currentShadowAlpha > 0.005f;
+            _dragShadowRenderer.color = new Color(0f, 0f, 0f, _currentShadowAlpha);
+            _dragShadowRenderer.transform.localPosition = new Vector3(_currentShadowOffset.x, _currentShadowOffset.y, 0.01f);
+        }
+
+        private IEnumerator AnimateStampPunchRoutine(Transform stampTransform)
+        {
+            if (stampTransform == null)
+            {
+                yield break;
+            }
+
+            const float downDur = 0.045f;
+            const float upDur = 0.055f;
+            Vector3 normalScale = Vector3.one;
+            Vector3 squashedScale = new Vector3(0.92f, 0.92f, 1f);
+
+            float elapsed = 0f;
+            while (elapsed < downDur && stampTransform != null)
+            {
+                elapsed += Time.deltaTime;
+                stampTransform.localScale = Vector3.Lerp(normalScale, squashedScale, Mathf.Clamp01(elapsed / downDur));
+                yield return null;
+            }
+
+            elapsed = 0f;
+            while (elapsed < upDur && stampTransform != null)
+            {
+                elapsed += Time.deltaTime;
+                float t = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / upDur));
+                stampTransform.localScale = Vector3.Lerp(squashedScale, normalScale, t);
+                yield return null;
+            }
+
+            if (stampTransform != null)
+            {
+                stampTransform.localScale = normalScale;
+            }
+            _stampPunchCoroutine = null;
         }
 
         private void StartSoftClampIfOutOfBounds()

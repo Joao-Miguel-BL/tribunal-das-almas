@@ -79,7 +79,7 @@ namespace TribunalDasAlmas.Core
         [SerializeField] private Sprite relicGenericSprite;
 
         [Header("Transições e Despacho (Zona E)")]
-        [SerializeField] private float documentSlideDuration = 0.35f;
+        [SerializeField] private float documentSlideDuration = 0.28f;
         [SerializeField] private float offscreenSlideOffsetX = 9.5f;
         [SerializeField] private float bottomSlotExitY = -6.2f;
         [SerializeField] private bool autoEnsureEndScreen = true;

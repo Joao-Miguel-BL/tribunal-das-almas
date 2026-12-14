@@ -267,6 +267,7 @@ namespace TribunalDasAlmas.Mechanics
             // Descida completa da alavanca
             yield return AnimateProgressRoutine(_currentProgress, 1f, fullPullDuration);
 
+            DeskJuiceController.Shake(0.06f, 0.12f);
             OnLeverDispatched?.Invoke();
 
             // Invoca a validação de conformidade e o recolhimento pela fresta inferior (Zona E) no GameManager

@@ -46,6 +46,7 @@ namespace TribunalDasAlmas.Core
 
         [Header("Configuração do Expediente (Estilo Papers, Please)")]
         [SerializeField, Min(15f)] private float shiftDurationSeconds = 180f;
+        [SerializeField, Range(0.25f, 0.55f)] private float betweenSoulsTransitionDelay = 0.38f;
         [SerializeField, Range(1, MaxAct1Days)] private int startingDay = 1;
         [SerializeField] private string demoSceneName = DefaultDemoSceneName;
 
@@ -690,7 +691,19 @@ namespace TribunalDasAlmas.Core
                 string reaction = completedCase.GetVerdictReaction(submittedVerdict);
                 if (subtitleUI != null && !string.IsNullOrWhiteSpace(reaction))
                 {
-                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(DialogueSubtitleUI.SpeakerSoul, reaction);
+                    if (completedCase.isStoryCase)
+                    {
+                        yield return subtitleUI.ShowSubtitleAndWaitRoutine(DialogueSubtitleUI.SpeakerSoul, reaction);
+                    }
+                    else
+                    {
+                        subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, reaction, 2.2f);
+                        yield return new WaitForSeconds(betweenSoulsTransitionDelay);
+                    }
+                }
+                else
+                {
+                    yield return new WaitForSeconds(betweenSoulsTransitionDelay);
                 }
             }
             else
@@ -726,7 +739,19 @@ namespace TribunalDasAlmas.Core
                 string wrongReaction = completedCase.GetVerdictReaction(submittedVerdict);
                 if (subtitleUI != null && !string.IsNullOrWhiteSpace(wrongReaction))
                 {
-                    yield return subtitleUI.ShowSubtitleAndWaitRoutine(DialogueSubtitleUI.SpeakerSoul, wrongReaction);
+                    if (completedCase.isStoryCase)
+                    {
+                        yield return subtitleUI.ShowSubtitleAndWaitRoutine(DialogueSubtitleUI.SpeakerSoul, wrongReaction);
+                    }
+                    else
+                    {
+                        subtitleUI.ShowSubtitle(DialogueSubtitleUI.SpeakerSoul, wrongReaction, 2.2f);
+                        yield return new WaitForSeconds(betweenSoulsTransitionDelay);
+                    }
+                }
+                else
+                {
+                    yield return new WaitForSeconds(betweenSoulsTransitionDelay);
                 }
             }
 

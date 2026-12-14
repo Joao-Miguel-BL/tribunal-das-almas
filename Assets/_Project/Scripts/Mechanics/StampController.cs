@@ -59,6 +59,8 @@ namespace TribunalDasAlmas.Mechanics
         [SerializeField] private Vector2 calibratedStampMarkSize = new Vector2(1.50f, 0.52f);
         [SerializeField] private Vector2 stampBaseOffsetFromCenter = new Vector2(0f, -0.78f);
         [SerializeField] private bool useRubberBaseContactPoint = true;
+        [SerializeField] private int restingStampSortingOrder = 6;
+        [SerializeField] private float staticLabelOffsetY = -0.82f;
 
         private readonly List<UnityEngine.Object> _generatedResources = new List<UnityEngine.Object>();
 
@@ -268,7 +270,7 @@ namespace TribunalDasAlmas.Mechanics
                 _selectedStamp.visualTransform.position = _selectedStamp.restingWorldPosition;
             }
 
-            SetStampSortingLayer(_selectedStamp, PropsSortingLayerName, 2);
+            SetStampSortingLayer(_selectedStamp, PropsSortingLayerName, restingStampSortingOrder);
 
             _selectedStamp = null;
             _isHoldingSelectedStamp = false;
@@ -325,6 +327,12 @@ namespace TribunalDasAlmas.Mechanics
 
         private void TriggerStampMicroShake()
         {
+            if (DeskJuiceController.Instance != null)
+            {
+                DeskJuiceController.Instance.TriggerShake(0.045f, 0.09f);
+                return;
+            }
+
             if (targetCamera == null || !gameObject.activeInHierarchy)
             {
                 return;
@@ -533,6 +541,7 @@ namespace TribunalDasAlmas.Mechanics
                 }
 
                 TMP_Text[] childTexts = slot.visualTransform.GetComponentsInChildren<TMP_Text>(true);
+                bool movedFromSlot = false;
                 for (int t = 0; t < childTexts.Length; t++)
                 {
                     TMP_Text label = childTexts[t];
@@ -549,18 +558,19 @@ namespace TribunalDasAlmas.Mechanics
                     }
 
                     label.transform.SetParent(staticLabelsRoot, true);
+                    movedFromSlot = true;
                 }
 
-                // Garante alinhamento estático da etiqueta logo abaixo da posição de repouso do carimbo
-                if (staticLabelsRoot != null)
+                // Alinha apenas quando recém-desvinculada em runtime para preservar posições refinadas da cena
+                if (movedFromSlot && staticLabelsRoot != null)
                 {
                     Transform staticLabel = staticLabelsRoot.Find($"StampLabel_{slot.verdict}");
                     if (staticLabel != null)
                     {
-                        float targetY = slot.visualTransform.localPosition.y - 0.92f;
+                        float targetY = slot.visualTransform.localPosition.y + staticLabelOffsetY;
                         staticLabel.localRotation = Quaternion.identity;
                         staticLabel.localScale = Vector3.one;
-                        staticLabel.localPosition = new Vector3(0f, targetY, -0.02f);
+                        staticLabel.localPosition = new Vector3(0f, targetY, 0f);
                         if (staticLabel is RectTransform rt)
                         {
                             rt.anchorMin = new Vector2(0.5f, 0.5f);

@@ -60,9 +60,12 @@ namespace TribunalDasAlmas.Mechanics
         [SerializeField] private Sprite[] details = new Sprite[0];
 
         [Header("Enquadramento e Transição no Guichê")]
-        [SerializeField] private float customPortraitMaxWidth = 7.4f;
-        [SerializeField] private float customPortraitMaxHeight = 5.75f;
-        [SerializeField] private float modularTargetHeight = 5.4f;
+        [SerializeField] private float customPortraitMaxWidth = 7.8f;
+        [SerializeField] private float customPortraitMaxHeight = 6.75f;
+        [SerializeField] private float modularTargetHeight = 6.2f;
+        [SerializeField] private bool alignBottomToSill = true;
+        [SerializeField] private float sillLocalY = -3.55f;
+        [SerializeField] private bool clipInsideWindowMask = true;
         [SerializeField] private float slideInOffsetX = -1.1f;
         [SerializeField] private float slideInDuration = 0.35f;
         [SerializeField] private float slideOutDuration = 0.22f;
@@ -198,15 +201,23 @@ namespace TribunalDasAlmas.Mechanics
                 customPortraitRenderer.sortingLayerName = SortingLayer.NameToID(BoothSortingLayerName) != 0
                     ? BoothSortingLayerName
                     : "Default";
-                customPortraitRenderer.sortingOrder = 4;
+                customPortraitRenderer.sortingOrder = -15;
+                customPortraitRenderer.maskInteraction = clipInsideWindowMask
+                    ? SpriteMaskInteraction.VisibleInsideMask
+                    : SpriteMaskInteraction.None;
 
                 Vector2 spriteSize = portraitSprite.bounds.size;
                 float scaleX = spriteSize.x > 0.001f ? customPortraitMaxWidth / spriteSize.x : 1f;
                 float scaleY = spriteSize.y > 0.001f ? customPortraitMaxHeight / spriteSize.y : 1f;
                 float fitScale = Mathf.Min(scaleX, scaleY);
+                float scaledHeight = spriteSize.y * fitScale;
+                float targetLocalY = alignBottomToSill
+                    ? (sillLocalY + (scaledHeight * 0.5f) - 0.06f)
+                    : 0.35f;
+
                 customPortraitRenderer.transform.localRotation = Quaternion.identity;
                 customPortraitRenderer.transform.localScale = new Vector3(fitScale, fitScale, 1f);
-                customPortraitRenderer.transform.localPosition = new Vector3(0f, 0.35f, 0f);
+                customPortraitRenderer.transform.localPosition = new Vector3(0f, targetLocalY, 0f);
             }
         }
 
@@ -245,7 +256,7 @@ namespace TribunalDasAlmas.Mechanics
             SetupModularLayer(detailLayerRenderer, detailSprite, modularScale);
         }
 
-        private static void SetupModularLayer(SpriteRenderer sr, Sprite sprite, float uniformScale)
+        private void SetupModularLayer(SpriteRenderer sr, Sprite sprite, float uniformScale)
         {
             if (sr == null)
             {
@@ -256,7 +267,15 @@ namespace TribunalDasAlmas.Mechanics
             sr.gameObject.SetActive(hasSprite);
             sr.sprite = sprite;
             sr.enabled = hasSprite;
-            sr.transform.localPosition = new Vector3(0f, 0.35f, 0f);
+            sr.maskInteraction = clipInsideWindowMask
+                ? SpriteMaskInteraction.VisibleInsideMask
+                : SpriteMaskInteraction.None;
+
+            float targetLocalY = alignBottomToSill
+                ? (sillLocalY + (modularTargetHeight * 0.5f) - 0.06f)
+                : 0.35f;
+
+            sr.transform.localPosition = new Vector3(0f, targetLocalY, 0f);
             sr.transform.localScale = new Vector3(uniformScale, uniformScale, 1f);
         }
 
@@ -402,14 +421,14 @@ namespace TribunalDasAlmas.Mechanics
 
             if (customPortraitRenderer == null)
             {
-                customPortraitRenderer = GetOrCreateChildRenderer("CustomPortraitSprite", slideContainer, boothLayer, 4);
+                customPortraitRenderer = GetOrCreateChildRenderer("CustomPortraitSprite", slideContainer, boothLayer, -15);
             }
 
-            if (faceLayerRenderer == null) faceLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Face", slideContainer, boothLayer, 3);
-            if (outfitLayerRenderer == null) outfitLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Outfit", slideContainer, boothLayer, 4);
-            if (eyesLayerRenderer == null) eyesLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Eyes", slideContainer, boothLayer, 5);
-            if (hairLayerRenderer == null) hairLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Hair", slideContainer, boothLayer, 6);
-            if (detailLayerRenderer == null) detailLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Detail", slideContainer, boothLayer, 7);
+            if (faceLayerRenderer == null) faceLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Face", slideContainer, boothLayer, -19);
+            if (outfitLayerRenderer == null) outfitLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Outfit", slideContainer, boothLayer, -18);
+            if (eyesLayerRenderer == null) eyesLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Eyes", slideContainer, boothLayer, -17);
+            if (hairLayerRenderer == null) hairLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Hair", slideContainer, boothLayer, -16);
+            if (detailLayerRenderer == null) detailLayerRenderer = GetOrCreateChildRenderer("ModularLayer_Detail", slideContainer, boothLayer, -15);
         }
 
         private static SpriteRenderer GetOrCreateChildRenderer(string childName, Transform parent, string sortingLayer, int sortingOrder)
